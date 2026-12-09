@@ -2,19 +2,6 @@
   <img src="https://raw.githubusercontent.com/Hatemshalaby15071979/Helix-Solutions/main/assets/helix-solutions-logo.png" alt="Helix Solutions" width="48" height="48" style="vertical-align:middle;margin-right:0.5rem">
 
 
-<!-- badges:start -->
-
-[![CI](https://github.com/Hatemshalaby15071979/Mannschaft/actions/workflows/.github/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Mannschaft/actions)
-[![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Mannschaft)](https://github.com/Hatemshalaby15071979/Mannschaft/commits/main)
-![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
-
-*Measured 2026-12-10 — CI **success**; head `fdf596e` (2026-12-09); Python.*
-
-<!-- No static test or coverage count is shown here: a frozen
-     number decays silently. Run the suite for a current figure;
-     the CI badge above is the live status. -->
-<!-- badges:end -->
-
   ![licence](https://img.shields.io/badge/licence-MIT-blue)
   ![offline](https://img.shields.io/badge/offline-by-construction-blue)
 
@@ -49,6 +36,20 @@ address, and no content is scraped at runtime. The current release is **V6**;
 > same story, same canonical Helix mark, paths adjusted for each repository root.
 
 ---
+
+
+<!-- badges:start -->
+
+[![CI](https://github.com/Hatemshalaby15071979/Mannschaft/actions/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Mannschaft/actions)
+[![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Mannschaft)](https://github.com/Hatemshalaby15071979/Mannschaft/commits/main)
+![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
+
+*Measured 2026-12-10 — CI **success**; head `fdf596e` (2026-12-09); Python.*
+
+<!-- No static test or coverage count is shown here: a frozen
+     number decays silently. Run the suite for a current figure;
+     the CI badge above is the live status. -->
+<!-- badges:end -->
 
 ## Honest status
 
