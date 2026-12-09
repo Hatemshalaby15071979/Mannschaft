@@ -38,13 +38,14 @@ address, and no content is scraped at runtime. The current release is **V6**;
 ---
 
 
+
 <!-- badges:start -->
 
 [![CI](https://github.com/Hatemshalaby15071979/Mannschaft/actions/workflows/ci.yml/badge.svg)](https://github.com/Hatemshalaby15071979/Mannschaft/actions)
 [![last commit](https://img.shields.io/github/last-commit/Hatemshalaby15071979/Mannschaft)](https://github.com/Hatemshalaby15071979/Mannschaft/commits/main)
 ![status](https://img.shields.io/badge/ci-success-brightgreen?label=success%20(2026-12-09))
 
-*Measured 2026-12-10 — CI **success**; head `fdf596e` (2026-12-09); Python.*
+*Measured 2026-12-10 — CI **success**; head `8654b50` (2026-12-09); Python.*
 
 <!-- No static test or coverage count is shown here: a frozen
      number decays silently. Run the suite for a current figure;
