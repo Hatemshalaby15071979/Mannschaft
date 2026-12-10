@@ -1,43 +1,15 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Hatemshalaby15071979/Helix-Solutions/main/assets/helix-solutions-logo.png" alt="Helix Solutions" width="48" height="48" style="vertical-align:middle;margin-right:0.5rem">
+<div align="center">
 
+<img src="https://raw.githubusercontent.com/Hatemshalaby15071979/Helix-Solutions/main/assets/helix-solutions-logo.png"
+     alt="Helix Solutions" width="72" height="72" style="margin-bottom:0.5rem">
 
-  ![licence](https://img.shields.io/badge/licence-MIT-blue)
-  ![offline](https://img.shields.io/badge/offline-by-construction-blue)
+# Mannschaft
 
-  <strong>Mannschaft 6.0.1</strong><br>
-  <span style="font-size:0.9em;color:#93aaa0">by Helix Solutions</span>
-</p>
+**Deutsch hören, von A1 bis C2.** Listen-first German learning, locally — Lokal. Ruhig. Für einen Menschen.
 
-<p align="center">
-  <a href="https://github.com/Hatemshalaby15071979/Mannschaft/actions/workflows/ci.yml"><img src="https://github.com/Hatemshalaby15071979/Mannschaft/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <img src="https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13%20%7C%203.14-3776ab" alt="Python 3.11 to 3.14">
-</p>
+*by Helix Solutions*
 
-<h1 align="center">Mannschaft</h1>
-
-<p align="center"><strong>Deutsch hören, von A1 bis C2.</strong><br>
-Lokal. Ruhig. Für einen Menschen.</p>
-
-**Listen-first German learning, locally.**
-
-Mannschaft is a single-user, localhost, listening-first German learning app for
-A1–C2. Twelve
-hand-authored pilot lessons, six German TTS voices, rendered audio with measured
-timelines, a YouTube clip per lesson, sentence cards, and an offline-capable PWA.
-
-Everything runs on `127.0.0.1:8766`. Nothing phones home, nothing binds to a LAN
-address, and no content is scraped at runtime. The current release is **V6**;
-`v5/` is the internal tree name.
-
-> **Publication status (verified 2026-11-22):** this is the published product
-> repository. The founder's local umbrella working copy carries the planning
-> plans, archives and a top-level README under `v5/`; the two are reconciled —
-> same story, same canonical Helix mark, paths adjusted for each repository root.
-
----
-
-
+</div>
 
 <!-- badges:start -->
 
@@ -51,6 +23,22 @@ address, and no content is scraped at runtime. The current release is **V6**;
      number decays silently. Run the suite for a current figure;
      the CI badge above is the live status. -->
 <!-- badges:end -->
+
+## What this is and why it's here
+
+Mannschaft is a single-user, localhost, listening-first German learning app for
+A1–C2: twelve hand-authored pilot lessons, six German TTS voices, rendered audio
+with measured timelines, a YouTube clip per lesson, sentence cards, and an
+offline-capable PWA.
+
+It exists because listening input is the scarcest resource for a self-learner.
+Everything runs on your own machine: `127.0.0.1:8766`, nothing phones home,
+nothing binds to a LAN address, and no content is scraped at runtime. The
+current release is **V6**; `v5/` is the internal tree name. This repository is
+the published product — the release zips, the packaging gate and the provenance
+record live here.
+
+---
 
 ## Honest status
 
