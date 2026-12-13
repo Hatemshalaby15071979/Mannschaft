@@ -64,6 +64,62 @@ Sensitive: <any remote writes, secrets, or destructive actions, or "none">
 
 ## 5. Ledger (sign-in / sign-out)
 
+## [2026-12-13 19:58 EET] — Claude (Claude Code), owner-directed documentation catch-up
+
+STATUS: SIGN-IN (work in progress)
+
+Task: Finish the open tasks in this repository and update its documentation to the
+latest status, per the owner's instruction. The repository's own status showed the
+licence decision (MIT) was taken on 2026-12-10 — `LICENSE` committed and the README
+badge updated — but `STATUS.md`, `GOVERNANCE.md` and `pyproject.toml` still described
+the licence as undecided/absent.
+
+Touched: Will edit `STATUS.md` (NEXT ACTION), `GOVERNANCE.md` (section 2 table +
+licence note), `pyproject.toml` (license field), `CHANGELOG.md` (new entry), and this
+ledger. No source code, no tests, no content.
+
+Why: Documentation must match reality. The gate `scripts/check_root_docs.py` reads
+GOVERNANCE.md section 2, so the `LICENSE` row had to land with the file — the rule
+GOVERNANCE.md itself stated ("the file and the table row land together").
+
+Verification: Planned — `scripts/check_root_docs.py` + `--self-test`, `make check`,
+`make validate`.
+
+Left undone: Nothing at sign-in.
+
+Sensitive: `git push origin main` (the repository's standing sync policy, section 3:
+every sanctioned change is committed and pushed). No force push, no secrets.
+
+## [2026-12-13 20:05 EET] — Claude (Claude Code), owner-directed documentation catch-up
+
+STATUS: SIGN-OUT (landing complete)
+
+Task: Finish the open tasks and bring the documentation to the latest status. Done.
+
+Touched: `STATUS.md` (NEXT ACTION now records the licence as resolved — MIT,
+2026-12-10 — and lists only the root-repo gitlink question as open); `GOVERNANCE.md`
+(section 2 table gained the `LICENSE` row; the "deliberately absent" note replaced by
+the resolution); `pyproject.toml` (gained `license = {file = "LICENSE"}` so the MIT
+licence ships in package metadata, closing the gap the 2026-11-27 landing recorded);
+`CHANGELOG.md` (2026-12-13 entry); this ledger (sign-in + sign-out).
+
+Why: The owner resolved the licence on 2026-12-10 (`6a953ef`), but three documents
+still said no licence was chosen. `GOVERNANCE.md` itself required the file and the
+table row to land together, and the root-document gate reads that table, so the row
+had to be added for the gate to keep describing the real root set.
+
+Verification: `scripts/check_root_docs.py` → "OK — 8 table row(s), 7 allowed root
+document(s)"; `--self-test` → 7/7 cases behaved. `make check` → 234 passed. `make
+validate` → 12 lessons, 0 errors, 0 warnings. `make dist-check` → OK (clean-directory
+install, health `lessons.total=12`, corpus `clips=790`). Local `main` was even with
+`origin/main` at sign-in (`git rev-list --left-right --count` → 0 0).
+
+Left undone: The root-repo gitlink flatten question stays with the owner. M10/M11
+stay deferred under the 2026-11-18 pilot decision. The untracked
+`lesson-video-A1-01/` directory is pre-existing work, left untouched.
+
+Sensitive: `git push origin main`. No force push, no history rewrite, no secrets.
+
 ## [2026-11-27 05:00 EET] — sami (OpenMausBot), owner-authorised governance landing
 
 STATUS: SIGN-IN (work in progress)

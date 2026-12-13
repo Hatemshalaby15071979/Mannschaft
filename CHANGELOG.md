@@ -7,6 +7,17 @@ Release history before this file existed is recorded in `STATUS.md` (the milesto
 and `docs/archive/V6-REPORT.md` (the V6 evidence report); the two release tags on GitHub
 are `v6.0.0` and `v6.0.1`, both dated 2026-11-21.
 
+## 2026-12-13
+
+### Changed
+
+- `pyproject.toml` now carries `license = {file = "LICENSE"}` — the MIT licence the
+  owner added on 2026-12-10 is now part of the package metadata, not only a file.
+- `STATUS.md` records the licence decision as resolved; only the root-repo gitlink
+  question remains open.
+- `GOVERNANCE.md` section 2 gained the `LICENSE` row; the root-document gate passes
+  with 8 table rows and the self-test still proves it fails closed (7/7).
+
 ## 2026-11-27
 
 ### Added

@@ -39,15 +39,13 @@ it is produced by `make render` and shipped inside the full distribution only.
 | `CONSTITUTION.md` | required | The owner's engineering philosophy and clean-code policy (unified across every repo). |
 | `GOVERNANCE.md` | required | This file: repo map, documentation policy, sync policy, archiving rules. |
 | `STATUS.md` | required | The progress ledger and single source of truth for where the work is. It stays at the root because `tools/package.py` ships it inside the core distribution and `src/v5/__init__.py` and `README.md` both point readers at it. |
+| `LICENSE` | required | MIT licence (2026-12-10), shipped in core distribution. |
 | `CHANGELOG.md` | standard | Dated user-visible changes. |
 | `SECURITY.md` | standard | Threat model, vulnerability reporting, secret handling. |
 
-**`LICENSE` is deliberately absent**, and the table therefore does not name it:
-`STATUS.md` records that no licence has been chosen and that `pyproject.toml`
-consequently carries no licence field. That is the owner's decision to make, not an
-agent's. When the owner chooses one, add the file **and** the `LICENSE` row to the table
-above in the same landing — the root-document gate reads this table, so an unrecorded
-`LICENSE` would be reported as a stray rather than silently accepted.
+The owner chose **MIT** (2026-12-10). `LICENSE` now exists at the root and
+`pyproject.toml` carries `license = {file = "LICENSE"}`. The table above includes
+the `LICENSE` row as required by the root-document gate.
 
 **Everything else lives in `docs/`** — reports, audit logs, execution plans, research
 notes, ADRs, runbooks, anything dated or one-off. No stray `.md`/`.txt` at the root.

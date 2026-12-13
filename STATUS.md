@@ -13,10 +13,11 @@
 `https://github.com/Hatemshalaby15071979/Mannschaft` (branch `main`, release
 `v6.0.1`). CI runs on 3.11–3.14. See `docs/archive/V6-REPORT.md` for evidence.
 
-Two owner decisions remain, neither blocking: (1) a LICENSE — none has been
-chosen, so `pyproject.toml` carries no license field; (2) whether the root
+One owner decision remains, neither blocking: (1) whether the root
 repository should flatten the `v3/`, `v5/`, `webapp/` gitlinks or stay an
-archive-only index. M10/M11 stay deferred under the 2026-11-18 pilot decision.
+archive-only index. The LICENSE decision is **resolved** (MIT, added 2026-12-10;
+`pyproject.toml` now carries `license = {file = "LICENSE"}`). M10/M11 stay
+deferred under the 2026-11-18 pilot decision.
 
 The UI was redesigned on 2026-11-21 in the **Specimen** system (Hallmark v2.0.0,
 app scope): paper, Bodoni over Geist, hairlines, self-hosted fonts. The system
