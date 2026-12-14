@@ -206,7 +206,7 @@ Task: Finish the prior landing's unfinished lesson B1-03 and leave the repositor
 consistent. Done.
 
 Touched: `content/lessons/B1-03.lesson.json` (new — 96 segments, 36 glossary entries,
-11 comprehension checks); regenerated `content/cards/*.json` (15 decks, including the new
+10 comprehension checks); regenerated `content/cards/*.json` (15 decks, including the new
 A1-03/A2-03/B1-03), `content/dictionary/seed.json` (685 entries) and
 `content/lesson_media.json` (15 lessons); `STATUS.md` (NEXT ACTION + M10 row → 15/72);
 `CHANGELOG.md` (2026-12-14 B1-03 bullet); `src/v5/dictionary/schema.py` (docstring no

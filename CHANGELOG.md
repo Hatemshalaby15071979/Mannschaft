@@ -19,7 +19,7 @@ are `v6.0.0` and `v6.0.1`, both dated 2026-11-21.
 - **New lesson authoring begins**: A1-03, A2-03, B1-03, B2-03, C1-03, C2-03 and
   continuing through the full 72-lesson arc (A1–C2, 12 per level).
 - **B1-03 authored — "Beim Arzt"** (doctor's appointment: phone call, examination,
-  prescription, pharmacy): 96 segments, 36 glossary entries, 11 comprehension checks,
+  prescription, pharmacy): 96 segments, 36 glossary entries, 10 comprehension checks,
   grammar focus `seit` + dative, modal verbs and `wenn`-clauses. Derived artifacts
   regenerated for all 15 lessons (15 card decks, 685-entry dictionary seed, 15-entry
   media manifest). `make validate --all` → 15 lessons 0/0; `make check` → 237 passed.
