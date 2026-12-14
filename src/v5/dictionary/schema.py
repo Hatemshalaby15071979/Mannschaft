@@ -1,6 +1,6 @@
 """Contract for the local dictionary seed.
 
-The seed is built only from the 12 lessons' own glossaries. It is attributable
+The seed is built only from the authored lessons' own glossaries. It is attributable
 (the source lesson travels with every entry) and it works offline. Outbound
 links to DWDS / Wiktionary / Cambridge / Collins are links, never scraped
 content.

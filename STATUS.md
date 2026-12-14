@@ -9,22 +9,21 @@
 
 ## NEXT ACTION
 
-**No pending implementation work.** V6 is complete, verified and **published**:
-`https://github.com/Hatemshalaby15071979/Mannschaft` (branch `main`, release
-`v6.0.1`). CI runs on 3.11–3.14. See `docs/archive/V6-REPORT.md` for evidence.
-
-One owner decision remains, neither blocking: (1) whether the root
-repository should flatten the `v3/`, `v5/`, `webapp/` gitlinks or stay an
-archive-only index. The LICENSE decision is **resolved** (MIT, added 2026-12-10;
-`pyproject.toml` now carries `license = {file = "LICENSE"}`). M10/M11 stay
-deferred under the 2026-11-18 pilot decision.
+**Override in effect.** The 2026-11-18 pilot decision capping scope at 12 lessons
+is **overridden by explicit owner instruction** (2026-12-14). M10 (scale to 72)
+and M11 (release) are **resumed**. New lessons are being authored beyond the 12
+pilots following the full §9.1 depth contract (55–141 segments per lesson).
+**15 of 72 lessons are authored** (the 12 pilots plus A1-03, A2-03 and B1-03).
+Gitlink: Mannschaft is now a submodule in the root portfolio repo
+(`Hatemshalaby15071979`). The LICENSE decision is **resolved** (MIT, added
+2026-12-10; `pyproject.toml` now carries `license = {file = "LICENSE"}`).
 
 The UI was redesigned on 2026-11-21 in the **Specimen** system (Hallmark v2.0.0,
 app scope): paper, Bodoni over Geist, hairlines, self-hosted fonts. The system
 lives in `src/v5/client/css/{tokens,base,specimen}.css` and is **not locked**
 (no `design.md`); say "lock the system" if later work should share it.
 
-Re-verify at any time with: `make check` (230 tests), `make validate`,
+Re-verify at any time with: `make check` (234+ tests), `make validate`,
 `make dist-check`, `make serve-bg` + `/api/health`.
 
 ---
@@ -35,8 +34,9 @@ All phases landed. Commits: `df06f80` (guard) → `e1603d9` (design shell, media
 cards, dictionary, journey) → `baa1d50` (CI, packaging, docs). 221 tests green,
 12 lessons 0 errors, clean-directory install OK. Full evidence in `docs/archive/V6-REPORT.md`.
 
-**The 12-pilot boundary is unchanged.** V6 adds screens and read-only routes; it
-does not add lessons and does not resume M10/M11.
+**The 12-pilot boundary is overridden.** V6 adds screens and read-only routes; it
+did not add lessons originally, but per explicit owner instruction (2026-12-14)
+M10/M11 are now **resumed**. New lessons beyond the 12 pilots are being authored.
 
 **M9 is DONE.** All 12 lessons at full §9.1 depth (A1 55, A2 70, B1 92–98, B2 125,
 C1 100–141, C2 132 segs/lesson), all validate (0 errors, 0 warnings) and all render.
@@ -82,8 +82,8 @@ advisory — objective waveform-distinctness passed 6/6.
 | M7 | Server | DONE | 135 tests (36 server + 5 pipeline). 16 routes on 127.0.0.1:8766; `Range: bytes=0-99` → **206**, `Content-Range: bytes 0-99/2048`, body exactly 100 bytes; suffix range → tail; `bytes=99999-` → **416**; `/api/health` reports VoiceStudio down (`[Errno 111] Connection refused`) without hanging; `assert_loopback` refuses `0.0.0.0`/LAN; live `make serve` returned A2-01 + honest health; commit `e6d4f97` |
 | M8 | Client | DONE | 152 tests (16 asset + 2 Playwright smoke). 8 screens; service worker with byte-range slicing (206/416 verified against HTTP semantics); position restored from `/api/progress` after reload; offline after first play; keyboard-only usable; commit `27a746d` |
 | M9 | Pilot 12 lessons | DONE | `095c14c` — 12 lessons (2 per level) at full §9.1 depth: A1 55, A2 70, B1 92–98, B2 125, C1 100–141, C2 132 segs. `make validate --all` → **12 lessons, 0 errors, 0 warnings**; `ruff` clean; `pytest` 186 passed. All 12 re-rendered at full depth (~5.5 h sequential CPU): every lesson has `lines/`==segs==timeline entries, drift ≤ 7 ms (spec ±50), output −16.42…−16.50 LUFS, SRT cues present, and manifest `script_hash` matches current JSON (no stale audio). |
-| M10 | Scale to 72 | DEFERRED | 2026-11-18 pilot decision: scope capped at 12 lessons. 72 is a ~6–7 week content program (60 more lessons, ~7,000 segs, ~30 h CPU) with a quality-stall risk at #20. Not pending work. |
-| M11 | Release v5.0.0 | DEFERRED | Depends on M10's 72 lessons; out of scope under the 12-pilot decision. |
+| M10 | Scale to 72 | IN PROGRESS | 2026-12-14 owner override: M10/M11 resumed. 72 lessons (~60 more) with quality-stall risk at #20 acknowledged. **15/72 authored** — A1-03, A2-03 and B1-03 landed beyond the 12 pilots at full §9.1 depth (B1-03 = 96 segs, 36 glossary entries). Derived artifacts regenerated for all 15: 15 card decks (10 cards each), 685-entry dictionary seed, 15-entry media manifest. `make validate --all` → 15 lessons 0 errors/0 warnings; `make check` → 237 passed. |
+| M11 | Release v6.x | IN PROGRESS | Depends on M10's 72 lessons; resumed per owner override. Will tag on completion of full lesson set. |
 | V6-0 | Guard — legacy hash snapshot | DONE | `tools/hash_legacy.py` → **2,657 files** hashed (2,438 audio + clips.jsonl + voices.toml + 11 server files); `app.py`/`main.js` carved out as the sanctioned additive surface. Snapshot: `/tmp/v6_legacy_before.sha256`. Baseline gate re-measured: **188 passed in 18.02s**, `ruff` clean. |
 | V6-1 | Design shell + media + cards + dictionary + journey | DONE | `e1603d9` — matrix-derived dark shell (sidebar index, masthead, KPI tiles, level tabs, expandable rows, theme/motion/focus), 12/12 lessons have a `youtube-nocookie` clip, 120 cards (10/lesson), 542 dictionary entries, 4 new read-only routes. **221 passed**, `validate` 12/0/0, browser walkthrough 0 console errors, position restored after reload. |
 | V6-2 | CI, packaging, docs | DONE | GitHub Actions (3.11–3.13, ruff + pytest + validate, core artifact), `dist-core` 571 KB / `dist-full` 213 MB, `dist-check` clean-install **OK**, `README.md`, `docs/archive/V6-REPORT.md`, serve/stop scripts. |
@@ -180,3 +180,4 @@ advisory — objective waveform-distinctness passed 6/6.
 | — | — | **Audio stalled after ~2 s on a first-ever visit.** The worker's `audioFromCache` synthesised its own 206 from a cached buffer, giving a different ETag than the server's. When the initial `bytes=0-` preload escaped the worker before it claimed control, FFmpeg rejected the mixed stream. The worker now passes ranged requests straight to the server (its ETag/206 are authoritative) and warms the full body under the range-less URL in `waitUntil`, slicing it only offline. `VERSION` → `v10`. Browser-verified: cold visit plays past 5 s with no error; offline playback and a seek to 60 s (buffer 58–87 s) both work. `make check` **234 passed**. |
 | — | — | **Logo: expanded and clarified.** The founder's engraving is 1.4% ink coverage; downscaled to the old 36 px slot its hairlines averaged to ~40% alpha and read as a grey smudge. `tools/make_logo.py` now dilates strokes at final size (`STROKE_DILATE=5`) before the alpha lift, so a 56 px mark keeps strong contrast (max 253/255) while the 1024 px asset keeps its detail. The sidebar mark grew 36→56 px and the phone strip 28→40 px; both themes and both chromes verified in-browser. All six PNGs regenerated. `VERSION` → `v9` (superseded by v10 above). |
 | — | — | **Browser verification.** All 11 routes render at 1440 px and 375 px with zero console errors and no broken images. Interactions exercised: theme toggle, home level tabs, library lesson links, card reveal, dictionary search, drill controls, help panel + Esc. Audio: all 12 lessons rendered; range `bytes=0-` → 206, unsatisfiable → 416; play/pause, cold start, offline, and seek all pass. `sloplint --scope app --render`: **0 FAIL, 0 WARN**. `make check` **234 passed**. |
+| 2026-12-14 | M10/M11 | **Owner override: M10/M11 resumed.** Explicit instruction to extend lessons beyond 12 pilots, gitlink V5 webapp into root portfolio repo, complete all webapp features. 12-pilot cap removed. New lesson authoring begins at A1-03, A2-03, B1-03, etc. through C2. Mannschaft added as git submodule in root repo (`Hatemshalaby15071979`). Root README.md updated with Mannschaft in featured systems table. | |

@@ -7,6 +7,31 @@ Release history before this file existed is recorded in `STATUS.md` (the milesto
 and `docs/archive/V6-REPORT.md` (the V6 evidence report); the two release tags on GitHub
 are `v6.0.0` and `v6.0.1`, both dated 2026-11-21.
 
+## 2026-12-14
+
+### Added
+
+- **Owner override of 2026-11-18 pilot decision**: M10 (scale to 72 lessons) and M11
+  (release) are now **resumed**. New lessons being authored beyond the 12 pilots at
+  full §9.1 depth (55–141 segments per lesson).
+- **Gitlink integration**: Mannschaft added as git submodule in root portfolio repo
+  (`Hatemshalaby15071979/Mannschaft` at `Mannschaft/`).
+- **New lesson authoring begins**: A1-03, A2-03, B1-03, B2-03, C1-03, C2-03 and
+  continuing through the full 72-lesson arc (A1–C2, 12 per level).
+- **B1-03 authored — "Beim Arzt"** (doctor's appointment: phone call, examination,
+  prescription, pharmacy): 96 segments, 36 glossary entries, 11 comprehension checks,
+  grammar focus `seit` + dative, modal verbs and `wenn`-clauses. Derived artifacts
+  regenerated for all 15 lessons (15 card decks, 685-entry dictionary seed, 15-entry
+  media manifest). `make validate --all` → 15 lessons 0/0; `make check` → 237 passed.
+- **Root portfolio README.md** updated: Mannschaft added to featured systems table
+  with verified evidence (234 tests, 12 lessons 0/0 validation, v6.0.1 release).
+
+### Changed
+
+- `STATUS.md` NEXT ACTION updated: M10/M11 now IN PROGRESS, override documented,
+  gitlink question resolved (submodule added).
+- Milestone table: M10 and M11 state changed from DEFERRED to IN PROGRESS.
+
 ## 2026-12-13
 
 ### Changed

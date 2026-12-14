@@ -1,0 +1,1387 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B1-03",
+  "level": "B1",
+  "title": {
+    "de": "Beim Arzt",
+    "en": "At the doctor's"
+  },
+  "minutes": 14,
+  "scene": {
+    "setting_de": "Montagmorgen. Anna ist krank, ruft die Arztpraxis an, bekommt einen Termin und geht später in die Apotheke.",
+    "setting_en": "Monday morning. Anna is ill, calls the doctor's practice, gets an appointment and later goes to the pharmacy.",
+    "register": "neutral-formal",
+    "can_do_de": "Ich kann Beschwerden beschreiben, einen Termin machen, beim Arzt Fragen beantworten und ein Rezept einlösen.",
+    "can_do_en": "I can describe symptoms, make an appointment, answer the doctor's questions and redeem a prescription.",
+    "situation_tags": [
+      "health",
+      "doctor",
+      "appointments",
+      "everyday"
+    ],
+    "grammar_focus": [
+      "seit",
+      "modalverben",
+      "wenn-satz",
+      "imperativ-formell"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "empfang",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "arzt",
+      "voice": "de_older_m",
+      "lang": "de"
+    },
+    {
+      "role": "apotheker",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Montagmorgen. Anna fühlt sich krank und ruft die Arztpraxis an.",
+      "translation": "Monday morning. Anna feels ill and calls the doctor's practice.",
+      "pause_after_ms": 700,
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "empfang",
+      "text": "Guten Morgen, Praxis Doktor Weber. Was kann ich für Sie tun?",
+      "translation": "Good morning, Doctor Weber's practice. What can I do for you?",
+      "pause_after_ms": 700,
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Guten Morgen. Ich fühle mich seit gestern schlecht und brauche einen Termin.",
+      "translation": "Good morning. I've been feeling unwell since yesterday and need an appointment.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_sich_fuehlen",
+        "g_termin"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "empfang",
+      "text": "Was haben Sie denn für Beschwerden?",
+      "translation": "What symptoms do you have?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_beschwerden"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe Halsschmerzen, Husten und Fieber.",
+      "translation": "I have a sore throat, a cough and a fever.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_halsschmerzen",
+        "g_husten",
+        "g_fieber"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum ruft Anna in der Praxis an?",
+      "translation": "Why is Anna calling the practice?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "Sie braucht einen Termin, weil sie krank ist."
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "empfang",
+      "text": "Haben Sie auch Kopfschmerzen?",
+      "translation": "Do you also have a headache?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_kopfschmerzen"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ein bisschen. Und ich bin sehr müde.",
+      "translation": "Yes, a little. And I'm very tired.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_muede"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "empfang",
+      "text": "Können Sie heute um elf Uhr kommen?",
+      "translation": "Can you come today at eleven?",
+      "pause_after_ms": 700,
+      "id": "s009"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Elf Uhr ist gut. Vielen Dank.",
+      "translation": "Eleven is good. Thank you.",
+      "pause_after_ms": 700,
+      "id": "s010"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "sich fühlen mit Adjektiv: Ich fühle mich schlecht. seit steht mit Dativ: seit gestern.",
+      "translation": "sich fühlen with an adjective: Ich fühle mich schlecht. seit takes the dative: seit gestern.",
+      "speed": 0.95,
+      "pause_after_ms": 600,
+      "skippable": true,
+      "id": "s011"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich fühle mich seit gestern schlecht.",
+      "translation": "I've been feeling unwell since yesterday.",
+      "repeat": 2,
+      "speed": 0.85,
+      "pause_after_ms": 1200,
+      "id": "s012"
+    },
+    {
+      "type": "drill",
+      "speaker": "anna",
+      "text": "Ich brauche einen Termin.",
+      "translation": "I need an appointment.",
+      "repeat": 2,
+      "speed": 0.85,
+      "pause_after_ms": 1000,
+      "id": "s013"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Beschwerden hat Anna?",
+      "translation": "What symptoms does Anna have?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "Halsschmerzen, Husten, Fieber und Kopfschmerzen."
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "empfang",
+      "text": "Bringen Sie bitte Ihre Versichertenkarte mit.",
+      "translation": "Please bring your insurance card.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_versichertenkarte"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Natürlich. Bis später.",
+      "translation": "Of course. See you later.",
+      "pause_after_ms": 700,
+      "id": "s016"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Um elf Uhr ist Anna in der Praxis.",
+      "translation": "At eleven Anna is at the practice.",
+      "pause_after_ms": 700,
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "empfang",
+      "text": "Guten Tag. Sie haben einen Termin um elf, richtig?",
+      "translation": "Good day. You have an appointment at eleven, correct?",
+      "pause_after_ms": 700,
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, genau. Mein Name ist Anna Keller.",
+      "translation": "Yes, exactly. My name is Anna Keller.",
+      "pause_after_ms": 700,
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "empfang",
+      "text": "Ihre Versichertenkarte, bitte.",
+      "translation": "Your insurance card, please.",
+      "pause_after_ms": 700,
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Hier bitte. Muss ich noch etwas ausfüllen?",
+      "translation": "Here you go. Do I still need to fill in something?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_ausfuellen"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "empfang",
+      "text": "Ja, dieses Formular. Nehmen Sie bitte im Wartezimmer Platz.",
+      "translation": "Yes, this form. Please take a seat in the waiting room.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_formular",
+        "g_wartezimmer",
+        "g_platz_nehmen"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was muss Anna an der Anmeldung machen?",
+      "translation": "What must Anna do at reception?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "Sie muss ein Formular ausfüllen und im Wartezimmer warten."
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Formell mit Sie: Füllen Sie das Formular aus. Nehmen Sie Platz.",
+      "translation": "Formal with Sie: Fill in the form. Take a seat.",
+      "speed": 0.95,
+      "pause_after_ms": 600,
+      "skippable": true,
+      "id": "s024"
+    },
+    {
+      "type": "drill",
+      "speaker": "anna",
+      "text": "Muss ich noch etwas ausfüllen?",
+      "translation": "Do I still need to fill in something?",
+      "repeat": 2,
+      "speed": 0.85,
+      "pause_after_ms": 1000,
+      "id": "s025"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Wartezimmer",
+      "translation": "the waiting room",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_wartezimmer"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Versichertenkarte",
+      "translation": "the insurance card",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_versichertenkarte"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "ausfüllen",
+      "translation": "to fill in",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ausfuellen"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Formular",
+      "translation": "the form",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_formular"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Im Behandlungszimmer untersucht die Ärztin Anna.",
+      "translation": "In the treatment room the doctor examines Anna.",
+      "pause_after_ms": 700,
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "arzt",
+      "text": "Guten Tag, Frau Keller. Was führt Sie zu mir?",
+      "translation": "Good day, Mrs Keller. What brings you to me?",
+      "pause_after_ms": 700,
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe seit zwei Tagen Fieber und starke Halsschmerzen.",
+      "translation": "I've had a fever and a bad sore throat for two days.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_fieber",
+        "g_halsschmerzen"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "arzt",
+      "text": "Haben Sie auch Husten oder Schnupfen?",
+      "translation": "Do you also have a cough or a runny nose?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_husten",
+        "g_schnupfen"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ich huste viel und meine Nase läuft.",
+      "translation": "Yes, I cough a lot and my nose is running.",
+      "pause_after_ms": 700,
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "arzt",
+      "text": "Öffnen Sie bitte den Mund und sagen Sie Aah.",
+      "translation": "Please open your mouth and say aah.",
+      "pause_after_ms": 700,
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Aah.",
+      "translation": "Aah.",
+      "pause_after_ms": 700,
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "arzt",
+      "text": "Ihr Hals ist rot. Ich untersuche Sie und höre die Lunge ab.",
+      "translation": "Your throat is red. I'll examine you and listen to your lungs.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_hals",
+        "g_untersuchen",
+        "g_lunge",
+        "g_abhoeren"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie lange hat Anna schon Fieber?",
+      "translation": "How long has Anna had a fever?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "seit zwei Tagen"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "seit plus Dativ: seit gestern, seit zwei Tagen, seit einer Woche.",
+      "translation": "seit plus dative: seit gestern, seit zwei Tagen, seit einer Woche.",
+      "speed": 0.95,
+      "pause_after_ms": 600,
+      "skippable": true,
+      "id": "s039"
+    },
+    {
+      "type": "drill",
+      "speaker": "anna",
+      "text": "Ich habe seit zwei Tagen Fieber.",
+      "translation": "I've had a fever for two days.",
+      "repeat": 2,
+      "speed": 0.85,
+      "pause_after_ms": 1000,
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "arzt",
+      "text": "Es ist eine Erkältung, keine Grippe. Sie müssen sich ausruhen.",
+      "translation": "It's a cold, not the flu. You must rest.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_erkaeltung",
+        "g_grippe",
+        "g_sich_ausruhen",
+        "g_muessen"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Muss ich im Bett bleiben?",
+      "translation": "Do I have to stay in bed?",
+      "pause_after_ms": 700,
+      "id": "s042"
+    },
+    {
+      "type": "line",
+      "speaker": "arzt",
+      "text": "Ja, mindestens drei Tage. Sie sollten viel trinken.",
+      "translation": "Yes, at least three days. You should drink a lot.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_mindestens",
+        "g_sollen"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Darf ich trotzdem arbeiten?",
+      "translation": "May I still work?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_duerfen"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "arzt",
+      "text": "Nein, Sie dürfen diese Woche nicht arbeiten.",
+      "translation": "No, you may not work this week.",
+      "pause_after_ms": 700,
+      "id": "s045"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was soll Anna tun?",
+      "translation": "What should Anna do?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "Sie soll sich ausruhen und viel trinken."
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Modalverben: müssen, sollen, dürfen. Sie müssen sich ausruhen.",
+      "translation": "Modal verbs: müssen, sollen, dürfen. You must rest.",
+      "speed": 0.95,
+      "pause_after_ms": 600,
+      "skippable": true,
+      "id": "s047"
+    },
+    {
+      "type": "echo",
+      "speaker": "arzt",
+      "text": "Sie müssen sich ausruhen.",
+      "translation": "You must rest.",
+      "repeat": 2,
+      "speed": 0.85,
+      "pause_after_ms": 1200,
+      "id": "s048"
+    },
+    {
+      "type": "drill",
+      "speaker": "anna",
+      "text": "Ich muss im Bett bleiben.",
+      "translation": "I have to stay in bed.",
+      "repeat": 2,
+      "speed": 0.85,
+      "pause_after_ms": 1000,
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "arzt",
+      "text": "Ich verschreibe Ihnen ein Medikament gegen das Fieber.",
+      "translation": "I'll prescribe you a medicine for the fever.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_verschreiben"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Muss ich das Rezept in der Apotheke einlösen?",
+      "translation": "Do I have to redeem the prescription at the pharmacy?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_rezept",
+        "g_apotheke",
+        "g_einloesen"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "arzt",
+      "text": "Ja, in jeder Apotheke. Nehmen Sie die Tabletten dreimal täglich.",
+      "translation": "Yes, at any pharmacy. Take the tablets three times a day.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_tablette",
+        "g_dreimal_taeglich"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie oft soll Anna die Tabletten nehmen?",
+      "translation": "How often should Anna take the tablets?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "dreimal täglich"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "sich ausruhen",
+      "translation": "to rest",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_sich_ausruhen"
+      ],
+      "id": "s054"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "verschreiben",
+      "translation": "to prescribe",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_verschreiben"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Rezept",
+      "translation": "the prescription",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_rezept"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Apotheke",
+      "translation": "the pharmacy",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_apotheke"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Tablette",
+      "translation": "the tablet",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_tablette"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Fieber",
+      "translation": "the fever",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_fieber"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann ich eine Krankmeldung für meinen Arbeitgeber bekommen?",
+      "translation": "Can I get a sick note for my employer?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_krankmeldung",
+        "g_arbeitgeber"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "line",
+      "speaker": "arzt",
+      "text": "Natürlich. Ich schreibe Sie bis Freitag krank.",
+      "translation": "Of course. I'll sign you off sick until Friday.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_krankschreiben"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke. Muss ich noch einmal kommen?",
+      "translation": "Thank you. Do I have to come again?",
+      "pause_after_ms": 700,
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "arzt",
+      "text": "Ja. Wenn das Fieber am Montag noch da ist, kommen Sie bitte wieder.",
+      "translation": "Yes. If the fever is still there on Monday, please come back.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_wenn"
+      ],
+      "id": "s063"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Bis wann ist Anna krankgeschrieben?",
+      "translation": "Until when is Anna signed off sick?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "bis Freitag"
+      ],
+      "id": "s064"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "wenn-Satz: Wenn das Fieber bleibt, kommen Sie wieder.",
+      "translation": "wenn-clause: If the fever persists, come back.",
+      "speed": 0.95,
+      "pause_after_ms": 600,
+      "skippable": true,
+      "id": "s065"
+    },
+    {
+      "type": "drill",
+      "speaker": "arzt",
+      "text": "Wenn das Fieber bleibt, kommen Sie wieder.",
+      "translation": "If the fever persists, come back.",
+      "repeat": 2,
+      "speed": 0.85,
+      "pause_after_ms": 1000,
+      "id": "s066"
+    },
+    {
+      "type": "echo",
+      "speaker": "arzt",
+      "text": "Sie sind bis Freitag krankgeschrieben.",
+      "translation": "You are signed off sick until Friday.",
+      "repeat": 2,
+      "speed": 0.85,
+      "pause_after_ms": 1200,
+      "id": "s067"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Krankmeldung",
+      "translation": "the sick note",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_krankmeldung"
+      ],
+      "id": "s068"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "krankschreiben",
+      "translation": "to sign off sick",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_krankschreiben"
+      ],
+      "id": "s069"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Arbeitgeber",
+      "translation": "the employer",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_arbeitgeber"
+      ],
+      "id": "s070"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Erkältung",
+      "translation": "the cold",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_erkaeltung"
+      ],
+      "id": "s071"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Grippe",
+      "translation": "the flu",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_grippe"
+      ],
+      "id": "s072"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Husten",
+      "translation": "the cough",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_husten"
+      ],
+      "id": "s073"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Schnupfen",
+      "translation": "the runny nose",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_schnupfen"
+      ],
+      "id": "s074"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Halsschmerzen",
+      "translation": "the sore throat",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_halsschmerzen"
+      ],
+      "id": "s075"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Beschwerden",
+      "translation": "the symptoms",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_beschwerden"
+      ],
+      "id": "s076"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "müde",
+      "translation": "tired",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_muede"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Nach dem Termin geht Anna in die Apotheke.",
+      "translation": "After the appointment Anna goes to the pharmacy.",
+      "pause_after_ms": 700,
+      "id": "s078"
+    },
+    {
+      "type": "line",
+      "speaker": "apotheker",
+      "text": "Guten Tag. Wie kann ich Ihnen helfen?",
+      "translation": "Good day. How can I help you?",
+      "pause_after_ms": 700,
+      "id": "s079"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich möchte dieses Rezept einlösen, bitte.",
+      "translation": "I'd like to redeem this prescription, please.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_rezept",
+        "g_einloesen"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "line",
+      "speaker": "apotheker",
+      "text": "Einen Moment. Haben Sie Allergien gegen ein Medikament?",
+      "translation": "One moment. Are you allergic to any medicine?",
+      "pause_after_ms": 700,
+      "id": "s081"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nein, keine Allergien.",
+      "translation": "No, no allergies.",
+      "pause_after_ms": 700,
+      "id": "s082"
+    },
+    {
+      "type": "line",
+      "speaker": "apotheker",
+      "text": "Gut. Nehmen Sie die Tabletten nach dem Essen.",
+      "translation": "Good. Take the tablets after meals.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_tablette"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke. Ich bleibe zu Hause und ruhe mich aus.",
+      "translation": "Thanks. I'll stay at home and rest.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_sich_ausruhen"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was macht Anna in der Apotheke?",
+      "translation": "What does Anna do at the pharmacy?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "Sie löst ihr Rezept ein und bekommt Tabletten."
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "sich erholen: Ich muss mich erholen. Gute Besserung!",
+      "translation": "sich erholen: I need to recover. Get well soon!",
+      "speed": 0.95,
+      "pause_after_ms": 600,
+      "skippable": true,
+      "id": "s086"
+    },
+    {
+      "type": "echo",
+      "speaker": "apotheker",
+      "text": "Nehmen Sie die Tabletten nach dem Essen.",
+      "translation": "Take the tablets after meals.",
+      "repeat": 2,
+      "speed": 0.85,
+      "pause_after_ms": 1200,
+      "id": "s087"
+    },
+    {
+      "type": "drill",
+      "speaker": "anna",
+      "text": "Ich möchte dieses Rezept einlösen.",
+      "translation": "I'd like to redeem this prescription.",
+      "repeat": 2,
+      "speed": 0.85,
+      "pause_after_ms": 1000,
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "sich erholen",
+      "translation": "to recover",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_sich_erholen"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Lunge",
+      "translation": "the lung",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lunge"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Hals",
+      "translation": "the throat",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_hals"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was hat Anna, eine Erkältung oder eine Grippe?",
+      "translation": "Does Anna have a cold or the flu?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "eine Erkältung"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was muss Anna drei Tage lang tun?",
+      "translation": "What must Anna do for three days?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "im Bett bleiben und sich ausruhen"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "line",
+      "speaker": "apotheker",
+      "text": "Gute Besserung, Frau Keller!",
+      "translation": "Get well soon, Mrs Keller!",
+      "pause_after_ms": 700,
+      "id": "s094"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Zusammenfassung: seit plus Dativ, Modalverben müssen und sollen, wenn-Sätze.",
+      "translation": "Summary: seit plus dative, modal verbs müssen and sollen, wenn-clauses.",
+      "speed": 0.95,
+      "pause_after_ms": 600,
+      "skippable": true,
+      "id": "s095"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute hast du gelernt: über Krankheiten sprechen, einen Termin machen und ein Rezept einlösen.",
+      "translation": "Today you learned: talking about illness, making an appointment and redeeming a prescription.",
+      "pause_after_ms": 800,
+      "id": "s096"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_beschwerden",
+      "de": "die Beschwerden",
+      "en": "the symptoms",
+      "pos": "noun",
+      "example_de": "Was haben Sie für Beschwerden?",
+      "example_en": "What symptoms do you have?",
+      "article": "die",
+      "plural": "die Beschwerden"
+    },
+    {
+      "id": "g_termin",
+      "de": "der Termin",
+      "en": "the appointment",
+      "pos": "noun",
+      "example_de": "Ich brauche einen Termin.",
+      "example_en": "I need an appointment.",
+      "article": "der",
+      "plural": "die Termine"
+    },
+    {
+      "id": "g_sich_fuehlen",
+      "de": "sich fühlen",
+      "en": "to feel",
+      "pos": "verb",
+      "example_de": "Ich fühle mich schlecht.",
+      "example_en": "I feel unwell."
+    },
+    {
+      "id": "g_halsschmerzen",
+      "de": "die Halsschmerzen",
+      "en": "the sore throat",
+      "pos": "noun",
+      "example_de": "Ich habe starke Halsschmerzen.",
+      "example_en": "I have a bad sore throat.",
+      "article": "die",
+      "plural": "die Halsschmerzen"
+    },
+    {
+      "id": "g_husten",
+      "de": "der Husten",
+      "en": "the cough",
+      "pos": "noun",
+      "example_de": "Ich habe Husten.",
+      "example_en": "I have a cough.",
+      "article": "der"
+    },
+    {
+      "id": "g_fieber",
+      "de": "das Fieber",
+      "en": "the fever",
+      "pos": "noun",
+      "example_de": "Ich habe Fieber.",
+      "example_en": "I have a fever.",
+      "article": "das"
+    },
+    {
+      "id": "g_kopfschmerzen",
+      "de": "die Kopfschmerzen",
+      "en": "the headache",
+      "pos": "noun",
+      "example_de": "Haben Sie Kopfschmerzen?",
+      "example_en": "Do you have a headache?",
+      "article": "die",
+      "plural": "die Kopfschmerzen"
+    },
+    {
+      "id": "g_muede",
+      "de": "müde",
+      "en": "tired",
+      "pos": "adjective",
+      "example_de": "Ich bin sehr müde.",
+      "example_en": "I am very tired."
+    },
+    {
+      "id": "g_versichertenkarte",
+      "de": "die Versichertenkarte",
+      "en": "the insurance card",
+      "pos": "noun",
+      "example_de": "Bringen Sie Ihre Versichertenkarte mit.",
+      "example_en": "Bring your insurance card.",
+      "article": "die",
+      "plural": "die Versichertenkarten"
+    },
+    {
+      "id": "g_formular",
+      "de": "das Formular",
+      "en": "the form",
+      "pos": "noun",
+      "example_de": "Füllen Sie bitte das Formular aus.",
+      "example_en": "Please fill in the form.",
+      "article": "das",
+      "plural": "die Formulare"
+    },
+    {
+      "id": "g_ausfuellen",
+      "de": "ausfüllen",
+      "en": "to fill in",
+      "pos": "verb",
+      "example_de": "Ich fülle das Formular aus.",
+      "example_en": "I fill in the form."
+    },
+    {
+      "id": "g_wartezimmer",
+      "de": "das Wartezimmer",
+      "en": "the waiting room",
+      "pos": "noun",
+      "example_de": "Nehmen Sie im Wartezimmer Platz.",
+      "example_en": "Take a seat in the waiting room.",
+      "article": "das",
+      "plural": "die Wartezimmer"
+    },
+    {
+      "id": "g_platz_nehmen",
+      "de": "Platz nehmen",
+      "en": "to take a seat",
+      "pos": "phrase",
+      "example_de": "Nehmen Sie bitte Platz.",
+      "example_en": "Please take a seat."
+    },
+    {
+      "id": "g_untersuchen",
+      "de": "untersuchen",
+      "en": "to examine",
+      "pos": "verb",
+      "example_de": "Die Ärztin untersucht mich.",
+      "example_en": "The doctor examines me."
+    },
+    {
+      "id": "g_schnupfen",
+      "de": "der Schnupfen",
+      "en": "the runny nose",
+      "pos": "noun",
+      "example_de": "Ich habe Schnupfen.",
+      "example_en": "I have a runny nose.",
+      "article": "der"
+    },
+    {
+      "id": "g_erkaeltung",
+      "de": "die Erkältung",
+      "en": "the cold",
+      "pos": "noun",
+      "example_de": "Es ist nur eine Erkältung.",
+      "example_en": "It's only a cold.",
+      "article": "die",
+      "plural": "die Erkältungen"
+    },
+    {
+      "id": "g_grippe",
+      "de": "die Grippe",
+      "en": "the flu",
+      "pos": "noun",
+      "example_de": "Das ist keine Grippe.",
+      "example_en": "That's not the flu.",
+      "article": "die"
+    },
+    {
+      "id": "g_lunge",
+      "de": "die Lunge",
+      "en": "the lung",
+      "pos": "noun",
+      "example_de": "Ich höre die Lunge ab.",
+      "example_en": "I listen to the lungs.",
+      "article": "die",
+      "plural": "die Lungen"
+    },
+    {
+      "id": "g_abhoeren",
+      "de": "abhören",
+      "en": "to listen to (with a stethoscope)",
+      "pos": "verb",
+      "example_de": "Die Ärztin hört die Lunge ab.",
+      "example_en": "The doctor listens to the lungs."
+    },
+    {
+      "id": "g_sich_ausruhen",
+      "de": "sich ausruhen",
+      "en": "to rest",
+      "pos": "verb",
+      "example_de": "Sie müssen sich ausruhen.",
+      "example_en": "You must rest."
+    },
+    {
+      "id": "g_verschreiben",
+      "de": "verschreiben",
+      "en": "to prescribe",
+      "pos": "verb",
+      "example_de": "Ich verschreibe Ihnen ein Medikament.",
+      "example_en": "I'll prescribe you a medicine."
+    },
+    {
+      "id": "g_rezept",
+      "de": "das Rezept",
+      "en": "the prescription",
+      "pos": "noun",
+      "example_de": "Hier ist Ihr Rezept.",
+      "example_en": "Here is your prescription.",
+      "article": "das",
+      "plural": "die Rezepte"
+    },
+    {
+      "id": "g_apotheke",
+      "de": "die Apotheke",
+      "en": "the pharmacy",
+      "pos": "noun",
+      "example_de": "Das Rezept gilt in jeder Apotheke.",
+      "example_en": "The prescription is valid at any pharmacy.",
+      "article": "die",
+      "plural": "die Apotheken"
+    },
+    {
+      "id": "g_tablette",
+      "de": "die Tablette",
+      "en": "the tablet",
+      "pos": "noun",
+      "example_de": "Nehmen Sie die Tabletten nach dem Essen.",
+      "example_en": "Take the tablets after meals.",
+      "article": "die",
+      "plural": "die Tabletten"
+    },
+    {
+      "id": "g_einloesen",
+      "de": "einlösen",
+      "en": "to redeem",
+      "pos": "verb",
+      "example_de": "Ich möchte das Rezept einlösen.",
+      "example_en": "I'd like to redeem the prescription."
+    },
+    {
+      "id": "g_krankmeldung",
+      "de": "die Krankmeldung",
+      "en": "the sick note",
+      "pos": "noun",
+      "example_de": "Ich brauche eine Krankmeldung.",
+      "example_en": "I need a sick note.",
+      "article": "die",
+      "plural": "die Krankmeldungen"
+    },
+    {
+      "id": "g_krankschreiben",
+      "de": "krankschreiben",
+      "en": "to sign off sick",
+      "pos": "verb",
+      "example_de": "Der Arzt schreibt mich krank.",
+      "example_en": "The doctor signs me off sick."
+    },
+    {
+      "id": "g_arbeitgeber",
+      "de": "der Arbeitgeber",
+      "en": "the employer",
+      "pos": "noun",
+      "example_de": "Die Krankmeldung ist für meinen Arbeitgeber.",
+      "example_en": "The sick note is for my employer.",
+      "article": "der",
+      "plural": "die Arbeitgeber"
+    },
+    {
+      "id": "g_sich_erholen",
+      "de": "sich erholen",
+      "en": "to recover",
+      "pos": "verb",
+      "example_de": "Ich muss mich erholen.",
+      "example_en": "I need to recover."
+    },
+    {
+      "id": "g_mindestens",
+      "de": "mindestens",
+      "en": "at least",
+      "pos": "adverb",
+      "example_de": "Bleiben Sie mindestens drei Tage im Bett.",
+      "example_en": "Stay in bed for at least three days."
+    },
+    {
+      "id": "g_dreimal_taeglich",
+      "de": "dreimal täglich",
+      "en": "three times a day",
+      "pos": "phrase",
+      "example_de": "Nehmen Sie die Tabletten dreimal täglich.",
+      "example_en": "Take the tablets three times a day."
+    },
+    {
+      "id": "g_wenn",
+      "de": "wenn",
+      "en": "if / when",
+      "pos": "conjunction",
+      "example_de": "Wenn das Fieber bleibt, kommen Sie wieder.",
+      "example_en": "If the fever persists, come back."
+    },
+    {
+      "id": "g_muessen",
+      "de": "müssen",
+      "en": "must / to have to",
+      "pos": "verb",
+      "example_de": "Sie müssen sich ausruhen.",
+      "example_en": "You must rest."
+    },
+    {
+      "id": "g_sollen",
+      "de": "sollen",
+      "en": "should",
+      "pos": "verb",
+      "example_de": "Sie sollten viel trinken.",
+      "example_en": "You should drink a lot."
+    },
+    {
+      "id": "g_duerfen",
+      "de": "dürfen",
+      "en": "may / to be allowed to",
+      "pos": "verb",
+      "example_de": "Darf ich nach Hause gehen?",
+      "example_en": "May I go home?"
+    },
+    {
+      "id": "g_hals",
+      "de": "der Hals",
+      "en": "the throat",
+      "pos": "noun",
+      "example_de": "Mein Hals tut weh.",
+      "example_en": "My throat hurts.",
+      "article": "der",
+      "plural": "die Hälse"
+    }
+  ],
+  "meta": {
+    "authored": "human+assist",
+    "source_refs": [],
+    "est_seconds": 840,
+    "version": 1
+  }
+}

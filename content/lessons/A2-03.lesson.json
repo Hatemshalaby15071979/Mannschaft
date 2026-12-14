@@ -1,0 +1,642 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A2-03",
+  "level": "A2",
+  "title": { "de": "Wochenende planen", "en": "Planning the weekend" },
+  "minutes": 10,
+  "scene": {
+    "setting_de": "Anna und Maria sitzen am Sonntagmorgen beim Frühstück und besprechen, was sie am Wochenende unternehmen wollen.",
+    "setting_en": "Anna and Maria are having Sunday breakfast and discussing what they want to do on the weekend.",
+    "register": "informal",
+    "can_do_de": "Ich kann über Pläne sprechen, Vorschläge machen, Präferenzen ausdrücken und modalverben (wollen, möchten, können) im Gespräch benutzen.",
+    "can_do_en": "I can talk about plans, make suggestions, express preferences, and use modal verbs (wollen, möchten, können) in conversation.",
+    "situation_tags": ["weekend", "planning", "breakfast", "activities", "preferences"],
+    "grammar_focus": ["modalverben-wollen-moechten-koennen", "trennbare-verben", "zeitangaben-am-wochenende", "vorschlaege-machen", "praeteritum-hatte-war"]
+  },
+  "cast": [
+    { "role": "narrator", "voice": "de_narrator_f", "lang": "de" },
+    { "role": "anna", "voice": "de_young_f", "lang": "de" },
+    { "role": "maria", "voice": "de_older_f", "lang": "de" }
+  ],
+  "segments": [
+    {
+      "id": "s001", "type": "scene", "speaker": "narrator",
+      "text": "Sonntagmorgen. Anna und Maria frühstücken zusammen. Die Sonne scheint durchs Fenster.",
+      "translation": "Sunday morning. Anna and Maria are having breakfast together. The sun shines through the window.",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "s002", "type": "line", "speaker": "anna",
+      "text": "Guten Morgen, Maria! Hast du gut geschlafen?",
+      "translation": "Good morning, Maria! Did you sleep well?",
+      "pause_after_ms": 700,
+      "gloss": ["g_guten_morgen", "g_geschlafen"]
+    },
+    {
+      "id": "s003", "type": "line", "speaker": "maria",
+      "text": "Guten Morgen! Ja, sehr gut. Ich habe lange geschlafen. Und du?",
+      "translation": "Good morning! Yes, very well. I slept long. And you?",
+      "pause_after_ms": 700,
+      "gloss": ["g_lange_geschlafen", "g_und_du"]
+    },
+    {
+      "id": "s004", "type": "echo", "speaker": "maria",
+      "text": "Ich habe lange geschlafen.",
+      "translation": "I slept long.",
+      "repeat": 2, "speed": 0.9, "pause_after_ms": 1200
+    },
+    {
+      "id": "s005", "type": "check", "speaker": "narrator",
+      "text": "Wie hat Maria geschlafen?",
+      "translation": "How did Maria sleep?",
+      "answers": ["sehr gut", "lange"],
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400
+    },
+    {
+      "id": "s006", "type": "line", "speaker": "anna",
+      "text": "Ich auch. Ich hatte keine Arbeit. Das war schön.",
+      "translation": "Me too. I had no work. That was nice.",
+      "pause_after_ms": 700,
+      "gloss": ["g_keine_arbeit", "g_schon"]
+    },
+    {
+      "id": "s007", "type": "note", "speaker": "narrator",
+      "text": "hatte ist Präteritum von haben. war ist Präteritum von sein. Im Gespräch oft: ich hatte, es war.",
+      "translation": "hatte is Präteritum of haben. war is Präteritum of sein. In conversation often: ich hatte, es war.",
+      "speed": 0.9, "pause_after_ms": 800, "skippable": true
+    },
+    {
+      "id": "s008", "type": "line", "speaker": "maria",
+      "text": "Was möchtest du heute machen? Wir haben den ganzen Tag Zeit.",
+      "translation": "What would you like to do today? We have the whole day.",
+      "pause_after_ms": 800,
+      "gloss": ["g_moechtest_machen", "g_den_ganzen_tag"]
+    },
+    {
+      "id": "s009", "type": "line", "speaker": "anna",
+      "text": "Ich möchte gerne spazieren gehen. Das Wetter ist so schön.",
+      "translation": "I'd like to go for a walk. The weather is so nice.",
+      "pause_after_ms": 800,
+      "gloss": ["g_moechte_gerne", "g_spazieren_gehen", "g_wetter"]
+    },
+    {
+      "id": "s010", "type": "drill", "speaker": "anna",
+      "text": "Ich möchte spazieren gehen. Ich möchte ein Buch lesen. Ich möchte Kaffee trinken.",
+      "translation": "I'd like to go for a walk. I'd like to read a book. I'd like to drink coffee.",
+      "repeat": 2, "speed": 0.9, "pause_after_ms": 1000
+    },
+    {
+      "id": "s011", "type": "check", "speaker": "narrator",
+      "text": "Was möchte Anna gerne machen?",
+      "translation": "What would Anna like to do?",
+      "answers": ["spazieren gehen"],
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400
+    },
+    {
+      "id": "s012", "type": "vocab", "speaker": "narrator",
+      "text": "spazieren gehen",
+      "translation": "to go for a walk",
+      "pause_after_ms": 900,
+      "gloss": ["g_spazieren_gehen"]
+    },
+    {
+      "id": "s013", "type": "line", "speaker": "maria",
+      "text": "Das ist eine gute Idee. Ich kann auch ein bisschen joggen. Oder wir fahren an den See.",
+      "translation": "That's a good idea. I can also jog a bit. Or we drive to the lake.",
+      "pause_after_ms": 800,
+      "gloss": ["g_gute_idee", "g_joggen", "g_fahren", "g_see"]
+    },
+    {
+      "id": "s014", "type": "line", "speaker": "anna",
+      "text": "An den See? Ja, das klingt toll! Können wir dort schwimmen?",
+      "translation": "To the lake? Yes, that sounds great! Can we swim there?",
+      "pause_after_ms": 700,
+      "gloss": ["g_klingt_toll", "g_koennen_wir", "g_schwimmen"]
+    },
+    {
+      "id": "s015", "type": "echo", "speaker": "anna",
+      "text": "Können wir dort schwimmen?",
+      "translation": "Can we swim there?",
+      "repeat": 2, "speed": 0.9, "pause_after_ms": 1200
+    },
+    {
+      "id": "s016", "type": "check", "speaker": "narrator",
+      "text": "Wohin wollen Anna und Maria fahren?",
+      "translation": "Where do Anna and Maria want to drive?",
+      "answers": ["an den See"],
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400
+    },
+    {
+      "id": "s017", "type": "note", "speaker": "narrator",
+      "text": "möchten (Konjunktiv II) = would like. wollen = want. können = can. Alle drei sind Modalverben, das zweite Verb steht am Ende im Infinitiv.",
+      "translation": "möchten = would like. wollen = want. können = can. All three are modal verbs, the second verb goes to the end as infinitive.",
+      "speed": 0.9, "pause_after_ms": 800, "skippable": true
+    },
+    {
+      "id": "s018", "type": "vocab", "speaker": "narrator",
+      "text": "der See",
+      "translation": "the lake",
+      "pause_after_ms": 900,
+      "gloss": ["g_see"]
+    },
+    {
+      "id": "s019", "type": "vocab", "speaker": "narrator",
+      "text": "schwimmen",
+      "translation": "to swim",
+      "pause_after_ms": 900,
+      "gloss": ["g_schwimmen"]
+    },
+    {
+      "id": "s020", "type": "line", "speaker": "maria",
+      "text": "Ja, das Wasser ist sauber. Wir müssen nur Badesachen mitnehmen.",
+      "translation": "Yes, the water is clean. We just need to bring swimwear.",
+      "pause_after_ms": 800,
+      "gloss": ["g_wasser", "g_sauber", "g_badesachen", "g_mitnehmen"]
+    },
+    {
+      "id": "s021", "type": "line", "speaker": "anna",
+      "text": "Hast du ein Handtuch? Ich habe meins vergessen.",
+      "translation": "Do you have a towel? I forgot mine.",
+      "pause_after_ms": 700,
+      "gloss": ["g_handtuch", "g_vergessen"]
+    },
+    {
+      "id": "s022", "type": "line", "speaker": "maria",
+      "text": "Kein Problem. Ich habe zwei. Eins für dich, eins für mich.",
+      "translation": "No problem. I have two. One for you, one for me.",
+      "pause_after_ms": 800,
+      "gloss": ["g_kein_problem", "g_eins_fuer"]
+    },
+    {
+      "id": "s023", "type": "drill", "speaker": "maria",
+      "text": "Ich habe ein Handtuch für dich. Ich habe eins für mich.",
+      "translation": "I have a towel for you. I have one for me.",
+      "repeat": 2, "speed": 0.9, "pause_after_ms": 1000
+    },
+    {
+      "id": "s024", "type": "check", "speaker": "narrator",
+      "text": "Wie viele Handtücher hat Maria?",
+      "translation": "How many towels does Maria have?",
+      "answers": ["zwei"],
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400
+    },
+    {
+      "id": "s025", "type": "vocab", "speaker": "narrator",
+      "text": "das Handtuch",
+      "translation": "the towel",
+      "pause_after_ms": 900,
+      "gloss": ["g_handtuch"]
+    },
+    {
+      "id": "s026", "type": "vocab", "speaker": "narrator",
+      "text": "vergessen",
+      "translation": "to forget",
+      "pause_after_ms": 900,
+      "gloss": ["g_vergessen"]
+    },
+    {
+      "id": "s027", "type": "line", "speaker": "anna",
+      "text": "Danke! Wollen wir mit dem Auto fahren oder mit dem Zug?",
+      "translation": "Thanks! Do we want to drive by car or by train?",
+      "pause_after_ms": 800,
+      "gloss": ["g_wollen_wir", "g_mit_dem_auto", "g_mit_dem_zug"]
+    },
+    {
+      "id": "s028", "type": "line", "speaker": "maria",
+      "text": "Mit dem Auto ist schneller. Aber Parken am See ist schwer. Der Zug fährt alle Stunde.",
+      "translation": "By car is faster. But parking at the lake is hard. The train runs every hour.",
+      "pause_after_ms": 900,
+      "gloss": ["g_schneller", "g_parken", "g_schwer", "g_zug_faehrt", "g_alle_stunde"]
+    },
+    {
+      "id": "s029", "type": "note", "speaker": "narrator",
+      "text": "trennbare Verben: mitnehmen (nimmt mit), einsteigen (steigt ein), aussteigen (steigt aus), anrufen (ruft an). Das Präfix trennt sich im Hauptsatz ab.",
+      "translation": "Separable verbs: mitnehmen, einsteigen, aussteigen, anrufen. The prefix separates in main clauses.",
+      "speed": 0.9, "pause_after_ms": 800, "skippable": true
+    },
+    {
+      "id": "s030", "type": "vocab", "speaker": "narrator",
+      "text": "das Auto",
+      "translation": "the car",
+      "pause_after_ms": 900,
+      "gloss": ["g_auto"]
+    },
+    {
+      "id": "s031", "type": "vocab", "speaker": "narrator",
+      "text": "der Zug",
+      "translation": "the train",
+      "pause_after_ms": 900,
+      "gloss": ["g_zug"]
+    },
+    {
+      "id": "s032", "type": "vocab", "speaker": "narrator",
+      "text": "parken",
+      "translation": "to park",
+      "pause_after_ms": 900,
+      "gloss": ["g_parken"]
+    },
+    {
+      "id": "s033", "type": "line", "speaker": "anna",
+      "text": "Dann nehmen wir den Zug. Ich möchte nicht lange nach Parkplatz suchen.",
+      "translation": "Then we'll take the train. I don't want to search for parking long.",
+      "pause_after_ms": 800,
+      "gloss": ["g_dann", "g_nicht_lange", "g_parkplatz_suchen"]
+    },
+    {
+      "id": "s034", "type": "line", "speaker": "maria",
+      "text": "Gut. Der nächste Zug fährt in zwanzig Minuten. Wir müssen los.",
+      "translation": "Good. The next train leaves in twenty minutes. We must go.",
+      "pause_after_ms": 800,
+      "gloss": ["g_naechste_zug", "g_zwanzig_minuten", "g_muessen_los"]
+    },
+    {
+      "id": "s035", "type": "echo", "speaker": "maria",
+      "text": "Wir müssen los.",
+      "translation": "We must go.",
+      "repeat": 2, "speed": 0.9, "pause_after_ms": 1200
+    },
+    {
+      "id": "s036", "type": "check", "speaker": "narrator",
+      "text": "Wann fährt der nächste Zug?",
+      "translation": "When does the next train leave?",
+      "answers": ["in zwanzig Minuten"],
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400
+    },
+    {
+      "id": "s037", "type": "note", "speaker": "narrator",
+      "text": "müssen = must, have to. Brauchen = need to. Sollen = should, supposed to. Im Präteritum: musste, brauchte, sollte.",
+      "translation": "müssen = must. Brauchen = need to. Sollen = should. Präteritum: musste, brauchte, sollte.",
+      "speed": 0.9, "pause_after_ms": 800, "skippable": true
+    },
+    {
+      "id": "s038", "type": "vocab", "speaker": "narrator",
+      "text": "die Minute",
+      "translation": "the minute",
+      "pause_after_ms": 900,
+      "gloss": ["g_minute"]
+    },
+    {
+      "id": "s039", "type": "vocab", "speaker": "narrator",
+      "text": "losfahren",
+      "translation": "to drive off, to leave",
+      "pause_after_ms": 900,
+      "gloss": ["g_losfahren"]
+    },
+    {
+      "id": "s040", "type": "line", "speaker": "anna",
+      "text": "Schnell! Ich hole meine Tasche. Hast du die Fahrkarten?",
+      "translation": "Quick! I'll get my bag. Do you have the tickets?",
+      "pause_after_ms": 700,
+      "gloss": ["g_schnell", "g_holen", "g_fahrkarten"]
+    },
+    {
+      "id": "s041", "type": "line", "speaker": "maria",
+      "text": "Ja, ich habe sie auf dem Handy. Digital. Papier brauchen wir nicht.",
+      "translation": "Yes, I have them on my phone. Digital. We don't need paper.",
+      "pause_after_ms": 800,
+      "gloss": ["g_auf_dem_handy", "g_digital", "g_papier", "g_brauchen_nicht"]
+    },
+    {
+      "id": "s042", "type": "line", "speaker": "anna",
+      "text": "Perfekt. Dann gehen wir jetzt zum Bahnhof. Er ist nur fünf Minuten zu Fuß.",
+      "translation": "Perfect. Then we go to the station now. It's only five minutes on foot.",
+      "pause_after_ms": 800,
+      "gloss": ["g_perfekt", "g_bahnhof", "g_fuenf_minuten", "g_zu_fuss"]
+    },
+    {
+      "id": "s043", "type": "drill", "speaker": "anna",
+      "text": "Wir gehen zum Bahnhof. Der Bahnhof ist nah. Wir brauchen fünf Minuten.",
+      "translation": "We go to the station. The station is near. We need five minutes.",
+      "repeat": 2, "speed": 0.9, "pause_after_ms": 1000
+    },
+    {
+      "id": "s044", "type": "check", "speaker": "narrator",
+      "text": "Wie lange gehen sie zum Bahnhof?",
+      "translation": "How long do they walk to the station?",
+      "answers": ["fünf Minuten"],
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400
+    },
+    {
+      "id": "s045", "type": "vocab", "speaker": "narrator",
+      "text": "der Bahnhof",
+      "translation": "the train station",
+      "pause_after_ms": 900,
+      "gloss": ["g_bahnhof"]
+    },
+    {
+      "id": "s046", "type": "vocab", "speaker": "narrator",
+      "text": "die Fahrkarte",
+      "translation": "the ticket",
+      "pause_after_ms": 900,
+      "gloss": ["g_fahrkarte"]
+    },
+    {
+      "id": "s047", "type": "line", "speaker": "maria",
+      "text": "Komm, wir schaffen das. Am See können wir dann entspannen und ein Eis essen.",
+      "translation": "Come on, we'll make it. At the lake we can then relax and eat ice cream.",
+      "pause_after_ms": 800,
+      "gloss": ["g_schaffen_das", "g_entspannen", "g_eis_essen"]
+    },
+    {
+      "id": "s048", "type": "line", "speaker": "anna",
+      "text": "Ja, darauf freue ich mich. Ein Eis am See — das ist mein perfekter Sonntag.",
+      "translation": "Yes, I'm looking forward to that. Ice cream at the lake — that's my perfect Sunday.",
+      "pause_after_ms": 800,
+      "gloss": ["g_freue_mich", "g_darauf", "g_perfekter_sonntag"]
+    },
+    {
+      "id": "s049", "type": "recap", "speaker": "narrator",
+      "text": "Heute hast du gelernt: Wochenendpläne machen, Vorschläge mit möchten/wollen/können, trennbare Verben, Zeitangaben, Präteritum von haben und sein.",
+      "translation": "Today you learned: making weekend plans, suggestions with möchten/wollen/können, separable verbs, time expressions, Präteritum of haben and sein.",
+      "pause_after_ms": 800
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_guten_morgen", "de": "guten Morgen", "en": "good morning", "pos": "phrase",
+      "example_de": "Guten Morgen, wie geht es dir?", "example_en": "Good morning, how are you?"
+    },
+    {
+      "id": "g_geschlafen", "de": "geschlafen", "en": "slept", "pos": "verb",
+      "note_de": "Partizip II von schlafen. Perfekt: ich habe geschlafen.",
+      "note_en": "Participle II of schlafen. Perfekt: ich habe geschlafen.",
+      "example_de": "Ich habe gut geschlafen.", "example_en": "I slept well."
+    },
+    {
+      "id": "g_lange_geschlafen", "de": "lange geschlafen", "en": "slept long", "pos": "phrase",
+      "example_de": "Am Sonntag habe ich lange geschlafen.", "example_en": "On Sunday I slept long."
+    },
+    {
+      "id": "g_und_du", "de": "und du?", "en": "and you?", "pos": "phrase",
+      "example_de": "Ich bin müde. Und du?", "example_en": "I'm tired. And you?"
+    },
+    {
+      "id": "g_keine_arbeit", "de": "keine Arbeit", "en": "no work", "pos": "phrase",
+      "example_de": "Heute habe ich keine Arbeit.", "example_en": "Today I have no work."
+    },
+    {
+      "id": "g_schon", "de": "schon", "en": "already, quite", "pos": "adverb",
+      "example_de": "Das war schon schön.", "example_en": "That was quite nice."
+    },
+    {
+      "id": "g_moechtest_machen", "de": "möchtest ... machen", "en": "would like to do", "pos": "phrase",
+      "example_de": "Was möchtest du heute machen?", "example_en": "What would you like to do today?"
+    },
+    {
+      "id": "g_den_ganzen_tag", "de": "den ganzen Tag", "en": "the whole day", "pos": "phrase",
+      "example_de": "Wir haben den ganzen Tag Zeit.", "example_en": "We have the whole day."
+    },
+    {
+      "id": "g_moechte_gerne", "de": "möchte gerne", "en": "would like to", "pos": "phrase",
+      "example_de": "Ich möchte gerne nach Hause gehen.", "example_en": "I'd like to go home."
+    },
+    {
+      "id": "g_spazieren_gehen", "de": "spazieren gehen", "en": "to go for a walk", "pos": "phrase",
+      "example_de": "Wir gehen oft spazieren.", "example_en": "We often go for walks."
+    },
+    {
+      "id": "g_wetter", "de": "das Wetter", "en": "the weather", "pos": "noun",
+      "article": "das",
+      "example_de": "Das Wetter ist schön heute.", "example_en": "The weather is nice today."
+    },
+    {
+      "id": "g_gute_idee", "de": "gute Idee", "en": "good idea", "pos": "phrase",
+      "example_de": "Das ist eine gute Idee!", "example_en": "That's a good idea!"
+    },
+    {
+      "id": "g_joggen", "de": "joggen", "en": "to jog", "pos": "verb",
+      "example_de": "Ich jogge jeden Morgen.", "example_en": "I jog every morning."
+    },
+    {
+      "id": "g_fahren", "de": "fahren", "en": "to drive, to go", "pos": "verb",
+      "example_de": "Wir fahren ans Meer.", "example_en": "We're driving to the sea."
+    },
+    {
+      "id": "g_see", "de": "der See", "en": "the lake", "pos": "noun",
+      "article": "der", "plural": "die Seen",
+      "example_de": "Der See ist groß und blau.", "example_en": "The lake is big and blue."
+    },
+    {
+      "id": "g_klingt_toll", "de": "klingt toll", "en": "sounds great", "pos": "phrase",
+      "example_de": "Dein Plan klingt toll.", "example_en": "Your plan sounds great."
+    },
+    {
+      "id": "g_koennen_wir", "de": "können wir", "en": "can we", "pos": "phrase",
+      "example_de": "Können wir hier schwimmen?", "example_en": "Can we swim here?"
+    },
+    {
+      "id": "g_schwimmen", "de": "schwimmen", "en": "to swim", "pos": "verb",
+      "example_de": "Ich schwimme gerne im See.", "example_en": "I like swimming in the lake."
+    },
+    {
+      "id": "g_wasser", "de": "das Wasser", "en": "the water", "pos": "noun",
+      "article": "das",
+      "example_de": "Das Wasser ist kalt.", "example_en": "The water is cold."
+    },
+    {
+      "id": "g_sauber", "de": "sauber", "en": "clean", "pos": "adj",
+      "example_de": "Das Zimmer ist sauber.", "example_en": "The room is clean."
+    },
+    {
+      "id": "g_badesachen", "de": "die Badesachen", "en": "swimwear", "pos": "noun",
+      "article": "die", "plural": "—",
+      "note_de": "Nur Plural. Auch: der Badeanzug, die Badehose.",
+      "note_en": "Plural only. Also: der Badeanzug, die Badehose.",
+      "example_de": "Vergiss deine Badesachen nicht!", "example_en": "Don't forget your swimwear!"
+    },
+    {
+      "id": "g_mitnehmen", "de": "mitnehmen", "en": "to take along", "pos": "verb",
+      "note_de": "trennbar: ich nehme ... mit.",
+      "note_en": "separable: ich nehme ... mit.",
+      "example_de": "Nimm ein Buch mit!", "example_en": "Take a book along!"
+    },
+    {
+      "id": "g_handtuch", "de": "das Handtuch", "en": "the towel", "pos": "noun",
+      "article": "das", "plural": "die Handtücher",
+      "example_de": "Ich brauche ein Handtuch.", "example_en": "I need a towel."
+    },
+    {
+      "id": "g_vergessen", "de": "vergessen", "en": "to forget", "pos": "verb",
+      "note_de": "unregelmäßig: vergessen – vergaß – vergessen.",
+      "note_en": "irregular: vergessen – vergaß – vergessen.",
+      "example_de": "Ich habe meinen Schlüssel vergessen.", "example_en": "I forgot my key."
+    },
+    {
+      "id": "g_kein_problem", "de": "kein Problem", "en": "no problem", "pos": "phrase",
+      "example_de": "Kein Problem, ich helfe dir.", "example_en": "No problem, I'll help you."
+    },
+    {
+      "id": "g_eins_fuer", "de": "eins für", "en": "one for", "pos": "phrase",
+      "example_de": "Eins für dich, eins für mich.", "example_en": "One for you, one for me."
+    },
+    {
+      "id": "g_wollen_wir", "de": "wollen wir", "en": "do we want", "pos": "phrase",
+      "example_de": "Wollen wir ins Kino gehen?", "example_en": "Do we want to go to the cinema?"
+    },
+    {
+      "id": "g_mit_dem_auto", "de": "mit dem Auto", "en": "by car", "pos": "phrase",
+      "example_de": "Wir fahren mit dem Auto.", "example_en": "We're driving by car."
+    },
+    {
+      "id": "g_mit_dem_zug", "de": "mit dem Zug", "en": "by train", "pos": "phrase",
+      "example_de": "Ich fahre mit dem Zug zur Arbeit.", "example_en": "I take the train to work."
+    },
+    {
+      "id": "g_schneller", "de": "schneller", "en": "faster", "pos": "adj",
+      "example_de": "Der Zug ist schneller als der Bus.", "example_en": "The train is faster than the bus."
+    },
+    {
+      "id": "g_parken", "de": "parken", "en": "to park", "pos": "verb",
+      "example_de": "Hier darf man nicht parken.", "example_en": "You can't park here."
+    },
+    {
+      "id": "g_schwer", "de": "schwer", "en": "hard, difficult", "pos": "adj",
+      "example_de": "Deutsch ist nicht schwer.", "example_en": "German isn't hard."
+    },
+    {
+      "id": "g_zug_faehrt", "de": "der Zug fährt", "en": "the train runs", "pos": "phrase",
+      "example_de": "Der Zug fährt um acht Uhr.", "example_en": "The train leaves at eight."
+    },
+    {
+      "id": "g_alle_stunde", "de": "alle Stunde", "en": "every hour", "pos": "phrase",
+      "example_de": "Der Bus kommt alle Stunde.", "example_en": "The bus comes every hour."
+    },
+    {
+      "id": "g_auto", "de": "das Auto", "en": "the car", "pos": "noun",
+      "article": "das", "plural": "die Autos",
+      "example_de": "Mein Auto ist rot.", "example_en": "My car is red."
+    },
+    {
+      "id": "g_zug", "de": "der Zug", "en": "the train", "pos": "noun",
+      "article": "der", "plural": "die Züge",
+      "example_de": "Der Zug hat Verspätung.", "example_en": "The train is delayed."
+    },
+    {
+      "id": "g_dann", "de": "dann", "en": "then", "pos": "adverb",
+      "example_de": "Dann gehen wir jetzt.", "example_en": "Then we go now."
+    },
+    {
+      "id": "g_nicht_lange", "de": "nicht lange", "en": "not long", "pos": "phrase",
+      "example_de": "Ich warte nicht lange.", "example_en": "I'm not waiting long."
+    },
+    {
+      "id": "g_parkplatz_suchen", "de": "Parkplatz suchen", "en": "to look for parking", "pos": "phrase",
+      "example_de": "Ich muss noch Parkplatz suchen.", "example_en": "I still need to find parking."
+    },
+    {
+      "id": "g_naechste_zug", "de": "der nächste Zug", "en": "the next train", "pos": "phrase",
+      "example_de": "Wann fährt der nächste Zug?", "example_en": "When does the next train leave?"
+    },
+    {
+      "id": "g_zwanzig_minuten", "de": "zwanzig Minuten", "en": "twenty minutes", "pos": "phrase",
+      "example_de": "In zwanzig Minuten sind wir da.", "example_en": "In twenty minutes we'll be there."
+    },
+    {
+      "id": "g_muessen_los", "de": "müssen los", "en": "must go, have to leave", "pos": "phrase",
+      "example_de": "Es ist spät, wir müssen los.", "example_en": "It's late, we have to go."
+    },
+    {
+      "id": "g_minute", "de": "die Minute", "en": "the minute", "pos": "noun",
+      "article": "die", "plural": "die Minuten",
+      "example_de": "Warte eine Minute!", "example_en": "Wait a minute!"
+    },
+    {
+      "id": "g_losfahren", "de": "losfahren", "en": "to drive off, to leave", "pos": "verb",
+      "note_de": "trennbar: fährt los.",
+      "note_en": "separable: fährt los.",
+      "example_de": "Wann fahren wir los?", "example_en": "When do we leave?"
+    },
+    {
+      "id": "g_schnell", "de": "schnell", "en": "quick, fast", "pos": "adj",
+      "example_de": "Sei schnell!", "example_en": "Be quick!"
+    },
+    {
+      "id": "g_holen", "de": "holen", "en": "to get, to fetch", "pos": "verb",
+      "example_de": "Ich hole Wasser.", "example_en": "I'll get water."
+    },
+    {
+      "id": "g_fahrkarten", "de": "die Fahrkarten", "en": "the tickets", "pos": "noun",
+      "article": "die", "plural": "—",
+      "note_de": "Plural von die Fahrkarte.",
+      "note_en": "Plural of die Fahrkarte.",
+      "example_de": "Hast du die Fahrkarten?", "example_en": "Do you have the tickets?"
+    },
+    {
+      "id": "g_auf_dem_handy", "de": "auf dem Handy", "en": "on the phone", "pos": "phrase",
+      "example_de": "Die Tickets sind auf dem Handy.", "example_en": "The tickets are on the phone."
+    },
+    {
+      "id": "g_digital", "de": "digital", "en": "digital", "pos": "adj",
+      "example_de": "Ich lese digital.", "example_en": "I read digitally."
+    },
+    {
+      "id": "g_papier", "de": "das Papier", "en": "paper", "pos": "noun",
+      "article": "das",
+      "example_de": "Ich brauche kein Papier.", "example_en": "I don't need paper."
+    },
+    {
+      "id": "g_brauchen_nicht", "de": "brauchen nicht", "en": "don't need to", "pos": "phrase",
+      "example_de": "Du brauchst nicht zu warten.", "example_en": "You don't need to wait."
+    },
+    {
+      "id": "g_perfekt", "de": "perfekt", "en": "perfect", "pos": "adj",
+      "example_de": "Das ist perfekt!", "example_en": "That's perfect!"
+    },
+    {
+      "id": "g_bahnhof", "de": "der Bahnhof", "en": "the train station", "pos": "noun",
+      "article": "der", "plural": "die Bahnhöfe",
+      "example_de": "Der Bahnhof ist groß.", "example_en": "The station is big."
+    },
+    {
+      "id": "g_fuenf_minuten", "de": "fünf Minuten", "en": "five minutes", "pos": "phrase",
+      "example_de": "In fünf Minuten bin ich da.", "example_en": "I'll be there in five minutes."
+    },
+    {
+      "id": "g_zu_fuss", "de": "zu Fuß", "en": "on foot", "pos": "phrase",
+      "example_de": "Ich gehe zu Fuß.", "example_en": "I walk."
+    },
+    {
+      "id": "g_fahrkarte", "de": "die Fahrkarte", "en": "the ticket", "pos": "noun",
+      "article": "die", "plural": "die Fahrkarten",
+      "example_de": "Eine Fahrkarte nach Berlin, bitte.", "example_en": "A ticket to Berlin, please."
+    },
+    {
+      "id": "g_schaffen_das", "de": "schaffen das", "en": "make it, manage it", "pos": "phrase",
+      "example_de": "Wir schaffen das!", "example_en": "We'll make it!"
+    },
+    {
+      "id": "g_entspannen", "de": "entspannen", "en": "to relax", "pos": "verb",
+      "example_de": "Am Wochenende möchte ich entspannen.", "example_en": "On the weekend I want to relax."
+    },
+    {
+      "id": "g_eis_essen", "de": "Eis essen", "en": "to eat ice cream", "pos": "phrase",
+      "example_de": "Wir gehen Eis essen.", "example_en": "We're going for ice cream."
+    },
+    {
+      "id": "g_freue_mich", "de": "freue mich", "en": "looking forward to", "pos": "phrase",
+      "note_de": "sich freuen auf + Akkusativ: ich freue mich auf das Wochenende.",
+      "note_en": "sich freuen auf + accusative: ich freue mich auf das Wochenende.",
+      "example_de": "Ich freue mich auf den Urlaub.", "example_en": "I'm looking forward to the vacation."
+    },
+    {
+      "id": "g_darauf", "de": "darauf", "en": "to that, forward to it", "pos": "adverb",
+      "example_de": "Darauf freue ich mich.", "example_en": "I'm looking forward to that."
+    },
+    {
+      "id": "g_perfekter_sonntag", "de": "perfekter Sonntag", "en": "perfect Sunday", "pos": "phrase",
+      "example_de": "Ein perfekter Sonntag mit Freunden.", "example_en": "A perfect Sunday with friends."
+    }
+  ],
+  "meta": {
+    "authored": "human+assist",
+    "source_refs": [],
+    "est_seconds": 600,
+    "version": 1
+  }
+}

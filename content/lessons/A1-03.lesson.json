@@ -1,0 +1,732 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A1-03",
+  "level": "A1",
+  "title": { "de": "Familie und Freunde", "en": "Family and friends" },
+  "minutes": 10,
+  "scene": {
+    "setting_de": "Anna trifft Maria zum Kaffee. Sie sprechen über ihre Familien und zeigen sich Fotos auf dem Handy.",
+    "setting_en": "Anna meets Maria for coffee. They talk about their families and show each other photos on their phones.",
+    "register": "informal",
+    "can_do_de": "Ich kann über meine Familie sprechen, Besitz ausdrücken, nach dem Alter fragen und einfache Sätze mit haben und sein bilden.",
+    "can_do_en": "I can talk about my family, express possession, ask about age, and form simple sentences with haben and sein.",
+    "situation_tags": ["family", "friends", "photos", "coffee-meeting"],
+    "grammar_focus": ["haben", "sein", "possessivartikel-mein-dein", "zahlen-1-100", "w-fragen-wer-was-woher"]
+  },
+  "cast": [
+    { "role": "narrator", "voice": "de_narrator_f", "lang": "de" },
+    { "role": "anna", "voice": "de_young_f", "lang": "de" },
+    { "role": "maria", "voice": "de_older_f", "lang": "de" }
+  ],
+  "segments": [
+    {
+      "id": "s001", "type": "scene", "speaker": "narrator",
+      "text": "Anna und Maria sitzen in einem Café. Sie trinken Kaffee und sprechen über ihre Familien.",
+      "translation": "Anna and Maria are sitting in a café. They are drinking coffee and talking about their families.",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "s002", "type": "line", "speaker": "anna",
+      "text": "Hallo Maria! Schön, dass du da bist.",
+      "translation": "Hello Maria! Nice that you're here.",
+      "pause_after_ms": 600,
+      "gloss": ["g_schoen_dass"]
+    },
+    {
+      "id": "s003", "type": "line", "speaker": "maria",
+      "text": "Hallo Anna! Ja, ich habe Zeit. Wie geht es dir?",
+      "translation": "Hello Anna! Yes, I have time. How are you?",
+      "pause_after_ms": 700,
+      "gloss": ["g_zeit_haben", "g_wie_geht_es_dir"]
+    },
+    {
+      "id": "s004", "type": "line", "speaker": "anna",
+      "text": "Gut, danke. Ich habe heute frei. Kein Kurs, keine Arbeit.",
+      "translation": "Good, thanks. I have today off. No class, no work.",
+      "pause_after_ms": 800,
+      "gloss": ["g_frei_haben", "g_kein", "g_arbeit"]
+    },
+    {
+      "id": "s005", "type": "echo", "speaker": "anna",
+      "text": "Ich habe heute frei.",
+      "translation": "I have today off.",
+      "repeat": 2, "speed": 0.8, "pause_after_ms": 1200
+    },
+    {
+      "id": "s006", "type": "check", "speaker": "narrator",
+      "text": "Was hat Anna heute?",
+      "translation": "What does Anna have today?",
+      "answers": ["frei"],
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400
+    },
+    {
+      "id": "s007", "type": "note", "speaker": "narrator",
+      "text": "frei haben heißt not working, time off. Das Gegenteil ist arbeiten müssen.",
+      "translation": "frei haben means not working, time off. The opposite is müssen arbeiten.",
+      "speed": 0.85, "pause_after_ms": 700, "skippable": true
+    },
+    {
+      "id": "s008", "type": "line", "speaker": "maria",
+      "text": "Das ist gut. Ich habe auch frei. Mein Mann arbeitet heute.",
+      "translation": "That's good. I also have off. My husband is working today.",
+      "pause_after_ms": 800,
+      "gloss": ["g_mann", "g_arbeiten"]
+    },
+    {
+      "id": "s009", "type": "line", "speaker": "anna",
+      "text": "Ah, du bist verheiratet. Hast du Kinder?",
+      "translation": "Ah, you're married. Do you have children?",
+      "pause_after_ms": 700,
+      "gloss": ["g_verheiratet", "g_kinder"]
+    },
+    {
+      "id": "s010", "type": "line", "speaker": "maria",
+      "text": "Ja, ich habe zwei Kinder. Einen Sohn und eine Tochter.",
+      "translation": "Yes, I have two children. A son and a daughter.",
+      "pause_after_ms": 800,
+      "gloss": ["g_zwei", "g_sohn", "g_tochter"]
+    },
+    {
+      "id": "s011", "type": "echo", "speaker": "maria",
+      "text": "Ich habe zwei Kinder.",
+      "translation": "I have two children.",
+      "repeat": 2, "speed": 0.8, "pause_after_ms": 1200
+    },
+    {
+      "id": "s012", "type": "check", "speaker": "narrator",
+      "text": "Wie viele Kinder hat Maria?",
+      "translation": "How many children does Maria have?",
+      "answers": ["zwei"],
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400
+    },
+    {
+      "id": "s013", "type": "note", "speaker": "narrator",
+      "text": "Kinder ist Plural. Ein Kind, zwei Kinder. Der Sohn, die Söhne. Die Tochter, die Töchter.",
+      "translation": "Kinder is plural. One child, two children. The son, the sons. The daughter, the daughters.",
+      "speed": 0.85, "pause_after_ms": 800, "skippable": true
+    },
+    {
+      "id": "s014", "type": "line", "speaker": "anna",
+      "text": "Wie alt sind sie?",
+      "translation": "How old are they?",
+      "pause_after_ms": 600,
+      "gloss": ["g_wie_alt_", "g_sie_pers"]
+    },
+    {
+      "id": "s015", "type": "line", "speaker": "maria",
+      "text": "Mein Sohn ist sechs. Meine Tochter ist drei.",
+      "translation": "My son is six. My daughter is three.",
+      "pause_after_ms": 800,
+      "gloss": ["g_sechs", "g_drei", "g_mein", "g_meine"]
+    },
+    {
+      "id": "s016", "type": "drill", "speaker": "maria",
+      "text": "Mein Sohn ist sechs Jahre alt. Meine Tochter ist drei Jahre alt.",
+      "translation": "My son is six years old. My daughter is three years old.",
+      "repeat": 2, "speed": 0.8, "pause_after_ms": 1000
+    },
+    {
+      "id": "s017", "type": "check", "speaker": "narrator",
+      "text": "Wer ist älter: der Sohn oder die Tochter?",
+      "translation": "Who is older: the son or the daughter?",
+      "answers": ["der Sohn"],
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400
+    },
+    {
+      "id": "s018", "type": "vocab", "speaker": "narrator",
+      "text": "der Sohn",
+      "translation": "the son",
+      "pause_after_ms": 900,
+      "gloss": ["g_sohn"]
+    },
+    {
+      "id": "s019", "type": "vocab", "speaker": "narrator",
+      "text": "die Tochter",
+      "translation": "the daughter",
+      "pause_after_ms": 900,
+      "gloss": ["g_tochter"]
+    },
+    {
+      "id": "s020", "type": "line", "speaker": "anna",
+      "text": "Süß! Hast du Fotos?",
+      "translation": "Cute! Do you have photos?",
+      "pause_after_ms": 600,
+      "gloss": ["g_suess", "g_fotos"]
+    },
+    {
+      "id": "s021", "type": "line", "speaker": "maria",
+      "text": "Na klar. Schau mal, das ist mein Sohn Lukas.",
+      "translation": "Of course. Look, this is my son Lukas.",
+      "pause_after_ms": 800,
+      "gloss": ["g_schau_mal", "g_das_ist_", "g_lukas"]
+    },
+    {
+      "id": "s021b", "type": "line", "speaker": "maria",
+      "text": "Und das ist meine Tochter Emma.",
+      "translation": "And this is my daughter Emma.",
+      "pause_after_ms": 700,
+      "gloss": ["g_das_ist_", "g_emma"]
+    },
+    {
+      "id": "s022", "type": "echo", "speaker": "anna",
+      "text": "Das ist mein Sohn. Das ist meine Tochter.",
+      "translation": "This is my son. This is my daughter.",
+      "repeat": 2, "speed": 0.8, "pause_after_ms": 1200
+    },
+    {
+      "id": "s023", "type": "check", "speaker": "narrator",
+      "text": "Wie heißt Marias Sohn?",
+      "translation": "What is Maria's son's name?",
+      "answers": ["Lukas"],
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400
+    },
+    {
+      "id": "s024", "type": "note", "speaker": "narrator",
+      "text": "mein für maskulin und neutrum: mein Sohn, mein Kind. meine für feminin: meine Tochter.",
+      "translation": "mein for masculine and neuter: mein Sohn, mein Kind. meine for feminine: meine Tochter.",
+      "speed": 0.85, "pause_after_ms": 800, "skippable": true
+    },
+    {
+      "id": "s025", "type": "vocab", "speaker": "narrator",
+      "text": "mein",
+      "translation": "my (masc./neut.)",
+      "pause_after_ms": 900,
+      "gloss": ["g_mein"]
+    },
+    {
+      "id": "s026", "type": "vocab", "speaker": "narrator",
+      "text": "meine",
+      "translation": "my (fem.)",
+      "pause_after_ms": 900,
+      "gloss": ["g_meine"]
+    },
+    {
+      "id": "s027", "type": "line", "speaker": "anna",
+      "text": "Die sehen deinem Mann ähnlich. Hat dein Mann Brüder oder Schwestern?",
+      "translation": "They look like your husband. Does your husband have brothers or sisters?",
+      "pause_after_ms": 800,
+      "gloss": ["g_ahnlich", "g_brueder", "g_schwestern"]
+    },
+    {
+      "id": "s028", "type": "line", "speaker": "maria",
+      "text": "Ja, er hat einen Bruder und zwei Schwestern.",
+      "translation": "Yes, he has a brother and two sisters.",
+      "pause_after_ms": 800,
+      "gloss": ["g_einen_bruder", "g_zwei_schwestern"]
+    },
+    {
+      "id": "s028b", "type": "line", "speaker": "maria",
+      "text": "Seine Eltern wohnen in München.",
+      "translation": "His parents live in Munich.",
+      "pause_after_ms": 700,
+      "gloss": ["g_eltern", "g_muenchen"]
+    },
+    {
+      "id": "s029", "type": "drill", "speaker": "maria",
+      "text": "Er hat einen Bruder. Er hat zwei Schwestern. Seine Eltern wohnen in München.",
+      "translation": "He has a brother. He has two sisters. His parents live in Munich.",
+      "repeat": 2, "speed": 0.8, "pause_after_ms": 1000
+    },
+    {
+      "id": "s030", "type": "check", "speaker": "narrator",
+      "text": "Wo wohnen die Eltern von Marias Mann?",
+      "translation": "Where do Maria's husband's parents live?",
+      "answers": ["in München"],
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400
+    },
+    {
+      "id": "s031", "type": "note", "speaker": "narrator",
+      "text": "sein für maskulin/neutrum: sein Bruder, sein Vater. seine für feminin: seine Mutter, seine Schwestern. Plural auch seine: seine Eltern.",
+      "translation": "sein for masc./neut.: sein Bruder, sein Vater. seine for fem.: seine Mutter, seine Schwestern. Plural also seine: seine Eltern.",
+      "speed": 0.85, "pause_after_ms": 800, "skippable": true
+    },
+    {
+      "id": "s032", "type": "vocab", "speaker": "narrator",
+      "text": "der Bruder",
+      "translation": "the brother",
+      "pause_after_ms": 900,
+      "gloss": ["g_bruder"]
+    },
+    {
+      "id": "s033", "type": "vocab", "speaker": "narrator",
+      "text": "die Schwester",
+      "translation": "the sister",
+      "pause_after_ms": 900,
+      "gloss": ["g_schwester"]
+    },
+    {
+      "id": "s034", "type": "vocab", "speaker": "narrator",
+      "text": "die Eltern",
+      "translation": "the parents",
+      "pause_after_ms": 900,
+      "gloss": ["g_eltern"]
+    },
+    {
+      "id": "s035", "type": "line", "speaker": "anna",
+      "text": "Und deine Eltern? Wohnen sie auch in München?",
+      "translation": "And your parents? Do they also live in Munich?",
+      "pause_after_ms": 700,
+      "gloss": ["g_deine_eltern", "g_auch"]
+    },
+    {
+      "id": "s036", "type": "line", "speaker": "maria",
+      "text": "Nein, meine Eltern wohnen in Italien. In Rom. Sie sind Italiener.",
+      "translation": "No, my parents live in Italy. In Rome. They are Italian.",
+      "pause_after_ms": 800,
+      "gloss": ["g_italien", "g_rom", "g_italiener"]
+    },
+    {
+      "id": "s037", "type": "line", "speaker": "anna",
+      "text": "Ah! Deshalb sprichst du so gut Deutsch und Italienisch?",
+      "translation": "Ah! That's why you speak German and Italian so well?",
+      "pause_after_ms": 700,
+      "gloss": ["g_deshalb", "g_so_gut", "g_italienisch"]
+    },
+    {
+      "id": "s038", "type": "line", "speaker": "maria",
+      "text": "Ja, genau. Meine Mutter ist Italienerin, mein Vater ist Deutscher.",
+      "translation": "Yes, exactly. My mother is Italian, my father is German.",
+      "pause_after_ms": 800,
+      "gloss": ["g_mutter", "g_vater", "g_deutscher"]
+    },
+    {
+      "id": "s038b", "type": "line", "speaker": "maria",
+      "text": "Ich bin zweisprachig aufgewachsen.",
+      "translation": "I grew up bilingual.",
+      "pause_after_ms": 800,
+      "gloss": ["g_zweisprachig", "g_aufgewachsen"]
+    },
+    {
+      "id": "s039", "type": "echo", "speaker": "maria",
+      "text": "Ich bin zweisprachig aufgewachsen.",
+      "translation": "I grew up bilingual.",
+      "repeat": 2, "speed": 0.8, "pause_after_ms": 1200
+    },
+    {
+      "id": "s040", "type": "check", "speaker": "narrator",
+      "text": "Woher kommt Marias Mutter?",
+      "translation": "Where does Maria's mother come from?",
+      "answers": ["Italien"],
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400
+    },
+    {
+      "id": "s041", "type": "note", "speaker": "narrator",
+      "text": "Italiener (männlich), Italienerin (weiblich). Deutscher, Deutsche. Zweisprachig = zwei Sprachen.",
+      "translation": "Italiener (male), Italienerin (female). Deutscher, Deutsche. Zweisprachig = two languages.",
+      "speed": 0.85, "pause_after_ms": 800, "skippable": true
+    },
+    {
+      "id": "s042", "type": "vocab", "speaker": "narrator",
+      "text": "die Mutter",
+      "translation": "the mother",
+      "pause_after_ms": 900,
+      "gloss": ["g_mutter"]
+    },
+    {
+      "id": "s043", "type": "vocab", "speaker": "narrator",
+      "text": "der Vater",
+      "translation": "the father",
+      "pause_after_ms": 900,
+      "gloss": ["g_vater"]
+    },
+    {
+      "id": "s044", "type": "vocab", "speaker": "narrator",
+      "text": "zweisprachig",
+      "translation": "bilingual",
+      "pause_after_ms": 900,
+      "gloss": ["g_zweisprachig"]
+    },
+    {
+      "id": "s045", "type": "line", "speaker": "anna",
+      "text": "Das ist toll. Ich habe einen Bruder.",
+      "translation": "That's great. I have a brother.",
+      "pause_after_ms": 700,
+      "gloss": ["g_toll_"]
+    },
+    {
+      "id": "s045b", "type": "line", "speaker": "anna",
+      "text": "Er wohnt in Spanien. Meine Eltern wohnen auch dort.",
+      "translation": "He lives in Spain. My parents live there too.",
+      "pause_after_ms": 800,
+      "gloss": ["g_spanien", "g_dort"]
+    },
+    {
+      "id": "s046", "type": "line", "speaker": "maria",
+      "text": "Hast du auch Nichten oder Neffen?",
+      "translation": "Do you also have nieces or nephews?",
+      "pause_after_ms": 700,
+      "gloss": ["g_nichten", "g_neffen_"]
+    },
+    {
+      "id": "s047", "type": "line", "speaker": "anna",
+      "text": "Ja, mein Bruder hat eine Tochter.",
+      "translation": "Yes, my brother has a daughter.",
+      "pause_after_ms": 700,
+      "gloss": ["g_tochter"]
+    },
+    {
+      "id": "s047b", "type": "line", "speaker": "anna",
+      "text": "Meine Nichte heißt Sofia. Sie ist vier.",
+      "translation": "My niece is named Sofia. She is four.",
+      "pause_after_ms": 700,
+      "gloss": ["g_nichte", "g_sofia", "g_vier"]
+    },
+    {
+      "id": "s048", "type": "drill", "speaker": "anna",
+      "text": "Mein Bruder hat eine Tochter. Meine Nichte heißt Sofia. Sie ist vier Jahre alt.",
+      "translation": "My brother has a daughter. My niece is named Sofia. She is four years old.",
+      "repeat": 2, "speed": 0.8, "pause_after_ms": 1000
+    },
+    {
+      "id": "s049", "type": "check", "speaker": "narrator",
+      "text": "Wie heißt Annas Nichte?",
+      "translation": "What is Anna's niece's name?",
+      "answers": ["Sofia"],
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400
+    },
+    {
+      "id": "s050", "type": "vocab", "speaker": "narrator",
+      "text": "die Nichte",
+      "translation": "the niece",
+      "pause_after_ms": 900,
+      "gloss": ["g_nichte"]
+    },
+    {
+      "id": "s051", "type": "vocab", "speaker": "narrator",
+      "text": "der Neffe",
+      "translation": "the nephew",
+      "pause_after_ms": 900,
+      "gloss": ["g_neffen_"]
+    },
+    {
+      "id": "s052", "type": "line", "speaker": "maria",
+      "text": "Sofia. Ein schöner Name. Wir sollten noch einen Kaffee trinken.",
+      "translation": "Sofia. A beautiful name. We should have another coffee.",
+      "pause_after_ms": 800,
+      "gloss": ["g_noch_einen"]
+    },
+    {
+      "id": "s052b", "type": "line", "speaker": "maria",
+      "text": "Hast du Hunger?",
+      "translation": "Are you hungry?",
+      "pause_after_ms": 600,
+      "gloss": ["g_hunger_haben"]
+    },
+    {
+      "id": "s053", "type": "line", "speaker": "anna",
+      "text": "Ein bisschen. Ich habe einen Apfel in meiner Tasche.",
+      "translation": "A little. I have an apple in my bag.",
+      "pause_after_ms": 700,
+      "gloss": ["g_apfel", "g_tasche"]
+    },
+    {
+      "id": "s054", "type": "note", "speaker": "narrator",
+      "text": "Hunger haben und Durst haben. Im Deutschen sagt man: ich habe Hunger (nicht: ich bin hungrig).",
+      "translation": "Hunger haben and Durst haben. In German you say: ich habe Hunger (not: ich bin hungrig).",
+      "speed": 0.85, "pause_after_ms": 800, "skippable": true
+    },
+    {
+      "id": "s055", "type": "recap", "speaker": "narrator",
+      "text": "Heute hast du gelernt: über Familie sprechen, mein/dein/seine/ihre benutzen, Zahlen fürs Alter, haben und sein im Präsens.",
+      "translation": "Today you learned: talking about family, using mein/dein/seine/ihre, numbers for age, haben and sein in present tense.",
+      "pause_after_ms": 800
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_schoen_dass", "de": "schön, dass", "en": "nice that", "pos": "phrase",
+      "example_de": "Schön, dass du da bist.", "example_en": "Nice that you're here."
+    },
+    {
+      "id": "g_zeit_haben", "de": "Zeit haben", "en": "to have time", "pos": "phrase",
+      "example_de": "Ich habe heute Zeit.", "example_en": "I have time today."
+    },
+    {
+      "id": "g_wie_geht_es_dir", "de": "Wie geht es dir?", "en": "How are you?", "pos": "phrase",
+      "note_de": "Wörtlich: How goes it to-you? Antwort: Gut, danke.",
+      "note_en": "Literally: how goes it to you? Answer: Good, thanks.",
+      "example_de": "Hallo! Wie geht es dir?", "example_en": "Hello! How are you?"
+    },
+    {
+      "id": "g_frei_haben", "de": "frei haben", "en": "to have time off", "pos": "phrase",
+      "example_de": "Ich habe morgen frei.", "example_en": "I have tomorrow off."
+    },
+    {
+      "id": "g_kein", "de": "kein", "en": "no, not a", "pos": "determiner",
+      "note_de": "wie ein, aber verneint: kein Kurs, keine Arbeit.",
+      "note_en": "like ein, but negated: kein Kurs, keine Arbeit.",
+      "example_de": "Ich habe kein Auto.", "example_en": "I don't have a car."
+    },
+    {
+      "id": "g_arbeit", "de": "die Arbeit", "en": "the work, the job", "pos": "noun",
+      "article": "die", "plural": "die Arbeiten",
+      "example_de": "Meine Arbeit ist interessant.", "example_en": "My work is interesting."
+    },
+    {
+      "id": "g_mann", "de": "der Mann", "en": "the husband, the man", "pos": "noun",
+      "article": "der", "plural": "die Männer",
+      "example_de": "Mein Mann arbeitet in Berlin.", "example_en": "My husband works in Berlin."
+    },
+    {
+      "id": "g_arbeiten", "de": "arbeiten", "en": "to work", "pos": "verb",
+      "example_de": "Er arbeitet viel.", "example_en": "He works a lot."
+    },
+    {
+      "id": "g_verheiratet", "de": "verheiratet", "en": "married", "pos": "adj",
+      "example_de": "Bist du verheiratet?", "example_en": "Are you married?"
+    },
+    {
+      "id": "g_kinder", "de": "die Kinder", "en": "the children", "pos": "noun",
+      "article": "die", "plural": "—",
+      "note_de": "Plural von das Kind.",
+      "note_en": "Plural of das Kind.",
+      "example_de": "Wir haben zwei Kinder.", "example_en": "We have two children."
+    },
+    {
+      "id": "g_zwei", "de": "zwei", "en": "two", "pos": "number",
+      "example_de": "Ich habe zwei Brüder.", "example_en": "I have two brothers."
+    },
+    {
+      "id": "g_sie_pers", "de": "sie (Plural)", "en": "they", "pos": "pronoun",
+      "note_de": "sie = she ODER they. Plural-Verb: sie sind, sie haben.",
+      "note_en": "sie = she OR they. Plural verb: sie sind, sie haben.",
+      "example_de": "Wie alt sind sie? – Sie sind sechs und drei.", "example_en": "How old are they? – They are six and three."
+    },
+    {
+      "id": "g_sohn", "de": "der Sohn", "en": "the son", "pos": "noun",
+      "article": "der", "plural": "die Söhne",
+      "example_de": "Mein Sohn ist sechs.", "example_en": "My son is six."
+    },
+    {
+      "id": "g_tochter", "de": "die Tochter", "en": "the daughter", "pos": "noun",
+      "article": "die", "plural": "die Töchter",
+      "example_de": "Meine Tochter ist drei.", "example_en": "My daughter is three."
+    },
+    {
+      "id": "g_sechs", "de": "sechs", "en": "six", "pos": "number",
+      "example_de": "Er ist sechs Jahre alt.", "example_en": "He is six years old."
+    },
+    {
+      "id": "g_drei", "de": "drei", "en": "three", "pos": "number",
+      "example_de": "Sie ist drei Jahre alt.", "example_en": "She is three years old."
+    },
+    {
+      "id": "g_mein", "de": "mein", "en": "my (masc./neut.)", "pos": "possessive",
+      "example_de": "Das ist mein Sohn.", "example_en": "This is my son."
+    },
+    {
+      "id": "g_meine", "de": "meine", "en": "my (fem./pl.)", "pos": "possessive",
+      "example_de": "Das ist meine Tochter.", "example_en": "This is my daughter."
+    },
+    {
+      "id": "g_suess", "de": "süß", "en": "cute, sweet", "pos": "adj",
+      "example_de": "Das Baby ist süß.", "example_en": "The baby is cute."
+    },
+    {
+      "id": "g_fotos", "de": "die Fotos", "en": "the photos", "pos": "noun",
+      "article": "die", "plural": "—",
+      "note_de": "Plural von das Foto.",
+      "note_en": "Plural of das Foto.",
+      "example_de": "Zeig mir deine Fotos!", "example_en": "Show me your photos!"
+    },
+    {
+      "id": "g_schau_mal", "de": "schau mal", "en": "look", "pos": "phrase",
+      "example_de": "Schau mal, das ist mein Haus.", "example_en": "Look, this is my house."
+    },
+    {
+      "id": "g_das_ist_", "de": "das ist", "en": "this is, that is", "pos": "phrase",
+      "example_de": "Das ist mein Bruder.", "example_en": "This is my brother."
+    },
+    {
+      "id": "g_lukas", "de": "Lukas", "en": "Lukas", "pos": "name",
+      "example_de": "Mein Sohn heißt Lukas.", "example_en": "My son's name is Lukas."
+    },
+    {
+      "id": "g_emma", "de": "Emma", "en": "Emma", "pos": "name",
+      "example_de": "Meine Tochter heißt Emma.", "example_en": "My daughter's name is Emma."
+    },
+    {
+      "id": "g_ahnlich", "de": "ähnlich", "en": "similar", "pos": "adj",
+      "example_de": "Er sieht seinem Vater ähnlich.", "example_en": "He looks like his father."
+    },
+    {
+      "id": "g_brueder", "de": "die Brüder", "en": "the brothers", "pos": "noun",
+      "article": "die", "plural": "—",
+      "note_de": "Plural von der Bruder.",
+      "note_en": "Plural of der Bruder.",
+      "example_de": "Ich habe zwei Brüder.", "example_en": "I have two brothers."
+    },
+    {
+      "id": "g_schwestern", "de": "die Schwestern", "en": "the sisters", "pos": "noun",
+      "article": "die", "plural": "—",
+      "note_de": "Plural von die Schwester.",
+      "note_en": "Plural of die Schwester.",
+      "example_de": "Meine Schwestern wohnen in Hamburg.", "example_en": "My sisters live in Hamburg."
+    },
+    {
+      "id": "g_einen_bruder", "de": "einen Bruder", "en": "a brother (acc.)", "pos": "phrase",
+      "example_de": "Er hat einen Bruder.", "example_en": "He has a brother."
+    },
+    {
+      "id": "g_zwei_schwestern", "de": "zwei Schwestern", "en": "two sisters", "pos": "phrase",
+      "example_de": "Er hat zwei Schwestern.", "example_en": "He has two sisters."
+    },
+    {
+      "id": "g_eltern", "de": "die Eltern", "en": "the parents", "pos": "noun",
+      "article": "die", "plural": "—",
+      "note_de": "Nur Plural. Singular: der Vater / die Mutter.",
+      "note_en": "Plural only. Singular: der Vater / die Mutter.",
+      "example_de": "Meine Eltern sind nett.", "example_en": "My parents are nice."
+    },
+    {
+      "id": "g_muenchen", "de": "München", "en": "Munich", "pos": "name",
+      "example_de": "Ich wohne in München.", "example_en": "I live in Munich."
+    },
+    {
+      "id": "g_bruder", "de": "der Bruder", "en": "the brother", "pos": "noun",
+      "article": "der", "plural": "die Brüder",
+      "example_de": "Mein Bruder ist groß.", "example_en": "My brother is tall."
+    },
+    {
+      "id": "g_schwester", "de": "die Schwester", "en": "the sister", "pos": "noun",
+      "article": "die", "plural": "die Schwestern",
+      "example_de": "Meine Schwester lernt Deutsch.", "example_en": "My sister is learning German."
+    },
+    {
+      "id": "g_deine_eltern", "de": "deine Eltern", "en": "your parents", "pos": "phrase",
+      "example_de": "Wo wohnen deine Eltern?", "example_en": "Where do your parents live?"
+    },
+    {
+      "id": "g_auch", "de": "auch", "en": "also, too", "pos": "adverb",
+      "example_de": "Ich wohne auch in Berlin.", "example_en": "I also live in Berlin."
+    },
+    {
+      "id": "g_italien", "de": "Italien", "en": "Italy", "pos": "name",
+      "example_de": "Meine Eltern kommen aus Italien.", "example_en": "My parents come from Italy."
+    },
+    {
+      "id": "g_rom", "de": "Rom", "en": "Rome", "pos": "name",
+      "example_de": "Sie wohnen in Rom.", "example_en": "They live in Rome."
+    },
+    {
+      "id": "g_italiener", "de": "Italiener", "en": "Italian (male)", "pos": "noun",
+      "article": "der", "plural": "die Italiener",
+      "example_de": "Mein Vater ist Italiener.", "example_en": "My father is Italian."
+    },
+    {
+      "id": "g_deshalb", "de": "deshalb", "en": "therefore, that's why", "pos": "adverb",
+      "example_de": "Er ist krank, deshalb kommt er nicht.", "example_en": "He is sick, that's why he's not coming."
+    },
+    {
+      "id": "g_so_gut", "de": "so gut", "en": "so well", "pos": "phrase",
+      "example_de": "Du sprichst so gut Deutsch!", "example_en": "You speak German so well!"
+    },
+    {
+      "id": "g_italienisch", "de": "Italienisch", "en": "Italian (language)", "pos": "noun",
+      "article": "das",
+      "example_de": "Ich spreche Italienisch.", "example_en": "I speak Italian."
+    },
+    {
+      "id": "g_mutter", "de": "die Mutter", "en": "the mother", "pos": "noun",
+      "article": "die", "plural": "die Mütter",
+      "example_de": "Meine Mutter ist Lehrerin.", "example_en": "My mother is a teacher."
+    },
+    {
+      "id": "g_vater", "de": "der Vater", "en": "the father", "pos": "noun",
+      "article": "der", "plural": "die Väter",
+      "example_de": "Mein Vater ist Ingenieur.", "example_en": "My father is an engineer."
+    },
+    {
+      "id": "g_deutscher", "de": "Deutscher", "en": "German (male)", "pos": "noun",
+      "article": "der", "plural": "die Deutschen",
+      "example_de": "Mein Vater ist Deutscher.", "example_en": "My father is German."
+    },
+    {
+      "id": "g_zweisprachig", "de": "zweisprachig", "en": "bilingual", "pos": "adj",
+      "example_de": "Das Kind wächst zweisprachig auf.", "example_en": "The child grows up bilingual."
+    },
+    {
+      "id": "g_aufgewachsen", "de": "aufgewachsen", "en": "grown up", "pos": "adj",
+      "example_de": "Ich bin in Deutschland aufgewachsen.", "example_en": "I grew up in Germany."
+    },
+    {
+      "id": "g_spanien", "de": "Spanien", "en": "Spain", "pos": "name",
+      "example_de": "Ich komme aus Spanien.", "example_en": "I come from Spain."
+    },
+    {
+      "id": "g_toll_", "de": "toll", "en": "great, awesome", "pos": "adj",
+      "example_de": "Das ist toll!", "example_en": "That's great!"
+    },
+    {
+      "id": "g_wie_alt_", "de": "wie alt", "en": "how old", "pos": "phrase",
+      "example_de": "Wie alt bist du?", "example_en": "How old are you?"
+    },
+    {
+      "id": "g_dort", "de": "dort", "en": "there", "pos": "adverb",
+      "example_de": "Meine Eltern wohnen dort.", "example_en": "My parents live there."
+    },
+    {
+      "id": "g_nichten", "de": "die Nichten", "en": "the nieces", "pos": "noun",
+      "article": "die", "plural": "—",
+      "note_de": "Plural von die Nichte.",
+      "note_en": "Plural of die Nichte.",
+      "example_de": "Ich habe zwei Nichten.", "example_en": "I have two nieces."
+    },
+    {
+      "id": "g_neffen", "de": "die Neffen", "en": "the nephews", "pos": "noun",
+      "article": "die", "plural": "—",
+      "note_de": "Plural von der Neffe.",
+      "note_en": "Plural of der Neffe.",
+      "example_de": "Er hat drei Neffen.", "example_en": "He has three nephews."
+    },
+    {
+      "id": "g_neffen_", "de": "der Neffe", "en": "the nephew", "pos": "noun",
+      "article": "der", "plural": "die Neffen",
+      "example_de": "Hast du Neffen oder Nichten?", "example_en": "Do you have nephews or nieces?"
+    },
+    {
+      "id": "g_nichte", "de": "die Nichte", "en": "the niece", "pos": "noun",
+      "article": "die", "plural": "die Nichten",
+      "example_de": "Meine Nichte heißt Anna.", "example_en": "My niece is named Anna."
+    },
+    {
+      "id": "g_sofia", "de": "Sofia", "en": "Sofia", "pos": "name",
+      "example_de": "Meine Nichte heißt Sofia.", "example_en": "My niece's name is Sofia."
+    },
+    {
+      "id": "g_vier", "de": "vier", "en": "four", "pos": "number",
+      "example_de": "Sie ist vier Jahre alt.", "example_en": "She is four years old."
+    },
+    {
+      "id": "g_noch_einen", "de": "noch einen", "en": "another one", "pos": "phrase",
+      "example_de": "Ich möchte noch einen Kaffee.", "example_en": "I'd like another coffee."
+    },
+    {
+      "id": "g_hunger_haben", "de": "Hunger haben", "en": "to be hungry", "pos": "phrase",
+      "example_de": "Hast du Hunger?", "example_en": "Are you hungry?"
+    },
+    {
+      "id": "g_apfel", "de": "der Apfel", "en": "the apple", "pos": "noun",
+      "article": "der", "plural": "die Äpfel",
+      "example_de": "Ich esse einen Apfel.", "example_en": "I'm eating an apple."
+    },
+    {
+      "id": "g_tasche", "de": "die Tasche", "en": "the bag", "pos": "noun",
+      "article": "die", "plural": "die Taschen",
+      "example_de": "Meine Tasche ist rot.", "example_en": "My bag is red."
+    }
+  ],
+  "meta": {
+    "authored": "human+assist",
+    "source_refs": [],
+    "est_seconds": 600,
+    "version": 1
+  }
+}

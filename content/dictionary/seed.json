@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generated": "2026-11-21",
-  "count": 542,
+  "generated": "2026-12-14",
+  "count": 685,
   "entries": [
     {
       "de": "ab",
@@ -68,6 +68,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "abhören",
+      "en": "to listen to (with a stethoscope)",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Ärztin hört die Lunge ab.",
+      "example_en": "The doctor listens to the lungs.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "abschließen",
       "en": "to complete / graduate",
       "pos": "verb",
@@ -97,6 +113,22 @@
       "source_lesson": "C1-02",
       "sources": [
         "C1-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "alle Stunde",
+      "en": "every hour",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Bus kommt alle Stunde.",
+      "example_en": "The bus comes every hour.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -247,6 +279,54 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "arbeiten",
+      "en": "to work",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Er arbeitet viel.",
+      "example_en": "He works a lot.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "auch",
+      "en": "also, too",
+      "pos": "adverb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich wohne auch in Berlin.",
+      "example_en": "I also live in Berlin.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "auf dem Handy",
+      "en": "on the phone",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Tickets sind auf dem Handy.",
+      "example_en": "The tickets are on the phone.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "auf Wiedersehen",
       "en": "goodbye",
       "pos": "phrase",
@@ -276,6 +356,22 @@
       "source_lesson": "C1-02",
       "sources": [
         "C1-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "aufgewachsen",
+      "en": "grown up",
+      "pos": "adj",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich bin in Deutschland aufgewachsen.",
+      "example_en": "I grew up in Germany.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -355,7 +451,8 @@
       "article": null,
       "source_lesson": "A2-02",
       "sources": [
-        "A2-02"
+        "A2-02",
+        "B1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -938,6 +1035,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "brauchen nicht",
+      "en": "don't need to",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Du brauchst nicht zu warten.",
+      "example_en": "You don't need to wait.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "brechen",
       "en": "to break",
       "pos": "verb",
@@ -986,6 +1099,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "dann",
+      "en": "then",
+      "pos": "adverb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Dann gehen wir jetzt.",
+      "example_en": "Then we go now.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "darauf",
+      "en": "to that, forward to it",
+      "pos": "adverb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Darauf freue ich mich.",
+      "example_en": "I'm looking forward to that.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "das Anliegen",
       "en": "the request / concern",
       "pos": "noun",
@@ -1014,6 +1159,22 @@
       "source_lesson": "A2-02",
       "sources": [
         "A2-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "das Auto",
+      "en": "the car",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Mein Auto ist rot.",
+      "example_en": "My car is red.",
+      "plural": "die Autos",
+      "article": "das",
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -1195,6 +1356,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "das Fieber",
+      "en": "the fever",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich habe Fieber.",
+      "example_en": "I have a fever.",
+      "plural": null,
+      "article": "das",
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "das Formular",
+      "en": "the form",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Füllen Sie bitte das Formular aus.",
+      "example_en": "Please fill in the form.",
+      "plural": "die Formulare",
+      "article": "das",
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "das Fragezeichen",
       "en": "the question mark",
       "pos": "noun",
@@ -1291,6 +1484,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "das Handtuch",
+      "en": "the towel",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich brauche ein Handtuch.",
+      "example_en": "I need a towel.",
+      "plural": "die Handtücher",
+      "article": "das",
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "das ist",
       "en": "this is",
       "pos": "phrase",
@@ -1302,7 +1511,8 @@
       "article": null,
       "source_lesson": "A1-01",
       "sources": [
-        "A1-01"
+        "A1-01",
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -1384,6 +1594,22 @@
       "source_lesson": "B2-02",
       "sources": [
         "B2-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "das Papier",
+      "en": "paper",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich brauche kein Papier.",
+      "example_en": "I don't need paper.",
+      "plural": null,
+      "article": "das",
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -1481,6 +1707,22 @@
       "source_lesson": "B1-01",
       "sources": [
         "B1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "das Rezept",
+      "en": "the prescription",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Hier ist Ihr Rezept.",
+      "example_en": "Here is your prescription.",
+      "plural": "die Rezepte",
+      "article": "das",
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -1662,6 +1904,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "das Wartezimmer",
+      "en": "the waiting room",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Nehmen Sie im Wartezimmer Platz.",
+      "example_en": "Take a seat in the waiting room.",
+      "plural": "die Wartezimmer",
+      "article": "das",
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "das Wasser",
       "en": "the water",
       "pos": "noun",
@@ -1673,7 +1931,8 @@
       "article": "das",
       "source_lesson": "A1-02",
       "sources": [
-        "A1-02"
+        "A1-02",
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -1705,7 +1964,8 @@
       "article": "das",
       "source_lesson": "A2-01",
       "sources": [
-        "A2-01"
+        "A2-01",
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -1770,6 +2030,38 @@
       "source_lesson": "B2-02",
       "sources": [
         "B2-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "deine Eltern",
+      "en": "your parents",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Wo wohnen deine Eltern?",
+      "example_en": "Where do your parents live?",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "den ganzen Tag",
+      "en": "the whole day",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Wir haben den ganzen Tag Zeit.",
+      "example_en": "We have the whole day.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -1871,6 +2163,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "der Apfel",
+      "en": "the apple",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich esse einen Apfel.",
+      "example_en": "I'm eating an apple.",
+      "plural": "die Äpfel",
+      "article": "der",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "der Apfelkuchen",
       "en": "the apple cake",
       "pos": "noun",
@@ -1883,6 +2191,22 @@
       "source_lesson": "A1-02",
       "sources": [
         "A1-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der Arbeitgeber",
+      "en": "the employer",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Krankmeldung ist für meinen Arbeitgeber.",
+      "example_en": "The sick note is for my employer.",
+      "plural": "die Arbeitgeber",
+      "article": "der",
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -1931,6 +2255,38 @@
       "source_lesson": "A2-02",
       "sources": [
         "A2-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der Bahnhof",
+      "en": "the train station",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Bahnhof ist groß.",
+      "example_en": "The station is big.",
+      "plural": "die Bahnhöfe",
+      "article": "der",
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der Bruder",
+      "en": "the brother",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Mein Bruder ist groß.",
+      "example_en": "My brother is tall.",
+      "plural": "die Brüder",
+      "article": "der",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -2075,6 +2431,38 @@
       "source_lesson": "C2-01",
       "sources": [
         "C2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der Hals",
+      "en": "the throat",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Mein Hals tut weh.",
+      "example_en": "My throat hurts.",
+      "plural": "die Hälse",
+      "article": "der",
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der Husten",
+      "en": "the cough",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich habe Husten.",
+      "example_en": "I have a cough.",
+      "plural": null,
+      "article": "der",
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -2288,6 +2676,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "der Mann",
+      "en": "the husband, the man",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Mein Mann arbeitet in Berlin.",
+      "example_en": "My husband works in Berlin.",
+      "plural": "die Männer",
+      "article": "der",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "der Meilenstein",
       "en": "the milestone",
       "pos": "noun",
@@ -2353,6 +2757,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "der Neffe",
+      "en": "the nephew",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Hast du Neffen oder Nichten?",
+      "example_en": "Do you have nephews or nieces?",
+      "plural": "die Neffen",
+      "article": "der",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "der Normalpreis",
       "en": "the regular price",
       "pos": "noun",
@@ -2365,6 +2785,22 @@
       "source_lesson": "C1-02",
       "sources": [
         "C1-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der nächste Zug",
+      "en": "the next train",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Wann fährt der nächste Zug?",
+      "example_en": "When does the next train leave?",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -2465,6 +2901,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "der Schnupfen",
+      "en": "the runny nose",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich habe Schnupfen.",
+      "example_en": "I have a runny nose.",
+      "plural": null,
+      "article": "der",
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der See",
+      "en": "the lake",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der See ist groß und blau.",
+      "example_en": "The lake is big and blue.",
+      "plural": "die Seen",
+      "article": "der",
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "der Server",
       "en": "the server",
       "pos": "noun",
@@ -2477,6 +2945,22 @@
       "source_lesson": "B1-01",
       "sources": [
         "B1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der Sohn",
+      "en": "the son",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Mein Sohn ist sechs.",
+      "example_en": "My son is six.",
+      "plural": "die Söhne",
+      "article": "der",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -2669,7 +3153,8 @@
       "source_lesson": "A2-02",
       "sources": [
         "A2-02",
-        "B1-01"
+        "B1-01",
+        "B1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -2702,6 +3187,22 @@
       "source_lesson": "B1-01",
       "sources": [
         "B1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der Vater",
+      "en": "the father",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Mein Vater ist Ingenieur.",
+      "example_en": "My father is an engineer.",
+      "plural": "die Väter",
+      "article": "der",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -2866,6 +3367,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "der Zug",
+      "en": "the train",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Zug hat Verspätung.",
+      "example_en": "The train is delayed.",
+      "plural": "die Züge",
+      "article": "der",
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der Zug fährt",
+      "en": "the train runs",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Zug fährt um acht Uhr.",
+      "example_en": "The train leaves at eight.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "der Zustand",
       "en": "the state / condition",
       "pos": "noun",
@@ -2899,16 +3432,17 @@
     },
     {
       "de": "deshalb",
-      "en": "therefore",
+      "en": "therefore, that's why",
       "pos": "adverb",
       "note_de": null,
       "note_en": null,
-      "example_de": "Deshalb ist es wichtig.",
-      "example_en": "That's why it's important.",
+      "example_de": "Er ist krank, deshalb kommt er nicht.",
+      "example_en": "He is sick, that's why he's not coming.",
       "plural": null,
       "article": null,
-      "source_lesson": "C1-01",
+      "source_lesson": "A1-03",
       "sources": [
+        "A1-03",
         "C1-01"
       ],
       "source": "v5 lesson glossary"
@@ -2926,6 +3460,22 @@
       "source_lesson": "B2-02",
       "sources": [
         "B2-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "Deutscher",
+      "en": "German (male)",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Mein Vater ist Deutscher.",
+      "example_en": "My father is German.",
+      "plural": "die Deutschen",
+      "article": "der",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -3122,6 +3672,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Apotheke",
+      "en": "the pharmacy",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das Rezept gilt in jeder Apotheke.",
+      "example_en": "The prescription is valid at any pharmacy.",
+      "plural": "die Apotheken",
+      "article": "die",
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Arbeit",
+      "en": "the work, the job",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Meine Arbeit ist interessant.",
+      "example_en": "My work is interesting.",
+      "plural": "die Arbeiten",
+      "article": "die",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Arbeitszeit",
       "en": "the working time",
       "pos": "noun",
@@ -3186,6 +3768,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Badesachen",
+      "en": "swimwear",
+      "pos": "noun",
+      "note_de": "Nur Plural. Auch: der Badeanzug, die Badehose.",
+      "note_en": "Plural only. Also: der Badeanzug, die Badehose.",
+      "example_de": "Vergiss deine Badesachen nicht!",
+      "example_en": "Don't forget your swimwear!",
+      "plural": "—",
+      "article": "die",
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Benutzeroberfläche",
       "en": "the user interface",
       "pos": "noun",
@@ -3198,6 +3796,22 @@
       "source_lesson": "B2-01",
       "sources": [
         "B2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Beschwerden",
+      "en": "the symptoms",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Was haben Sie für Beschwerden?",
+      "example_en": "What symptoms do you have?",
+      "plural": "die Beschwerden",
+      "article": "die",
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -3246,6 +3860,22 @@
       "source_lesson": "A2-01",
       "sources": [
         "A2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Brüder",
+      "en": "the brothers",
+      "pos": "noun",
+      "note_de": "Plural von der Bruder.",
+      "note_en": "Plural of der Bruder.",
+      "example_de": "Ich habe zwei Brüder.",
+      "example_en": "I have two brothers.",
+      "plural": "—",
+      "article": "die",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -3410,6 +4040,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Eltern",
+      "en": "the parents",
+      "pos": "noun",
+      "note_de": "Nur Plural. Singular: der Vater / die Mutter.",
+      "note_en": "Plural only. Singular: der Vater / die Mutter.",
+      "example_de": "Meine Eltern sind nett.",
+      "example_en": "My parents are nice.",
+      "plural": "—",
+      "article": "die",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Entscheidung",
       "en": "the decision",
       "pos": "noun",
@@ -3490,6 +4136,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Erkältung",
+      "en": "the cold",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Es ist nur eine Erkältung.",
+      "example_en": "It's only a cold.",
+      "plural": "die Erkältungen",
+      "article": "die",
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Erwartung",
       "en": "the expectation",
       "pos": "noun",
@@ -3518,6 +4180,38 @@
       "source_lesson": "C2-01",
       "sources": [
         "C2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Fahrkarte",
+      "en": "the ticket",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Eine Fahrkarte nach Berlin, bitte.",
+      "example_en": "A ticket to Berlin, please.",
+      "plural": "die Fahrkarten",
+      "article": "die",
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Fahrkarten",
+      "en": "the tickets",
+      "pos": "noun",
+      "note_de": "Plural von die Fahrkarte.",
+      "note_en": "Plural of die Fahrkarte.",
+      "example_de": "Hast du die Fahrkarten?",
+      "example_en": "Do you have the tickets?",
+      "plural": "—",
+      "article": "die",
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -3614,6 +4308,22 @@
       "source_lesson": "C1-01",
       "sources": [
         "C1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Fotos",
+      "en": "the photos",
+      "pos": "noun",
+      "note_de": "Plural von das Foto.",
+      "note_en": "Plural of das Foto.",
+      "example_de": "Zeig mir deine Fotos!",
+      "example_en": "Show me your photos!",
+      "plural": "—",
+      "article": "die",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -3747,6 +4457,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Grippe",
+      "en": "the flu",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das ist keine Grippe.",
+      "example_en": "That's not the flu.",
+      "plural": null,
+      "article": "die",
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Grundlage",
       "en": "the basis",
       "pos": "noun",
@@ -3759,6 +4485,22 @@
       "source_lesson": "C1-01",
       "sources": [
         "C1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Halsschmerzen",
+      "en": "the sore throat",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich habe starke Halsschmerzen.",
+      "example_en": "I have a bad sore throat.",
+      "plural": "die Halsschmerzen",
+      "article": "die",
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -3876,6 +4618,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Kinder",
+      "en": "the children",
+      "pos": "noun",
+      "note_de": "Plural von das Kind.",
+      "note_en": "Plural of das Kind.",
+      "example_de": "Wir haben zwei Kinder.",
+      "example_en": "We have two children.",
+      "plural": "—",
+      "article": "die",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Kollegin",
       "en": "the colleague (female)",
       "pos": "noun",
@@ -3936,6 +4694,38 @@
       "source_lesson": "B1-02",
       "sources": [
         "B1-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Kopfschmerzen",
+      "en": "the headache",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Haben Sie Kopfschmerzen?",
+      "example_en": "Do you have a headache?",
+      "plural": "die Kopfschmerzen",
+      "article": "die",
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Krankmeldung",
+      "en": "the sick note",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich brauche eine Krankmeldung.",
+      "example_en": "I need a sick note.",
+      "plural": "die Krankmeldungen",
+      "article": "die",
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -4016,6 +4806,22 @@
       "source_lesson": "C1-02",
       "sources": [
         "C1-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Lunge",
+      "en": "the lung",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich höre die Lunge ab.",
+      "example_en": "I listen to the lungs.",
+      "plural": "die Lungen",
+      "article": "die",
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -4148,6 +4954,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Minute",
+      "en": "the minute",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Warte eine Minute!",
+      "example_en": "Wait a minute!",
+      "plural": "die Minuten",
+      "article": "die",
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Mitarbeit",
       "en": "the participation",
       "pos": "noun",
@@ -4185,12 +5007,13 @@
       "pos": "noun",
       "note_de": null,
       "note_en": null,
-      "example_de": "Meine Mutter schrieb es.",
-      "example_en": "My mother wrote it.",
+      "example_de": "Meine Mutter ist Lehrerin.",
+      "example_en": "My mother is a teacher.",
       "plural": "die Mütter",
       "article": "die",
-      "source_lesson": "C2-02",
+      "source_lesson": "A1-03",
       "sources": [
+        "A1-03",
         "C2-02"
       ],
       "source": "v5 lesson glossary"
@@ -4208,6 +5031,54 @@
       "source_lesson": "B1-01",
       "sources": [
         "B1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Neffen",
+      "en": "the nephews",
+      "pos": "noun",
+      "note_de": "Plural von der Neffe.",
+      "note_en": "Plural of der Neffe.",
+      "example_de": "Er hat drei Neffen.",
+      "example_en": "He has three nephews.",
+      "plural": "—",
+      "article": "die",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Nichte",
+      "en": "the niece",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Meine Nichte heißt Anna.",
+      "example_en": "My niece is named Anna.",
+      "plural": "die Nichten",
+      "article": "die",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Nichten",
+      "en": "the nieces",
+      "pos": "noun",
+      "note_de": "Plural von die Nichte.",
+      "note_en": "Plural of die Nichte.",
+      "example_de": "Ich habe zwei Nichten.",
+      "example_en": "I have two nieces.",
+      "plural": "—",
+      "article": "die",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -4539,13 +5410,30 @@
       "pos": "noun",
       "note_de": null,
       "note_en": null,
-      "example_de": "Die höfliche Schwester.",
-      "example_en": "The polite sister.",
+      "example_de": "Meine Schwester lernt Deutsch.",
+      "example_en": "My sister is learning German.",
       "plural": "die Schwestern",
       "article": "die",
-      "source_lesson": "C2-01",
+      "source_lesson": "A1-03",
       "sources": [
+        "A1-03",
         "C2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Schwestern",
+      "en": "the sisters",
+      "pos": "noun",
+      "note_de": "Plural von die Schwester.",
+      "note_en": "Plural of die Schwester.",
+      "example_de": "Meine Schwestern wohnen in Hamburg.",
+      "example_en": "My sisters live in Hamburg.",
+      "plural": "—",
+      "article": "die",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -4726,18 +5614,51 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Tablette",
+      "en": "the tablet",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Nehmen Sie die Tabletten nach dem Essen.",
+      "example_en": "Take the tablets after meals.",
+      "plural": "die Tabletten",
+      "article": "die",
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Tasche",
       "en": "the bag",
       "pos": "noun",
       "note_de": null,
       "note_en": null,
-      "example_de": "Ich habe eine Tasche dabei.",
-      "example_en": "I have a bag with me.",
+      "example_de": "Meine Tasche ist rot.",
+      "example_en": "My bag is red.",
       "plural": "die Taschen",
       "article": "die",
-      "source_lesson": "A2-01",
+      "source_lesson": "A1-03",
       "sources": [
+        "A1-03",
         "A2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Tochter",
+      "en": "the daughter",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Meine Tochter ist drei.",
+      "example_en": "My daughter is three.",
+      "plural": "die Töchter",
+      "article": "die",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -4866,6 +5787,22 @@
       "source_lesson": "B2-02",
       "sources": [
         "B2-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Versichertenkarte",
+      "en": "the insurance card",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Bringen Sie Ihre Versichertenkarte mit.",
+      "example_en": "Bring your insurance card.",
+      "plural": "die Versichertenkarten",
+      "article": "die",
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -5078,6 +6015,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "digital",
+      "en": "digital",
+      "pos": "adj",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich lese digital.",
+      "example_en": "I read digitally.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "doch",
       "en": "yet / however",
       "pos": "adverb",
@@ -5106,6 +6059,54 @@
       "source_lesson": "B1-01",
       "sources": [
         "B1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "dort",
+      "en": "there",
+      "pos": "adverb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Meine Eltern wohnen dort.",
+      "example_en": "My parents live there.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "drei",
+      "en": "three",
+      "pos": "number",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Sie ist drei Jahre alt.",
+      "example_en": "She is three years old.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "dreimal täglich",
+      "en": "three times a day",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Nehmen Sie die Tabletten dreimal täglich.",
+      "example_en": "Take the tablets three times a day.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -5203,6 +6204,7 @@
       "source_lesson": "A2-02",
       "sources": [
         "A2-02",
+        "B1-03",
         "C2-01"
       ],
       "source": "v5 lesson glossary"
@@ -5257,6 +6259,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "einen Bruder",
+      "en": "a brother (acc.)",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Er hat einen Bruder.",
+      "example_en": "He has a brother.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "eingehen",
       "en": "to accept / enter into",
       "pos": "verb",
@@ -5305,6 +6323,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "einlösen",
+      "en": "to redeem",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich möchte das Rezept einlösen.",
+      "example_en": "I'd like to redeem the prescription.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "einplanen",
       "en": "to schedule / plan in",
       "pos": "verb",
@@ -5317,6 +6351,22 @@
       "source_lesson": "B2-01",
       "sources": [
         "B2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "eins für",
+      "en": "one for",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Eins für dich, eins für mich.",
+      "example_en": "One for you, one for me.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -5353,6 +6403,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "Eis essen",
+      "en": "to eat ice cream",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Wir gehen Eis essen.",
+      "example_en": "We're going for ice cream.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "eiskalt",
       "en": "ice-cold",
       "pos": "adjective",
@@ -5365,6 +6431,22 @@
       "source_lesson": "C2-01",
       "sources": [
         "C2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "Emma",
+      "en": "Emma",
+      "pos": "name",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Meine Tochter heißt Emma.",
+      "example_en": "My daughter's name is Emma.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -5413,6 +6495,22 @@
       "source_lesson": "B2-01",
       "sources": [
         "B2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "entspannen",
+      "en": "to relax",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Am Wochenende möchte ich entspannen.",
+      "example_en": "On the weekend I want to relax.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -5657,6 +6755,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "fahren",
+      "en": "to drive, to go",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Wir fahren ans Meer.",
+      "example_en": "We're driving to the sea.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "faszinieren",
       "en": "to fascinate",
       "pos": "verb",
@@ -5769,6 +6883,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "frei haben",
+      "en": "to have time off",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich habe morgen frei.",
+      "example_en": "I have tomorrow off.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "freue mich",
+      "en": "looking forward to",
+      "pos": "phrase",
+      "note_de": "sich freuen auf + Akkusativ: ich freue mich auf das Wochenende.",
+      "note_en": "sich freuen auf + accusative: ich freue mich auf das Wochenende.",
+      "example_de": "Ich freue mich auf den Urlaub.",
+      "example_en": "I'm looking forward to the vacation.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "freut mich",
       "en": "nice to meet you",
       "pos": "phrase",
@@ -5845,6 +6991,22 @@
       "source_lesson": "C2-02",
       "sources": [
         "C2-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "fünf Minuten",
+      "en": "five minutes",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "In fünf Minuten bin ich da.",
+      "example_en": "I'll be there in five minutes.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -6073,6 +7235,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "geschlafen",
+      "en": "slept",
+      "pos": "verb",
+      "note_de": "Partizip II von schlafen. Perfekt: ich habe geschlafen.",
+      "note_en": "Participle II of schlafen. Perfekt: ich habe geschlafen.",
+      "example_de": "Ich habe gut geschlafen.",
+      "example_en": "I slept well.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "gestehen",
       "en": "to admit",
       "pos": "verb",
@@ -6138,6 +7316,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "gute Idee",
+      "en": "good idea",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das ist eine gute Idee!",
+      "example_en": "That's a good idea!",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "guten Appetit",
       "en": "enjoy your meal",
       "pos": "phrase",
@@ -6165,7 +7359,8 @@
       "article": null,
       "source_lesson": "A2-01",
       "sources": [
-        "A2-01"
+        "A2-01",
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -6310,6 +7505,38 @@
       "source_lesson": "B1-02",
       "sources": [
         "B1-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "holen",
+      "en": "to get, to fetch",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich hole Wasser.",
+      "example_en": "I'll get water.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "Hunger haben",
+      "en": "to be hungry",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Hast du Hunger?",
+      "example_en": "Are you hungry?",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -6474,6 +7701,54 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "Italien",
+      "en": "Italy",
+      "pos": "name",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Meine Eltern kommen aus Italien.",
+      "example_en": "My parents come from Italy.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "Italiener",
+      "en": "Italian (male)",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Mein Vater ist Italiener.",
+      "example_en": "My father is Italian.",
+      "plural": "die Italiener",
+      "article": "der",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "Italienisch",
+      "en": "Italian (language)",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich spreche Italienisch.",
+      "example_en": "I speak Italian.",
+      "plural": null,
+      "article": "das",
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "Jahre alt",
       "en": "years old",
       "pos": "phrase",
@@ -6502,6 +7777,22 @@
       "source_lesson": "C2-01",
       "sources": [
         "C2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "joggen",
+      "en": "to jog",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich jogge jeden Morgen.",
+      "example_en": "I jog every morning.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -6538,6 +7829,54 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "kein",
+      "en": "no, not a",
+      "pos": "determiner",
+      "note_de": "wie ein, aber verneint: kein Kurs, keine Arbeit.",
+      "note_en": "like ein, but negated: kein Kurs, keine Arbeit.",
+      "example_de": "Ich habe kein Auto.",
+      "example_en": "I don't have a car.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "kein Problem",
+      "en": "no problem",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Kein Problem, ich helfe dir.",
+      "example_en": "No problem, I'll help you.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "keine Arbeit",
+      "en": "no work",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Heute habe ich keine Arbeit.",
+      "example_en": "Today I have no work.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "klassisch",
       "en": "classic",
       "pos": "adjective",
@@ -6550,6 +7889,22 @@
       "source_lesson": "C2-01",
       "sources": [
         "C2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "klingt toll",
+      "en": "sounds great",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Dein Plan klingt toll.",
+      "example_en": "Your plan sounds great.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -6652,6 +8007,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "krankschreiben",
+      "en": "to sign off sick",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Arzt schreibt mich krank.",
+      "example_en": "The doctor signs me off sick.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "können wir",
+      "en": "can we",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Können wir hier schwimmen?",
+      "example_en": "Can we swim here?",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "künftig",
       "en": "in future",
       "pos": "adverb",
@@ -6664,6 +8051,22 @@
       "source_lesson": "B2-02",
       "sources": [
         "B2-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "lange geschlafen",
+      "en": "slept long",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Am Sonntag habe ich lange geschlafen.",
+      "example_en": "On Sunday I slept long.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -6700,6 +8103,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "losfahren",
+      "en": "to drive off, to leave",
+      "pos": "verb",
+      "note_de": "trennbar: fährt los.",
+      "note_en": "separable: fährt los.",
+      "example_de": "Wann fahren wir los?",
+      "example_en": "When do we leave?",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "Lukas",
+      "en": "Lukas",
+      "pos": "name",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Mein Sohn heißt Lukas.",
+      "example_en": "My son's name is Lukas.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "löschen",
       "en": "to delete",
       "pos": "verb",
@@ -6732,6 +8167,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "mein",
+      "en": "my (masc./neut.)",
+      "pos": "possessive",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das ist mein Sohn.",
+      "example_en": "This is my son.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "meine",
+      "en": "my (fem./pl.)",
+      "pos": "possessive",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das ist meine Tochter.",
+      "example_en": "This is my daughter.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "migrieren",
       "en": "to migrate",
       "pos": "verb",
@@ -6744,6 +8211,22 @@
       "source_lesson": "B1-01",
       "sources": [
         "B1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "mindestens",
+      "en": "at least",
+      "pos": "adverb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Bleiben Sie mindestens drei Tage im Bett.",
+      "example_en": "Stay in bed for at least three days.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -6796,6 +8279,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "mit dem Auto",
+      "en": "by car",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Wir fahren mit dem Auto.",
+      "example_en": "We're driving by car.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "mit dem Zug",
+      "en": "by train",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich fahre mit dem Zug zur Arbeit.",
+      "example_en": "I take the train to work.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "mitarbeiten",
       "en": "to work with / contribute",
       "pos": "verb",
@@ -6808,6 +8323,38 @@
       "source_lesson": "B1-02",
       "sources": [
         "B1-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "mitnehmen",
+      "en": "to take along",
+      "pos": "verb",
+      "note_de": "trennbar: ich nehme ... mit.",
+      "note_en": "separable: ich nehme ... mit.",
+      "example_de": "Nimm ein Buch mit!",
+      "example_en": "Take a book along!",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "möchte gerne",
+      "en": "would like to",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich möchte gerne nach Hause gehen.",
+      "example_en": "I'd like to go home.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -6828,6 +8375,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "möchtest ... machen",
+      "en": "would like to do",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Was möchtest du heute machen?",
+      "example_en": "What would you like to do today?",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "möglich",
       "en": "possible",
       "pos": "adjective",
@@ -6844,6 +8407,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "müde",
+      "en": "tired",
+      "pos": "adjective",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich bin sehr müde.",
+      "example_en": "I am very tired.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "München",
+      "en": "Munich",
+      "pos": "name",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich wohne in München.",
+      "example_en": "I live in Munich.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "müssen",
       "en": "must / to have to",
       "pos": "verb",
@@ -6855,7 +8450,24 @@
       "article": null,
       "source_lesson": "A2-02",
       "sources": [
-        "A2-02"
+        "A2-02",
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "müssen los",
+      "en": "must go, have to leave",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Es ist spät, wir müssen los.",
+      "example_en": "It's late, we have to go.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -6904,6 +8516,38 @@
       "source_lesson": "A1-02",
       "sources": [
         "A1-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "nicht lange",
+      "en": "not long",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich warte nicht lange.",
+      "example_en": "I'm not waiting long.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "noch einen",
+      "en": "another one",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich möchte noch einen Kaffee.",
+      "example_en": "I'd like another coffee.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -6988,6 +8632,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "parken",
+      "en": "to park",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Hier darf man nicht parken.",
+      "example_en": "You can't park here.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "Parkplatz suchen",
+      "en": "to look for parking",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich muss noch Parkplatz suchen.",
+      "example_en": "I still need to find parking.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "passieren",
       "en": "to happen",
       "pos": "verb",
@@ -7000,6 +8676,54 @@
       "source_lesson": "C2-01",
       "sources": [
         "C2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "perfekt",
+      "en": "perfect",
+      "pos": "adj",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das ist perfekt!",
+      "example_en": "That's perfect!",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "perfekter Sonntag",
+      "en": "perfect Sunday",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ein perfekter Sonntag mit Freunden.",
+      "example_en": "A perfect Sunday with friends.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "Platz nehmen",
+      "en": "to take a seat",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Nehmen Sie bitte Platz.",
+      "example_en": "Please take a seat.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -7068,6 +8792,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "Rom",
+      "en": "Rome",
+      "pos": "name",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Sie wohnen in Rom.",
+      "example_en": "They live in Rome.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "rufen",
       "en": "to shout / call",
       "pos": "verb",
@@ -7112,6 +8852,54 @@
       "source_lesson": "C2-02",
       "sources": [
         "C2-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "sauber",
+      "en": "clean",
+      "pos": "adj",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das Zimmer ist sauber.",
+      "example_en": "The room is clean.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "schaffen das",
+      "en": "make it, manage it",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Wir schaffen das!",
+      "example_en": "We'll make it!",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "schau mal",
+      "en": "look",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Schau mal, das ist mein Haus.",
+      "example_en": "Look, this is my house.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -7164,6 +8952,54 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "schnell",
+      "en": "quick, fast",
+      "pos": "adj",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Sei schnell!",
+      "example_en": "Be quick!",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "schneller",
+      "en": "faster",
+      "pos": "adj",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Zug ist schneller als der Bus.",
+      "example_en": "The train is faster than the bus.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "schon",
+      "en": "already, quite",
+      "pos": "adverb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das war schon schön.",
+      "example_en": "That was quite nice.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "schrittweise",
       "en": "step by step",
       "pos": "adverb",
@@ -7180,6 +9016,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "schwer",
+      "en": "hard, difficult",
+      "pos": "adj",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Deutsch ist nicht schwer.",
+      "example_en": "German isn't hard.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "schwimmen",
+      "en": "to swim",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich schwimme gerne im See.",
+      "example_en": "I like swimming in the lake.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "schätzen",
       "en": "to appreciate",
       "pos": "verb",
@@ -7192,6 +9060,38 @@
       "source_lesson": "B2-02",
       "sources": [
         "B2-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "schön, dass",
+      "en": "nice that",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Schön, dass du da bist.",
+      "example_en": "Nice that you're here.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "sechs",
+      "en": "six",
+      "pos": "number",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Er ist sechs Jahre alt.",
+      "example_en": "He is six years old.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -7245,6 +9145,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "sich ausruhen",
+      "en": "to rest",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Sie müssen sich ausruhen.",
+      "example_en": "You must rest.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "sich beschäftigen",
       "en": "to concern oneself / be on one's mind",
       "pos": "verb",
@@ -7289,6 +9205,38 @@
       "source_lesson": "C2-01",
       "sources": [
         "C2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "sich erholen",
+      "en": "to recover",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich muss mich erholen.",
+      "example_en": "I need to recover.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "sich fühlen",
+      "en": "to feel",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich fühle mich schlecht.",
+      "example_en": "I feel unwell.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -7407,6 +9355,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "sie (Plural)",
+      "en": "they",
+      "pos": "pronoun",
+      "note_de": "sie = she ODER they. Plural-Verb: sie sind, sie haben.",
+      "note_en": "sie = she OR they. Plural verb: sie sind, sie haben.",
+      "example_de": "Wie alt sind sie? – Sie sind sechs und drei.",
+      "example_en": "How old are they? – They are six and three.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "sie / Sie",
       "en": "she / you (formal)",
       "pos": "pronoun",
@@ -7423,6 +9387,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "so gut",
+      "en": "so well",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Du sprichst so gut Deutsch!",
+      "example_en": "You speak German so well!",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "Sofia",
+      "en": "Sofia",
+      "pos": "name",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Meine Nichte heißt Sofia.",
+      "example_en": "My niece's name is Sofia.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "sofort",
       "en": "right away",
       "pos": "adverb",
@@ -7435,6 +9431,22 @@
       "source_lesson": "A2-02",
       "sources": [
         "A2-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "sollen",
+      "en": "should",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Sie sollten viel trinken.",
+      "example_en": "You should drink a lot.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -7484,6 +9496,38 @@
       "source_lesson": "A2-01",
       "sources": [
         "A2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "Spanien",
+      "en": "Spain",
+      "pos": "name",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich komme aus Spanien.",
+      "example_en": "I come from Spain.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "spazieren gehen",
+      "en": "to go for a walk",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Wir gehen oft spazieren.",
+      "example_en": "We often go for walks.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -7616,6 +9660,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "süß",
+      "en": "cute, sweet",
+      "pos": "adj",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das Baby ist süß.",
+      "example_en": "The baby is cute.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "testen",
       "en": "to test",
       "pos": "verb",
@@ -7628,6 +9688,22 @@
       "source_lesson": "B1-01",
       "sources": [
         "B1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "toll",
+      "en": "great, awesome",
+      "pos": "adj",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das ist toll!",
+      "example_en": "That's great!",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -7729,6 +9805,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "und du?",
+      "en": "and you?",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich bin müde. Und du?",
+      "example_en": "I'm tired. And you?",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "unterschreiben",
       "en": "to sign",
       "pos": "verb",
@@ -7758,6 +9850,22 @@
       "source_lesson": "C1-01",
       "sources": [
         "C1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "untersuchen",
+      "en": "to examine",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Ärztin untersucht mich.",
+      "example_en": "The doctor examines me.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -7842,17 +9950,34 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "vergessen",
+      "en": "to forget",
+      "pos": "verb",
+      "note_de": "unregelmäßig: vergessen – vergaß – vergessen.",
+      "note_en": "irregular: vergessen – vergaß – vergessen.",
+      "example_de": "Ich habe meinen Schlüssel vergessen.",
+      "example_en": "I forgot my key.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "verheiratet",
       "en": "married",
       "pos": "adj",
       "note_de": null,
       "note_en": null,
-      "example_de": "Sind Sie verheiratet?",
+      "example_de": "Bist du verheiratet?",
       "example_en": "Are you married?",
       "plural": null,
       "article": null,
-      "source_lesson": "A2-02",
+      "source_lesson": "A1-03",
       "sources": [
+        "A1-03",
         "A2-02"
       ],
       "source": "v5 lesson glossary"
@@ -7971,6 +10096,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "verschreiben",
+      "en": "to prescribe",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich verschreibe Ihnen ein Medikament.",
+      "example_en": "I'll prescribe you a medicine.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "verstanden",
       "en": "understood",
       "pos": "participle",
@@ -8047,6 +10188,22 @@
       "source_lesson": "C2-01",
       "sources": [
         "C2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "vier",
+      "en": "four",
+      "pos": "number",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Sie ist vier Jahre alt.",
+      "example_en": "She is four years old.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -8275,6 +10432,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "wenn",
+      "en": "if / when",
+      "pos": "conjunction",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Wenn das Fieber bleibt, kommen Sie wieder.",
+      "example_en": "If the fever persists, come back.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B1-03",
+      "sources": [
+        "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "wesentlich",
       "en": "essential",
       "pos": "adjective",
@@ -8318,7 +10491,8 @@
       "article": null,
       "source_lesson": "A1-01",
       "sources": [
-        "A1-01"
+        "A1-01",
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -8334,7 +10508,8 @@
       "article": null,
       "source_lesson": "A1-01",
       "sources": [
-        "A1-01"
+        "A1-01",
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -8419,6 +10594,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "wollen wir",
+      "en": "do we want",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Wollen wir ins Kino gehen?",
+      "example_en": "Do we want to go to the cinema?",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "wörtlich",
       "en": "literal / literally",
       "pos": "adjective",
@@ -8467,6 +10658,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "Zeit haben",
+      "en": "to have time",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich habe heute Zeit.",
+      "example_en": "I have time today.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "zeitaufwendig",
       "en": "time-consuming",
       "pos": "adjective",
@@ -8495,6 +10702,22 @@
       "source_lesson": "C1-02",
       "sources": [
         "C1-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "zu Fuß",
+      "en": "on foot",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich gehe zu Fuß.",
+      "example_en": "I walk.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -8627,6 +10850,70 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "zwanzig Minuten",
+      "en": "twenty minutes",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "In zwanzig Minuten sind wir da.",
+      "example_en": "In twenty minutes we'll be there.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A2-03",
+      "sources": [
+        "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "zwei",
+      "en": "two",
+      "pos": "number",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ich habe zwei Brüder.",
+      "example_en": "I have two brothers.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "zwei Schwestern",
+      "en": "two sisters",
+      "pos": "phrase",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Er hat zwei Schwestern.",
+      "example_en": "He has two sisters.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "zweisprachig",
+      "en": "bilingual",
+      "pos": "adj",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das Kind wächst zweisprachig auf.",
+      "example_en": "The child grows up bilingual.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "zwischen den Zeilen",
       "en": "between the lines",
       "pos": "phrase",
@@ -8639,6 +10926,22 @@
       "source_lesson": "C2-01",
       "sources": [
         "C2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "ähnlich",
+      "en": "similar",
+      "pos": "adj",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Er sieht seinem Vater ähnlich.",
+      "example_en": "He looks like his father.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "A1-03",
+      "sources": [
+        "A1-03"
       ],
       "source": "v5 lesson glossary"
     },

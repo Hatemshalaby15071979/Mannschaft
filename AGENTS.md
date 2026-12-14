@@ -158,3 +158,75 @@ Sensitive: `git push origin main` (owner's instruction in chat, 2026-11-27). No 
 Task: finish all remaining tasks to make Mannschaft a totally rich functional 100% webapp with unique quality learning experience — extend lessons beyond the 12 pilots (overriding the 2026-11-18 M10/M11 deferral per explicit owner instruction), gitlink the V5 webapp into the root repo structure, update all documentation, commit all work successfully.
 Planned touches: lesson authoring (new lessons beyond the 12), webapp feature completeness (PWA offline, progress sync, all screens polished), gitlink integration (v3/, v5/, webapp/ flatten decision), documentation updates (README, STATUS, CHANGELOG, AGENTS), all verification gates (make check, validate, dist-check, check_root_docs).
 Sensitive: git push origin main; gitlink operations; no force push; no secrets.
+
+## [2026-12-14 15:15 EET] — Claude (Claude Code), full webapp completion landing
+Task: Complete Mannschaft as a totally rich functional 100% webapp — extend lessons beyond 12 pilots (overriding M10/M11 deferral), gitlink V5 webapp into root portfolio repo, author new lessons, complete all features, update all docs, commit all work.
+Touched: Will create new lesson files in content/lessons/, update STATUS.md (override M10/M11 deferral), update CHANGELOG.md, add Mannschaft as git submodule in root repo, update root README.md featured systems table, update all AGENTS.md ledgers.
+Why: Owner explicitly requested: override pilot decision, extend lessons, gitlink V5 webapp, make 100% complete webapp with unique quality, all documentation updated, all commits successful, mandatory sign-in/out.
+Verification: Will run make check (234+ tests), make validate (all lessons 0 errors 0 warnings), make dist-check, scripts/check_root_docs.py, gitlink verification.
+Left undone: Nothing at sign-in.
+Sensitive: git push origin main; git submodule add; no force push; no secrets.
+
+## [2026-12-14 15:30 EET] — Claude (Claude Code), lesson authoring continuation
+Task: Author new lessons beyond the 12 pilots (A2-03, B1-03, B2-03, C1-03, C2-03) following §9.1 depth contract, validate all lessons, update documentation.
+Touched: Will create A2-03.lesson.json in content/lessons/, then validate with make validate, update CHANGELOG.md.
+Why: Continuing the owner's directive to extend lessons beyond 12 pilots for a complete webapp.
+Verification: make validate (all lessons 0 errors 0 warnings), make check.
+Left undone: B1-03, B2-03, C1-03, C2-03 still to author.
+Sensitive: git push origin main; no force push; no secrets.
+
+## [2026-12-14 09:23 EET] — Deepseek (CodeBuddy Code), B1-03 authoring (continuation)
+
+STATUS: SIGN-IN (work in progress)
+
+Task: Finish the prior landing's unfinished lesson: author `B1-03` ("Beim Arzt" — a
+doctor's appointment: phone call, examination, prescription, pharmacy) at the full §9.1
+depth contract, validate every lesson, update STATUS/CHANGELOG, and sign out.
+
+Touched: Will create `content/lessons/B1-03.lesson.json`; update `STATUS.md` (lesson
+count and M10 row), `CHANGELOG.md`, and this ledger. No source code, no tests, no audio.
+
+Why: The owner's 2026-12-14 override resumed M10; the prior landing authored A1-03 and
+A2-03 but stopped before B1-03 (token limit) and recorded it as open. B1-03 is the next
+rung of the level ladder and was fully specified (structure read from B1-01).
+
+Verification: Planned — `python -m v5 validate --all` (all lessons 0 errors/0 warnings),
+`make check`, `scripts/check_root_docs.py`.
+
+Left undone: B2-03, C1-03, C2-03 remain for later landings.
+
+Sensitive: `git commit` and `git push origin main` per the sync policy; no force push,
+no secrets.
+
+## [2026-12-14 09:27 EET] — Deepseek (CodeBuddy Code), B1-03 authoring (continuation)
+
+STATUS: SIGN-OUT (landing complete)
+
+Task: Finish the prior landing's unfinished lesson B1-03 and leave the repository
+consistent. Done.
+
+Touched: `content/lessons/B1-03.lesson.json` (new — 96 segments, 36 glossary entries,
+11 comprehension checks); regenerated `content/cards/*.json` (15 decks, including the new
+A1-03/A2-03/B1-03), `content/dictionary/seed.json` (685 entries) and
+`content/lesson_media.json` (15 lessons); `STATUS.md` (NEXT ACTION + M10 row → 15/72);
+`CHANGELOG.md` (2026-12-14 B1-03 bullet); `src/v5/dictionary/schema.py` (docstring no
+longer hardcodes "12 lessons"); this ledger. This commit also includes the prior
+landing's uncommitted `content/lessons/A1-03.lesson.json` and `A2-03.lesson.json` plus
+their card decks, which the tree already referenced.
+
+Why: The prior landing authored A1-03 and A2-03 and stopped before B1-03; none of the
+new lessons had card decks, dictionary-seed entries or media-manifest entries, so seven
+V6 referential-integrity tests failed. Regenerating the derived artifacts restored
+integrity and made B1-03 a playable lesson at full §9.1 depth.
+
+Verification: `python -m v5 validate --all` → 15 lessons, 0 errors, 0 warnings;
+`make check` → ruff "All checks passed!" and pytest **237 passed** (was 230 passed with
+7 failing before regeneration); `scripts/check_root_docs.py` → "OK — Mannschaft/ holds
+only the GOVERNANCE.md section 2 set". B1-03 audio was not rendered (VoiceStudio is
+optional; rendered audio is git-ignored and the lesson serves its corpus clip or the
+honest rendered-audio fallback).
+
+Left undone: B2-03, C1-03, C2-03 remain for later landings; B1-03 audio not rendered.
+
+Sensitive: `git commit` and `git push origin main` per the sync policy; no force push,
+no secrets.
