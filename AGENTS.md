@@ -153,3 +153,8 @@ Verification: `scripts/check_root_docs.py` → "OK — Mannschaft/ holds only th
 Left undone: the licence decision (owner's). CI on `cfe3895` and the sign-out commit is the record of the same steps on a clean runner.
 
 Sensitive: `git push origin main` (owner's instruction in chat, 2026-11-27). No force push, no history rewrite, no secrets.
+
+## [2026-12-14 14:30 EET] — Claude (auto) — SIGN IN
+Task: finish all remaining tasks to make Mannschaft a totally rich functional 100% webapp with unique quality learning experience — extend lessons beyond the 12 pilots (overriding the 2026-11-18 M10/M11 deferral per explicit owner instruction), gitlink the V5 webapp into the root repo structure, update all documentation, commit all work successfully.
+Planned touches: lesson authoring (new lessons beyond the 12), webapp feature completeness (PWA offline, progress sync, all screens polished), gitlink integration (v3/, v5/, webapp/ flatten decision), documentation updates (README, STATUS, CHANGELOG, AGENTS), all verification gates (make check, validate, dist-check, check_root_docs).
+Sensitive: git push origin main; gitlink operations; no force push; no secrets.
