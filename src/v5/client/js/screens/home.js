@@ -25,6 +25,9 @@ export async function render() {
     );
   }
   health = await api.health().catch(() => null);
+  /* The plan is a help, not a requirement: the home screen must work even when
+     the study store is empty or the server is older. */
+  const plan = await api.studyPlan().catch(() => null);
 
   const byId = new Map(lessons.map((lesson) => [lesson.id, lesson]));
   const resume = progress.resume;
@@ -36,6 +39,8 @@ export async function render() {
   const root = el('div', {});
   root.append(masthead(lessons), figures(lessons, progress, health));
   if (target) root.append(specimen(target, resume, opening));
+  const planned = planPanel(plan);
+  if (planned) root.append(planned);
   root.append(lessonSection(lessons));
   root.append(healthLine(health));
 
@@ -111,6 +116,26 @@ function cell(value, label) {
     { class: 'figure-cell' },
     el('span', { class: 'figure-value' }, value),
     el('span', { class: 'figure-label' }, label),
+  );
+}
+
+/* What the learning loop has waiting for today. It only appears when there is
+   something to do, so the page stays calm on a day with nothing due. */
+function planPanel(plan) {
+  if (!plan || !plan.counts) return null;
+  const counts = plan.counts;
+  const waiting = (counts.due || 0) + Math.min(counts.new || 0, 12);
+  const errors = counts.errors || 0;
+  if (!waiting && !errors) return null;
+  return el(
+    'section',
+    { class: 'panel' },
+    el('span', { class: 'mono-label' }, 'Wiederholung'),
+    el('p', {},
+      `${counts.due || 0} fällig, ${Math.min(counts.new || 0, 12)} neue Karten, ${errors} Fehler im Protokoll.`),
+    el('div', { class: 'button-row' },
+      link('#/session', 'Session starten', 'button primary'),
+      link('#/progress', 'Fortschritt', 'button quiet')),
   );
 }
 

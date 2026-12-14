@@ -43,6 +43,7 @@ from .catalog import Catalogue
 from .health import DEFAULT_VOICESTUDIO_URL, probe
 from .jobs import JobQueue
 from .progress import ProgressStore
+from .study import NEW_ITEMS_PER_SESSION, StudyStore, build_deck_items, score_dictation
 
 PORT = 8766
 CORPUS_PATH = ROOT / "content" / "corpus" / "clips.jsonl"
@@ -79,6 +80,65 @@ class ProgressUpdate(BaseModel):
     completed: bool = False
     event: str | None = None
     detail: dict | None = None
+
+
+class StudyGrade(BaseModel):
+    """One answer to one deck item. Grade 0 is wrong, 5 is easy."""
+
+    item_id: str = Field(min_length=1)
+    grade: int = Field(ge=0, le=5)
+
+
+class StudyWord(BaseModel):
+    """A word the learner picked out of a lesson."""
+
+    word: str = Field(min_length=1)
+    meaning: str = ""
+    lesson_id: str | None = None
+
+
+class StudyError(BaseModel):
+    """A wrong answer from a lesson, written into the error log."""
+
+    kind: str = Field(min_length=1)
+    prompt: str = ""
+    expected: str = ""
+    given: str = ""
+    lesson_id: str | None = None
+    segment_id: str | None = None
+
+
+class DictationAttempt(BaseModel):
+    """A sentence the learner typed after hearing it."""
+
+    lesson_id: str = Field(min_length=1)
+    segment_id: str = Field(min_length=1)
+    given: str = ""
+
+
+def _public_item(item: dict) -> dict:
+    """What the client is allowed to see.
+
+    A dictation card must not give the answer away before the learner has
+    written it, so its answer stays out until the attempt is scored.
+    """
+    public = {
+        "item_id": item.get("item_id"),
+        "kind": item.get("kind"),
+        "lesson_id": item.get("lesson_id"),
+        "segment_id": item.get("segment_id"),
+        "front": item.get("front"),
+        "has_audio": bool(item.get("has_audio")),
+        "state": item.get("state"),
+        "reps": item.get("reps"),
+        "lapses": item.get("lapses"),
+        "ease": item.get("ease"),
+        "interval_days": item.get("interval_days"),
+        "due_at": item.get("due_at"),
+    }
+    if item.get("kind") != "dictation":
+        public["back"] = item.get("back")
+    return public
 
 
 def assert_loopback(host: str) -> str:
@@ -133,6 +193,18 @@ def make_render_fn(catalogue: Catalogue):
     return render
 
 
+def seed_study_deck(catalogue: Catalogue, study: StudyStore) -> int:
+    """Fold the lessons into the learner's deck.
+
+    Called at start-up, so a new lesson or a reworded line reaches the deck on
+    its own — the deck is derived, never a second copy of the content.
+    """
+    summaries = catalogue.summaries()
+    rendered = {summary.id for summary in summaries if summary.rendered}
+    items = build_deck_items(catalogue.lessons_dir, rendered)
+    return study.seed(items, [summary.id for summary in summaries])
+
+
 def create_app(
     *,
     lessons_dir: Path | None = None,
@@ -147,6 +219,7 @@ def create_app(
     cards_dir: Path | None = None,
     dictionary_path: Path | None = None,
     events_db: Path | None = None,
+    study_db: Path | None = None,
 ) -> FastAPI:
     app = FastAPI(
         title="Mannschaft",
@@ -165,16 +238,21 @@ def create_app(
             else ROOT / "user" / "events.sqlite"
         )
     events = EventStore(events_db)
+    study = StudyStore(study_db or ROOT / "user" / "study.sqlite")
     queue = JobQueue(render_fn or make_render_fn(catalogue))
 
     app.state.catalogue = catalogue
     app.state.progress = store
     app.state.events = events
+    app.state.study = study
     app.state.jobs = queue
     app.state.voicestudio_url = voicestudio_url
     app.state.media_path = Path(media_path or MEDIA_PATH)
     app.state.cards_dir = Path(cards_dir or CARDS_DIR)
     app.state.dictionary_path = Path(dictionary_path or DICTIONARY_PATH)
+
+    # The deck follows the content, so it is folded in at start-up.
+    seed_study_deck(catalogue, study)
 
     def configured_voices():
         return voices if voices is not None else load_voices()
@@ -305,6 +383,104 @@ def create_app(
             completed=update.completed,
         )
         return {"progress": row}
+
+    # ---- study: deck, error log, daily plan ----------------------------
+
+    @app.get("/api/study/summary")
+    def study_summary() -> dict:
+        """What the learner owes and what they have already covered."""
+        return {"counts": study.summary()}
+
+    @app.get("/api/study/plan")
+    def study_plan() -> dict:
+        """The plan for today: what is due, what is new, what to read next."""
+        counts = study.summary()
+        resume = store.resume()
+        next_lesson = None
+        if resume:
+            summary = catalogue.get(resume["lesson_id"])
+            if summary is not None:
+                next_lesson = summary.as_dict()
+        if next_lesson is None:
+            started = {row["lesson_id"] for row in store.all()}
+            for summary in catalogue.summaries():
+                if summary.id not in started:
+                    next_lesson = summary.as_dict()
+                    break
+        session_items = counts["due"] + min(counts["new"], NEW_ITEMS_PER_SESSION)
+        return {
+            "counts": counts,
+            "session": {"items": min(session_items, 15), "minutes": 10},
+            "next_lesson": next_lesson,
+            "errors": study.errors(limit=5),
+        }
+
+    @app.get("/api/study/due")
+    def study_due(limit: int = Query(default=15, ge=1, le=50)) -> dict:
+        """The items to practise now."""
+        items = [_public_item(item) for item in study.due_items(limit=limit)]
+        return {"items": items, "count": len(items)}
+
+    @app.post("/api/study/grade")
+    def study_grade(grade: StudyGrade) -> dict:
+        """One answer, one step forward (or back) in the schedule."""
+        try:
+            updated = study.grade(grade.item_id, grade.grade)
+        except KeyError as exc:
+            raise HTTPException(status_code=404, detail=f"no such item: {grade.item_id}") from exc
+        return {"item": _public_item(updated), "counts": study.summary()}
+
+    @app.post("/api/study/add")
+    def study_add(word: StudyWord) -> dict:
+        """Put a word the learner picked into the deck."""
+        try:
+            item = study.add_word(word.word, word.meaning, word.lesson_id)
+        except ValueError as exc:
+            raise HTTPException(status_code=422, detail=str(exc)) from exc
+        return {"item": _public_item(item)}
+
+    @app.get("/api/study/errors")
+    def study_errors(limit: int = Query(default=50, ge=1, le=200)) -> dict:
+        """The error log: what the learner got wrong and has not cleared yet."""
+        rows = study.errors(limit=limit)
+        return {"errors": rows, "count": len(rows)}
+
+    @app.post("/api/study/error")
+    def study_error(error: StudyError) -> dict:
+        """Note a wrong answer from a lesson check."""
+        row = study.record_error(
+            kind=error.kind,
+            prompt=error.prompt,
+            expected=error.expected,
+            given=error.given,
+            lesson_id=error.lesson_id,
+            segment_id=error.segment_id,
+        )
+        return {"error": row}
+
+    @app.post("/api/study/dictation")
+    def study_dictation(attempt: DictationAttempt) -> dict:
+        """Score a typed sentence against the line the learner heard."""
+        detail = catalogue.detail(attempt.lesson_id)
+        if detail is None:
+            raise HTTPException(status_code=404, detail=f"no such lesson: {attempt.lesson_id}")
+        segment = next(
+            (item for item in detail["lesson"]["segments"] if item["id"] == attempt.segment_id),
+            None,
+        )
+        if segment is None:
+            raise HTTPException(
+                status_code=404,
+                detail=f"{attempt.lesson_id} has no segment {attempt.segment_id!r}",
+            )
+        expected = str(segment.get("text") or "")
+        result = score_dictation(attempt.given, expected)
+        return {
+            "correct": result["correct"],
+            "close": result["close"],
+            "similarity": result["similarity"],
+            "expected": expected,
+        }
 
     # ---- render jobs ---------------------------------------------------
 

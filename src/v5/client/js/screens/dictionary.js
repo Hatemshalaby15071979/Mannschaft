@@ -3,7 +3,7 @@
    The app never scrapes or stores a dictionary page. */
 
 import { api } from '../api.js';
-import { el, link, statusBlock } from '../ui.js';
+import { el, link, statusBlock, toast } from '../ui.js';
 
 const SUGGESTIONS = ['ich bin', 'hallo', 'Termin', 'Bescheid', 'obwohl'];
 
@@ -107,5 +107,22 @@ function entryCard(entry) {
     entry.note_de ? el('p', { class: 'muted' }, entry.note_de) : null,
     el('p', { class: 'dict-source' },
       `Quelle: ${sourceLabel(entry.source)}, ${(entry.sources || [entry.source_lesson]).join(', ')}`),
+    el('div', { class: 'button-row' },
+      el('button', {
+        class: 'button quiet',
+        type: 'button',
+        onClick: () => addToDeck(entry),
+      }, 'Zum Wiederholungsdeck')),
   );
+}
+
+/* A word the learner wants to keep goes into the spaced-repetition deck, so it
+   comes back on its own instead of being looked up again and forgotten. */
+async function addToDeck(entry) {
+  try {
+    await api.studyAdd({ word: entry.de, meaning: entry.en });
+    toast(`„${entry.de}“ liegt jetzt im Wiederholungsdeck.`);
+  } catch (error) {
+    toast(error.message);
+  }
 }

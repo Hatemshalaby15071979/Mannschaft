@@ -49,6 +49,7 @@ const SHELL_URLS = [
   '/js/screens/clip.js',
   '/js/screens/cards.js',
   '/js/screens/dictionary.js',
+  '/js/screens/session.js',
 ];
 
 self.addEventListener('install', (event) => {

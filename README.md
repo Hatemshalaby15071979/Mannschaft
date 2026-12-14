@@ -31,7 +31,8 @@
 Mannschaft is a single-user, localhost, listening-first German learning app for
 A1–C2: eighteen hand-authored lessons (three per level), six German TTS voices,
 rendered audio with measured timelines for twelve of them, a YouTube clip per
-lesson, sentence cards, and an offline-capable PWA.
+lesson, sentence cards, and an offline-capable PWA. On top of the lessons it runs
+a learning loop: every word comes back when it is about to be forgotten.
 
 It exists because listening input is the scarcest resource for a self-learner.
 Everything runs on your own machine: `127.0.0.1:8766`, nothing phones home,
@@ -52,6 +53,7 @@ record live here.
 | Voices | Six VoiceStudio design profiles; needed only for the six lessons not yet rendered |
 | Scale-out | M10 (72 lessons) **in progress**: 18/72 authored; M11 release deferred |
 | Dictionary | Local seed built from the lessons' own glossaries (789 entries) + outbound links only |
+| Learning loop | Spaced repetition (SM-2) over 1,243 cards drawn from the lessons, dictation from the rendered audio, an error log, and a daily session (`#/session`) |
 | Certification | None. This is not a certified course and does not claim to be |
 
 The app is additive over the original eight-screen build: those screens, `/api/render`,
@@ -115,7 +117,33 @@ make corpus-suggest LEVEL=B1 SITUATION=work
 
 Screens: `#/` (Heute), `#/library`, `#/lesson/<id>`, `#/play/<id>`,
 `#/transcript/<id>`, `#/glossary/<id>`, `#/drill/<id>`, `#/progress`,
-`#/clip/<id>`, `#/cards/<id>`, `#/dict?q=…`.
+`#/clip/<id>`, `#/cards/<id>`, `#/dict?q=…`, `#/session` (Wiederholung).
+
+---
+
+## The learning loop
+
+Lessons teach; the loop is what makes them stick. It runs on your own machine and
+stores only what you produce — how well you know a word and when you should see it
+again. Nothing leaves the computer.
+
+- **A deck built from the lessons.** Every glossary word and every spoken line
+  becomes a card. A new lesson or a reworded line joins the deck on its own; the
+  deck is never a second copy of the content.
+- **Spaced repetition.** Each answer is graded on a four-step scale (*Nochmal,
+  Schwer, Okay, Einfach*). The classic SM-2 algorithm decides when the card
+  returns: a day, then six days, then further out — and a wrong answer comes back
+  the same day.
+- **Dictation.** A card that plays a line and asks you to write it down. Your
+  sentence is compared with the original; "München" and "Muenchen" both count as
+  understood, a different sentence does not.
+- **An error log.** Every answer you marked wrong is written down, with the
+  expected answer beside it, and comes back in the next session.
+- **A daily session.** `#/session` mixes what is due with what is new and asks you
+  to grade each answer. The home page shows the plan: how many are due, how many
+  are new, how many errors are waiting.
+
+The machine schedules. You judge every answer.
 
 ---
 

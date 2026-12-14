@@ -68,6 +68,7 @@ export async function render([id], query = {}) {
   /* paint -------------------------------------------------------------- */
 
   let scrubbing = false;
+  let checkedSegment = null;
   const seek = scrub.querySelector('#seek');
 
   function paint(_player, _reason) {
@@ -119,9 +120,43 @@ export async function render([id], query = {}) {
   function paintAnswer(segment) {
     const isCheck = segment && segment.type === 'check';
     answer.hidden = !isCheck || !document.getElementById('show-answer').checked;
-    if (answer.hidden) return;
+    if (answer.hidden) {
+      checkedSegment = null;
+      return;
+    }
     const answers = (segment.answers || []).join(', ') || 'keine Antwort hinterlegt';
-    answer.replaceChildren(el('strong', {}, 'Antwort: '), answers);
+    /* The player repaints on every tick. The buttons are built once per
+       segment, so a click is never thrown away by the next repaint. */
+    if (segment.id === checkedSegment) return;
+    checkedSegment = segment.id;
+    answer.replaceChildren(el('strong', {}, 'Antwort: '), answers, selfGrade(segment, answers));
+  }
+
+  /* The learner says whether the answer was right. A wrong one goes into the
+     error log, so the session can bring it back later. */
+  function selfGrade(segment, answers) {
+    const row = el('div', { class: 'button-row' });
+    const mark = async (knewIt) => {
+      row.replaceChildren(el('span', { class: 'muted' }, knewIt ? 'Gemerkt.' : 'Kommt wieder.'));
+      if (knewIt) return;
+      try {
+        await api.studyError({
+          kind: 'check',
+          prompt: segment.text,
+          expected: answers,
+          given: '',
+          lesson_id: detail.lesson.id,
+          segment_id: segment.id,
+        });
+      } catch {
+        /* The error log is a help, never a reason to interrupt the lesson. */
+      }
+    };
+    row.append(
+      el('button', { class: 'button quiet', type: 'button', onClick: () => mark(false) }, 'Falsch'),
+      el('button', { class: 'button quiet', type: 'button', onClick: () => mark(true) }, 'Richtig'),
+    );
+    return row;
   }
 
   transport.replaceChildren(

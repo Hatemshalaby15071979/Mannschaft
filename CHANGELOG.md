@@ -37,6 +37,20 @@ are `v6.0.0` and `v6.0.1`, both dated 2026-11-21.
   timeline's segment ids match the lesson. `/api/health` now reports `rendered: 12`.
   The six `-03` lessons remain text-only until VoiceStudio renders them.
 
+### Added
+
+- **The learning loop** (M12): spaced repetition, dictation, an error log and a daily
+  session, so the lessons are reviewed instead of only read. `src/v5/server/study.py`
+  keeps the learner's own state in `user/study.sqlite`; the deck — 1,243 cards drawn
+  from the lessons — is derived from the content, so a new lesson or a reworded line
+  joins it on its own and keeps the schedule it earned. New endpoints
+  `/api/study/{plan,summary,due,grade,add,error,dictation,errors}`, a new screen
+  `#/session` (Wiederholung), a plan panel on Heute, self-grading of lesson checks in
+  the player, and a "Zum Wiederholungsdeck" button in the Wörterbuch. The Lesson
+  Script v1 contract stays frozen — dictation is derived from existing `line`
+  segments. `make check` → **267 passed** (26 new tests, including a browser test
+  that drives the session); `make validate --all` → 18 lessons 0/0; `make dist-check` OK.
+
 ### Changed
 
 - `STATUS.md` NEXT ACTION updated: M10/M11 now IN PROGRESS, override documented,

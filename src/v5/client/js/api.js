@@ -94,4 +94,32 @@ export const api = {
   audioUrl: (id) => `/api/audio/${encodeURIComponent(id)}`,
   lineUrl: (id, segmentId) =>
     `/api/audio/${encodeURIComponent(id)}/lines/${encodeURIComponent(segmentId)}`,
+  studyPlan: () => request('/api/study/plan', { headers: JSON_HEADERS }),
+  studySummary: () => request('/api/study/summary', { headers: JSON_HEADERS }),
+  studyDue: (params) => request(`/api/study/due${qs(params)}`, { headers: JSON_HEADERS }),
+  studyErrors: (params) => request(`/api/study/errors${qs(params)}`, { headers: JSON_HEADERS }),
+  studyGrade: (body) =>
+    request('/api/study/grade', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', ...JSON_HEADERS },
+      body: JSON.stringify(body),
+    }),
+  studyAdd: (body) =>
+    request('/api/study/add', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', ...JSON_HEADERS },
+      body: JSON.stringify(body),
+    }),
+  studyError: (body) =>
+    request('/api/study/error', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', ...JSON_HEADERS },
+      body: JSON.stringify(body),
+    }),
+  studyDictation: (body) =>
+    request('/api/study/dictation', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', ...JSON_HEADERS },
+      body: JSON.stringify(body),
+    }),
 };

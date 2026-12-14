@@ -13,6 +13,7 @@ import * as progressScreen from './screens/progress.js';
 import * as clip from './screens/clip.js';
 import * as cards from './screens/cards.js';
 import * as dictionary from './screens/dictionary.js';
+import * as session from './screens/session.js';
 
 const ROUTES = [
   { pattern: /^\/$/, screen: home, nav: 'home' },
@@ -26,6 +27,7 @@ const ROUTES = [
   { pattern: /^\/clip\/([^/?#]+)/, screen: clip, nav: null },
   { pattern: /^\/cards\/([^/?#]+)/, screen: cards, nav: null },
   { pattern: /^\/dict\/?$/, screen: dictionary, nav: null },
+  { pattern: /^\/session$/, screen: session, nav: 'wiederholung' },
 ];
 
 let token = 0;

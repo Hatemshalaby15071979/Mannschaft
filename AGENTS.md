@@ -330,3 +330,71 @@ with a loaded model — rendering needs the VoiceStudio desktop app with a model
 
 Sensitive: `git commit`, `git push origin main`, and workspace/portfolio doc edits; no
 force push, no secrets.
+
+## [2026-12-14 11:39 EET] — Deepseek (CodeBuddy Code), the learning loop (P0)
+
+STATUS: SIGN-IN (landing in progress)
+
+Task: Close the learning loop the app is missing — spaced repetition, an error log,
+dictation (production, not just input) and an adaptive "Heute" session. Owned end to end
+by the owner's instruction ("take ownership and finish this").
+
+Plan: a new `src/v5/server/study.py` owns the learner's study state (deck, reviews,
+errors, plan) in its own SQLite file; it is seeded from lesson content, never a copy of
+it. New endpoints under `/api/study/*`. One new client screen `#/session`, an adaptive
+plan on the home screen, self-grading of lesson checks in the player, and a
+"add to deck" button in the dictionary.
+
+Boundaries: the Lesson Script v1 contract stays frozen — dictation is derived from
+existing `line` segments, so no lesson JSON changes. No new dependency, no network call,
+nothing leaves the machine.
+
+Verify: `make check` (new `tests/test_study.py`), `make validate --all`, a live server
+check of the new endpoints, then README/STATUS/CHANGELOG/GOVERNANCE and the workspace
+and portfolio docs.
+
+Sensitive: `git commit`, `git push origin main`, workspace and portfolio doc edits; no
+force push, no secrets.
+
+## [2026-12-14 11:48 EET] — Deepseek (CodeBuddy Code), the learning loop (P0)
+
+STATUS: SIGN-OUT (landing complete)
+
+Task: Close the learning loop the app was missing — spaced repetition, an error log,
+dictation and an adaptive "Heute" session. Done, end to end.
+
+Touched: `src/v5/server/study.py` (new — the learner's study state), `src/v5/server/app.py`
+(new `/api/study/*` routes), `src/v5/client/js/screens/session.js` (new screen),
+`src/v5/client/js/{api,main,shell}.js`, `src/v5/client/js/screens/{home,play,dictionary}.js`,
+`src/v5/client/{index.html,sw.js}`, `tests/test_study.py` (new), `README.md`,
+`STATUS.md` (M12 row), `CHANGELOG.md`, `GOVERNANCE.md` (repo map), this ledger.
+
+Why: the app trained input only. It could listen and read, but never produced
+German, never spaced what it taught, and never recorded what the learner got wrong.
+The owner asked for the P0 block and for me to take ownership of finishing it.
+
+How it works: the deck is derived from the lessons (1,243 cards: 790 words, 453
+dictation lines from the twelve rendered lessons) and folded into `user/study.sqlite`
+at start-up, so a new lesson or a reworded line joins it without a rebuild step and
+keeps the schedule it earned. SM-2 decides when a card returns; the learner grades
+every answer (Nochmal / Schwer / Okay / Einfach). Dictation plays a line and checks
+the typed sentence; "München" and "Muenchen" both count, a different sentence does
+not. A dictation card never carries its answer to the client before the attempt.
+Every wrong answer lands in the error log.
+
+Boundaries kept: the Lesson Script v1 contract stays frozen — dictation is derived
+from existing `line` segments, so no lesson JSON changed. No new dependency, no
+network call, nothing leaves the machine.
+
+Verification: `make check` → ruff clean, **267 passed** (26 new tests plus a browser
+test that opens `#/session`, types a sentence, checks it and grades it);
+`make validate --all` → 18 lessons 0 errors 0 warnings; `scripts/check_root_docs.py`
+→ OK; `make dist-check` → OK (the packaged copy runs the same tests). Live check on
+the real content: `/api/study/summary` → 1,243 cards, 453 of them dictation.
+
+Left undone: the six `-03` lessons still have no audio (VoiceStudio model not loaded),
+so they contribute words but no dictation. No assessment or placement test yet, no
+speech-recognition shadowing, no writing practice — those are the next tier.
+
+Sensitive: `git commit`, `git push origin main`, workspace and portfolio doc edits; no
+force push, no secrets.
