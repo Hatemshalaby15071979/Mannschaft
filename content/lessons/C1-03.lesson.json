@@ -1,0 +1,1416 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C1-03",
+  "level": "C1",
+  "title": {
+    "de": "Die Übersetzerin",
+    "en": "The translator"
+  },
+  "minutes": 18,
+  "scene": {
+    "setting_de": "Ein Podcast-Studio in Leipzig. Die Moderatorin Miriam Roth interviewt die Literaturübersetzerin Clara Vogt über Handwerk, Treue und die Kunst des Übersetzens.",
+    "setting_en": "A podcast studio in Leipzig. The host Miriam Roth interviews the literary translator Clara Vogt about craft, fidelity and the art of translation.",
+    "register": "neutral-intellectual",
+    "can_do_de": "Ich kann ein differenziertes Gespräch über ein kulturelles Thema führen, Nominalstil und Passiv verwenden und Argumente mit Konnektoren verknüpfen.",
+    "can_do_en": "I can hold a nuanced conversation on a cultural topic, use nominal style and passive, and link arguments with connectors.",
+    "situation_tags": [
+      "culture",
+      "language",
+      "interview",
+      "podcast"
+    ],
+    "grammar_focus": [
+      "nominalstil",
+      "konjunktiv-2",
+      "passiv",
+      "konnektoren"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "moderatorin",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "uebersetzerin",
+      "voice": "de_young_f",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Ein Podcast-Studio in Leipzig. Die Moderatorin Miriam Roth spricht mit der Literaturübersetzerin Clara Vogt über das Übersetzen.",
+      "translation": "A podcast studio in Leipzig. The host Miriam Roth talks with the literary translator Clara Vogt about translation.",
+      "pause_after_ms": 500,
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "moderatorin",
+      "text": "Frau Vogt, Sie übersetzen seit zwanzig Jahren Romane aus dem Spanischen. Was macht für Sie die Faszination dieses Berufs aus?",
+      "translation": "Ms Vogt, you have translated novels from Spanish for twenty years. What makes this profession fascinating for you?",
+      "pause_after_ms": 450,
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "Es ist ein ständiges Balancieren. Man bewegt sich zwischen der Treue zum Original und der Klangfarbe der Zielsprache.",
+      "translation": "It is a constant balancing act. You move between fidelity to the original and the tone of the target language.",
+      "pause_after_ms": 450,
+      "gloss": [
+        "g_treue",
+        "g_zielsprache"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "moderatorin",
+      "text": "Könnte man sagen, dass jede Übersetzung zugleich ein Verrat und eine Rettung ist?",
+      "translation": "Could one say that every translation is at once a betrayal and a rescue?",
+      "pause_after_ms": 450,
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "So pathetisch würde ich es nicht formulieren, aber der Gedanke trifft etwas Wahres.",
+      "translation": "I wouldn't put it so dramatically, but the thought hits on something true.",
+      "pause_after_ms": 450,
+      "gloss": [
+        "g_formulieren"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie lange übersetzt Clara Vogt schon?",
+      "translation": "How long has Clara Vogt been translating?",
+      "answer_pause_ms": 3000,
+      "pause_after_ms": 400,
+      "answers": [
+        "seit zwanzig Jahren"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "Ein Text wird beim Übersetzen unweigerlich verändert. Die Frage ist, ob man die Veränderung bewusst gestaltet.",
+      "translation": "A text is inevitably changed in translation. The question is whether one shapes that change consciously.",
+      "pause_after_ms": 450,
+      "gloss": [
+        "g_bewusst",
+        "g_gestalten"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "moderatorin",
+      "text": "Was ist schwieriger: eine Metapher oder ein Wortspiel?",
+      "translation": "Which is harder: a metaphor or a pun?",
+      "pause_after_ms": 450,
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "Wortspiele sind oft unlösbar. Dann muss man sich etwas Eigenes einfallen lassen, das dieselbe Wirkung erzielt.",
+      "translation": "Puns are often unsolvable. Then you have to come up with something of your own that achieves the same effect.",
+      "pause_after_ms": 450,
+      "gloss": [
+        "g_wortspiel",
+        "g_unloesbar",
+        "g_wirkung",
+        "g_erzielen"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Nominalstil: treu sein wird zu die Treue; übersetzen wird zu die Übersetzung.",
+      "translation": "Nominal style: being faithful becomes die Treue; translating becomes die Übersetzung.",
+      "speed": 0.98,
+      "pause_after_ms": 450,
+      "skippable": true,
+      "id": "s010"
+    },
+    {
+      "type": "echo",
+      "speaker": "uebersetzerin",
+      "text": "Man bewegt sich zwischen Treue und Klangfarbe.",
+      "translation": "You move between fidelity and tone.",
+      "repeat": 2,
+      "speed": 0.9,
+      "pause_after_ms": 1000,
+      "id": "s011"
+    },
+    {
+      "type": "drill",
+      "speaker": "moderatorin",
+      "text": "Was macht die Faszination dieses Berufs aus?",
+      "translation": "What makes this profession fascinating?",
+      "repeat": 2,
+      "speed": 0.9,
+      "pause_after_ms": 850,
+      "id": "s012"
+    },
+    {
+      "type": "line",
+      "speaker": "moderatorin",
+      "text": "Gibt es Wörter, die sich grundsätzlich nicht übersetzen lassen?",
+      "translation": "Are there words that cannot be translated in principle?",
+      "pause_after_ms": 450,
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "Ja, bestimmte kulturelle Begriffe. Man behält sie manchmal bei und erklärt sie in einer Fußnote.",
+      "translation": "Yes, certain cultural terms. Sometimes you keep them and explain them in a footnote.",
+      "pause_after_ms": 450,
+      "gloss": [
+        "g_begriff",
+        "g_beibehalten",
+        "g_fussnote"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "Das gilt etwa für Speisen, Bräuche oder Sprichwörter, die im Deutschen keine Entsprechung haben.",
+      "translation": "This applies, for example, to dishes, customs or proverbs that have no equivalent in German.",
+      "pause_after_ms": 450,
+      "gloss": [
+        "g_brauch",
+        "g_sprichwort",
+        "g_entsprechung"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie geht Clara mit unübersetzbaren Begriffen um?",
+      "translation": "How does Clara deal with untranslatable terms?",
+      "answer_pause_ms": 3000,
+      "pause_after_ms": 400,
+      "answers": [
+        "Sie behält sie manchmal bei und erklärt sie in einer Fußnote."
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "moderatorin",
+      "text": "Wie viel Freiheit erlaubt sich eine Übersetzerin?",
+      "translation": "How much freedom does a translator allow herself?",
+      "pause_after_ms": 450,
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "So viel wie nötig, so wenig wie möglich. Das klingt paradox, ist aber die einzige praktikable Richtschnur.",
+      "translation": "As much as necessary, as little as possible. That sounds paradoxical but is the only workable guideline.",
+      "pause_after_ms": 450,
+      "gloss": [
+        "g_richtschnur"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Konjunktiv II der Höflichkeit: Könnte man sagen, dass ...? Man könnte behaupten, dass ...",
+      "translation": "Polite Konjunktiv II: Could one say that ...? One could claim that ...",
+      "speed": 0.98,
+      "pause_after_ms": 450,
+      "skippable": true,
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "moderatorin",
+      "text": "Arbeiten Sie eng mit den Autorinnen und Autoren zusammen?",
+      "translation": "Do you work closely with the authors?",
+      "pause_after_ms": 450,
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "Wenn es möglich ist, ja. Ein Gespräch klärt oft Fragen, die kein Wörterbuch beantwortet.",
+      "translation": "When possible, yes. A conversation often clarifies questions that no dictionary answers.",
+      "pause_after_ms": 450,
+      "gloss": [
+        "g_klaeren"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "Allerdings darf man die eigene Stimme nicht völlig aufgeben, sonst klingt der Text beliebig.",
+      "translation": "However, one must not give up one's own voice entirely, otherwise the text sounds arbitrary.",
+      "pause_after_ms": 450,
+      "id": "s022"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wann arbeitet Clara mit den Autoren zusammen?",
+      "translation": "When does Clara work with the authors?",
+      "answer_pause_ms": 3000,
+      "pause_after_ms": 400,
+      "answers": [
+        "wenn es möglich ist"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "moderatorin",
+      "text": "Wie gehen Sie mit dem Rhythmus eines Satzes um?",
+      "translation": "How do you handle the rhythm of a sentence?",
+      "pause_after_ms": 450,
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "Rhythmus ist heikel. Ein langer Satz im Spanischen wird im Deutschen oft zu schwerfällig, sodass man ihn teilen muss.",
+      "translation": "Rhythm is delicate. A long Spanish sentence often becomes too clunky in German, so you have to split it.",
+      "pause_after_ms": 450,
+      "gloss": [
+        "g_heikel",
+        "g_schwerfaellig"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "drill",
+      "speaker": "uebersetzerin",
+      "text": "So viel wie nötig, so wenig wie möglich.",
+      "translation": "As much as necessary, as little as possible.",
+      "repeat": 2,
+      "speed": 0.9,
+      "pause_after_ms": 850,
+      "id": "s026"
+    },
+    {
+      "type": "line",
+      "speaker": "moderatorin",
+      "text": "Wird die Leistung der Übersetzerin Ihrer Meinung nach genug gewürdigt?",
+      "translation": "In your opinion, is the translator's work appreciated enough?",
+      "pause_after_ms": 450,
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "Längst nicht. Sie wird häufig als bloße Dienstleistung betrachtet, obwohl sie eine eigenständige Kunst ist.",
+      "translation": "Far from it. It is often regarded as a mere service, although it is an independent art.",
+      "pause_after_ms": 450,
+      "gloss": [
+        "g_wuerdigen",
+        "g_dienstleistung",
+        "g_eigenstaendig"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Als was wird die Übersetzung laut Clara oft betrachtet?",
+      "translation": "What is translation often regarded as, according to Clara?",
+      "answer_pause_ms": 3000,
+      "pause_after_ms": 400,
+      "answers": [
+        "als bloße Dienstleistung"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Passiv: Sie wird oft übersehen. Die Übersetzung wird unterschätzt.",
+      "translation": "Passive: It is often overlooked. Translation is underestimated.",
+      "speed": 0.98,
+      "pause_after_ms": 450,
+      "skippable": true,
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "moderatorin",
+      "text": "Könnten Sie ein Beispiel für eine geglückte Übersetzung nennen?",
+      "translation": "Could you give an example of a successful translation?",
+      "pause_after_ms": 450,
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "Es gibt Übertragungen, die im Deutschen besser klingen als das Original. Das ist selten, aber möglich.",
+      "translation": "There are renderings that sound better in German than the original. That is rare but possible.",
+      "pause_after_ms": 450,
+      "gloss": [
+        "g_uebertragung",
+        "g_geglueckt"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "moderatorin",
+      "text": "Ist das nicht ein Sakrileg?",
+      "translation": "Isn't that a sacrilege?",
+      "pause_after_ms": 450,
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "Nur für Puristen. Für mich zählt, ob der Text in der Zielsprache lebendig bleibt.",
+      "translation": "Only for purists. For me, what counts is whether the text stays alive in the target language.",
+      "pause_after_ms": 450,
+      "gloss": [
+        "g_sakrileg",
+        "g_purist",
+        "g_lebendig"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was zählt für Clara mehr als wörtliche Treue?",
+      "translation": "What matters more to Clara than literal fidelity?",
+      "answer_pause_ms": 3000,
+      "pause_after_ms": 400,
+      "answers": [
+        "ob der Text in der Zielsprache lebendig bleibt"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "moderatorin",
+      "text": "Wie viel Zeit brauchen Sie für einen Roman?",
+      "translation": "How much time do you need for a novel?",
+      "pause_after_ms": 450,
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "Je nach Umfang sechs bis zwölf Monate. Die Arbeit ist unsichtbar, aber sie verlangt höchste Konzentration.",
+      "translation": "Depending on the length, six to twelve months. The work is invisible, but it demands the highest concentration.",
+      "pause_after_ms": 450,
+      "gloss": [
+        "g_umfang",
+        "g_unsichtbar",
+        "g_verlangen",
+        "g_konzentration"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "moderatorin",
+      "text": "Was raten Sie jungen Kolleginnen und Kollegen?",
+      "translation": "What do you advise young colleagues?",
+      "pause_after_ms": 450,
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "Lesen, lesen, lesen. Und den Mut haben, den eigenen Entwurf gnadenlos zu überarbeiten.",
+      "translation": "Read, read, read. And have the courage to revise your own draft ruthlessly.",
+      "pause_after_ms": 450,
+      "gloss": [
+        "g_entwurf",
+        "g_gnadenlos",
+        "g_ueberarbeiten"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "echo",
+      "speaker": "uebersetzerin",
+      "text": "Der Text muss in der Zielsprache lebendig bleiben.",
+      "translation": "The text must stay alive in the target language.",
+      "repeat": 2,
+      "speed": 0.9,
+      "pause_after_ms": 1000,
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "moderatorin",
+      "text": "Gibt es ein Buch, das Sie besonders geprägt hat?",
+      "translation": "Is there a book that particularly shaped you?",
+      "pause_after_ms": 450,
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "Ein Roman über das Exil, den ich als junge Frau übersetzt habe. Er hat meinen Blick auf Sprache für immer verändert.",
+      "translation": "A novel about exile that I translated as a young woman. It changed my view of language forever.",
+      "pause_after_ms": 450,
+      "gloss": [
+        "g_exil",
+        "g_praegen"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie lange dauert die Übersetzung eines Romans?",
+      "translation": "How long does translating a novel take?",
+      "answer_pause_ms": 3000,
+      "pause_after_ms": 400,
+      "answers": [
+        "sechs bis zwölf Monate, je nach Umfang"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "moderatorin",
+      "text": "Würden Sie sagen, dass Übersetzen auch eine Form des Schreibens ist?",
+      "translation": "Would you say that translating is also a form of writing?",
+      "pause_after_ms": 450,
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "Unbedingt. Man schreibt den Text neu, indem man ihm treu bleibt. Das ist die eigentliche Kunst.",
+      "translation": "Absolutely. You rewrite the text by staying faithful to it. That is the real art.",
+      "pause_after_ms": 450,
+      "gloss": [
+        "g_indem"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Indem-Satz: Man schreibt neu, indem man treu bleibt.",
+      "translation": "Indem-clause: One rewrites by staying faithful.",
+      "speed": 0.98,
+      "pause_after_ms": 450,
+      "skippable": true,
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "moderatorin",
+      "text": "Was wünschen Sie sich für Ihren Beruf?",
+      "translation": "What do you wish for your profession?",
+      "pause_after_ms": 450,
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "Mehr Sichtbarkeit und fairere Honorare. Übersetzerinnen leisten mehr, als viele ahnen.",
+      "translation": "More visibility and fairer fees. Translators do more than many suspect.",
+      "pause_after_ms": 450,
+      "gloss": [
+        "g_sichtbarkeit",
+        "g_honorar"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was wünscht sich Clara für ihren Beruf?",
+      "translation": "What does Clara wish for her profession?",
+      "answer_pause_ms": 3000,
+      "pause_after_ms": 400,
+      "answers": [
+        "mehr Sichtbarkeit und fairere Honorare"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "drill",
+      "speaker": "uebersetzerin",
+      "text": "Übersetzen ist auch eine Form des Schreibens.",
+      "translation": "Translating is also a form of writing.",
+      "repeat": 2,
+      "speed": 0.9,
+      "pause_after_ms": 850,
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "moderatorin",
+      "text": "Zum Schluss: Welches Wort mögen Sie im Deutschen besonders?",
+      "translation": "Finally: which German word do you especially like?",
+      "pause_after_ms": 450,
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "Das Wort Zwischenraum. Es beschreibt genau den Ort, an dem eine Übersetzung entsteht.",
+      "translation": "The word Zwischenraum, the space in between. It describes exactly the place where a translation arises.",
+      "pause_after_ms": 450,
+      "gloss": [
+        "g_zwischenraum"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "moderatorin",
+      "text": "Ein schönes Schlusswort. Vielen Dank für das Gespräch, Frau Vogt.",
+      "translation": "A lovely closing word. Thank you for the conversation, Ms Vogt.",
+      "pause_after_ms": 450,
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "uebersetzerin",
+      "text": "Danke, dass ich zu Gast sein durfte.",
+      "translation": "Thank you for having me as a guest.",
+      "pause_after_ms": 450,
+      "id": "s054"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Treue",
+      "translation": "fidelity",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_treue"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Zielsprache",
+      "translation": "the target language",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_zielsprache"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "formulieren",
+      "translation": "to phrase",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_formulieren"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "bewusst",
+      "translation": "conscious / deliberate",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_bewusst"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "gestalten",
+      "translation": "to shape",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_gestalten"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Wortspiel",
+      "translation": "the pun",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_wortspiel"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "unlösbar",
+      "translation": "unsolvable",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_unloesbar"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Wirkung",
+      "translation": "the effect",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_wirkung"
+      ],
+      "id": "s062"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "erzielen",
+      "translation": "to achieve",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_erzielen"
+      ],
+      "id": "s063"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Begriff",
+      "translation": "the term",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_begriff"
+      ],
+      "id": "s064"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "beibehalten",
+      "translation": "to retain",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_beibehalten"
+      ],
+      "id": "s065"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Fußnote",
+      "translation": "the footnote",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_fussnote"
+      ],
+      "id": "s066"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Brauch",
+      "translation": "the custom",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_brauch"
+      ],
+      "id": "s067"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Sprichwort",
+      "translation": "the proverb",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_sprichwort"
+      ],
+      "id": "s068"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Entsprechung",
+      "translation": "the equivalent",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_entsprechung"
+      ],
+      "id": "s069"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Richtschnur",
+      "translation": "the guideline",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_richtschnur"
+      ],
+      "id": "s070"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "klären",
+      "translation": "to clarify",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_klaeren"
+      ],
+      "id": "s071"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "heikel",
+      "translation": "delicate",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_heikel"
+      ],
+      "id": "s072"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "schwerfällig",
+      "translation": "clunky",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_schwerfaellig"
+      ],
+      "id": "s073"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "würdigen",
+      "translation": "to appreciate",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_wuerdigen"
+      ],
+      "id": "s074"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Dienstleistung",
+      "translation": "the service",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_dienstleistung"
+      ],
+      "id": "s075"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "eigenständig",
+      "translation": "independent",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_eigenstaendig"
+      ],
+      "id": "s076"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Übertragung",
+      "translation": "the rendering",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_uebertragung"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "geglückt",
+      "translation": "successful",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_geglueckt"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Sakrileg",
+      "translation": "the sacrilege",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_sakrileg"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Purist",
+      "translation": "the purist",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_purist"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "lebendig",
+      "translation": "alive",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_lebendig"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Umfang",
+      "translation": "the length / extent",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_umfang"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "unsichtbar",
+      "translation": "invisible",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_unsichtbar"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "verlangen",
+      "translation": "to demand",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_verlangen"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Konzentration",
+      "translation": "the concentration",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_konzentration"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Entwurf",
+      "translation": "the draft",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_entwurf"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "gnadenlos",
+      "translation": "ruthlessly",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_gnadenlos"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "überarbeiten",
+      "translation": "to revise",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_ueberarbeiten"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Exil",
+      "translation": "the exile",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_exil"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "prägen",
+      "translation": "to shape",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_praegen"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "indem",
+      "translation": "by (doing)",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_indem"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Sichtbarkeit",
+      "translation": "the visibility",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_sichtbarkeit"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Honorar",
+      "translation": "the fee",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_honorar"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Zwischenraum",
+      "translation": "the space in between",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_zwischenraum"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute hast du gelernt: über das Übersetzen zu sprechen, Nominalstil und Passiv zu verwenden und mit Konnektoren wie indem und obwohl zu argumentieren.",
+      "translation": "Today you learned: talking about translation, using nominal style and passive, and arguing with connectors such as indem and obwohl.",
+      "pause_after_ms": 600,
+      "id": "s095"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_treue",
+      "de": "die Treue",
+      "en": "fidelity",
+      "pos": "noun",
+      "example_de": "Die Treue zum Original hat Grenzen.",
+      "example_en": "Fidelity to the original has limits.",
+      "article": "die"
+    },
+    {
+      "id": "g_zielsprache",
+      "de": "die Zielsprache",
+      "en": "the target language",
+      "pos": "noun",
+      "example_de": "Der Text muss in der Zielsprache lebendig bleiben.",
+      "example_en": "The text must stay alive in the target language.",
+      "article": "die",
+      "plural": "die Zielsprachen"
+    },
+    {
+      "id": "g_formulieren",
+      "de": "formulieren",
+      "en": "to phrase",
+      "pos": "verb",
+      "example_de": "So würde ich es nicht formulieren.",
+      "example_en": "I wouldn't phrase it that way."
+    },
+    {
+      "id": "g_bewusst",
+      "de": "bewusst",
+      "en": "conscious / deliberate",
+      "pos": "adjective",
+      "example_de": "Man gestaltet die Veränderung bewusst.",
+      "example_en": "One shapes the change deliberately."
+    },
+    {
+      "id": "g_gestalten",
+      "de": "gestalten",
+      "en": "to shape",
+      "pos": "verb",
+      "example_de": "Die Übersetzerin gestaltet den Text.",
+      "example_en": "The translator shapes the text."
+    },
+    {
+      "id": "g_wortspiel",
+      "de": "das Wortspiel",
+      "en": "the pun",
+      "pos": "noun",
+      "example_de": "Wortspiele sind oft unlösbar.",
+      "example_en": "Puns are often unsolvable.",
+      "article": "das",
+      "plural": "die Wortspiele"
+    },
+    {
+      "id": "g_unloesbar",
+      "de": "unlösbar",
+      "en": "unsolvable",
+      "pos": "adjective",
+      "example_de": "Manche Wortspiele sind unlösbar.",
+      "example_en": "Some puns are unsolvable."
+    },
+    {
+      "id": "g_wirkung",
+      "de": "die Wirkung",
+      "en": "the effect",
+      "pos": "noun",
+      "example_de": "Das Wortspiel erzielt dieselbe Wirkung.",
+      "example_en": "The pun achieves the same effect.",
+      "article": "die",
+      "plural": "die Wirkungen"
+    },
+    {
+      "id": "g_erzielen",
+      "de": "erzielen",
+      "en": "to achieve",
+      "pos": "verb",
+      "example_de": "Man erzielt eine ähnliche Wirkung.",
+      "example_en": "One achieves a similar effect."
+    },
+    {
+      "id": "g_begriff",
+      "de": "der Begriff",
+      "en": "the term",
+      "pos": "noun",
+      "example_de": "Kulturelle Begriffe sind schwer zu übersetzen.",
+      "example_en": "Cultural terms are hard to translate.",
+      "article": "der",
+      "plural": "die Begriffe"
+    },
+    {
+      "id": "g_beibehalten",
+      "de": "beibehalten",
+      "en": "to retain",
+      "pos": "verb",
+      "example_de": "Man behält den Begriff bei.",
+      "example_en": "One retains the term."
+    },
+    {
+      "id": "g_fussnote",
+      "de": "die Fußnote",
+      "en": "the footnote",
+      "pos": "noun",
+      "example_de": "Die Erklärung steht in einer Fußnote.",
+      "example_en": "The explanation is in a footnote.",
+      "article": "die",
+      "plural": "die Fußnoten"
+    },
+    {
+      "id": "g_brauch",
+      "de": "der Brauch",
+      "en": "the custom",
+      "pos": "noun",
+      "example_de": "Bräuche haben oft keine Entsprechung.",
+      "example_en": "Customs often have no equivalent.",
+      "article": "der",
+      "plural": "die Bräuche"
+    },
+    {
+      "id": "g_sprichwort",
+      "de": "das Sprichwort",
+      "en": "the proverb",
+      "pos": "noun",
+      "example_de": "Sprichwörter sind kulturell geprägt.",
+      "example_en": "Proverbs are culturally shaped.",
+      "article": "das",
+      "plural": "die Sprichwörter"
+    },
+    {
+      "id": "g_entsprechung",
+      "de": "die Entsprechung",
+      "en": "the equivalent",
+      "pos": "noun",
+      "example_de": "Dafür gibt es keine Entsprechung.",
+      "example_en": "There is no equivalent for that.",
+      "article": "die",
+      "plural": "die Entsprechungen"
+    },
+    {
+      "id": "g_richtschnur",
+      "de": "die Richtschnur",
+      "en": "the guideline",
+      "pos": "noun",
+      "example_de": "Das ist die einzige praktikable Richtschnur.",
+      "example_en": "That is the only workable guideline.",
+      "article": "die",
+      "plural": "die Richtschnüre"
+    },
+    {
+      "id": "g_klaeren",
+      "de": "klären",
+      "en": "to clarify",
+      "pos": "verb",
+      "example_de": "Ein Gespräch klärt viele Fragen.",
+      "example_en": "A conversation clarifies many questions."
+    },
+    {
+      "id": "g_heikel",
+      "de": "heikel",
+      "en": "delicate",
+      "pos": "adjective",
+      "example_de": "Der Rhythmus ist heikel.",
+      "example_en": "The rhythm is delicate."
+    },
+    {
+      "id": "g_schwerfaellig",
+      "de": "schwerfällig",
+      "en": "clunky",
+      "pos": "adjective",
+      "example_de": "Der Satz wird zu schwerfällig.",
+      "example_en": "The sentence becomes too clunky."
+    },
+    {
+      "id": "g_wuerdigen",
+      "de": "würdigen",
+      "en": "to appreciate",
+      "pos": "verb",
+      "example_de": "Die Leistung wird zu wenig gewürdigt.",
+      "example_en": "The work is not appreciated enough."
+    },
+    {
+      "id": "g_dienstleistung",
+      "de": "die Dienstleistung",
+      "en": "the service",
+      "pos": "noun",
+      "example_de": "Übersetzung ist keine bloße Dienstleistung.",
+      "example_en": "Translation is not a mere service.",
+      "article": "die",
+      "plural": "die Dienstleistungen"
+    },
+    {
+      "id": "g_eigenstaendig",
+      "de": "eigenständig",
+      "en": "independent",
+      "pos": "adjective",
+      "example_de": "Übersetzung ist eine eigenständige Kunst.",
+      "example_en": "Translation is an independent art."
+    },
+    {
+      "id": "g_uebertragung",
+      "de": "die Übertragung",
+      "en": "the rendering",
+      "pos": "noun",
+      "example_de": "Es gibt geglückte Übertragungen.",
+      "example_en": "There are successful renderings.",
+      "article": "die",
+      "plural": "die Übertragungen"
+    },
+    {
+      "id": "g_geglueckt",
+      "de": "geglückt",
+      "en": "successful",
+      "pos": "adjective",
+      "example_de": "Das ist eine geglückte Übersetzung.",
+      "example_en": "That is a successful translation."
+    },
+    {
+      "id": "g_sakrileg",
+      "de": "das Sakrileg",
+      "en": "the sacrilege",
+      "pos": "noun",
+      "example_de": "Ist das nicht ein Sakrileg?",
+      "example_en": "Isn't that a sacrilege?",
+      "article": "das",
+      "plural": "die Sakrilege"
+    },
+    {
+      "id": "g_purist",
+      "de": "der Purist",
+      "en": "the purist",
+      "pos": "noun",
+      "example_de": "Nur Puristen sehen das so.",
+      "example_en": "Only purists see it that way.",
+      "article": "der",
+      "plural": "die Puristen"
+    },
+    {
+      "id": "g_lebendig",
+      "de": "lebendig",
+      "en": "alive",
+      "pos": "adjective",
+      "example_de": "Der Text bleibt lebendig.",
+      "example_en": "The text stays alive."
+    },
+    {
+      "id": "g_umfang",
+      "de": "der Umfang",
+      "en": "the length / extent",
+      "pos": "noun",
+      "example_de": "Je nach Umfang dauert es Monate.",
+      "example_en": "Depending on the length it takes months.",
+      "article": "der",
+      "plural": "die Umfänge"
+    },
+    {
+      "id": "g_unsichtbar",
+      "de": "unsichtbar",
+      "en": "invisible",
+      "pos": "adjective",
+      "example_de": "Die Arbeit ist unsichtbar.",
+      "example_en": "The work is invisible."
+    },
+    {
+      "id": "g_verlangen",
+      "de": "verlangen",
+      "en": "to demand",
+      "pos": "verb",
+      "example_de": "Die Arbeit verlangt Konzentration.",
+      "example_en": "The work demands concentration."
+    },
+    {
+      "id": "g_konzentration",
+      "de": "die Konzentration",
+      "en": "the concentration",
+      "pos": "noun",
+      "example_de": "Sie braucht höchste Konzentration.",
+      "example_en": "It needs the highest concentration.",
+      "article": "die"
+    },
+    {
+      "id": "g_entwurf",
+      "de": "der Entwurf",
+      "en": "the draft",
+      "pos": "noun",
+      "example_de": "Der Entwurf muss überarbeitet werden.",
+      "example_en": "The draft must be revised.",
+      "article": "der",
+      "plural": "die Entwürfe"
+    },
+    {
+      "id": "g_gnadenlos",
+      "de": "gnadenlos",
+      "en": "ruthlessly",
+      "pos": "adverb",
+      "example_de": "Man überarbeitet den Text gnadenlos.",
+      "example_en": "One revises the text ruthlessly."
+    },
+    {
+      "id": "g_ueberarbeiten",
+      "de": "überarbeiten",
+      "en": "to revise",
+      "pos": "verb",
+      "example_de": "Ich überarbeite den Entwurf.",
+      "example_en": "I revise the draft."
+    },
+    {
+      "id": "g_exil",
+      "de": "das Exil",
+      "en": "the exile",
+      "pos": "noun",
+      "example_de": "Der Roman handelt vom Exil.",
+      "example_en": "The novel is about exile.",
+      "article": "das"
+    },
+    {
+      "id": "g_praegen",
+      "de": "prägen",
+      "en": "to shape",
+      "pos": "verb",
+      "example_de": "Das Buch hat mich geprägt.",
+      "example_en": "The book shaped me."
+    },
+    {
+      "id": "g_indem",
+      "de": "indem",
+      "en": "by (doing)",
+      "pos": "conjunction",
+      "example_de": "Man schreibt neu, indem man treu bleibt.",
+      "example_en": "One rewrites by staying faithful."
+    },
+    {
+      "id": "g_sichtbarkeit",
+      "de": "die Sichtbarkeit",
+      "en": "the visibility",
+      "pos": "noun",
+      "example_de": "Übersetzer wünschen sich mehr Sichtbarkeit.",
+      "example_en": "Translators want more visibility.",
+      "article": "die"
+    },
+    {
+      "id": "g_honorar",
+      "de": "das Honorar",
+      "en": "the fee",
+      "pos": "noun",
+      "example_de": "Die Honorare sind oft unfair.",
+      "example_en": "The fees are often unfair.",
+      "article": "das",
+      "plural": "die Honorare"
+    },
+    {
+      "id": "g_zwischenraum",
+      "de": "der Zwischenraum",
+      "en": "the space in between",
+      "pos": "noun",
+      "example_de": "Der Zwischenraum ist der Ort der Übersetzung.",
+      "example_en": "The in-between space is the place of translation.",
+      "article": "der",
+      "plural": "die Zwischenräume"
+    }
+  ],
+  "meta": {
+    "authored": "human+assist",
+    "source_refs": [],
+    "est_seconds": 1080,
+    "version": 1
+  }
+}

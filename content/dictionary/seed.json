@@ -1,7 +1,7 @@
 {
   "version": 1,
   "generated": "2026-12-14",
-  "count": 685,
+  "count": 789,
   "entries": [
     {
       "de": "ab",
@@ -570,6 +570,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "beauftragen",
+      "en": "to commission",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Vermieter hat einen Handwerker beauftragt.",
+      "example_en": "The landlord commissioned a tradesman.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "bedeuten",
       "en": "to mean",
       "pos": "verb",
@@ -651,6 +667,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "beheizen",
+      "en": "to heat",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Wie werden die Räume beheizt?",
+      "example_en": "How are the rooms heated?",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "beherrschen",
       "en": "to master",
       "pos": "verb",
@@ -662,7 +694,24 @@
       "article": null,
       "source_lesson": "B1-02",
       "sources": [
-        "B1-02"
+        "B1-02",
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "beibehalten",
+      "en": "to retain",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Man behält den Begriff bei.",
+      "example_en": "One retains the term.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -743,6 +792,22 @@
       "source_lesson": "C1-01",
       "sources": [
         "C1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "beredt",
+      "en": "eloquent",
+      "pos": "adjective",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Es gibt ein beredtes Schweigen.",
+      "example_en": "There is an eloquent silence.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -935,6 +1000,22 @@
       "source_lesson": "C1-01",
       "sources": [
         "C1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "bewusst",
+      "en": "conscious / deliberate",
+      "pos": "adjective",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Man gestaltet die Veränderung bewusst.",
+      "example_en": "One shapes the change deliberately.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -1255,7 +1336,8 @@
       "article": "das",
       "source_lesson": "B2-01",
       "sources": [
-        "B2-01"
+        "B2-01",
+        "B2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -1340,6 +1422,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "das Exil",
+      "en": "the exile",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Roman handelt vom Exil.",
+      "example_en": "The novel is about exile.",
+      "plural": null,
+      "article": "das",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "das Feld",
       "en": "the field",
       "pos": "noun",
@@ -1404,6 +1502,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "das Gedenken",
+      "en": "commemoration",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Schweigeminute ist ein gemeinsames Gedenken.",
+      "example_en": "The minute of silence is a shared commemoration.",
+      "plural": null,
+      "article": "das",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "das Gedicht",
       "en": "the poem",
       "pos": "noun",
@@ -1416,6 +1530,22 @@
       "source_lesson": "C2-02",
       "sources": [
         "C2-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "das Gefängnis",
+      "en": "prison",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Schweigen darf kein Gefängnis werden.",
+      "example_en": "Silence must not become a prison.",
+      "plural": "die Gefängnisse",
+      "article": "das",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -1496,6 +1626,38 @@
       "source_lesson": "A2-03",
       "sources": [
         "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "das Haustier",
+      "en": "the pet",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Haustiere sind teilweise erlaubt.",
+      "example_en": "Pets are partly allowed.",
+      "plural": "die Haustiere",
+      "article": "das",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "das Honorar",
+      "en": "the fee",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Honorare sind oft unfair.",
+      "example_en": "The fees are often unfair.",
+      "plural": "die Honorare",
+      "article": "das",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -1759,6 +1921,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "das Sakrileg",
+      "en": "the sacrilege",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ist das nicht ein Sakrileg?",
+      "example_en": "Isn't that a sacrilege?",
+      "plural": "die Sakrilege",
+      "article": "das",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "das Schweigen",
+      "en": "silence",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das Schweigen ist oft die dichteste Form der Sprache.",
+      "example_en": "Silence is often the densest form of language.",
+      "plural": null,
+      "article": "das",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "das Spiel",
       "en": "the play / game",
       "pos": "noun",
@@ -1771,6 +1965,22 @@
       "source_lesson": "C2-01",
       "sources": [
         "C2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "das Sprichwort",
+      "en": "the proverb",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Sprichwörter sind kulturell geprägt.",
+      "example_en": "Proverbs are culturally shaped.",
+      "plural": "die Sprichwörter",
+      "article": "das",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -1824,6 +2034,70 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "das Treppenhaus",
+      "en": "the stairwell",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das Treppenhaus ist hell und gut belüftet.",
+      "example_en": "The stairwell is bright and well ventilated.",
+      "plural": "die Treppenhäuser",
+      "article": "das",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "das Ungesagte",
+      "en": "the unsaid",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das Ungesagte trägt den Satz.",
+      "example_en": "The unsaid carries the sentence.",
+      "plural": null,
+      "article": "das",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "das Unrecht",
+      "en": "injustice",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Es gibt ein Schweigen, das Unrecht deckt.",
+      "example_en": "There is a silence that covers injustice.",
+      "plural": null,
+      "article": "das",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "das Unsagbare",
+      "en": "the unsayable",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Man spricht über das Unsagbare.",
+      "example_en": "One speaks about the unsayable.",
+      "plural": null,
+      "article": "das",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "das Verb",
       "en": "the verb",
       "pos": "noun",
@@ -1852,6 +2126,22 @@
       "source_lesson": "C2-02",
       "sources": [
         "C2-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "das Vertrauen",
+      "en": "trust",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Wer gemeinsam schweigen kann, kennt Vertrauen.",
+      "example_en": "Whoever can be silent together knows trust.",
+      "plural": null,
+      "article": "das",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -1948,7 +2238,8 @@
       "article": "das",
       "source_lesson": "C2-01",
       "sources": [
-        "C2-01"
+        "C2-01",
+        "C2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -1966,6 +2257,22 @@
       "sources": [
         "A2-01",
         "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "das Wortspiel",
+      "en": "the pun",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Wortspiele sind oft unlösbar.",
+      "example_en": "Puns are often unsolvable.",
+      "plural": "die Wortspiele",
+      "article": "das",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -2243,6 +2550,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "der Aufzug",
+      "en": "the lift",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Gibt es einen Aufzug?",
+      "example_en": "Is there a lift?",
+      "plural": "die Aufzüge",
+      "article": "der",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "der Ausweis",
       "en": "the ID",
       "pos": "noun",
@@ -2271,6 +2594,38 @@
       "source_lesson": "A2-03",
       "sources": [
         "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der Begriff",
+      "en": "the term",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Kulturelle Begriffe sind schwer zu übersetzen.",
+      "example_en": "Cultural terms are hard to translate.",
+      "plural": "die Begriffe",
+      "article": "der",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der Brauch",
+      "en": "the custom",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Bräuche haben oft keine Entsprechung.",
+      "example_en": "Customs often have no equivalent.",
+      "plural": "die Bräuche",
+      "article": "der",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -2319,6 +2674,22 @@
       "source_lesson": "C1-02",
       "sources": [
         "C1-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der Entwurf",
+      "en": "the draft",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Entwurf muss überarbeitet werden.",
+      "example_en": "The draft must be revised.",
+      "plural": "die Entwürfe",
+      "article": "der",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -2419,6 +2790,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "der Gedanke",
+      "en": "thought",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Gedanke braucht die Stille.",
+      "example_en": "Thought needs stillness.",
+      "plural": "die Gedanken",
+      "article": "der",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der Gehaltsnachweis",
+      "en": "the payslip",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Bitte senden Sie drei Gehaltsnachweise.",
+      "example_en": "Please send three payslips.",
+      "plural": "die Gehaltsnachweise",
+      "article": "der",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "der Genuss",
       "en": "the pleasure",
       "pos": "noun",
@@ -2447,6 +2850,22 @@
       "source_lesson": "B1-03",
       "sources": [
         "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der Handwerker",
+      "en": "the tradesman",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ein Handwerker behebt den Schaden.",
+      "example_en": "A tradesman fixes the damage.",
+      "plural": "die Handwerker",
+      "article": "der",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -2660,6 +3079,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "der Lärm",
+      "en": "noise",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ohne Schweigen gäbe es nur Lärm.",
+      "example_en": "Without silence there would be only noise.",
+      "plural": null,
+      "article": "der",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "der Makel",
       "en": "the flaw",
       "pos": "noun",
@@ -2849,6 +3284,38 @@
       "source_lesson": "B2-01",
       "sources": [
         "B2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der Purist",
+      "en": "the purist",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Nur Puristen sehen das so.",
+      "example_en": "Only purists see it that way.",
+      "plural": "die Puristen",
+      "article": "der",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der Respekt",
+      "en": "respect",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Schweigen kann ein Zeichen von Respekt sein.",
+      "example_en": "Silence can be a sign of respect.",
+      "plural": null,
+      "article": "der",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -3077,6 +3544,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "der Stock",
+      "en": "the floor / storey",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Sie liegt im dritten Stock.",
+      "example_en": "It is on the third floor.",
+      "plural": "die Stockwerke",
+      "article": "der",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "der Student",
       "en": "the student",
       "pos": "noun",
@@ -3175,6 +3658,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "der Umfang",
+      "en": "the length / extent",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Je nach Umfang dauert es Monate.",
+      "example_en": "Depending on the length it takes months.",
+      "plural": "die Umfänge",
+      "article": "der",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "der Urlaub",
       "en": "the holiday",
       "pos": "noun",
@@ -3203,6 +3702,22 @@
       "source_lesson": "A1-03",
       "sources": [
         "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der Vermieter",
+      "en": "the landlord",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Vermieter ist heute vor Ort.",
+      "example_en": "The landlord is on site today.",
+      "plural": "die Vermieter",
+      "article": "der",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -3239,6 +3754,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "der Vertrag",
+      "en": "the contract",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Vertrag muss bis Freitag unterschrieben sein.",
+      "example_en": "The contract must be signed by Friday.",
+      "plural": "die Verträge",
+      "article": "der",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "der Vorname",
       "en": "the first name",
       "pos": "noun",
@@ -3267,6 +3798,22 @@
       "source_lesson": "C1-01",
       "sources": [
         "C1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der Wasserschaden",
+      "en": "the water damage",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "An der Decke ist ein Wasserschaden.",
+      "example_en": "There is water damage on the ceiling.",
+      "plural": "die Wasserschäden",
+      "article": "der",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -3415,6 +3962,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "der Zwang",
+      "en": "compulsion",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Zwang zur Daueräußerung macht Schweigen verdächtig.",
+      "example_en": "The compulsion to constant utterance makes silence suspicious.",
+      "plural": "die Zwänge",
+      "article": "der",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "der Zweifelsfall",
       "en": "the case of doubt",
       "pos": "noun",
@@ -3427,6 +3990,22 @@
       "source_lesson": "C1-01",
       "sources": [
         "C1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "der Zwischenraum",
+      "en": "the space in between",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Zwischenraum ist der Ort der Übersetzung.",
+      "example_en": "The in-between space is the place of translation.",
+      "plural": "die Zwischenräume",
+      "article": "der",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -3556,6 +4135,22 @@
       "source_lesson": "B2-01",
       "sources": [
         "B2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Achtung",
+      "en": "regard",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Schweigen als Form der Achtung.",
+      "example_en": "Silence as a form of regard.",
+      "plural": null,
+      "article": "die",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -3736,6 +4331,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Aufmerksamkeit",
+      "en": "attentiveness",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Wer zuhört, schweigt aus Aufmerksamkeit.",
+      "example_en": "Whoever listens is silent out of attentiveness.",
+      "plural": null,
+      "article": "die",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Ausstiegsklausel",
       "en": "the exit clause",
       "pos": "noun",
@@ -3784,6 +4395,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Bedingung",
+      "en": "the condition",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das ist eine Bedingung des Vertrags.",
+      "example_en": "That is a condition of the contract.",
+      "plural": "die Bedingungen",
+      "article": "die",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Benutzeroberfläche",
       "en": "the user interface",
       "pos": "noun",
@@ -3816,6 +4443,54 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Bestätigung",
+      "en": "the confirmation",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Sie erhalten die Bestätigung bis Montag.",
+      "example_en": "You'll receive the confirmation by Monday.",
+      "plural": "die Bestätigungen",
+      "article": "die",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Bewerbung",
+      "en": "the application",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Für die Bewerbung brauche ich Unterlagen.",
+      "example_en": "I need documents for the application.",
+      "plural": "die Bewerbungen",
+      "article": "die",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Beziehung",
+      "en": "relationship",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Qualität einer Beziehung zeigt sich in Pausen.",
+      "example_en": "The quality of a relationship shows in pauses.",
+      "plural": "die Beziehungen",
+      "article": "die",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Bibliothek",
       "en": "the library",
       "pos": "noun",
@@ -3844,6 +4519,22 @@
       "source_lesson": "B1-01",
       "sources": [
         "B1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Bonität",
+      "en": "the credit rating",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Vermieter prüft die Bonität.",
+      "example_en": "The landlord checks the credit rating.",
+      "plural": null,
+      "article": "die",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -3960,6 +4651,54 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Decke",
+      "en": "the ceiling",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Fleck ist an der Decke.",
+      "example_en": "The stain is on the ceiling.",
+      "plural": "die Decken",
+      "article": "die",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Dienstleistung",
+      "en": "the service",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Übersetzung ist keine bloße Dienstleistung.",
+      "example_en": "Translation is not a mere service.",
+      "plural": "die Dienstleistungen",
+      "article": "die",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Distanz",
+      "en": "distance",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Zu viel Achtung kann in Distanz umschlagen.",
+      "example_en": "Too much regard can tip into distance.",
+      "plural": "die Distanzen",
+      "article": "die",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Dokumentation",
       "en": "the documentation",
       "pos": "noun",
@@ -4035,7 +4774,8 @@
       "article": "die",
       "source_lesson": "C2-01",
       "sources": [
-        "C2-01"
+        "C2-01",
+        "C2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -4084,6 +4824,22 @@
       "source_lesson": "C1-01",
       "sources": [
         "C1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Entsprechung",
+      "en": "the equivalent",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Dafür gibt es keine Entsprechung.",
+      "example_en": "There is no equivalent for that.",
+      "plural": "die Entsprechungen",
+      "article": "die",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -4168,6 +4924,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Ethik",
+      "en": "ethics",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das führt zur Ethik des Schweigens.",
+      "example_en": "That leads to the ethics of silence.",
+      "plural": null,
+      "article": "die",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Ewigkeit",
       "en": "eternity",
       "pos": "noun",
@@ -4248,6 +5020,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Feigheit",
+      "en": "cowardice",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Man verwechselt Klugheit mit Feigheit.",
+      "example_en": "One confuses prudence with cowardice.",
+      "plural": null,
+      "article": "die",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Feststellung",
       "en": "the statement",
       "pos": "noun",
@@ -4308,6 +5096,22 @@
       "source_lesson": "C1-01",
       "sources": [
         "C1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Flucht",
+      "en": "escape",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Schweigen kann auch Flucht sein.",
+      "example_en": "Silence can also be an escape.",
+      "plural": "die Fluchten",
+      "article": "die",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -4393,6 +5197,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Fußnote",
+      "en": "the footnote",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Erklärung steht in einer Fußnote.",
+      "example_en": "The explanation is in a footnote.",
+      "plural": "die Fußnoten",
+      "article": "die",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Führungsfähigkeit",
       "en": "the leadership skill",
       "pos": "noun",
@@ -4425,6 +5245,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Gasheizung",
+      "en": "the gas heating",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Wohnung wird mit einer Gasheizung beheizt.",
+      "example_en": "The flat is heated with a gas heating system.",
+      "plural": "die Gasheizungen",
+      "article": "die",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Gegenüberstellung",
       "en": "the comparison",
       "pos": "noun",
@@ -4441,6 +5277,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Genehmigung",
+      "en": "the permission",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ohne Genehmigung ist Untervermietung verboten.",
+      "example_en": "Without permission, subletting is forbidden.",
+      "plural": "die Genehmigungen",
+      "article": "die",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Geschäftsführung",
       "en": "the management board",
       "pos": "noun",
@@ -4453,6 +5305,22 @@
       "source_lesson": "C1-01",
       "sources": [
         "C1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Grenze",
+      "en": "limit",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Da berühren wir die Grenze der Sprache.",
+      "example_en": "There we touch the limit of language.",
+      "plural": "die Grenzen",
+      "article": "die",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -4516,7 +5384,8 @@
       "article": "die",
       "source_lesson": "C2-01",
       "sources": [
-        "C2-01"
+        "C2-01",
+        "C2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -4533,6 +5402,22 @@
       "source_lesson": "A2-02",
       "sources": [
         "A2-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Höflichkeit",
+      "en": "courtesy",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Schweigen als Höflichkeit gegenüber dem Geheimnis.",
+      "example_en": "Silence as courtesy towards the secret.",
+      "plural": null,
+      "article": "die",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -4601,6 +5486,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Kaltmiete",
+      "en": "the base rent",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Kaltmiete beträgt neunhundert Euro.",
+      "example_en": "The base rent is nine hundred euros.",
+      "plural": "die Kaltmieten",
+      "article": "die",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Karte",
       "en": "the card",
       "pos": "noun",
@@ -4618,6 +5519,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Kaution",
+      "en": "the deposit",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Kaution beträgt drei Nettokaltmieten.",
+      "example_en": "The deposit is three months' net rent.",
+      "plural": "die Kautionen",
+      "article": "die",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Kinder",
       "en": "the children",
       "pos": "noun",
@@ -4630,6 +5547,22 @@
       "source_lesson": "A1-03",
       "sources": [
         "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Klugheit",
+      "en": "prudence",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Klugheit ist nicht dasselbe wie Feigheit.",
+      "example_en": "Prudence is not the same as cowardice.",
+      "plural": null,
+      "article": "die",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -4682,6 +5615,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Komplizenschaft",
+      "en": "complicity",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Schweigen kann zur Komplizenschaft werden.",
+      "example_en": "Silence can become complicity.",
+      "plural": "die Komplizenschaften",
+      "article": "die",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Komponente",
       "en": "the component",
       "pos": "noun",
@@ -4694,6 +5643,22 @@
       "source_lesson": "B1-02",
       "sources": [
         "B1-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Konzentration",
+      "en": "the concentration",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Sie braucht höchste Konzentration.",
+      "example_en": "It needs the highest concentration.",
+      "plural": null,
+      "article": "die",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -4726,6 +5691,22 @@
       "source_lesson": "B1-03",
       "sources": [
         "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Lage",
+      "en": "the location",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Lage ist zentral und ruhig.",
+      "example_en": "The location is central and quiet.",
+      "plural": "die Lagen",
+      "article": "die",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -4838,6 +5819,38 @@
       "source_lesson": "C2-02",
       "sources": [
         "C2-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Macht",
+      "en": "power",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Schweigen kann ein Ausdruck von Macht sein.",
+      "example_en": "Silence can be an expression of power.",
+      "plural": "die Mächte",
+      "article": "die",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Maklerin",
+      "en": "the estate agent",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Maklerin zeigt die Wohnung.",
+      "example_en": "The estate agent shows the flat.",
+      "plural": "die Maklerinnen",
+      "article": "die",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -5035,6 +6048,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Nebenkosten",
+      "en": "the utility costs",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Nebenkosten betragen etwa zweihundert Euro.",
+      "example_en": "The utility costs are about two hundred euros.",
+      "plural": "die Nebenkosten",
+      "article": "die",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Neffen",
       "en": "the nephews",
       "pos": "noun",
@@ -5083,6 +6112,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Nähe",
+      "en": "closeness",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Nähe entsteht durch das Risiko des Wortes.",
+      "example_en": "Closeness arises through the risk of the word.",
+      "plural": null,
+      "article": "die",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Oberfläche",
       "en": "the surface",
       "pos": "noun",
@@ -5110,7 +6155,8 @@
       "article": "die",
       "source_lesson": "C2-02",
       "sources": [
-        "C2-02"
+        "C2-02",
+        "C2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -5223,6 +6269,22 @@
       "source_lesson": "B2-01",
       "sources": [
         "B2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Quadratmeter",
+      "en": "the square metres",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Wohnung hat achtundsiebzig Quadratmeter.",
+      "example_en": "The flat has seventy-eight square metres.",
+      "plural": "die Quadratmeter",
+      "article": "die",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -5371,6 +6433,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Rhetorik",
+      "en": "rhetoric",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "In der Rhetorik liegt die Kunst im Weglassen.",
+      "example_en": "In rhetoric the art lies in omission.",
+      "plural": null,
+      "article": "die",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Richtschnur",
+      "en": "the guideline",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das ist die einzige praktikable Richtschnur.",
+      "example_en": "That is the only workable guideline.",
+      "plural": "die Richtschnüre",
+      "article": "die",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Rückmeldung",
       "en": "the reply / feedback",
       "pos": "noun",
@@ -5388,6 +6482,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Sanierung",
+      "en": "the refurbishment",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Preis spiegelt die Sanierung wider.",
+      "example_en": "The price reflects the refurbishment.",
+      "plural": "die Sanierungen",
+      "article": "die",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Schnittstelle",
       "en": "the interface",
       "pos": "noun",
@@ -5401,6 +6511,22 @@
       "sources": [
         "B1-01",
         "B2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Schufa-Auskunft",
+      "en": "the Schufa credit report",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Eine Schufa-Auskunft ist Pflicht.",
+      "example_en": "A Schufa report is mandatory.",
+      "plural": "die Schufa-Auskünfte",
+      "article": "die",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -5470,6 +6596,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Sichtbarkeit",
+      "en": "the visibility",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Übersetzer wünschen sich mehr Sichtbarkeit.",
+      "example_en": "Translators want more visibility.",
+      "plural": null,
+      "article": "die",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Skalierbarkeit",
       "en": "the scalability",
       "pos": "noun",
@@ -5482,6 +6624,22 @@
       "source_lesson": "C1-01",
       "sources": [
         "C1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Sprachlosigkeit",
+      "en": "speechlessness",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Sprachlosigkeit ist ein Mangel, Schweigen eine Handlung.",
+      "example_en": "Speechlessness is a deficiency, silence an act.",
+      "plural": null,
+      "article": "die",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -5561,7 +6719,8 @@
       "article": "die",
       "source_lesson": "C2-02",
       "sources": [
-        "C2-02"
+        "C2-02",
+        "C2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -5663,6 +6822,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Trauer",
+      "en": "grief",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das Schweigen der Trauer verlangt Anwesenheit.",
+      "example_en": "The silence of grief demands presence.",
+      "plural": null,
+      "article": "die",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Treue",
+      "en": "fidelity",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Treue zum Original hat Grenzen.",
+      "example_en": "Fidelity to the original has limits.",
+      "plural": null,
+      "article": "die",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Tür",
       "en": "the door",
       "pos": "noun",
@@ -5711,6 +6902,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Unhöflichkeit",
+      "en": "rudeness",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "In anderen Kulturen gilt es als Unhöflichkeit.",
+      "example_en": "In other cultures it counts as rudeness.",
+      "plural": null,
+      "article": "die",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Unterlagen",
       "en": "the documents",
       "pos": "noun",
@@ -5722,7 +6929,8 @@
       "article": "die",
       "source_lesson": "B2-02",
       "sources": [
-        "B2-02"
+        "B2-02",
+        "B2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -5770,7 +6978,8 @@
       "article": "die",
       "source_lesson": "B2-02",
       "sources": [
-        "B2-02"
+        "B2-02",
+        "C2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -5887,6 +7096,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "die Weisheit",
+      "en": "wisdom",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Nicht jedes Schweigen ist Weisheit.",
+      "example_en": "Not every silence is wisdom.",
+      "plural": null,
+      "article": "die",
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "die Weiterbildung",
       "en": "the further training",
       "pos": "noun",
@@ -5899,6 +7124,38 @@
       "source_lesson": "B2-02",
       "sources": [
         "B2-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Wirkung",
+      "en": "the effect",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das Wortspiel erzielt dieselbe Wirkung.",
+      "example_en": "The pun achieves the same effect.",
+      "plural": "die Wirkungen",
+      "article": "die",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Wohnung",
+      "en": "the flat",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Wohnung ist achtundsiebzig Quadratmeter groß.",
+      "example_en": "The flat is seventy-eight square metres.",
+      "plural": "die Wohnungen",
+      "article": "die",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -5951,17 +7208,34 @@
       "source": "v5 lesson glossary"
     },
     {
-      "de": "die Zustimmung",
-      "en": "agreement",
+      "de": "die Zielsprache",
+      "en": "the target language",
       "pos": "noun",
       "note_de": null,
       "note_en": null,
-      "example_de": "Voll Zustimmung.",
-      "example_en": "Full agreement.",
-      "plural": null,
+      "example_de": "Der Text muss in der Zielsprache lebendig bleiben.",
+      "example_en": "The text must stay alive in the target language.",
+      "plural": "die Zielsprachen",
       "article": "die",
-      "source_lesson": "C2-01",
+      "source_lesson": "C1-03",
       "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Zustimmung",
+      "en": "the consent",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Hunde nur mit Zustimmung des Vermieters.",
+      "example_en": "Dogs only with the landlord's consent.",
+      "plural": "die Zustimmungen",
+      "article": "die",
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03",
         "C2-01"
       ],
       "source": "v5 lesson glossary"
@@ -5995,6 +7269,22 @@
       "source_lesson": "C2-01",
       "sources": [
         "C2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "die Übertragung",
+      "en": "the rendering",
+      "pos": "noun",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Es gibt geglückte Übertragungen.",
+      "example_en": "There are successful renderings.",
+      "plural": "die Übertragungen",
+      "article": "die",
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -6210,6 +7500,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "eigenständig",
+      "en": "independent",
+      "pos": "adjective",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Übersetzung ist eine eigenständige Kunst.",
+      "example_en": "Translation is an independent art.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "eigentlich",
       "en": "actually",
       "pos": "adverb",
@@ -6403,6 +7709,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "einziehen",
+      "en": "to move in",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Wann kann ich einziehen?",
+      "example_en": "When can I move in?",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "Eis essen",
       "en": "to eat ice cream",
       "pos": "phrase",
@@ -6463,6 +7785,22 @@
       "source_lesson": "A1-02",
       "sources": [
         "A1-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "entgegenkommen",
+      "en": "to accommodate / to come towards",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Könnten Sie beim Preis entgegenkommen?",
+      "example_en": "Could you come down on the price?",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -6686,7 +8024,8 @@
       "article": null,
       "source_lesson": "B2-02",
       "sources": [
-        "B2-02"
+        "B2-02",
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -6879,6 +8218,22 @@
       "source_lesson": "C2-01",
       "sources": [
         "C2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "formulieren",
+      "en": "to phrase",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "So würde ich es nicht formulieren.",
+      "example_en": "I wouldn't phrase it that way.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -7107,6 +8462,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "geglückt",
+      "en": "successful",
+      "pos": "adjective",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das ist eine geglückte Übersetzung.",
+      "example_en": "That is a successful translation.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "gehen",
       "en": "to go / leave",
       "pos": "verb",
@@ -7251,6 +8622,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "gestalten",
+      "en": "to shape",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Übersetzerin gestaltet den Text.",
+      "example_en": "The translator shapes the text.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "gestehen",
       "en": "to admit",
       "pos": "verb",
@@ -7280,6 +8667,22 @@
       "source_lesson": "B2-02",
       "sources": [
         "B2-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "gnadenlos",
+      "en": "ruthlessly",
+      "pos": "adverb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Man überarbeitet den Text gnadenlos.",
+      "example_en": "One revises the text ruthlessly.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -7409,6 +8812,22 @@
       "source_lesson": "C2-02",
       "sources": [
         "C2-02"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "heikel",
+      "en": "delicate",
+      "pos": "adjective",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Rhythmus ist heikel.",
+      "example_en": "The rhythm is delicate.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -7649,6 +9068,22 @@
       "source_lesson": "C1-01",
       "sources": [
         "C1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "indem",
+      "en": "by (doing)",
+      "pos": "conjunction",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Man schreibt neu, indem man treu bleibt.",
+      "example_en": "One rewrites by staying faithful.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -7920,7 +9355,8 @@
       "article": null,
       "source_lesson": "C1-02",
       "sources": [
-        "C1-02"
+        "C1-02",
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -8083,6 +9519,54 @@
       "source_lesson": "C1-01",
       "sources": [
         "C1-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "lebendig",
+      "en": "alive",
+      "pos": "adjective",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Text bleibt lebendig.",
+      "example_en": "The text stays alive.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "leer",
+      "en": "empty",
+      "pos": "adjective",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das Schweigen ist nicht leer.",
+      "example_en": "The silence is not empty.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "leiden",
+      "en": "to suffer",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Wo Menschen leiden, wird Schweigen zur Komplizenschaft.",
+      "example_en": "Where people suffer, silence becomes complicity.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -8343,6 +9827,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "mitschuldig",
+      "en": "complicit",
+      "pos": "adjective",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ein solches Schweigen macht mitschuldig.",
+      "example_en": "Such silence makes one complicit.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C2-03",
+      "sources": [
+        "C2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "modernisieren",
+      "en": "to modernise",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Küche wurde letztes Jahr modernisiert.",
+      "example_en": "The kitchen was modernised last year.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "möchte gerne",
       "en": "would like to",
       "pos": "phrase",
@@ -8563,7 +10079,8 @@
       "article": null,
       "source_lesson": "B1-02",
       "sources": [
-        "B1-02"
+        "B1-02",
+        "B2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -8744,6 +10261,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "prägen",
+      "en": "to shape",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Das Buch hat mich geprägt.",
+      "example_en": "The book shaped me.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "prüfen",
       "en": "to examine / check",
       "pos": "verb",
@@ -8772,6 +10305,22 @@
       "source_lesson": "A2-01",
       "sources": [
         "A2-01"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "renovieren",
+      "en": "to renovate",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Wohnung wird gerade renoviert.",
+      "example_en": "The flat is being renovated.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -9028,6 +10577,22 @@
       "source_lesson": "A2-03",
       "sources": [
         "A2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "schwerfällig",
+      "en": "clunky",
+      "pos": "adjective",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Der Satz wird zu schwerfällig.",
+      "example_en": "The sentence becomes too clunky.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -9399,6 +10964,38 @@
       "source_lesson": "A1-03",
       "sources": [
         "A1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "sodass",
+      "en": "so that",
+      "pos": "conjunction",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Fenster wurden erneuert, sodass die Kosten sinken.",
+      "example_en": "The windows were renewed, so the costs fall.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "sofern",
+      "en": "provided that",
+      "pos": "conjunction",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Sofern der Vertrag passt, ziehe ich ein.",
+      "example_en": "Provided the contract fits, I'll move in.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -9821,6 +11418,38 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "unlösbar",
+      "en": "unsolvable",
+      "pos": "adjective",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Manche Wortspiele sind unlösbar.",
+      "example_en": "Some puns are unsolvable.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "unsichtbar",
+      "en": "invisible",
+      "pos": "adjective",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Arbeit ist unsichtbar.",
+      "example_en": "The work is invisible.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "unterschreiben",
       "en": "to sign",
       "pos": "verb",
@@ -9833,6 +11462,7 @@
       "source_lesson": "A2-02",
       "sources": [
         "A2-02",
+        "B2-03",
         "C1-01"
       ],
       "source": "v5 lesson glossary"
@@ -9866,6 +11496,22 @@
       "source_lesson": "B1-03",
       "sources": [
         "B1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
+      "de": "untervermieten",
+      "en": "to sublet",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Darf ich die Wohnung untervermieten?",
+      "example_en": "May I sublet the flat?",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
       ],
       "source": "v5 lesson glossary"
     },
@@ -9966,6 +11612,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "verhandelbar",
+      "en": "negotiable",
+      "pos": "adjective",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Ist der Preis verhandelbar?",
+      "example_en": "Is the price negotiable?",
+      "plural": null,
+      "article": null,
+      "source_lesson": "B2-03",
+      "sources": [
+        "B2-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "verheiratet",
       "en": "married",
       "pos": "adj",
@@ -10000,16 +11662,17 @@
     },
     {
       "de": "verlangen",
-      "en": "to demand / require",
+      "en": "to demand",
       "pos": "verb",
       "note_de": null,
       "note_en": null,
-      "example_de": "Es verlangt Aufmerksamkeit.",
-      "example_en": "It demands attention.",
+      "example_de": "Die Arbeit verlangt Konzentration.",
+      "example_en": "The work demands concentration.",
       "plural": null,
       "article": null,
-      "source_lesson": "C2-01",
+      "source_lesson": "C1-03",
       "sources": [
+        "C1-03",
         "C2-01"
       ],
       "source": "v5 lesson glossary"
@@ -10642,6 +12305,22 @@
       "source": "v5 lesson glossary"
     },
     {
+      "de": "würdigen",
+      "en": "to appreciate",
+      "pos": "verb",
+      "note_de": null,
+      "note_en": null,
+      "example_de": "Die Leistung wird zu wenig gewürdigt.",
+      "example_en": "The work is not appreciated enough.",
+      "plural": null,
+      "article": null,
+      "source_lesson": "C1-03",
+      "sources": [
+        "C1-03"
+      ],
+      "source": "v5 lesson glossary"
+    },
+    {
       "de": "zahlen",
       "en": "to pay",
       "pos": "verb",
@@ -10973,7 +12652,8 @@
       "article": null,
       "source_lesson": "C1-01",
       "sources": [
-        "C1-01"
+        "C1-01",
+        "C1-03"
       ],
       "source": "v5 lesson glossary"
     },

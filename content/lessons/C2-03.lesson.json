@@ -1,0 +1,1591 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C2-03",
+  "level": "C2",
+  "title": {
+    "de": "Über das Schweigen",
+    "en": "On silence"
+  },
+  "minutes": 20,
+  "scene": {
+    "setting_de": "Ein Abendessen in Wien. Die Essayistin Helene Marbach und der Philosoph Viktor Adler führen ein dichtes Gespräch über die Bedeutung des Schweigens.",
+    "setting_en": "A dinner in Vienna. The essayist Helene Marbach and the philosopher Viktor Adler hold a dense conversation about the meaning of silence.",
+    "register": "literary-philosophical",
+    "can_do_de": "Ich kann ein abstraktes Thema nuanciert erörtern, rhetorische Mittel erkennen und eine differenzierte Argumentation mit Konnektoren aufbauen.",
+    "can_do_en": "I can discuss an abstract topic with nuance, recognise rhetorical devices and build a differentiated argument with connectors.",
+    "situation_tags": [
+      "culture",
+      "philosophy",
+      "conversation",
+      "rhetoric"
+    ],
+    "grammar_focus": [
+      "stilistik",
+      "nuancierung",
+      "konjunktiv-2",
+      "rhetorische-mittel"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "essayistin",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "philosoph",
+      "voice": "de_older_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Ein Abendessen in Wien. Die Essayistin Helene Marbach und der Philosoph Viktor Adler geraten ins Gespräch über das Schweigen.",
+      "translation": "A dinner in Vienna. The essayist Helene Marbach and the philosopher Viktor Adler fall into a conversation about silence.",
+      "pause_after_ms": 450,
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Man hält das Schweigen gern für die Abwesenheit von Sprache. Dabei ist es oft ihre dichteste Form.",
+      "translation": "People like to think of silence as the absence of language. Yet it is often its densest form.",
+      "pause_after_ms": 400,
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Das ist ein schöner Gedanke. Es gibt ein beredtes Schweigen, das mehr sagt als jeder Satz.",
+      "translation": "That is a lovely thought. There is an eloquent silence that says more than any sentence.",
+      "pause_after_ms": 400,
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Und daneben das betretene Schweigen, das entsteht, wenn jemand zu viel gesagt hat.",
+      "translation": "And beside it the awkward silence that arises when someone has said too much.",
+      "pause_after_ms": 400,
+      "id": "s004"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was hält Viktor für eine verbreitete Fehleinschätzung des Schweigens?",
+      "translation": "What does Viktor consider a common misjudgement of silence?",
+      "answer_pause_ms": 3200,
+      "pause_after_ms": 400,
+      "answers": [
+        "dass es die Abwesenheit von Sprache sei"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Man müsste zunächst drei Dinge unterscheiden: die Stille, das Schweigen und die Sprachlosigkeit.",
+      "translation": "First one would have to distinguish three things: stillness, silence and speechlessness.",
+      "pause_after_ms": 400,
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "In der Tat. Die Stille ist ein Zustand der Welt, das Schweigen eine Handlung, die Sprachlosigkeit ein Mangel.",
+      "translation": "Indeed. Stillness is a state of the world, silence an act, speechlessness a deficiency.",
+      "pause_after_ms": 400,
+      "id": "s007"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Differenzierung: Stille ist ein Zustand, Schweigen eine Handlung, Sprachlosigkeit ein Mangel.",
+      "translation": "Distinction: stillness is a state, silence an act, speechlessness a deficiency.",
+      "speed": 0.98,
+      "pause_after_ms": 400,
+      "skippable": true,
+      "id": "s008"
+    },
+    {
+      "type": "echo",
+      "speaker": "philosoph",
+      "text": "Das Schweigen ist oft die dichteste Form der Sprache.",
+      "translation": "Silence is often the densest form of language.",
+      "repeat": 2,
+      "speed": 0.92,
+      "pause_after_ms": 900,
+      "id": "s009"
+    },
+    {
+      "type": "drill",
+      "speaker": "essayistin",
+      "text": "Es gibt ein beredtes Schweigen.",
+      "translation": "There is an eloquent silence.",
+      "repeat": 2,
+      "speed": 0.92,
+      "pause_after_ms": 800,
+      "id": "s010"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Das Schweigen der Trauer zum Beispiel. Es verlangt keine Antwort, nur Anwesenheit.",
+      "translation": "The silence of grief, for example. It demands no answer, only presence.",
+      "pause_after_ms": 400,
+      "id": "s011"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Und doch machen wir es oft unerträglich, weil wir es mit Worten füllen wollen.",
+      "translation": "And yet we often make it unbearable because we want to fill it with words.",
+      "pause_after_ms": 400,
+      "id": "s012"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Weil wir das Schweigen des anderen als Aufforderung missverstehen, statt es auszuhalten.",
+      "translation": "Because we mistake the other's silence for a prompt, instead of enduring it.",
+      "pause_after_ms": 400,
+      "id": "s013"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was verlangt das Schweigen der Trauer laut Helene?",
+      "translation": "What does the silence of grief demand, according to Helene?",
+      "answer_pause_ms": 3200,
+      "pause_after_ms": 400,
+      "answers": [
+        "keine Antwort, nur Anwesenheit"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Es gibt aber auch das Schweigen als Macht. Wer schweigt, kann den anderen ins Leere laufen lassen.",
+      "translation": "But there is also silence as power. Whoever stays silent can let the other run into emptiness.",
+      "pause_after_ms": 400,
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Ja, das Schweigen der Institutionen etwa, wenn eine Frage unbequem wird.",
+      "translation": "Yes, the silence of institutions, for instance, when a question becomes inconvenient.",
+      "pause_after_ms": 400,
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Dann wird das Schweigen zur Antwort, die sich der Verantwortung entzieht.",
+      "translation": "Then silence becomes an answer that evades responsibility.",
+      "pause_after_ms": 400,
+      "id": "s017"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Das Schweigen kann Schutz, Zustimmung oder Strafe sein — die Bedeutung entscheidet der Kontext.",
+      "translation": "Silence can be protection, consent or punishment — context decides the meaning.",
+      "speed": 0.98,
+      "pause_after_ms": 400,
+      "skippable": true,
+      "id": "s018"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Funktion kann Schweigen laut Viktor auch haben?",
+      "translation": "What function can silence also have, according to Viktor?",
+      "answer_pause_ms": 3200,
+      "pause_after_ms": 400,
+      "answers": [
+        "Macht auszuüben, indem man den anderen ins Leere laufen lässt"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Das Sprichwort sagt: Reden ist Silber, Schweigen ist Gold. Ich halte das für eine gefährliche Vereinfachung.",
+      "translation": "The proverb says: speech is silver, silence is golden. I consider that a dangerous simplification.",
+      "pause_after_ms": 400,
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Es verwechselt Klugheit mit Feigheit. Nicht jedes Schweigen ist Weisheit.",
+      "translation": "It confuses prudence with cowardice. Not every silence is wisdom.",
+      "pause_after_ms": 400,
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Es gibt ein Schweigen, das schützt, und eines, das mitschuldig macht.",
+      "translation": "There is a silence that protects and one that makes you complicit.",
+      "pause_after_ms": 400,
+      "id": "s022"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum hält Helene das Sprichwort für gefährlich?",
+      "translation": "Why does Helene consider the proverb dangerous?",
+      "answer_pause_ms": 3200,
+      "pause_after_ms": 400,
+      "answers": [
+        "weil es Klugheit mit Feigheit verwechselt"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "echo",
+      "speaker": "essayistin",
+      "text": "Es gibt ein Schweigen, das schützt, und eines, das mitschuldig macht.",
+      "translation": "There is a silence that protects and one that makes you complicit.",
+      "repeat": 2,
+      "speed": 0.92,
+      "pause_after_ms": 900,
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Das führt zur Ethik. Wann dürfen wir schweigen, wann müssen wir sprechen?",
+      "translation": "That leads to ethics. When may we be silent, when must we speak?",
+      "pause_after_ms": 400,
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Vielleicht ist Schweigen dann erlaubt, wenn das Sprechen nur der Selbstdarstellung dient.",
+      "translation": "Perhaps silence is permitted when speaking only serves self-presentation.",
+      "pause_after_ms": 400,
+      "id": "s026"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Ein hoher Anspruch. Denn oft wissen wir vorher nicht, ob unsere Worte helfen oder verletzen.",
+      "translation": "A high standard. For often we do not know beforehand whether our words help or hurt.",
+      "pause_after_ms": 400,
+      "id": "s027"
+    },
+    {
+      "type": "drill",
+      "speaker": "philosoph",
+      "text": "Nicht jedes Schweigen ist Weisheit.",
+      "translation": "Not every silence is wisdom.",
+      "repeat": 2,
+      "speed": 0.92,
+      "pause_after_ms": 800,
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Die Pause in der Musik lehrt uns, dass Schweigen nicht leer ist. Sie ist Teil der Komposition.",
+      "translation": "The pause in music teaches us that silence is not empty. It is part of the composition.",
+      "pause_after_ms": 400,
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "In der Rhetorik heißt es, die Kunst liege im Weglassen. Das Ungesagte trägt den Satz.",
+      "translation": "In rhetoric they say the art lies in omission. The unsaid carries the sentence.",
+      "pause_after_ms": 400,
+      "id": "s030"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welches Beispiel zeigt laut Helene, dass Schweigen nicht leer ist?",
+      "translation": "Which example shows, according to Helene, that silence is not empty?",
+      "answer_pause_ms": 3200,
+      "pause_after_ms": 400,
+      "answers": [
+        "die Pause in der Musik"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Stilmittel: die Pause, das Weglassen, das Ungesagte — sie erzeugen Spannung und Bedeutung.",
+      "translation": "Stylistic devices: the pause, omission, the unsaid — they create tension and meaning.",
+      "speed": 0.98,
+      "pause_after_ms": 400,
+      "skippable": true,
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Und dennoch: Sprache ist unser einziger Versuch, einander zu erreichen. Schweigen kann auch Flucht sein.",
+      "translation": "And yet: language is our only attempt to reach one another. Silence can also be an escape.",
+      "pause_after_ms": 400,
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Da berühren wir die Grenze der Sprache. Wovon man nicht sprechen kann, darüber muss man schweigen — so hat es ein Philosoph formuliert.",
+      "translation": "There we touch the limit of language. Whereof one cannot speak, thereof one must be silent — so a philosopher put it.",
+      "pause_after_ms": 400,
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Aber selbst dieser Satz ist ein Sprechen über das Unsagbare. Er widerlegt sich fast selbst.",
+      "translation": "But even this sentence is a speaking about the unsayable. It almost refutes itself.",
+      "pause_after_ms": 400,
+      "id": "s035"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was tut der zitierte Satz über das Unsagbare laut Helene?",
+      "translation": "What does the quoted sentence about the unsayable do, according to Helene?",
+      "answer_pause_ms": 3200,
+      "pause_after_ms": 400,
+      "answers": [
+        "Er widerlegt sich fast selbst, weil er selbst darüber spricht."
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "echo",
+      "speaker": "philosoph",
+      "text": "Wovon man nicht sprechen kann, darüber muss man schweigen.",
+      "translation": "Whereof one cannot speak, thereof one must be silent.",
+      "repeat": 2,
+      "speed": 0.92,
+      "pause_after_ms": 900,
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Vielleicht ist das Schweigen die Höflichkeit gegenüber dem Geheimnis des anderen.",
+      "translation": "Perhaps silence is the courtesy owed to the other's secret.",
+      "pause_after_ms": 400,
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Eine schöne Formulierung. Das Schweigen als Form der Achtung, nicht als Leere.",
+      "translation": "A fine formulation. Silence as a form of regard, not emptiness.",
+      "pause_after_ms": 400,
+      "id": "s039"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Nuancierung: Achtung, Höflichkeit, Schutz — positive Lesarten des Schweigens.",
+      "translation": "Nuance: regard, courtesy, protection — positive readings of silence.",
+      "speed": 0.98,
+      "pause_after_ms": 400,
+      "skippable": true,
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Zugleich kann zu viel Achtung in Distanz umschlagen. Wer immer schweigt, bleibt unerreichbar.",
+      "translation": "At the same time, too much regard can tip into distance. Whoever always stays silent remains unreachable.",
+      "pause_after_ms": 400,
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Das ist der Preis der Zurückhaltung. Nähe entsteht nur, wo jemand das Risiko des Wortes eingeht.",
+      "translation": "That is the price of reserve. Closeness arises only where someone takes the risk of the word.",
+      "pause_after_ms": 400,
+      "id": "s042"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist laut Viktor der Preis zu großer Zurückhaltung?",
+      "translation": "What is, according to Viktor, the price of too much reserve?",
+      "answer_pause_ms": 3200,
+      "pause_after_ms": 400,
+      "answers": [
+        "Distanz — man bleibt unerreichbar."
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "drill",
+      "speaker": "essayistin",
+      "text": "Schweigen kann Schutz sein, aber auch Flucht.",
+      "translation": "Silence can be protection, but also escape.",
+      "repeat": 2,
+      "speed": 0.92,
+      "pause_after_ms": 800,
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Gibt es ein Schweigen, das nur dem Zuhören dient?",
+      "translation": "Is there a silence that serves only listening?",
+      "pause_after_ms": 400,
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Das vielleicht wertvollste. Wer wirklich zuhört, schweigt nicht aus Leere, sondern aus Aufmerksamkeit.",
+      "translation": "Perhaps the most valuable. Whoever truly listens is silent not out of emptiness but out of attentiveness.",
+      "pause_after_ms": 400,
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Aufmerksamkeit ist eine Form der Zuwendung, die keine Worte braucht.",
+      "translation": "Attentiveness is a form of devotion that needs no words.",
+      "pause_after_ms": 400,
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Und doch braucht sie manchmal ein Wort, um sich zu zeigen. Sonst hält der andere das Schweigen für Gleichgültigkeit.",
+      "translation": "And yet it sometimes needs a word to show itself. Otherwise the other takes the silence for indifference.",
+      "pause_after_ms": 400,
+      "id": "s048"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wofür steht das Schweigen des echten Zuhörens?",
+      "translation": "What does the silence of true listening stand for?",
+      "answer_pause_ms": 3200,
+      "pause_after_ms": 400,
+      "answers": [
+        "für Aufmerksamkeit und Zuwendung"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Vielleicht ist die Kunst, im richtigen Moment zu schweigen und im richtigen zu sprechen.",
+      "translation": "Perhaps the art is to be silent at the right moment and to speak at the right one.",
+      "pause_after_ms": 400,
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Das ist keine Technik, sondern eine Haltung. Sie lässt sich schwer lehren, aber sie lässt sich verlernen.",
+      "translation": "That is not a technique but an attitude. It is hard to teach, but it can be unlearned.",
+      "pause_after_ms": 400,
+      "id": "s051"
+    },
+    {
+      "type": "echo",
+      "speaker": "essayistin",
+      "text": "Die Kunst ist, im richtigen Moment zu schweigen und im richtigen zu sprechen.",
+      "translation": "The art is to be silent at the right moment and to speak at the right one.",
+      "repeat": 2,
+      "speed": 0.92,
+      "pause_after_ms": 900,
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "In manchen Kulturen gilt Schweigen als Zeichen von Respekt, in anderen als Unhöflichkeit.",
+      "translation": "In some cultures silence is a sign of respect, in others of rudeness.",
+      "pause_after_ms": 400,
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Ein Beweis dafür, dass auch das Schweigen eine Sprache hat, die man erlernen muss.",
+      "translation": "Proof that silence too has a language that must be learned.",
+      "pause_after_ms": 400,
+      "id": "s054"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was zeigt der kulturelle Unterschied laut Viktor?",
+      "translation": "What does the cultural difference show, according to Viktor?",
+      "answer_pause_ms": 3200,
+      "pause_after_ms": 400,
+      "answers": [
+        "dass auch das Schweigen eine erlernbare Sprache ist"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Kulturvergleich: Schweigen als Respekt oder als Unhöflichkeit — die Bedeutung ist kulturell geprägt.",
+      "translation": "Cultural comparison: silence as respect or as rudeness — the meaning is culturally shaped.",
+      "speed": 0.98,
+      "pause_after_ms": 400,
+      "skippable": true,
+      "id": "s056"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Denken Sie an eine Schweigeminute. Sie ist keine Leere, sondern ein gemeinsames Gedenken.",
+      "translation": "Think of a minute of silence. It is not emptiness but a shared commemoration.",
+      "pause_after_ms": 400,
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Genau. Eine Gemeinschaft kann durch Schweigen mehr zusammenhalten als durch Reden.",
+      "translation": "Exactly. A community can be held together more by silence than by speech.",
+      "pause_after_ms": 400,
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Im digitalen Raum jedoch wird Schweigen oft als Desinteresse gedeutet, weil ständig jemand spricht.",
+      "translation": "In the digital realm, however, silence is often read as disinterest, because someone is always speaking.",
+      "pause_after_ms": 400,
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Der Zwang zur Daueräußerung macht das Schweigen verdächtig.",
+      "translation": "The compulsion to constant utterance makes silence suspicious.",
+      "pause_after_ms": 400,
+      "id": "s060"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum wirkt Schweigen im digitalen Raum oft verdächtig?",
+      "translation": "Why does silence often seem suspicious in the digital realm?",
+      "answer_pause_ms": 3200,
+      "pause_after_ms": 400,
+      "answers": [
+        "weil ständig jemand spricht und es als Desinteresse gedeutet wird"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Dabei braucht der Gedanke die Stille wie das Feuer die Luft.",
+      "translation": "Yet thought needs stillness the way fire needs air.",
+      "pause_after_ms": 400,
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Und die Liebe? Sie lebt von Worten, aber sie beweist sich im gemeinsamen Schweigen.",
+      "translation": "And love? It lives on words, but it proves itself in shared silence.",
+      "pause_after_ms": 400,
+      "id": "s063"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Wer mit jemandem schweigen kann, ohne dass es peinlich wird, kennt Vertrauen.",
+      "translation": "Whoever can be silent with someone without it becoming awkward knows trust.",
+      "pause_after_ms": 400,
+      "id": "s064"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Woran erkennt man laut Helene Vertrauen?",
+      "translation": "How, according to Helene, does one recognise trust?",
+      "answer_pause_ms": 3200,
+      "pause_after_ms": 400,
+      "answers": [
+        "daran, dass man mit jemandem schweigen kann, ohne dass es peinlich wird"
+      ],
+      "id": "s065"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Das Schweigen als Prüfstein der Nähe. Ein schöner Gedanke.",
+      "translation": "Silence as the touchstone of closeness. A lovely thought.",
+      "pause_after_ms": 400,
+      "id": "s066"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Man könnte fast sagen: Die Qualität einer Beziehung zeigt sich in ihren Pausen.",
+      "translation": "One could almost say: the quality of a relationship shows in its pauses.",
+      "pause_after_ms": 400,
+      "id": "s067"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Ein Satz, den man sich merken sollte.",
+      "translation": "A sentence worth remembering.",
+      "pause_after_ms": 400,
+      "id": "s068"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Und doch gibt es das Schweigen, das Unrecht deckt. Daran darf man nicht vorbeigehen.",
+      "translation": "And yet there is the silence that covers injustice. One must not pass by it.",
+      "pause_after_ms": 400,
+      "id": "s069"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Richtig. Wo Menschen leiden, wird Schweigen schnell zur Komplizenschaft.",
+      "translation": "Right. Where people suffer, silence quickly becomes complicity.",
+      "pause_after_ms": 400,
+      "id": "s070"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wann wird Schweigen laut Viktor zur Komplizenschaft?",
+      "translation": "When does silence become complicity, according to Viktor?",
+      "answer_pause_ms": 3200,
+      "pause_after_ms": 400,
+      "answers": [
+        "wo Menschen leiden und man trotzdem schweigt"
+      ],
+      "id": "s071"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Ethische Grenze: Schweigen schützt, solange es nicht Unrecht deckt.",
+      "translation": "Ethical limit: silence protects as long as it does not cover injustice.",
+      "speed": 0.98,
+      "pause_after_ms": 400,
+      "skippable": true,
+      "id": "s072"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Vielleicht ist die reife Haltung, das Schweigen zu beherrschen, statt von ihm beherrscht zu werden.",
+      "translation": "Perhaps the mature attitude is to master silence instead of being mastered by it.",
+      "pause_after_ms": 400,
+      "id": "s073"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Das ist es. Schweigen als Werkzeug, nicht als Gefängnis.",
+      "translation": "That is it. Silence as a tool, not as a prison.",
+      "pause_after_ms": 400,
+      "id": "s074"
+    },
+    {
+      "type": "echo",
+      "speaker": "essayistin",
+      "text": "Schweigen als Werkzeug, nicht als Gefängnis.",
+      "translation": "Silence as a tool, not as a prison.",
+      "repeat": 2,
+      "speed": 0.92,
+      "pause_after_ms": 900,
+      "id": "s075"
+    },
+    {
+      "type": "drill",
+      "speaker": "philosoph",
+      "text": "Wer schweigt, übernimmt Verantwortung.",
+      "translation": "Whoever is silent takes on responsibility.",
+      "repeat": 2,
+      "speed": 0.92,
+      "pause_after_ms": 800,
+      "id": "s076"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Was bleibt am Ende? Vielleicht die Einsicht, dass Schweigen und Sprache einander bedingen.",
+      "translation": "What remains in the end? Perhaps the insight that silence and language condition each other.",
+      "pause_after_ms": 400,
+      "id": "s077"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Ohne Schweigen gäbe es keine Sprache, nur Lärm. Und ohne Sprache wüssten wir nicht, was Schweigen bedeutet.",
+      "translation": "Without silence there would be no language, only noise. And without language we would not know what silence means.",
+      "pause_after_ms": 400,
+      "id": "s078"
+    },
+    {
+      "type": "line",
+      "speaker": "essayistin",
+      "text": "Ein schöner Schluss. Das Gespräch selbst war ein Wechsel aus beidem.",
+      "translation": "A fine ending. The conversation itself was an alternation of both.",
+      "pause_after_ms": 400,
+      "id": "s079"
+    },
+    {
+      "type": "line",
+      "speaker": "philosoph",
+      "text": "Dann lassen wir es dabei bewenden — und schweigen einen Moment.",
+      "translation": "Then let us leave it at that — and fall silent for a moment.",
+      "pause_after_ms": 400,
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Schweigen",
+      "translation": "silence",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_schweigen"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Stille",
+      "translation": "stillness",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_stille"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Sprachlosigkeit",
+      "translation": "speechlessness",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_sprachlosigkeit"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "beredt",
+      "translation": "eloquent",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_beredt"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Trauer",
+      "translation": "grief",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_trauer"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Macht",
+      "translation": "power",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_macht"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verantwortung",
+      "translation": "responsibility",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_verantwortung"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "mitschuldig",
+      "translation": "complicit",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_mitschuldig"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Ethik",
+      "translation": "ethics",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_ethik"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Weisheit",
+      "translation": "wisdom",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_weisheit"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Feigheit",
+      "translation": "cowardice",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_feigheit"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Klugheit",
+      "translation": "prudence",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_klugheit"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Pause",
+      "translation": "pause",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_pause"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "leer",
+      "translation": "empty",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_leer"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Rhetorik",
+      "translation": "rhetoric",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_rhetorik"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Ungesagte",
+      "translation": "the unsaid",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_ungesagt"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Flucht",
+      "translation": "escape",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_flucht"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Grenze",
+      "translation": "limit",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_grenze"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Unsagbare",
+      "translation": "the unsayable",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_unsagbar"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Höflichkeit",
+      "translation": "courtesy",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_hoeflichkeit"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Achtung",
+      "translation": "regard",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_achtung"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Distanz",
+      "translation": "distance",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_distanz"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Nähe",
+      "translation": "closeness",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_naehe"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Aufmerksamkeit",
+      "translation": "attentiveness",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_aufmerksamkeit"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Haltung",
+      "translation": "attitude",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_haltung"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Respekt",
+      "translation": "respect",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_respekt"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Unhöflichkeit",
+      "translation": "rudeness",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_unhoeflichkeit"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Einsicht",
+      "translation": "insight",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_einsicht"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Lärm",
+      "translation": "noise",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_laerm"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Zwang",
+      "translation": "compulsion",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_zwang"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Vertrauen",
+      "translation": "trust",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_vertrauen"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Beziehung",
+      "translation": "relationship",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_beziehung"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Unrecht",
+      "translation": "injustice",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_unrecht"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "leiden",
+      "translation": "to suffer",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_leiden"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Komplizenschaft",
+      "translation": "complicity",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_komplizenschaft"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "beherrschen",
+      "translation": "to master",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_beherrschen"
+      ],
+      "id": "s116"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Werkzeug",
+      "translation": "tool",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_werkzeug"
+      ],
+      "id": "s117"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Gefängnis",
+      "translation": "prison",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_gefangnis"
+      ],
+      "id": "s118"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Gedenken",
+      "translation": "commemoration",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_gedenken"
+      ],
+      "id": "s119"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Gedanke",
+      "translation": "thought",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_gedanke"
+      ],
+      "id": "s120"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute hast du gelernt: über ein abstraktes Thema differenziert zu sprechen, Schweigen zu deuten und mit Stilmitteln und Konnektoren zu argumentieren.",
+      "translation": "Today you learned: discussing an abstract topic in a nuanced way, interpreting silence and arguing with stylistic devices and connectors.",
+      "pause_after_ms": 550,
+      "id": "s121"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_schweigen",
+      "de": "das Schweigen",
+      "en": "silence",
+      "pos": "noun",
+      "example_de": "Das Schweigen ist oft die dichteste Form der Sprache.",
+      "example_en": "Silence is often the densest form of language.",
+      "article": "das"
+    },
+    {
+      "id": "g_stille",
+      "de": "die Stille",
+      "en": "stillness",
+      "pos": "noun",
+      "example_de": "Der Gedanke braucht die Stille.",
+      "example_en": "Thought needs stillness.",
+      "article": "die"
+    },
+    {
+      "id": "g_sprachlosigkeit",
+      "de": "die Sprachlosigkeit",
+      "en": "speechlessness",
+      "pos": "noun",
+      "example_de": "Sprachlosigkeit ist ein Mangel, Schweigen eine Handlung.",
+      "example_en": "Speechlessness is a deficiency, silence an act.",
+      "article": "die"
+    },
+    {
+      "id": "g_beredt",
+      "de": "beredt",
+      "en": "eloquent",
+      "pos": "adjective",
+      "example_de": "Es gibt ein beredtes Schweigen.",
+      "example_en": "There is an eloquent silence."
+    },
+    {
+      "id": "g_trauer",
+      "de": "die Trauer",
+      "en": "grief",
+      "pos": "noun",
+      "example_de": "Das Schweigen der Trauer verlangt Anwesenheit.",
+      "example_en": "The silence of grief demands presence.",
+      "article": "die"
+    },
+    {
+      "id": "g_macht",
+      "de": "die Macht",
+      "en": "power",
+      "pos": "noun",
+      "example_de": "Schweigen kann ein Ausdruck von Macht sein.",
+      "example_en": "Silence can be an expression of power.",
+      "article": "die",
+      "plural": "die Mächte"
+    },
+    {
+      "id": "g_verantwortung",
+      "de": "die Verantwortung",
+      "en": "responsibility",
+      "pos": "noun",
+      "example_de": "Schweigen kann Verantwortung übernehmen.",
+      "example_en": "Silence can take on responsibility.",
+      "article": "die",
+      "plural": "die Verantwortungen"
+    },
+    {
+      "id": "g_mitschuldig",
+      "de": "mitschuldig",
+      "en": "complicit",
+      "pos": "adjective",
+      "example_de": "Ein solches Schweigen macht mitschuldig.",
+      "example_en": "Such silence makes one complicit."
+    },
+    {
+      "id": "g_ethik",
+      "de": "die Ethik",
+      "en": "ethics",
+      "pos": "noun",
+      "example_de": "Das führt zur Ethik des Schweigens.",
+      "example_en": "That leads to the ethics of silence.",
+      "article": "die"
+    },
+    {
+      "id": "g_weisheit",
+      "de": "die Weisheit",
+      "en": "wisdom",
+      "pos": "noun",
+      "example_de": "Nicht jedes Schweigen ist Weisheit.",
+      "example_en": "Not every silence is wisdom.",
+      "article": "die"
+    },
+    {
+      "id": "g_feigheit",
+      "de": "die Feigheit",
+      "en": "cowardice",
+      "pos": "noun",
+      "example_de": "Man verwechselt Klugheit mit Feigheit.",
+      "example_en": "One confuses prudence with cowardice.",
+      "article": "die"
+    },
+    {
+      "id": "g_klugheit",
+      "de": "die Klugheit",
+      "en": "prudence",
+      "pos": "noun",
+      "example_de": "Klugheit ist nicht dasselbe wie Feigheit.",
+      "example_en": "Prudence is not the same as cowardice.",
+      "article": "die"
+    },
+    {
+      "id": "g_pause",
+      "de": "die Pause",
+      "en": "pause",
+      "pos": "noun",
+      "example_de": "Die Pause ist Teil der Komposition.",
+      "example_en": "The pause is part of the composition.",
+      "article": "die",
+      "plural": "die Pausen"
+    },
+    {
+      "id": "g_leer",
+      "de": "leer",
+      "en": "empty",
+      "pos": "adjective",
+      "example_de": "Das Schweigen ist nicht leer.",
+      "example_en": "The silence is not empty."
+    },
+    {
+      "id": "g_rhetorik",
+      "de": "die Rhetorik",
+      "en": "rhetoric",
+      "pos": "noun",
+      "example_de": "In der Rhetorik liegt die Kunst im Weglassen.",
+      "example_en": "In rhetoric the art lies in omission.",
+      "article": "die"
+    },
+    {
+      "id": "g_ungesagt",
+      "de": "das Ungesagte",
+      "en": "the unsaid",
+      "pos": "noun",
+      "example_de": "Das Ungesagte trägt den Satz.",
+      "example_en": "The unsaid carries the sentence.",
+      "article": "das"
+    },
+    {
+      "id": "g_flucht",
+      "de": "die Flucht",
+      "en": "escape",
+      "pos": "noun",
+      "example_de": "Schweigen kann auch Flucht sein.",
+      "example_en": "Silence can also be an escape.",
+      "article": "die",
+      "plural": "die Fluchten"
+    },
+    {
+      "id": "g_grenze",
+      "de": "die Grenze",
+      "en": "limit",
+      "pos": "noun",
+      "example_de": "Da berühren wir die Grenze der Sprache.",
+      "example_en": "There we touch the limit of language.",
+      "article": "die",
+      "plural": "die Grenzen"
+    },
+    {
+      "id": "g_unsagbar",
+      "de": "das Unsagbare",
+      "en": "the unsayable",
+      "pos": "noun",
+      "example_de": "Man spricht über das Unsagbare.",
+      "example_en": "One speaks about the unsayable.",
+      "article": "das"
+    },
+    {
+      "id": "g_hoeflichkeit",
+      "de": "die Höflichkeit",
+      "en": "courtesy",
+      "pos": "noun",
+      "example_de": "Schweigen als Höflichkeit gegenüber dem Geheimnis.",
+      "example_en": "Silence as courtesy towards the secret.",
+      "article": "die"
+    },
+    {
+      "id": "g_achtung",
+      "de": "die Achtung",
+      "en": "regard",
+      "pos": "noun",
+      "example_de": "Schweigen als Form der Achtung.",
+      "example_en": "Silence as a form of regard.",
+      "article": "die"
+    },
+    {
+      "id": "g_distanz",
+      "de": "die Distanz",
+      "en": "distance",
+      "pos": "noun",
+      "example_de": "Zu viel Achtung kann in Distanz umschlagen.",
+      "example_en": "Too much regard can tip into distance.",
+      "article": "die",
+      "plural": "die Distanzen"
+    },
+    {
+      "id": "g_naehe",
+      "de": "die Nähe",
+      "en": "closeness",
+      "pos": "noun",
+      "example_de": "Nähe entsteht durch das Risiko des Wortes.",
+      "example_en": "Closeness arises through the risk of the word.",
+      "article": "die"
+    },
+    {
+      "id": "g_aufmerksamkeit",
+      "de": "die Aufmerksamkeit",
+      "en": "attentiveness",
+      "pos": "noun",
+      "example_de": "Wer zuhört, schweigt aus Aufmerksamkeit.",
+      "example_en": "Whoever listens is silent out of attentiveness.",
+      "article": "die"
+    },
+    {
+      "id": "g_haltung",
+      "de": "die Haltung",
+      "en": "attitude",
+      "pos": "noun",
+      "example_de": "Das ist eine Haltung, keine Technik.",
+      "example_en": "That is an attitude, not a technique.",
+      "article": "die",
+      "plural": "die Haltungen"
+    },
+    {
+      "id": "g_respekt",
+      "de": "der Respekt",
+      "en": "respect",
+      "pos": "noun",
+      "example_de": "Schweigen kann ein Zeichen von Respekt sein.",
+      "example_en": "Silence can be a sign of respect.",
+      "article": "der"
+    },
+    {
+      "id": "g_unhoeflichkeit",
+      "de": "die Unhöflichkeit",
+      "en": "rudeness",
+      "pos": "noun",
+      "example_de": "In anderen Kulturen gilt es als Unhöflichkeit.",
+      "example_en": "In other cultures it counts as rudeness.",
+      "article": "die"
+    },
+    {
+      "id": "g_einsicht",
+      "de": "die Einsicht",
+      "en": "insight",
+      "pos": "noun",
+      "example_de": "Am Ende bleibt eine Einsicht.",
+      "example_en": "In the end an insight remains.",
+      "article": "die",
+      "plural": "die Einsichten"
+    },
+    {
+      "id": "g_laerm",
+      "de": "der Lärm",
+      "en": "noise",
+      "pos": "noun",
+      "example_de": "Ohne Schweigen gäbe es nur Lärm.",
+      "example_en": "Without silence there would be only noise.",
+      "article": "der"
+    },
+    {
+      "id": "g_zwang",
+      "de": "der Zwang",
+      "en": "compulsion",
+      "pos": "noun",
+      "example_de": "Der Zwang zur Daueräußerung macht Schweigen verdächtig.",
+      "example_en": "The compulsion to constant utterance makes silence suspicious.",
+      "article": "der",
+      "plural": "die Zwänge"
+    },
+    {
+      "id": "g_vertrauen",
+      "de": "das Vertrauen",
+      "en": "trust",
+      "pos": "noun",
+      "example_de": "Wer gemeinsam schweigen kann, kennt Vertrauen.",
+      "example_en": "Whoever can be silent together knows trust.",
+      "article": "das"
+    },
+    {
+      "id": "g_beziehung",
+      "de": "die Beziehung",
+      "en": "relationship",
+      "pos": "noun",
+      "example_de": "Die Qualität einer Beziehung zeigt sich in Pausen.",
+      "example_en": "The quality of a relationship shows in pauses.",
+      "article": "die",
+      "plural": "die Beziehungen"
+    },
+    {
+      "id": "g_unrecht",
+      "de": "das Unrecht",
+      "en": "injustice",
+      "pos": "noun",
+      "example_de": "Es gibt ein Schweigen, das Unrecht deckt.",
+      "example_en": "There is a silence that covers injustice.",
+      "article": "das"
+    },
+    {
+      "id": "g_leiden",
+      "de": "leiden",
+      "en": "to suffer",
+      "pos": "verb",
+      "example_de": "Wo Menschen leiden, wird Schweigen zur Komplizenschaft.",
+      "example_en": "Where people suffer, silence becomes complicity."
+    },
+    {
+      "id": "g_komplizenschaft",
+      "de": "die Komplizenschaft",
+      "en": "complicity",
+      "pos": "noun",
+      "example_de": "Schweigen kann zur Komplizenschaft werden.",
+      "example_en": "Silence can become complicity.",
+      "article": "die",
+      "plural": "die Komplizenschaften"
+    },
+    {
+      "id": "g_beherrschen",
+      "de": "beherrschen",
+      "en": "to master",
+      "pos": "verb",
+      "example_de": "Man sollte das Schweigen beherrschen.",
+      "example_en": "One should master silence."
+    },
+    {
+      "id": "g_werkzeug",
+      "de": "das Werkzeug",
+      "en": "tool",
+      "pos": "noun",
+      "example_de": "Schweigen als Werkzeug, nicht als Gefängnis.",
+      "example_en": "Silence as a tool, not as a prison.",
+      "article": "das",
+      "plural": "die Werkzeuge"
+    },
+    {
+      "id": "g_gefangnis",
+      "de": "das Gefängnis",
+      "en": "prison",
+      "pos": "noun",
+      "example_de": "Schweigen darf kein Gefängnis werden.",
+      "example_en": "Silence must not become a prison.",
+      "article": "das",
+      "plural": "die Gefängnisse"
+    },
+    {
+      "id": "g_gedenken",
+      "de": "das Gedenken",
+      "en": "commemoration",
+      "pos": "noun",
+      "example_de": "Die Schweigeminute ist ein gemeinsames Gedenken.",
+      "example_en": "The minute of silence is a shared commemoration.",
+      "article": "das"
+    },
+    {
+      "id": "g_gedanke",
+      "de": "der Gedanke",
+      "en": "thought",
+      "pos": "noun",
+      "example_de": "Der Gedanke braucht die Stille.",
+      "example_en": "Thought needs stillness.",
+      "article": "der",
+      "plural": "die Gedanken"
+    }
+  ],
+  "meta": {
+    "authored": "human+assist",
+    "source_refs": [],
+    "est_seconds": 1200,
+    "version": 1
+  }
+}

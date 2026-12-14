@@ -1,0 +1,1583 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B2-03",
+  "level": "B2",
+  "title": {
+    "de": "Die Wohnungsbesichtigung",
+    "en": "The flat viewing"
+  },
+  "minutes": 16,
+  "scene": {
+    "setting_de": "Samstagvormittag in Berlin. Lena Berger besichtigt mit der Maklerin eine Dreizimmerwohnung und verhandelt später mit dem Vermieter über Preis und Bedingungen.",
+    "setting_en": "Saturday morning in Berlin. Lena Berger views a three-room flat with the agent and later negotiates price and terms with the landlord.",
+    "register": "neutral-formal",
+    "can_do_de": "Ich kann eine Wohnung besichtigen, Kosten und Unterlagen erklären, Mängel ansprechen und Vertragsbedingungen aushandeln.",
+    "can_do_en": "I can view a flat, explain costs and documents, raise defects and negotiate contract terms.",
+    "situation_tags": [
+      "housing",
+      "renting",
+      "negotiation",
+      "everyday"
+    ],
+    "grammar_focus": [
+      "passiv",
+      "nominalisierung",
+      "relativsatz",
+      "konnektoren"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "mieterin",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "maklerin",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "vermieter",
+      "voice": "de_older_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Samstagvormittag in Berlin. Die Mieterin Lena Berger besichtigt eine Dreizimmerwohnung mit der Maklerin.",
+      "translation": "Saturday morning in Berlin. The tenant Lena Berger is viewing a three-room flat with the agent.",
+      "pause_after_ms": 600,
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "maklerin",
+      "text": "Guten Tag, Frau Berger. Willkommen in der Wohnung. Sie wird gerade frisch renoviert.",
+      "translation": "Good day, Mrs Berger. Welcome to the flat. It is being freshly renovated.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_wohnung",
+        "g_renovieren"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "mieterin",
+      "text": "Guten Tag. Vielen Dank, dass Sie sich Zeit nehmen.",
+      "translation": "Good day. Thank you for taking the time.",
+      "pause_after_ms": 600,
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "maklerin",
+      "text": "Der Flur ist neu gestrichen, und die Küche wurde letztes Jahr modernisiert.",
+      "translation": "The hallway is freshly painted, and the kitchen was modernised last year.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_modernisieren"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "mieterin",
+      "text": "Das sieht gepflegt aus. Wie groß ist die Wohnung insgesamt?",
+      "translation": "That looks well kept. How big is the flat in total?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_wohnung"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was wurde in der Wohnung renoviert?",
+      "translation": "What was renovated in the flat?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "Der Flur wurde gestrichen und die Küche modernisiert."
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "maklerin",
+      "text": "Sie hat achtundsiebzig Quadratmeter und liegt im dritten Stock.",
+      "translation": "It has seventy-eight square metres and is on the third floor.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_quadratmeter",
+        "g_stock"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "mieterin",
+      "text": "Gibt es einen Aufzug? Ich wohne momentan im fünften Stock ohne Aufzug.",
+      "translation": "Is there a lift? I currently live on the fifth floor without a lift.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_aufzug",
+        "g_stock"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "maklerin",
+      "text": "Leider nicht, aber das Treppenhaus ist hell und gut belüftet.",
+      "translation": "Unfortunately not, but the stairwell is bright and well ventilated.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_treppenhaus"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Passiv Präsens: Die Wohnung wird renoviert. Das Partizip steht am Satzende.",
+      "translation": "Passive present: The flat is being renovated. The participle stands at the end of the clause.",
+      "speed": 0.97,
+      "pause_after_ms": 500,
+      "skippable": true,
+      "id": "s010"
+    },
+    {
+      "type": "echo",
+      "speaker": "maklerin",
+      "text": "Die Wohnung wird gerade frisch renoviert.",
+      "translation": "The flat is being freshly renovated.",
+      "repeat": 2,
+      "speed": 0.9,
+      "pause_after_ms": 1100,
+      "id": "s011"
+    },
+    {
+      "type": "drill",
+      "speaker": "mieterin",
+      "text": "Wie groß ist die Wohnung insgesamt?",
+      "translation": "How big is the flat in total?",
+      "repeat": 2,
+      "speed": 0.9,
+      "pause_after_ms": 900,
+      "id": "s012"
+    },
+    {
+      "type": "line",
+      "speaker": "mieterin",
+      "text": "Wie werden die Räume beheizt?",
+      "translation": "How are the rooms heated?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_beheizen"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "maklerin",
+      "text": "Mit einer Gasheizung. Die Fenster wurden 2020 ausgetauscht, sodass die Energiekosten niedrig bleiben.",
+      "translation": "With a gas heating system. The windows were replaced in 2020, so the energy costs stay low.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_gasheizung",
+        "g_sodass"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie wird die Wohnung beheizt?",
+      "translation": "How is the flat heated?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "mit einer Gasheizung"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "mieterin",
+      "text": "Und wie hoch sind die monatlichen Nebenkosten?",
+      "translation": "And how high are the monthly utility costs?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_nebenkosten"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "maklerin",
+      "text": "Die Kaltmiete beträgt neunhundert Euro, die Nebenkosten etwa zweihundert.",
+      "translation": "The base rent is nine hundred euros, the utilities about two hundred.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_kaltmiete",
+        "g_nebenkosten"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "mieterin",
+      "text": "Das liegt etwas über meinem Budget. Ist der Preis verhandelbar?",
+      "translation": "That is slightly over my budget. Is the price negotiable?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_budget",
+        "g_verhandelbar"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "maklerin",
+      "text": "Der Vermieter ist flexibel, wenn die Bonität stimmt.",
+      "translation": "The landlord is flexible if the credit rating is good.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_vermieter",
+        "g_bonitaet"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie hoch ist die Kaltmiete?",
+      "translation": "How high is the base rent?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "neunhundert Euro"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Nominalisierung: renovieren wird zu die Renovierung, beheizen zu die Beheizung.",
+      "translation": "Nominalisation: renovieren becomes die Renovierung, beheizen becomes die Beheizung.",
+      "speed": 0.97,
+      "pause_after_ms": 500,
+      "skippable": true,
+      "id": "s021"
+    },
+    {
+      "type": "drill",
+      "speaker": "mieterin",
+      "text": "Ist der Preis verhandelbar?",
+      "translation": "Is the price negotiable?",
+      "repeat": 2,
+      "speed": 0.9,
+      "pause_after_ms": 900,
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "mieterin",
+      "text": "Welche Unterlagen werden für die Bewerbung benötigt?",
+      "translation": "Which documents are needed for the application?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_unterlagen",
+        "g_bewerbung"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "maklerin",
+      "text": "Eine Schufa-Auskunft, die letzten drei Gehaltsnachweise und eine Bescheinigung über Mietschuldenfreiheit.",
+      "translation": "A Schufa credit report, the last three payslips and a certificate of no rent arrears.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_schufa",
+        "g_gehaltsnachweis"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "mieterin",
+      "text": "Die kann ich besorgen. Wie hoch ist die Kaution?",
+      "translation": "I can get those. How high is the deposit?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_kaution"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "maklerin",
+      "text": "Drei Nettokaltmieten, also zweitausendsiebenhundert Euro.",
+      "translation": "Three months' net rent, that is two thousand seven hundred euros.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_kaution",
+        "g_kaltmiete"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Unterlagen braucht Lena für die Bewerbung?",
+      "translation": "Which documents does Lena need for the application?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "Schufa-Auskunft, Gehaltsnachweise und eine Bescheinigung über Mietschuldenfreiheit."
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "mieterin",
+      "text": "Das ist üblich. Darf ich die Wohnung allein noch einmal ansehen?",
+      "translation": "That is standard. May I look at the flat on my own once more?",
+      "pause_after_ms": 600,
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "maklerin",
+      "text": "Natürlich. Ich warte hier im Flur.",
+      "translation": "Of course. I'll wait here in the hallway.",
+      "pause_after_ms": 600,
+      "id": "s029"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Lena geht durch die Zimmer und entdeckt einen Wasserschaden an der Decke.",
+      "translation": "Lena walks through the rooms and discovers water damage on the ceiling.",
+      "pause_after_ms": 600,
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "mieterin",
+      "text": "Entschuldigung, hier ist ein Fleck an der Decke. Wurde der Schaden schon repariert?",
+      "translation": "Excuse me, there is a stain on the ceiling. Has the damage been repaired yet?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_wasserschaden",
+        "g_decke"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "maklerin",
+      "text": "Das wird nächste Woche behoben. Der Vermieter hat bereits einen Handwerker beauftragt.",
+      "translation": "That will be fixed next week. The landlord has already commissioned a tradesman.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_handwerker",
+        "g_beauftragen",
+        "g_vermieter"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was entdeckt Lena an der Decke?",
+      "translation": "What does Lena discover on the ceiling?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "einen Wasserschaden"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Relativsatz: der Fleck, der an der Decke ist; der Schaden, der repariert wird.",
+      "translation": "Relative clause: the stain that is on the ceiling; the damage that is being repaired.",
+      "speed": 0.97,
+      "pause_after_ms": 500,
+      "skippable": true,
+      "id": "s034"
+    },
+    {
+      "type": "drill",
+      "speaker": "maklerin",
+      "text": "Der Schaden wird nächste Woche behoben.",
+      "translation": "The damage will be fixed next week.",
+      "repeat": 2,
+      "speed": 0.9,
+      "pause_after_ms": 900,
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "mieterin",
+      "text": "Und wie ist es mit Haustieren? Ich habe eine kleine Katze.",
+      "translation": "And what about pets? I have a small cat.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_haustier"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "maklerin",
+      "text": "Katzen sind erlaubt, Hunde nur mit Zustimmung des Vermieters.",
+      "translation": "Cats are allowed, dogs only with the landlord's consent.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_zustimmung",
+        "g_vermieter"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "mieterin",
+      "text": "Darf ich die Wohnung untervermieten, falls ich längere Zeit verreise?",
+      "translation": "May I sublet the flat if I travel for a longer period?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_untervermieten"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "maklerin",
+      "text": "Untervermietung muss beantragt werden. Ohne Genehmigung ist sie nicht gestattet.",
+      "translation": "Subletting must be applied for. Without permission it is not allowed.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_untervermieten",
+        "g_genehmigung"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sind Hunde ohne Weiteres erlaubt?",
+      "translation": "Are dogs allowed without further ado?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "Nein, nur mit Zustimmung des Vermieters."
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "mieterin",
+      "text": "Verstehe. Wann könnte ich einziehen?",
+      "translation": "I see. When could I move in?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_einziehen"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "maklerin",
+      "text": "Zum ersten des nächsten Monats, sofern der Vertrag bis Freitag unterschrieben ist.",
+      "translation": "On the first of next month, provided the contract is signed by Friday.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_sofern",
+        "g_vertrag",
+        "g_unterschreiben"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "line",
+      "speaker": "mieterin",
+      "text": "Das ist knapp, aber machbar. Könnte ich den Vermieter kurz sprechen?",
+      "translation": "That is tight, but doable. Could I speak to the landlord briefly?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_vermieter"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "maklerin",
+      "text": "Er kommt in zehn Minuten vorbei. Warten Sie bitte im Treppenhaus.",
+      "translation": "He'll stop by in ten minutes. Please wait in the stairwell.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_treppenhaus"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Kurze Zeit später trifft Lena den Vermieter, Herrn Krüger.",
+      "translation": "Shortly afterwards Lena meets the landlord, Mr Krüger.",
+      "pause_after_ms": 600,
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "vermieter",
+      "text": "Guten Tag, Frau Berger. Die Maklerin hat mir von Ihrem Interesse erzählt.",
+      "translation": "Good day, Mrs Berger. The agent told me about your interest.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_maklerin"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "mieterin",
+      "text": "Guten Tag. Die Wohnung gefällt mir sehr, obwohl sie etwas teuer ist.",
+      "translation": "Good day. I like the flat very much, although it is a little expensive.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_obwohl",
+        "g_wohnung"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "vermieter",
+      "text": "Der Preis spiegelt die Lage und die Sanierung wider.",
+      "translation": "The price reflects the location and the refurbishment.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_lage",
+        "g_sanierung"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "mieterin",
+      "text": "Könnten Sie beim Preis etwas entgegenkommen, wenn ich einen Zweijahresvertrag unterschreibe?",
+      "translation": "Could you come down a little on the price if I sign a two-year contract?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_entgegenkommen",
+        "g_vertrag",
+        "g_unterschreiben"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "vermieter",
+      "text": "Wenn Sie zwei Jahre bleiben, lasse ich mich auf achthundertfünfzig Euro ein.",
+      "translation": "If you stay two years, I'll agree to eight hundred and fifty euros.",
+      "pause_after_ms": 600,
+      "id": "s050"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bietet Lena im Gegenzug für einen niedrigeren Preis an?",
+      "translation": "What does Lena offer in return for a lower price?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "einen Zweijahresvertrag"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Konzessivsatz mit obwohl: Die Wohnung gefällt mir, obwohl sie teuer ist.",
+      "translation": "Concessive clause with obwohl: I like the flat, although it is expensive.",
+      "speed": 0.97,
+      "pause_after_ms": 500,
+      "skippable": true,
+      "id": "s052"
+    },
+    {
+      "type": "echo",
+      "speaker": "vermieter",
+      "text": "Der Preis spiegelt die Lage und die Sanierung wider.",
+      "translation": "The price reflects the location and the refurbishment.",
+      "repeat": 2,
+      "speed": 0.9,
+      "pause_after_ms": 1100,
+      "id": "s053"
+    },
+    {
+      "type": "drill",
+      "speaker": "mieterin",
+      "text": "Könnten Sie beim Preis etwas entgegenkommen?",
+      "translation": "Could you come down a little on the price?",
+      "repeat": 2,
+      "speed": 0.9,
+      "pause_after_ms": 900,
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "vermieter",
+      "text": "Allerdings muss der Wasserschaden vorher behoben sein. Das ist Bedingung.",
+      "translation": "However, the water damage must be fixed beforehand. That is a condition.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_wasserschaden",
+        "g_bedingung"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "line",
+      "speaker": "mieterin",
+      "text": "Selbstverständlich. Dann warte ich auf Ihre Bestätigung.",
+      "translation": "Of course. Then I'll wait for your confirmation.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_bestaetigung"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "line",
+      "speaker": "vermieter",
+      "text": "Sie erhalten sie bis Montag per E-Mail.",
+      "translation": "You'll receive it by Monday by email.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_bestaetigung"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wann bekommt Lena die Bestätigung?",
+      "translation": "When does Lena get the confirmation?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "bis Montag per E-Mail"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was muss vor Vertragsabschluss behoben werden?",
+      "translation": "What must be fixed before the contract is signed?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "der Wasserschaden an der Decke"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie lange will Lena bleiben, um den Preis zu senken?",
+      "translation": "How long will Lena stay to lower the price?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "zwei Jahre"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Haustiere sind erlaubt?",
+      "translation": "Which pets are allowed?",
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400,
+      "answers": [
+        "Katzen; Hunde nur mit Zustimmung des Vermieters."
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Zusammenfassung: Passiv, Nominalisierung und Konnektoren wie obwohl, sodass und sofern.",
+      "translation": "Summary: passive, nominalisation and connectors such as obwohl, sodass and sofern.",
+      "speed": 0.97,
+      "pause_after_ms": 500,
+      "skippable": true,
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "mieterin",
+      "text": "Vielen Dank für das Gespräch. Ich freue mich auf Ihre Nachricht.",
+      "translation": "Thank you for the conversation. I look forward to your message.",
+      "pause_after_ms": 600,
+      "id": "s063"
+    },
+    {
+      "type": "line",
+      "speaker": "vermieter",
+      "text": "Bis Montag, Frau Berger.",
+      "translation": "Until Monday, Mrs Berger.",
+      "pause_after_ms": 600,
+      "id": "s064"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Wohnung",
+      "translation": "the flat",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wohnung"
+      ],
+      "id": "s065"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "renovieren",
+      "translation": "to renovate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_renovieren"
+      ],
+      "id": "s066"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "modernisieren",
+      "translation": "to modernise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_modernisieren"
+      ],
+      "id": "s067"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Quadratmeter",
+      "translation": "the square metres",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_quadratmeter"
+      ],
+      "id": "s068"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Stock",
+      "translation": "the floor / storey",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_stock"
+      ],
+      "id": "s069"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Aufzug",
+      "translation": "the lift",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_aufzug"
+      ],
+      "id": "s070"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Treppenhaus",
+      "translation": "the stairwell",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_treppenhaus"
+      ],
+      "id": "s071"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "beheizen",
+      "translation": "to heat",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_beheizen"
+      ],
+      "id": "s072"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gasheizung",
+      "translation": "the gas heating",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_gasheizung"
+      ],
+      "id": "s073"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Nebenkosten",
+      "translation": "the utility costs",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_nebenkosten"
+      ],
+      "id": "s074"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Kaltmiete",
+      "translation": "the base rent",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kaltmiete"
+      ],
+      "id": "s075"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Budget",
+      "translation": "the budget",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_budget"
+      ],
+      "id": "s076"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "verhandelbar",
+      "translation": "negotiable",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verhandelbar"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Bonität",
+      "translation": "the credit rating",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_bonitaet"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Unterlagen",
+      "translation": "the documents",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_unterlagen"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Bewerbung",
+      "translation": "the application",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_bewerbung"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Schufa-Auskunft",
+      "translation": "the Schufa credit report",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_schufa"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Gehaltsnachweis",
+      "translation": "the payslip",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_gehaltsnachweis"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Kaution",
+      "translation": "the deposit",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kaution"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Wasserschaden",
+      "translation": "the water damage",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wasserschaden"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Decke",
+      "translation": "the ceiling",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_decke"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Handwerker",
+      "translation": "the tradesman",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_handwerker"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "beauftragen",
+      "translation": "to commission",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_beauftragen"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Haustier",
+      "translation": "the pet",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_haustier"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Zustimmung",
+      "translation": "the consent",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zustimmung"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "untervermieten",
+      "translation": "to sublet",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_untervermieten"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Genehmigung",
+      "translation": "the permission",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_genehmigung"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "einziehen",
+      "translation": "to move in",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_einziehen"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Vertrag",
+      "translation": "the contract",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vertrag"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "unterschreiben",
+      "translation": "to sign",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_unterschreiben"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "obwohl",
+      "translation": "although",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_obwohl"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "entgegenkommen",
+      "translation": "to come towards / to accommodate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_entgegenkommen"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Sanierung",
+      "translation": "the refurbishment",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sanierung"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Lage",
+      "translation": "the location",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lage"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Bedingung",
+      "translation": "the condition",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_bedingung"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Bestätigung",
+      "translation": "the confirmation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_bestaetigung"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Vermieter",
+      "translation": "the landlord",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vermieter"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Maklerin",
+      "translation": "the estate agent",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_maklerin"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "sodass",
+      "translation": "so that",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sodass"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "sofern",
+      "translation": "provided that",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sofern"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute hast du gelernt: eine Wohnung besichtigen, Kosten und Vertragsbedingungen verhandeln und das Passiv verwenden.",
+      "translation": "Today you learned: viewing a flat, negotiating costs and contract terms, and using the passive.",
+      "pause_after_ms": 700,
+      "id": "s105"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_wohnung",
+      "de": "die Wohnung",
+      "en": "the flat",
+      "pos": "noun",
+      "example_de": "Die Wohnung ist achtundsiebzig Quadratmeter groß.",
+      "example_en": "The flat is seventy-eight square metres.",
+      "article": "die",
+      "plural": "die Wohnungen"
+    },
+    {
+      "id": "g_renovieren",
+      "de": "renovieren",
+      "en": "to renovate",
+      "pos": "verb",
+      "example_de": "Die Wohnung wird gerade renoviert.",
+      "example_en": "The flat is being renovated."
+    },
+    {
+      "id": "g_modernisieren",
+      "de": "modernisieren",
+      "en": "to modernise",
+      "pos": "verb",
+      "example_de": "Die Küche wurde letztes Jahr modernisiert.",
+      "example_en": "The kitchen was modernised last year."
+    },
+    {
+      "id": "g_quadratmeter",
+      "de": "die Quadratmeter",
+      "en": "the square metres",
+      "pos": "noun",
+      "example_de": "Die Wohnung hat achtundsiebzig Quadratmeter.",
+      "example_en": "The flat has seventy-eight square metres.",
+      "article": "die",
+      "plural": "die Quadratmeter"
+    },
+    {
+      "id": "g_stock",
+      "de": "der Stock",
+      "en": "the floor / storey",
+      "pos": "noun",
+      "example_de": "Sie liegt im dritten Stock.",
+      "example_en": "It is on the third floor.",
+      "article": "der",
+      "plural": "die Stockwerke"
+    },
+    {
+      "id": "g_aufzug",
+      "de": "der Aufzug",
+      "en": "the lift",
+      "pos": "noun",
+      "example_de": "Gibt es einen Aufzug?",
+      "example_en": "Is there a lift?",
+      "article": "der",
+      "plural": "die Aufzüge"
+    },
+    {
+      "id": "g_treppenhaus",
+      "de": "das Treppenhaus",
+      "en": "the stairwell",
+      "pos": "noun",
+      "example_de": "Das Treppenhaus ist hell und gut belüftet.",
+      "example_en": "The stairwell is bright and well ventilated.",
+      "article": "das",
+      "plural": "die Treppenhäuser"
+    },
+    {
+      "id": "g_beheizen",
+      "de": "beheizen",
+      "en": "to heat",
+      "pos": "verb",
+      "example_de": "Wie werden die Räume beheizt?",
+      "example_en": "How are the rooms heated?"
+    },
+    {
+      "id": "g_gasheizung",
+      "de": "die Gasheizung",
+      "en": "the gas heating",
+      "pos": "noun",
+      "example_de": "Die Wohnung wird mit einer Gasheizung beheizt.",
+      "example_en": "The flat is heated with a gas heating system.",
+      "article": "die",
+      "plural": "die Gasheizungen"
+    },
+    {
+      "id": "g_nebenkosten",
+      "de": "die Nebenkosten",
+      "en": "the utility costs",
+      "pos": "noun",
+      "example_de": "Die Nebenkosten betragen etwa zweihundert Euro.",
+      "example_en": "The utility costs are about two hundred euros.",
+      "article": "die",
+      "plural": "die Nebenkosten"
+    },
+    {
+      "id": "g_kaltmiete",
+      "de": "die Kaltmiete",
+      "en": "the base rent",
+      "pos": "noun",
+      "example_de": "Die Kaltmiete beträgt neunhundert Euro.",
+      "example_en": "The base rent is nine hundred euros.",
+      "article": "die",
+      "plural": "die Kaltmieten"
+    },
+    {
+      "id": "g_budget",
+      "de": "das Budget",
+      "en": "the budget",
+      "pos": "noun",
+      "example_de": "Das liegt über meinem Budget.",
+      "example_en": "That is over my budget.",
+      "article": "das",
+      "plural": "die Budgets"
+    },
+    {
+      "id": "g_verhandelbar",
+      "de": "verhandelbar",
+      "en": "negotiable",
+      "pos": "adjective",
+      "example_de": "Ist der Preis verhandelbar?",
+      "example_en": "Is the price negotiable?"
+    },
+    {
+      "id": "g_bonitaet",
+      "de": "die Bonität",
+      "en": "the credit rating",
+      "pos": "noun",
+      "example_de": "Der Vermieter prüft die Bonität.",
+      "example_en": "The landlord checks the credit rating.",
+      "article": "die"
+    },
+    {
+      "id": "g_unterlagen",
+      "de": "die Unterlagen",
+      "en": "the documents",
+      "pos": "noun",
+      "example_de": "Welche Unterlagen werden benötigt?",
+      "example_en": "Which documents are needed?",
+      "article": "die",
+      "plural": "die Unterlagen"
+    },
+    {
+      "id": "g_bewerbung",
+      "de": "die Bewerbung",
+      "en": "the application",
+      "pos": "noun",
+      "example_de": "Für die Bewerbung brauche ich Unterlagen.",
+      "example_en": "I need documents for the application.",
+      "article": "die",
+      "plural": "die Bewerbungen"
+    },
+    {
+      "id": "g_schufa",
+      "de": "die Schufa-Auskunft",
+      "en": "the Schufa credit report",
+      "pos": "noun",
+      "example_de": "Eine Schufa-Auskunft ist Pflicht.",
+      "example_en": "A Schufa report is mandatory.",
+      "article": "die",
+      "plural": "die Schufa-Auskünfte"
+    },
+    {
+      "id": "g_gehaltsnachweis",
+      "de": "der Gehaltsnachweis",
+      "en": "the payslip",
+      "pos": "noun",
+      "example_de": "Bitte senden Sie drei Gehaltsnachweise.",
+      "example_en": "Please send three payslips.",
+      "article": "der",
+      "plural": "die Gehaltsnachweise"
+    },
+    {
+      "id": "g_kaution",
+      "de": "die Kaution",
+      "en": "the deposit",
+      "pos": "noun",
+      "example_de": "Die Kaution beträgt drei Nettokaltmieten.",
+      "example_en": "The deposit is three months' net rent.",
+      "article": "die",
+      "plural": "die Kautionen"
+    },
+    {
+      "id": "g_wasserschaden",
+      "de": "der Wasserschaden",
+      "en": "the water damage",
+      "pos": "noun",
+      "example_de": "An der Decke ist ein Wasserschaden.",
+      "example_en": "There is water damage on the ceiling.",
+      "article": "der",
+      "plural": "die Wasserschäden"
+    },
+    {
+      "id": "g_decke",
+      "de": "die Decke",
+      "en": "the ceiling",
+      "pos": "noun",
+      "example_de": "Der Fleck ist an der Decke.",
+      "example_en": "The stain is on the ceiling.",
+      "article": "die",
+      "plural": "die Decken"
+    },
+    {
+      "id": "g_handwerker",
+      "de": "der Handwerker",
+      "en": "the tradesman",
+      "pos": "noun",
+      "example_de": "Ein Handwerker behebt den Schaden.",
+      "example_en": "A tradesman fixes the damage.",
+      "article": "der",
+      "plural": "die Handwerker"
+    },
+    {
+      "id": "g_beauftragen",
+      "de": "beauftragen",
+      "en": "to commission",
+      "pos": "verb",
+      "example_de": "Der Vermieter hat einen Handwerker beauftragt.",
+      "example_en": "The landlord commissioned a tradesman."
+    },
+    {
+      "id": "g_haustier",
+      "de": "das Haustier",
+      "en": "the pet",
+      "pos": "noun",
+      "example_de": "Haustiere sind teilweise erlaubt.",
+      "example_en": "Pets are partly allowed.",
+      "article": "das",
+      "plural": "die Haustiere"
+    },
+    {
+      "id": "g_zustimmung",
+      "de": "die Zustimmung",
+      "en": "the consent",
+      "pos": "noun",
+      "example_de": "Hunde nur mit Zustimmung des Vermieters.",
+      "example_en": "Dogs only with the landlord's consent.",
+      "article": "die",
+      "plural": "die Zustimmungen"
+    },
+    {
+      "id": "g_untervermieten",
+      "de": "untervermieten",
+      "en": "to sublet",
+      "pos": "verb",
+      "example_de": "Darf ich die Wohnung untervermieten?",
+      "example_en": "May I sublet the flat?"
+    },
+    {
+      "id": "g_genehmigung",
+      "de": "die Genehmigung",
+      "en": "the permission",
+      "pos": "noun",
+      "example_de": "Ohne Genehmigung ist Untervermietung verboten.",
+      "example_en": "Without permission, subletting is forbidden.",
+      "article": "die",
+      "plural": "die Genehmigungen"
+    },
+    {
+      "id": "g_einziehen",
+      "de": "einziehen",
+      "en": "to move in",
+      "pos": "verb",
+      "example_de": "Wann kann ich einziehen?",
+      "example_en": "When can I move in?"
+    },
+    {
+      "id": "g_vertrag",
+      "de": "der Vertrag",
+      "en": "the contract",
+      "pos": "noun",
+      "example_de": "Der Vertrag muss bis Freitag unterschrieben sein.",
+      "example_en": "The contract must be signed by Friday.",
+      "article": "der",
+      "plural": "die Verträge"
+    },
+    {
+      "id": "g_unterschreiben",
+      "de": "unterschreiben",
+      "en": "to sign",
+      "pos": "verb",
+      "example_de": "Ich unterschreibe den Vertrag morgen.",
+      "example_en": "I'll sign the contract tomorrow."
+    },
+    {
+      "id": "g_obwohl",
+      "de": "obwohl",
+      "en": "although",
+      "pos": "conjunction",
+      "example_de": "Die Wohnung gefällt mir, obwohl sie teuer ist.",
+      "example_en": "I like the flat, although it is expensive."
+    },
+    {
+      "id": "g_entgegenkommen",
+      "de": "entgegenkommen",
+      "en": "to accommodate / to come towards",
+      "pos": "verb",
+      "example_de": "Könnten Sie beim Preis entgegenkommen?",
+      "example_en": "Could you come down on the price?"
+    },
+    {
+      "id": "g_sanierung",
+      "de": "die Sanierung",
+      "en": "the refurbishment",
+      "pos": "noun",
+      "example_de": "Der Preis spiegelt die Sanierung wider.",
+      "example_en": "The price reflects the refurbishment.",
+      "article": "die",
+      "plural": "die Sanierungen"
+    },
+    {
+      "id": "g_lage",
+      "de": "die Lage",
+      "en": "the location",
+      "pos": "noun",
+      "example_de": "Die Lage ist zentral und ruhig.",
+      "example_en": "The location is central and quiet.",
+      "article": "die",
+      "plural": "die Lagen"
+    },
+    {
+      "id": "g_bedingung",
+      "de": "die Bedingung",
+      "en": "the condition",
+      "pos": "noun",
+      "example_de": "Das ist eine Bedingung des Vertrags.",
+      "example_en": "That is a condition of the contract.",
+      "article": "die",
+      "plural": "die Bedingungen"
+    },
+    {
+      "id": "g_bestaetigung",
+      "de": "die Bestätigung",
+      "en": "the confirmation",
+      "pos": "noun",
+      "example_de": "Sie erhalten die Bestätigung bis Montag.",
+      "example_en": "You'll receive the confirmation by Monday.",
+      "article": "die",
+      "plural": "die Bestätigungen"
+    },
+    {
+      "id": "g_vermieter",
+      "de": "der Vermieter",
+      "en": "the landlord",
+      "pos": "noun",
+      "example_de": "Der Vermieter ist heute vor Ort.",
+      "example_en": "The landlord is on site today.",
+      "article": "der",
+      "plural": "die Vermieter"
+    },
+    {
+      "id": "g_maklerin",
+      "de": "die Maklerin",
+      "en": "the estate agent",
+      "pos": "noun",
+      "example_de": "Die Maklerin zeigt die Wohnung.",
+      "example_en": "The estate agent shows the flat.",
+      "article": "die",
+      "plural": "die Maklerinnen"
+    },
+    {
+      "id": "g_sodass",
+      "de": "sodass",
+      "en": "so that",
+      "pos": "conjunction",
+      "example_de": "Die Fenster wurden erneuert, sodass die Kosten sinken.",
+      "example_en": "The windows were renewed, so the costs fall."
+    },
+    {
+      "id": "g_sofern",
+      "de": "sofern",
+      "en": "provided that",
+      "pos": "conjunction",
+      "example_de": "Sofern der Vertrag passt, ziehe ich ein.",
+      "example_en": "Provided the contract fits, I'll move in."
+    }
+  ],
+  "meta": {
+    "authored": "human+assist",
+    "source_refs": [],
+    "est_seconds": 960,
+    "version": 1
+  }
+}

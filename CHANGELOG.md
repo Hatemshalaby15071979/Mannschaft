@@ -23,8 +23,13 @@ are `v6.0.0` and `v6.0.1`, both dated 2026-11-21.
   grammar focus `seit` + dative, modal verbs and `wenn`-clauses. Derived artifacts
   regenerated for all 15 lessons (15 card decks, 685-entry dictionary seed, 15-entry
   media manifest). `make validate --all` → 15 lessons 0/0; `make check` → 237 passed.
+- **B2-03, C1-03 and C2-03 authored** at full §9.1 depth: B2-03 "Die Wohnungsbesichtigung"
+  (105 segments), C1-03 "Die Übersetzerin" (95 segments) and C2-03 "Über das Schweigen"
+  (121 segments), each with 40 glossary entries and 8+ comprehension checks. Derived
+  artifacts regenerated for all 18 lessons (18 card decks, 789-entry dictionary seed,
+  18-entry media manifest). `make validate --all` → 18 lessons 0/0; `make check` → 240 passed.
 - **Root portfolio README.md** updated: Mannschaft added to featured systems table
-  with verified evidence (234 tests, 12 lessons 0/0 validation, v6.0.1 release).
+  with verified evidence (240 tests, 18 lessons 0/0 validation, v6.0.1 release).
 
 ### Changed
 

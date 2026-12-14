@@ -230,3 +230,56 @@ Left undone: B2-03, C1-03, C2-03 remain for later landings; B1-03 audio not rend
 
 Sensitive: `git commit` and `git push origin main` per the sync policy; no force push,
 no secrets.
+
+## [2026-12-14 09:31 EET] — Deepseek (CodeBuddy Code), B2-03/C1-03/C2-03 authoring
+
+STATUS: SIGN-IN (work in progress)
+
+Task: Author the three remaining ladder lessons — B2-03 (Wohnungsbesichtigung),
+C1-03 (Die Übersetzerin) and C2-03 (Über das Schweigen) — at full §9.1 depth, regenerate
+the derived artifacts, run every gate, and update the Mannschaft and workspace docs.
+
+Touched: Will create `content/lessons/{B2-03,C1-03,C2-03}.lesson.json`; regenerate
+`content/cards/*.json`, `content/dictionary/seed.json` and `content/lesson_media.json`;
+update `STATUS.md`, `CHANGELOG.md`, this ledger, and the workspace root `agents.md`.
+
+Why: The owner's 2026-12-14 override resumed M10; B1-03 landed and the remaining three
+rungs complete this 18-lesson tranche. Scenarios are chosen to avoid the existing pilots
+(B2-02 salary, C1-01 strategy, C1-02 supplier, C2-01 irony, C2-02 literary dialogue).
+
+Verification: Planned — `python -m v5 validate --all` (all lessons 0/0), `make check`,
+`scripts/check_root_docs.py`.
+
+Left undone: the remaining 54 lessons toward 72 (M10) come after this tranche.
+
+Sensitive: `git commit`, `git push origin main`, and the workspace `agents.md` edit; no
+force push, no secrets.
+
+## [2026-12-14 09:35 EET] — Deepseek (CodeBuddy Code), B2-03/C1-03/C2-03 authoring
+
+STATUS: SIGN-OUT (landing complete)
+
+Task: Author B2-03, C1-03 and C2-03 at full §9.1 depth, regenerate the derived artifacts,
+run every gate, and update the docs. Done.
+
+Touched: `content/lessons/B2-03.lesson.json` (105 segments), `C1-03.lesson.json` (95
+segments) and `C2-03.lesson.json` (121 segments), each with 40 glossary entries; regenerated
+`content/cards/*.json` (18 decks), `content/dictionary/seed.json` (789 entries) and
+`content/lesson_media.json` (18 lessons); `STATUS.md` (18/72 + M10 row); `CHANGELOG.md`
+(new bullet); this ledger. The workspace root `agents.md` and the portfolio `README.md`
+are updated in the same landing.
+
+Why: This completes the six-lesson tranche begun with A1-03/A2-03/B1-03. Scenarios were
+chosen to avoid the existing pilots: B2-03 flat viewing (passive/nominalisation), C1-03
+translator interview (nominal style/Konjunktiv II), C2-03 silence (stylistics/nuance).
+
+Verification: `python -m v5 validate --all` → 18 lessons, 0 errors, 0 warnings;
+`make check` → ruff "All checks passed!" and pytest **240 passed**;
+`scripts/check_root_docs.py` → "OK — Mannschaft/ holds only the GOVERNANCE.md section 2
+set". Audio was not rendered (VoiceStudio optional; rendered audio is git-ignored and each
+lesson serves its corpus clip or the honest rendered-audio fallback).
+
+Left undone: the remaining 54 lessons toward 72 (M10) after this tranche.
+
+Sensitive: `git commit`, `git push origin main`, and workspace/portfolio doc edits; no
+force push, no secrets.
