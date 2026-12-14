@@ -29,9 +29,9 @@
 ## What this is and why it's here
 
 Mannschaft is a single-user, localhost, listening-first German learning app for
-A1–C2: twelve hand-authored pilot lessons, six German TTS voices, rendered audio
-with measured timelines, a YouTube clip per lesson, sentence cards, and an
-offline-capable PWA.
+A1–C2: eighteen hand-authored lessons (three per level), six German TTS voices,
+rendered audio with measured timelines for twelve of them, a YouTube clip per
+lesson, sentence cards, and an offline-capable PWA.
 
 It exists because listening input is the scarcest resource for a self-learner.
 Everything runs on your own machine: `127.0.0.1:8766`, nothing phones home,
@@ -46,12 +46,12 @@ record live here.
 
 | Fact | State |
 |---|---|
-| Lessons | **12** (2 per level, A1–C2), 55–141 segments each, authored by hand |
-| Audio | Rendered and verified for all 12 (`content/audio/`, ~251 MB, not in git) |
+| Lessons | **18** (3 per level, A1–C2), 49–141 segments each, authored by hand |
+| Audio | Rendered and verified for **12 of 18** (`content/audio/`, ~251 MB, not in git); A1-03, A2-03, B1-03, B2-03, C1-03, C2-03 await a VoiceStudio render |
 | Corpus | 790 scored candidate clips from Easy German, **synthetic/uneven** (A1 has 3, B2 has 455) |
-| Voices | Six VoiceStudio design profiles; VoiceStudio is **optional** for daily learning |
-| Scale-out | M10 (72 lessons) and M11 (release) are **deferred** by the 2026-11-18 pilot decision |
-| Dictionary | Local seed built from the lessons' own glossaries (542 entries) + outbound links only |
+| Voices | Six VoiceStudio design profiles; needed only for the six lessons not yet rendered |
+| Scale-out | M10 (72 lessons) **in progress**: 18/72 authored; M11 release deferred |
+| Dictionary | Local seed built from the lessons' own glossaries (789 entries) + outbound links only |
 | Certification | None. This is not a certified course and does not claim to be |
 
 The app is additive over the original eight-screen build: those screens, `/api/render`,
@@ -86,8 +86,9 @@ pip install -e '.[dev]'
 make serve
 ```
 
-The full zip adds `content/audio/` and the corpus working files. Everything
-plays immediately; VoiceStudio is not needed.
+The full zip adds `content/audio/` and the corpus working files. The twelve
+lessons with rendered audio (A1-01…C2-02) play immediately; VoiceStudio is not
+needed for them. The six `-03` lessons still need one render each.
 
 ### From source
 

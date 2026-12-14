@@ -14,6 +14,10 @@ is **overridden by explicit owner instruction** (2026-12-14). M10 (scale to 72)
 and M11 (release) are **resumed**. New lessons are being authored beyond the 12
 pilots following the full §9.1 depth contract (55–141 segments per lesson).
 **18 of 72 lessons are authored** (the 12 pilots plus A1-03, A2-03, B1-03, B2-03, C1-03 and C2-03).
+**Audio: 12 of 18 rendered.** The 12 pilots have `content/audio/<id>/` (restored
+2026-12-14 from the byte-identical sibling checkout; timelines match segment ids).
+A1-03, A2-03, B1-03, B2-03, C1-03 and C2-03 are text-only until VoiceStudio renders
+them; `/api/audio/<id>` returns 404 for those six, which is expected.
 Gitlink: Mannschaft is now a submodule in the root portfolio repo
 (`Hatemshalaby15071979`). The LICENSE decision is **resolved** (MIT, added
 2026-12-10; `pyproject.toml` now carries `license = {file = "LICENSE"}`).

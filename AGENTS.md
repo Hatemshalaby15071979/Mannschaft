@@ -283,3 +283,50 @@ Left undone: the remaining 54 lessons toward 72 (M10) after this tranche.
 
 Sensitive: `git commit`, `git push origin main`, and workspace/portfolio doc edits; no
 force push, no secrets.
+
+## [2026-12-14 11:10 EET] — Deepseek (CodeBuddy Code), audio restore + doc truth
+
+STATUS: SIGN-IN (landing in progress)
+
+Task: An audit found 0 of 18 lessons had rendered audio, so the player 404s for every
+lesson, and README still claimed 12 lessons with audio for all 12. Plan: restore the 12
+pilot audio directories from the byte-identical sibling checkout
+(`projects/cloned_repos/Learning German/v5/content/audio`, verified same lesson JSONs),
+then correct README/STATUS/CHANGELOG to the measured state. The six new lessons
+(A1-03, A2-03, B1-03, B2-03, C1-03, C2-03) have no audio anywhere and need VoiceStudio.
+
+Touching: `content/audio/*` (git-ignored), `README.md`, `STATUS.md`, `CHANGELOG.md`,
+this ledger. No lesson JSON changes.
+
+Verify: `python -m v5 validate --all`; `make check`; server `/api/health` reports
+`rendered: 12`; `/api/audio/A1-01` → 200 and `/api/audio/A1-03` → 404 (expected).
+
+Sensitive: `git commit`, `git push origin main`; no force push, no secrets.
+
+## [2026-12-14 11:16 EET] — Deepseek (CodeBuddy Code), audio restore + doc truth
+
+STATUS: SIGN-OUT (landing complete)
+
+Task: An audit showed 0 of 18 lessons had audio and README claimed 12 lessons with
+audio. Restored the 12 pilot audio directories from the byte-identical sibling checkout
+and corrected every stale figure. Done.
+
+Touched: `content/audio/` (git-ignored; 12 dirs, 251 MB, mp3 + `lines/` + timeline +
+manifest + SRT), `README.md` (18 lessons, audio 12/18, dictionary 789, M10 in progress),
+`STATUS.md` (audio state), `CHANGELOG.md` (restore + corrections), this ledger. No lesson
+JSON changed.
+
+Why: the app is listening-first; with an empty `content/audio/` the player 404'd for every
+lesson. The sibling checkout's lesson JSONs are byte-identical, and every timeline's
+segment ids match, so the audio is the correct material.
+
+Verification: `/api/health` → `"lessons":{"total":18,"rendered":12}`; audio 200 for the 12
+pilots and 404 for A1-03/A2-03/B1-03/B2-03/C1-03/C2-03 (expected); `make validate --all`
+→ 18 lessons 0/0; `make check` → **240 passed**; `check_root_docs` OK.
+
+Left undone: the six `-03` lessons still need audio. VoiceStudio's API starts on 3900 but
+its model was idle and `/v1/audio/speech` is served by a resident engine that only starts
+with a loaded model — rendering needs the VoiceStudio desktop app with a model loaded.
+
+Sensitive: `git commit`, `git push origin main`, and workspace/portfolio doc edits; no
+force push, no secrets.

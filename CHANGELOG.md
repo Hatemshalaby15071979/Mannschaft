@@ -30,12 +30,20 @@ are `v6.0.0` and `v6.0.1`, both dated 2026-11-21.
   18-entry media manifest). `make validate --all` → 18 lessons 0/0; `make check` → 240 passed.
 - **Root portfolio README.md** updated: Mannschaft added to featured systems table
   with verified evidence (240 tests, 18 lessons 0/0 validation, v6.0.1 release).
+- **Audio restored for the 12 pilots.** `content/audio/` was empty in this checkout, so
+  `/api/audio/<id>` returned 404 for every lesson and the player could not play. Copied
+  the 12 rendered directories (mp3, `lines/`, `timeline.json`, `manifest.json`, SRT) from
+  the byte-identical sibling checkout; verified each lesson JSON is unchanged and every
+  timeline's segment ids match the lesson. `/api/health` now reports `rendered: 12`.
+  The six `-03` lessons remain text-only until VoiceStudio renders them.
 
 ### Changed
 
 - `STATUS.md` NEXT ACTION updated: M10/M11 now IN PROGRESS, override documented,
   gitlink question resolved (submodule added).
 - Milestone table: M10 and M11 state changed from DEFERRED to IN PROGRESS.
+- `README.md` corrected to the measured state: 12→18 lessons (3 per level), audio
+  "all 12"→"12 of 18", dictionary 542→789 entries, M10 "deferred"→in progress.
 
 ## 2026-12-13
 
