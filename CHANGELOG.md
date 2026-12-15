@@ -76,6 +76,16 @@ are `v6.0.0` and `v6.0.1`, both dated 2026-11-21.
   (`v6.writing.<lessonId>`) and the per-rule result; sidebar and lesson-page links.
   Service-worker cache `v15`. `make check` → **335 passed** (14 new tests incl. a
   browser test); `make validate --all` → 18 lessons 0/0; `make dist-check` OK.
+- **Offline corpus clips (P2).** `src/v5/corpus/bank.py` gains `clip_transcripts(path)`
+  (clip_id → `text_de`, cached by mtime; all 54 manifest picks resolve in the real
+  corpus) and `GET /api/media/{lesson_id}` returns a `transcripts` map for the primary
+  and alternate picks. The clip screen `#/clip/<id>` keeps the privacy-enhanced
+  YouTube embed online, always shows the selected clip's local transcript with a
+  `Vorlesen` button (`speechSynthesis` de-DE), and when the browser is offline swaps
+  the iframe for an explicit offline card — the video needs internet and is never
+  downloaded or re-hosted. Reacts to `online`/`offline` events. Service-worker cache
+  `v16`. `make check` → **340 passed** (5 new tests incl. 2 browser tests);
+  `make validate --all` → 18 lessons 0/0; `make dist-check` OK.
 - **Correction:** the clips carry **no** `grammar_exhibits` (all 790 are empty) and
   no local audio; the bank is text-only and makes no network call. The earlier
   "1,243 cards" figure is superseded by the measured 1,368 breakdown above.

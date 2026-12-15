@@ -1,10 +1,31 @@
 /* Screen 9, Clip. One recommended video for this lesson, embedded from the
    privacy-enhanced host. Never autoplays; the user presses play. If the corpus
-   has no suitable clip the screen says so and points at the rendered audio. */
+   has no suitable clip the screen says so and points at the rendered audio.
+   The video needs internet; offline the screen swaps the embed for the clip's
+   local transcript (readable and spoken via browser de-DE speech), so the
+   corpus text stays usable without downloading or re-hosting the video. */
 
 import { api } from '../api.js';
 import { getDetail } from '../store.js';
-import { el, link, setPill, statusBlock } from '../ui.js';
+import { el, link, setPill, statusBlock, toast } from '../ui.js';
+
+function embedFor(pick) {
+  const start = Math.floor(pick.start_s);
+  const end = Math.floor(pick.end_s);
+  return `https://www.youtube-nocookie.com/embed/${pick.video_id}?start=${start}&end=${end}&rel=0`;
+}
+
+function speakText(text) {
+  if (!('speechSynthesis' in window)) {
+    toast('Keine Browser-Sprachausgabe verfügbar.');
+    return;
+  }
+  const utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = 'de-DE';
+  utterance.rate = 0.9;
+  window.speechSynthesis.cancel();
+  window.speechSynthesis.speak(utterance);
+}
 
 export async function render([id]) {
   let media;
@@ -43,38 +64,100 @@ export async function render([id]) {
     return { node: root };
   }
 
+  let selected = media.primary;
+  let offline = typeof navigator !== 'undefined' && navigator.onLine === false;
+  const transcripts = media.transcripts || {};
+
   const frame = el('div', { class: 'clip-frame' });
-  const iframe = el('iframe', {
-    src: media.embed_url,
-    title: `Video zur Lektion ${title}`,
-    loading: 'lazy',
-    allow: 'accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture',
-    allowfullscreen: true,
-    referrerpolicy: 'strict-origin-when-cross-origin',
-  });
-  frame.append(iframe);
   root.append(frame);
 
-  const pick = media.primary;
-  const watch = `https://www.youtube.com/watch?v=${pick.video_id}&t=${Math.floor(pick.start_s)}s`;
+  const watchLink = el('a', { target: '_blank', rel: 'noopener noreferrer' }, 'Auf YouTube ansehen ↗');
   root.append(
     el('div', { class: 'clip-actions' },
-      el('a', { href: watch, target: '_blank', rel: 'noopener noreferrer' }, 'Auf YouTube ansehen ↗'),
+      watchLink,
       link(`#/cards/${id}`, 'Karten üben', 'button quiet'),
       link(`#/play/${id}`, 'Audio hören', 'button quiet'),
     ),
   );
 
   const note = el('div', { class: 'clip-note' });
-  note.append(el('p', {}, pick.reason || 'Empfohlener Clip für diese Lektion.'));
-  if (media.relevance && media.relevance.level_gap > 0) {
-    note.append(
-      el('p', {},
-        el('strong', {}, `Niveau-Abstand ${media.relevance.level_gap}: `),
-        'Der Korpus hat keinen Clip auf genau diesem Niveau. Der Clip ist als Material gedacht, nicht als Prüfung.'),
+  root.append(note);
+
+  const transcriptBox = el('div', { class: 'clip-transcript' });
+  root.append(transcriptBox);
+
+  function paintFrame() {
+    frame.replaceChildren();
+    frame.classList.toggle('is-offline', offline);
+    if (offline) {
+      frame.append(
+        el('div', { class: 'clip-offline' },
+          el('p', {},
+            el('strong', {}, 'Offline. '),
+            'Das Video braucht Internet und wird nicht zwischengespeichert.'),
+          el('p', { class: 'muted' },
+            'Das Transkript dieses Clips liegt lokal — lies es unten oder lass es vorlesen.'),
+        ),
+      );
+      return;
+    }
+    frame.append(
+      el('iframe', {
+        src: embedFor(selected),
+        title: `Video zur Lektion ${title}`,
+        loading: 'lazy',
+        allow: 'accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture',
+        allowfullscreen: true,
+        referrerpolicy: 'strict-origin-when-cross-origin',
+      }),
     );
   }
-  root.append(note);
+
+  function paintNote() {
+    note.replaceChildren();
+    note.append(el('p', {}, selected.reason || 'Empfohlener Clip für diese Lektion.'));
+    if (media.relevance && media.relevance.level_gap > 0) {
+      note.append(
+        el('p', {},
+          el('strong', {}, `Niveau-Abstand ${media.relevance.level_gap}: `),
+          'Der Korpus hat keinen Clip auf genau diesem Niveau. Der Clip ist als Material gedacht, nicht als Prüfung.'),
+      );
+    }
+  }
+
+  function paintTranscript() {
+    transcriptBox.replaceChildren();
+    const text = transcripts[selected.clip_id] || '';
+    if (!text) return;
+    const listen = el('button', { class: 'button quiet', type: 'button' }, 'Vorlesen');
+    listen.addEventListener('click', () => speakText(text));
+    transcriptBox.append(
+      el('h2', {}, 'Transkript des Clips'),
+      el('p', { class: 'clip-transcript-text', lang: 'de' }, text),
+      listen,
+    );
+  }
+
+  function paintAll() {
+    watchLink.href = `https://www.youtube.com/watch?v=${selected.video_id}&t=${Math.floor(selected.start_s)}s`;
+    paintFrame();
+    paintNote();
+    paintTranscript();
+  }
+
+  function goOffline() {
+    offline = true;
+    paintFrame();
+  }
+
+  function goOnline() {
+    offline = false;
+    paintFrame();
+  }
+
+  window.addEventListener('offline', goOffline);
+  window.addEventListener('online', goOnline);
+  paintAll();
 
   if (media.alternates && media.alternates.length) {
     const list = el('ul', { class: 'row-list' });
@@ -85,7 +168,8 @@ export async function render([id]) {
             type: 'button',
             class: 'button quiet',
             onClick: () => {
-              iframe.src = `https://www.youtube-nocookie.com/embed/${alt.video_id}?start=${Math.floor(alt.start_s)}&end=${Math.floor(alt.end_s)}&rel=0`;
+              selected = alt;
+              paintAll();
             },
           }, 'Anderer Clip'),
           ` ${Math.floor(alt.start_s)} bis ${Math.floor(alt.end_s)} s`,
@@ -100,10 +184,23 @@ export async function render([id]) {
     .event({
       lesson_id: id,
       event: 'clip_opened',
-      detail: { clip_id: pick.clip_id, video_id: pick.video_id },
+      detail: { clip_id: selected.clip_id, video_id: selected.video_id },
     })
     .catch(() => {});
 
   document.getElementById('screen').append(root);
-  return { node: root };
+  return {
+    node: root,
+    cleanup: () => {
+      window.removeEventListener('offline', goOffline);
+      window.removeEventListener('online', goOnline);
+      if ('speechSynthesis' in window) {
+        try {
+          window.speechSynthesis.cancel();
+        } catch {
+          /* nothing speaking */
+        }
+      }
+    },
+  };
 }

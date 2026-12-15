@@ -158,6 +158,32 @@ def load_clips(path: Path) -> list[dict]:
     return clips
 
 
+_transcripts_cache: dict[str, tuple[float, dict[str, str]]] = {}
+
+
+def clip_transcripts(path: Path) -> dict[str, str]:
+    """Map clip_id to the clip's transcript (``text_de``), cached by mtime.
+
+    Used by the clip screen's offline fallback: the video itself needs the
+    internet, the transcript is already local.
+    """
+    try:
+        mtime = Path(path).stat().st_mtime
+    except OSError:
+        return {}
+    cached = _transcripts_cache.get(str(path))
+    if cached is not None and cached[0] == mtime:
+        return cached[1]
+    out: dict[str, str] = {}
+    for clip in load_clips(path):
+        clip_id = str(clip.get("clip_id") or "").strip()
+        text = str(clip.get("text_de") or "").strip()
+        if clip_id and text:
+            out[clip_id] = text
+    _transcripts_cache[str(path)] = (mtime, out)
+    return out
+
+
 def split_sentences(text: str) -> list[str]:
     """Split a transcript into candidate sentences."""
     out: list[str] = []

@@ -56,6 +56,19 @@
   padding: var(--space-lg);
   aspect-ratio: 16 / 7;
 }
+.clip-frame.is-offline {
+  display: grid;
+  place-items: center;
+  background: var(--surface-container);
+  color: var(--on-surface);
+  padding: var(--space-lg);
+  aspect-ratio: auto;
+}
+.clip-offline { max-width: 46rem; }
+.clip-offline p { margin: 0 0 var(--space-xs); }
+.clip-transcript { margin: var(--space-md) 0; }
+.clip-transcript h2 { font-size: 0.95rem; margin-bottom: var(--space-xs); }
+.clip-transcript-text { line-height: 1.6; margin-bottom: var(--space-sm); }
 
 .clip-note {
   border-left: var(--boundary-bar);

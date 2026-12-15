@@ -858,3 +858,76 @@ item); do not rescan writing-practice measurements.
 
 Sensitive: `git commit`, `git push origin main`, workspace/portfolio doc edits; no
 force push, no secrets.
+
+## [2026-12-15 23:27 EET] — Deepseek (CodeBuddy Code), offline corpus clips (P2)
+
+STATUS: SIGN-IN (landing in progress)
+
+Task: Build the last P2 step — offline corpus clips: the video clip feature needs
+internet today, so give the clip screen an honest offline fallback from the local
+corpus (clip transcript + browser de-DE speech) without downloading or re-hosting
+YouTube content.
+
+Plan: `src/v5/corpus/bank.py` gains `clip_transcripts(path)` (clip_id → text_de,
+cached by mtime); `GET /api/media/{lesson_id}` returns `transcripts` for the primary
+and alternate picks; `src/v5/client/js/screens/clip.js` keeps the YouTube embed
+online, shows the selected clip's local transcript with a `Vorlesen` button
+(`speechSynthesis` de-DE), and when the browser is offline swaps the iframe for an
+explicit offline card (video needs internet; transcript stays readable/spoken),
+reacting to online/offline events; CSS; service-worker cache `v16`;
+`tests/test_offline_clips.py` (API + browser online/offline); docs updated.
+
+Boundaries: no new dependency, no server network call, no downloaded or re-hosted
+YouTube media, no invented content; Lesson Script v1 stays frozen.
+
+Touched: will edit `src/v5/corpus/bank.py`, `src/v5/server/app.py`,
+`src/v5/client/js/screens/clip.js`, `src/v5/client/css/v6.css`,
+`src/v5/client/sw.js`; create `tests/test_offline_clips.py`; update `README.md`,
+`STATUS.md`, `CHANGELOG.md`, `GOVERNANCE.md`, this ledger, workspace `agents.md`,
+portfolio `README.md`.
+
+Verification: planned — `make check`, `make validate`,
+`scripts/check_root_docs.py`, `make dist-check`, live `/api/media/A1-01`.
+
+Sensitive: `git commit`, `git push origin main`, workspace/portfolio doc edits; no
+force push, no secrets.
+
+## [2026-12-15 23:31 EET] — Deepseek (CodeBuddy Code), offline corpus clips (P2)
+
+STATUS: SIGN-OUT (landing complete)
+
+Task: Build the last P2 step — offline corpus clips. Done.
+
+Touched: `src/v5/corpus/bank.py` (new `clip_transcripts(path)`: clip_id → `text_de`,
+cached by mtime, skips malformed/empty lines), `src/v5/server/app.py`
+(`GET /api/media/{lesson_id}` now returns `transcripts` for the primary and
+alternate picks), `src/v5/client/js/screens/clip.js` (online keeps the
+privacy-enhanced YouTube iframe; always shows the selected clip's local transcript
+with a `Vorlesen` button using `speechSynthesis` de-DE; when offline swaps the
+iframe for an explicit offline card; reacts to `online`/`offline` events and
+cleans up listeners/speech), `src/v5/client/css/v6.css` (`.clip-frame.is-offline`,
+`.clip-offline`, `.clip-transcript*`), `src/v5/client/sw.js` (cache `v16`),
+`tests/test_offline_clips.py` (new, 5 tests incl. 2 browser tests), `README.md`,
+`STATUS.md` (M19 + NEXT ACTION), `CHANGELOG.md`, `GOVERNANCE.md`, this ledger;
+workspace `agents.md` and portfolio `README.md`.
+
+Why: the original P2 item was "Offline corpus clips — the video feature needs
+internet today". Downloading or re-hosting YouTube media is forbidden by the
+project's provenance rules, and the corpus clips have no local audio; the honest
+offline fallback is the already-local transcript plus browser de-DE speech, with an
+explicit offline card instead of a dead iframe.
+
+Verification: `ruff check --no-cache src tests` → "All checks passed!"; `make check`
+→ **340 passed**; `make validate` → 18 lessons 0/0; `check_root_docs` OK;
+`make dist-check` OK; `git diff --check` clean; live `/api/media/{A1-01,B1-02,C2-02}`
+→ 3 picks and 3 transcripts each (primary 588 / 1014 / 926 chars).
+
+Left undone: audio for six `-03` lessons (needs VoiceStudio with a loaded model);
+remaining 54 lessons toward 72 (M10); M11 release tag. P2 tier is complete.
+
+Next for any agent: read this entry; no P2 items remain — pick up audio for the
+`-03` lessons when VoiceStudio is available or continue lesson authoring (M10); do
+not rescan offline-clip measurements.
+
+Sensitive: `git commit`, `git push origin main`, workspace/portfolio doc edits; no
+force push, no secrets.

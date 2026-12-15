@@ -182,6 +182,11 @@ again. Nothing leaves the computer.
   Known nouns come from the dictionary seed; the result lists every rule with
   `erfüllt` or `offen`, never a made-up score. Your draft stays in the browser
   under `v6.writing.<lessonId>`. Linked from the lesson page.
+- **Offline clip transcripts.** The video on `#/clip/<id>` is a YouTube embed and
+  needs internet; it is never cached or re-hosted. The clip's transcript is local,
+  so the screen always shows it (with a `Vorlesen` button using browser de-DE
+  speech) and, when the browser is offline, replaces the embed with that transcript
+  instead of a dead frame.
 - **An error log.** Every answer you marked wrong is written down, with the
   expected answer beside it, and comes back in the next session.
 - **A daily session.** `#/session` mixes what is due with what is new and asks you
@@ -286,7 +291,7 @@ content/dictionary/    generated seed
 content/corpus/        clips.jsonl (committed) + sqlite/cache (ignored)
 config/                voices.toml, levels.toml, corpus.toml
 tools/                 hash guard, packaging, dist check, serve scripts, logo + icons
-tests/                 335 tests: contract, render, server, client, V6, study
+tests/                 340 tests: contract, render, server, client, V6, study
 ```
 
 See `STATUS.md` for the milestone log and the current next action.

@@ -27,7 +27,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from ..config import ROOT, load_voices, missing_profiles
-from ..corpus.bank import build_corpus_items
+from ..corpus.bank import build_corpus_items, clip_transcripts
 from ..dictionary.attest import attestations
 from ..dictionary.forms import article_paradigm
 from ..dictionary.lookup import load_seed
@@ -712,6 +712,11 @@ def create_app(
         item = manifest.lessons.get(lesson_id)
         if item is None:
             raise HTTPException(status_code=404, detail=f"no media entry for {lesson_id}")
+        picks = ([item.primary] if item.primary else []) + list(item.alternates)
+        known = clip_transcripts(corpus_path or CORPUS_PATH)
+        transcripts = {
+            pick.clip_id: known[pick.clip_id] for pick in picks if pick.clip_id in known
+        }
         return {
             "lesson_id": lesson_id,
             "primary": item.primary.model_dump(mode="json") if item.primary else None,
@@ -719,6 +724,7 @@ def create_app(
             "fallback": item.fallback,
             "relevance": item.relevance.model_dump(mode="json"),
             "embed_url": manifest.embed_url(lesson_id),
+            "transcripts": transcripts,
         }
 
     @app.get("/api/cards/{lesson_id}")
