@@ -31,6 +31,15 @@ are `v6.0.0` and `v6.0.1`, both dated 2026-11-21.
   (Einstufung), sidebar link, service-worker cache `v11`. `make check` →
   **295 passed** (12 new tests, including a browser test); `make validate --all` →
   18 lessons 0/0; `make dist-check` OK.
+- **Shadowing (P1).** New screen `#/shadow/<id>` (`src/v5/client/js/screens/shadow.js`)
+  plays one lesson line at a time (rendered audio, or `speechSynthesis` de-DE for
+  text-only lessons), repeats it with the browser's `SpeechRecognition` (de-DE) when
+  available, and scores the transcript through the existing `/api/study/dictation`
+  comparison. A mismatch can be sent deliberately to the error log (`kind: shadow`);
+  browsers without recognition get an honest self-assessment fallback and a note that
+  the app itself sends nothing. Linked from the lesson page; service-worker cache
+  `v12`. `make check` → **298 passed** (3 new browser tests with mocked recognition
+  and the fallback); `make validate --all` → 18 lessons 0/0; `make dist-check` OK.
 - **Correction:** the clips carry **no** `grammar_exhibits` (all 790 are empty) and
   no local audio; the bank is text-only and makes no network call. The earlier
   "1,243 cards" figure is superseded by the measured 1,368 breakdown above.

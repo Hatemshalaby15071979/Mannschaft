@@ -119,7 +119,7 @@ make corpus-suggest LEVEL=B1 SITUATION=work
 Screens: `#/` (Heute), `#/library`, `#/lesson/<id>`, `#/play/<id>`,
 `#/transcript/<id>`, `#/glossary/<id>`, `#/drill/<id>`, `#/progress`,
 `#/clip/<id>`, `#/cards/<id>`, `#/dict?q=…`, `#/session` (Wiederholung),
-`#/placement` (Einstufung).
+`#/placement` (Einstufung), `#/shadow/<id>` (Shadowing).
 
 ---
 
@@ -153,6 +153,13 @@ again. Nothing leaves the computer.
   3; the recommended level is the first one not passed. The result is stored in
   `user/study.sqlite` and the daily plan starts at or above that level. It is a
   vocabulary-based estimate, not a certificate.
+- **Shadowing.** `#/shadow/<id>` plays one lesson line at a time (rendered audio,
+  or browser speech synthesis when a lesson is text-only), you repeat it aloud,
+  and the browser's `SpeechRecognition` (de-DE) compares what it heard with the
+  line using the same scoring as dictation. A mismatch can be sent deliberately to
+  the error log (`kind: shadow`). When the browser has no speech recognition the
+  screen says so and falls back to self-assessment. The app itself sends nothing;
+  depending on the browser, its recognition service may run online.
 - **An error log.** Every answer you marked wrong is written down, with the
   expected answer beside it, and comes back in the next session.
 - **A daily session.** `#/session` mixes what is due with what is new and asks you

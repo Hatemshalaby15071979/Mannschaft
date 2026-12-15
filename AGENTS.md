@@ -542,3 +542,75 @@ six `-03` lessons; remaining 54 lessons toward 72 (M10).
 
 Sensitive: `git commit`, `git push origin main`, workspace/portfolio doc edits; no
 force push, no secrets.
+
+## [2026-12-15 22:47 EET] — Deepseek (CodeBuddy Code), shadowing (P1)
+
+STATUS: SIGN-IN (landing in progress)
+
+Task: Build the next P1 step recorded in STATUS.md — shadowing with the browser's
+Web Speech API (de-DE): listen to a lesson line, repeat it aloud, get browser
+recognition feedback scored by the existing dictation endpoint, with an honest
+self-assessment fallback when recognition is unavailable.
+
+Plan: new client screen `src/v5/client/js/screens/shadow.js` at `#/shadow/<lesson_id>`,
+linked from the lesson page; prefers rendered line audio, falls back to
+`speechSynthesis` (de-DE); uses `SpeechRecognition`/`webkitSpeechRecognition` when
+present and `POST /api/study/dictation` for scoring; "Nochmal" logs a `shadow` error;
+clean fallback to self-assessment with a note that browser recognition may use the
+network (the app itself makes no network call).
+
+Boundaries: no new dependency, no server network call, no new content, Lesson Script
+v1 stays frozen.
+
+Touched: will create `src/v5/client/js/screens/shadow.js`, `tests/test_shadow.py`;
+edit `src/v5/client/js/screens/lesson.js`, `src/v5/client/js/main.js`,
+`src/v5/client/js/shell.js`, `src/v5/client/sw.js` (precache, cache `v12`),
+`tests/test_client_assets.py`, `README.md`, `STATUS.md`, `CHANGELOG.md`,
+`GOVERNANCE.md` (if needed), this ledger, workspace `agents.md`, portfolio `README.md`.
+
+Verification: planned — `make check`, `make validate --all`, `scripts/check_root_docs.py`,
+`make dist-check`, browser check with mocked recognition and fallback.
+
+Sensitive: `git commit`, `git push origin main`, workspace/portfolio doc edits; no
+force push, no secrets.
+
+## [2026-12-15 22:50 EET] — Deepseek (CodeBuddy Code), shadowing (P1)
+
+STATUS: SIGN-OUT (landing complete)
+
+Task: Build the next P1 step — shadowing with the browser's Web Speech API (de-DE).
+Done.
+
+Touched: `src/v5/client/js/screens/shadow.js` (new — `#/shadow/<lesson_id>`, line
+list, plays rendered line audio or `speechSynthesis` de-DE, `SpeechRecognition` /
+`webkitSpeechRecognition` de-DE, scores via `POST /api/study/dictation`, logs
+`kind: 'shadow'` errors on request, honest self-assessment fallback when recognition
+is unavailable), `src/v5/client/js/screens/lesson.js` (Shadowing link),
+`src/v5/client/js/main.js` (route), `src/v5/client/js/shell.js` (nav mapping),
+`src/v5/client/sw.js` (precache + `VERSION = 'v12'`), `tests/test_shadow.py` (new,
+3 Playwright tests), `tests/test_client_assets.py`, `README.md`, `STATUS.md` (M15 +
+NEXT ACTION), `CHANGELOG.md`, this ledger; workspace `agents.md` and portfolio
+`README.md`.
+
+Why: the loop could test listening, recall and spelling but never speaking. Shadowing
+reuses existing lesson lines and the existing dictation scoring endpoint — no new
+dependency, no new content, no server network call (browser recognition is a browser
+feature and is documented as such in the UI).
+
+Verification:
+- `ruff check --no-cache src tests` → "All checks passed!".
+- `make check` → **298 passed** (3 new shadowing tests incl. mocked recognition
+  match/mismatch + error log, and the no-recognition fallback).
+- `make validate --all` → 18 lessons, 0 errors, 0 warnings.
+- `scripts/check_root_docs.py` → OK; `make dist-check` → OK; `git diff --check` clean.
+
+Left undone: P2 tier — dictionary depth (gender/case, declension/conjugation tables,
+per-word TTS), skill matrix (listen/read/speak/write × CEFR), writing practice with
+offline rule checks, offline corpus clips; audio for the six `-03` lessons; remaining
+54 lessons toward 72 (M10); M11 release tag.
+
+Sensitive: `git commit`, `git push origin main`, workspace/portfolio doc edits; no
+force push, no secrets.
+
+Next for any agent: read this entry; start the P2 tier next (dictionary depth or skill
+matrix); do not rescan shadowing measurements.

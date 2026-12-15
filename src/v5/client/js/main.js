@@ -15,6 +15,7 @@ import * as cards from './screens/cards.js';
 import * as dictionary from './screens/dictionary.js';
 import * as session from './screens/session.js';
 import * as placement from './screens/placement.js';
+import * as shadow from './screens/shadow.js';
 
 const ROUTES = [
   { pattern: /^\/$/, screen: home, nav: 'home' },
@@ -30,6 +31,7 @@ const ROUTES = [
   { pattern: /^\/dict\/?$/, screen: dictionary, nav: null },
   { pattern: /^\/session$/, screen: session, nav: 'wiederholung' },
   { pattern: /^\/placement$/, screen: placement, nav: 'einstufung' },
+  { pattern: /^\/shadow\/([^/?#]+)/, screen: shadow, nav: 'lektion' },
 ];
 
 let token = 0;
