@@ -60,6 +60,7 @@ export async function render([id]) {
       link(`#/glossary/${id}`, 'Glossar', 'button quiet'),
       link(`#/drill/${id}`, 'Übung', 'button quiet'),
       link(`#/shadow/${id}`, 'Shadowing', 'button quiet'),
+      link(`#/writing/${id}`, 'Schreiben', 'button quiet'),
     ),
   );
   root.querySelector('a').classList.add('primary');

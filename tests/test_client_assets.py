@@ -43,6 +43,7 @@ REQUIRED_FILES = [
     "js/screens/placement.js",
     "js/screens/shadow.js",
     "js/screens/skills.js",
+    "js/screens/writing.js",
     "icons/icon-192.png",
     "icons/icon-512.png",
     "icons/apple-touch-icon.png",
@@ -63,6 +64,7 @@ SCREENS = [
     "placement",
     "shadow",
     "skills",
+    "writing",
 ]
 
 

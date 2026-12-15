@@ -17,6 +17,7 @@ import * as session from './screens/session.js';
 import * as placement from './screens/placement.js';
 import * as shadow from './screens/shadow.js';
 import * as skills from './screens/skills.js';
+import * as writing from './screens/writing.js';
 
 const ROUTES = [
   { pattern: /^\/$/, screen: home, nav: 'home' },
@@ -34,6 +35,7 @@ const ROUTES = [
   { pattern: /^\/placement$/, screen: placement, nav: 'einstufung' },
   { pattern: /^\/shadow\/([^/?#]+)/, screen: shadow, nav: 'lektion' },
   { pattern: /^\/skills$/, screen: skills, nav: 'fortschritt' },
+  { pattern: /^\/writing\/?([^/?#]*)$/, screen: writing, nav: 'fortschritt' },
 ];
 
 let token = 0;

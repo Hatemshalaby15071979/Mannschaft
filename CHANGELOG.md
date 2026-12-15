@@ -65,6 +65,17 @@ are `v6.0.0` and `v6.0.1`, both dated 2026-11-21.
   conjugation table is invented — verbs show lesson attestations instead.
   Service-worker cache `v14`. `make check` → **321 passed** (10 new tests incl. a
   browser test); `make validate --all` → 18 lessons 0/0; `make dist-check` OK.
+- **Writing practice (P2).** `src/v5/server/writing.py` checks a learner's own text
+  with six deterministic local rules — length (≥12 words, ≥2 sentences), sentence
+  start, sentence end, noun capitalisation (dictionary-seed noun heads minus
+  noun/other-POS collisions), spacing, lesson glossary (≥2 glossary words) — with no
+  model and no network. `POST /api/writing/check` returns every check with `ok` and a
+  detail string (`{lesson_id, word_count, sentence_count, passed, checks,
+  glossary_hits, glossary_total}`; unknown lesson → 404). New screen `#/writing/<id>`
+  (Schreiben) with a lesson picker, prompt and glossary chips, a localStorage draft
+  (`v6.writing.<lessonId>`) and the per-rule result; sidebar and lesson-page links.
+  Service-worker cache `v15`. `make check` → **335 passed** (14 new tests incl. a
+  browser test); `make validate --all` → 18 lessons 0/0; `make dist-check` OK.
 - **Correction:** the clips carry **no** `grammar_exhibits` (all 790 are empty) and
   no local audio; the bank is text-only and makes no network call. The earlier
   "1,243 cards" figure is superseded by the measured 1,368 breakdown above.

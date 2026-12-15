@@ -135,6 +135,12 @@ export const api = {
       body: JSON.stringify(body),
     }),
   studySkills: () => request('/api/study/skills', { headers: JSON_HEADERS }),
+  writingCheck: (body) =>
+    request('/api/writing/check', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', ...JSON_HEADERS },
+      body: JSON.stringify(body),
+    }),
   studyPlacement: () => request('/api/study/placement', { headers: JSON_HEADERS }),
   studyPlacementSubmit: (body) =>
     request('/api/study/placement', {

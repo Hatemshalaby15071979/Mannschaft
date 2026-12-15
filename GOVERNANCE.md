@@ -20,6 +20,7 @@ delete gets reflected here in the same landing.
 | `src/v5/server/skills.py` | The skill matrix: practice and accuracy per skill and CEFR level, derived from recorded reviews and shadowing attempts. |
 | `src/v5/dictionary/forms.py` | The definite-article case table for dictionary nouns (der/die/das × four cases, singular + plural). |
 | `src/v5/dictionary/attest.py` | Lesson attestations: real sentences from the lessons containing a dictionary head word, derived at read time. |
+| `src/v5/server/writing.py` | Writing practice: six deterministic local rules on the learner's own text (length, sentence start/end, noun capitalisation, spacing, lesson glossary). |
 | `content/` | Authored lessons, cards, the dictionary seed, the lesson-media manifest and the corpus working files (`clips.jsonl`). |
 | `config/` | Runtime configuration. |
 | `tests/` | The test suite (`make check` runs ruff plus pytest). |

@@ -118,6 +118,7 @@ const NAV_FOR_PATH = [
   [/^\/transcript\//, ['lektion']],
   [/^\/shadow\//, ['lektion']],
   [/^\/skills/, ['fertigkeiten', 'fortschritt']],
+  [/^\/writing/, ['schreiben', 'fortschritt']],
 ];
 
 function currentPath() {

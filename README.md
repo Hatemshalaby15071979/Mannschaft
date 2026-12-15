@@ -54,7 +54,7 @@ record live here.
 | Voices | Six VoiceStudio design profiles; needed only for the six lessons not yet rendered |
 | Scale-out | M10 (72 lessons) **in progress**: 18/72 authored; M11 release deferred |
 | Dictionary | Local seed built from the lessons' own glossaries (789 entries), with gender/plural, the definite-article case table for nouns, real lesson attestations per entry, de-DE browser speech, and outbound links only |
-| Learning loop | Spaced repetition (SM-2) over **1,368** cards (789 recall, 453 dictation, 126 corpus cloze), dictation from the rendered audio, an error log, a daily session (`#/session`), placement test, shadowing and a skill matrix (`#/skills`) |
+| Learning loop | Spaced repetition (SM-2) over **1,368** cards (789 recall, 453 dictation, 126 corpus cloze), dictation from the rendered audio, an error log, a daily session (`#/session`), placement test, shadowing, writing practice (`#/writing`) and a skill matrix (`#/skills`) |
 | Certification | None. This is not a certified course and does not claim to be |
 
 The app is additive over the original eight-screen build: those screens, `/api/render`,
@@ -119,7 +119,8 @@ make corpus-suggest LEVEL=B1 SITUATION=work
 Screens: `#/` (Heute), `#/library`, `#/lesson/<id>`, `#/play/<id>`,
 `#/transcript/<id>`, `#/glossary/<id>`, `#/drill/<id>`, `#/progress`,
 `#/clip/<id>`, `#/cards/<id>`, `#/dict?q=…`, `#/session` (Wiederholung),
-`#/placement` (Einstufung), `#/shadow/<id>` (Shadowing), `#/skills` (Fertigkeiten).
+`#/placement` (Einstufung), `#/shadow/<id>` (Shadowing), `#/skills` (Fertigkeiten),
+`#/writing/<id>` (Schreiben).
 
 ---
 
@@ -174,6 +175,13 @@ again. Nothing leaves the computer.
   its example. The seed has no genitive or verb principal parts, so no noun
   declension or verb conjugation table is invented; verbs show lesson
   attestations instead. The app itself sends nothing.
+- **Writing practice.** `#/writing/<id>` gives a short writing prompt for a lesson
+  (its `can_do` line and glossary words) and checks your text with six
+  deterministic local rules — length, sentence start, sentence end, noun
+  capitalisation, spacing and lesson glossary — with no model and no network.
+  Known nouns come from the dictionary seed; the result lists every rule with
+  `erfüllt` or `offen`, never a made-up score. Your draft stays in the browser
+  under `v6.writing.<lessonId>`. Linked from the lesson page.
 - **An error log.** Every answer you marked wrong is written down, with the
   expected answer beside it, and comes back in the next session.
 - **A daily session.** `#/session` mixes what is due with what is new and asks you
@@ -220,7 +228,7 @@ src/v5/render       segment renderer, cache, ffmpeg assembler (frozen)
 src/v5/adapters     longform + SRT (frozen)
 src/v5/corpus       stages A–C, scoring, suggest (frozen)
 src/v5/server       FastAPI app, catalogue, progress, jobs (frozen except app.py)
-src/v5/client       vanilla ES modules, PWA, 15 screens
+src/v5/client       vanilla ES modules, PWA, 16 screens
 src/v5/media        V6 clip selector + manifest contract
 src/v5/cards        V6 card generator + contract
 src/v5/dictionary   V6 seed + local lookup + outbound links + forms + lesson attestations
@@ -278,7 +286,7 @@ content/dictionary/    generated seed
 content/corpus/        clips.jsonl (committed) + sqlite/cache (ignored)
 config/                voices.toml, levels.toml, corpus.toml
 tools/                 hash guard, packaging, dist check, serve scripts, logo + icons
-tests/                 321 tests: contract, render, server, client, V6, study
+tests/                 335 tests: contract, render, server, client, V6, study
 ```
 
 See `STATUS.md` for the milestone log and the current next action.

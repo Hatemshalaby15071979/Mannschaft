@@ -780,3 +780,81 @@ force push, no secrets.
 Next for any agent: read this entry; build the next P2 step (writing practice with
 offline rule checks, then offline corpus clips); do not rescan dictionary-depth
 measurements.
+
+## [2026-12-15 23:17 EET] — Deepseek (CodeBuddy Code), writing practice (P2)
+
+STATUS: SIGN-IN (landing in progress)
+
+Task: Build the next P2 step — writing practice with offline rule checks: a
+`#/writing/<lesson_id>` screen with a lesson prompt and a deterministic local
+checker (no model, no network).
+
+Plan: new pure module `src/v5/server/writing.py` (`split_sentences`, `noun_heads`
+from the dictionary seed excluding noun/other-POS collisions, `check_text` returning
+six checks: length, sentence start, sentence end, known-noun capitalisation, spacing,
+and at least two lesson glossary words); `POST /api/writing/check` using the lesson
+detail and the dictionary seed; new screen `src/v5/client/js/screens/writing.js`
+with lesson selector, prompt (can-do + glossary chips), textarea with localStorage
+draft, Prüfen and per-rule results; sidebar link, lesson-page link, service worker
+cache `v15`.
+
+Boundaries: no new dependency, no server network call, no model, no invented content
+or fake scores; Lesson Script v1 stays frozen.
+
+Touched: will create `src/v5/server/writing.py`,
+`src/v5/client/js/screens/writing.js`, `tests/test_writing.py`; edit
+`src/v5/server/app.py`, `src/v5/client/js/{api.js,main.js,shell.js}`,
+`src/v5/client/index.html`, `src/v5/client/js/screens/lesson.js`,
+`src/v5/client/css/v6.css`, `src/v5/client/sw.js`, `tests/test_client_assets.py`,
+`README.md`, `STATUS.md`, `CHANGELOG.md`, `GOVERNANCE.md`, this ledger, workspace
+`agents.md`, portfolio `README.md`.
+
+Verification: planned — `make check`, `make validate`, `scripts/check_root_docs.py`,
+`make dist-check`, live server check of `/api/writing/check`.
+
+Sensitive: `git commit`, `git push origin main`, workspace/portfolio doc edits; no
+force push, no secrets.
+
+## [2026-12-15 23:25 EET] — Deepseek (CodeBuddy Code), writing practice (P2)
+
+STATUS: SIGN-OUT (landing complete)
+
+Task: Build the next P2 step — writing practice with offline rule checks: a
+`#/writing/<lesson_id>` screen with a lesson prompt and a deterministic local
+checker. Done.
+
+Touched: `src/v5/server/writing.py` (new — `split_sentences`, `words`, `noun_heads`
+from the dictionary seed excluding noun/other-POS collisions, `check_text` with six
+deterministic checks: length, sentence_start, sentence_end, noun_caps, spacing,
+glossary), `src/v5/server/app.py` (`POST /api/writing/check`, 404 on unknown lesson;
+import block sorted), `src/v5/client/js/screens/writing.js` (new — `#/writing/<id>`
+with lesson select, prompt + glossary chips, localStorage draft
+`v6.writing.<lessonId>`, `Prüfen` and per-rule result), `src/v5/client/js/api.js`
+(`writingCheck`), `src/v5/client/js/main.js` (import + `/writing` route),
+`src/v5/client/js/shell.js` (`NAV_FOR_PATH`), `src/v5/client/index.html` (sidebar
+Schreiben link), `src/v5/client/js/screens/lesson.js` (Schreiben link),
+`src/v5/client/css/v6.css` (`.writing-*`), `src/v5/client/sw.js` (cache `v15`,
+precache `writing.js`), `tests/test_client_assets.py` (writing in REQUIRED_FILES +
+SCREENS), `tests/test_writing.py` (new, 14 tests incl. a browser test),
+`README.md`, `STATUS.md` (M18 + NEXT ACTION), `CHANGELOG.md`, `GOVERNANCE.md`, this
+ledger; workspace `agents.md` and portfolio `README.md`.
+
+Why: the learning loop had no productive writing practice; a deterministic local
+checker (seed noun heads minus noun/other-POS collisions, lesson glossary) gives
+honest rule feedback with no model, no network, no new dependency and no invented
+score.
+
+Verification: `ruff check --no-cache src tests` → "All checks passed!"; `make check`
+→ **335 passed**; `make validate` → 18 lessons 0/0; `check_root_docs` OK;
+`make dist-check` OK; `git diff --check` clean; live `/api/writing/check` on real
+A1-01 → 200 with 6 checks (sentence_start false for a lowercase start, the rest
+true).
+
+Left undone: P2 — offline corpus clips; audio for six `-03` lessons; remaining 54
+lessons toward 72 (M10); M11 release tag.
+
+Next for any agent: read this entry; build offline corpus clips next (last P2
+item); do not rescan writing-practice measurements.
+
+Sensitive: `git commit`, `git push origin main`, workspace/portfolio doc edits; no
+force push, no secrets.

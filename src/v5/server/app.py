@@ -30,6 +30,7 @@ from ..config import ROOT, load_voices, missing_profiles
 from ..corpus.bank import build_corpus_items
 from ..dictionary.attest import attestations
 from ..dictionary.forms import article_paradigm
+from ..dictionary.lookup import load_seed
 from ..dictionary.lookup import lookup as dictionary_lookup
 from ..events import EventStore
 from ..media.manifest import load_manifest_cached
@@ -54,6 +55,7 @@ from .placement import (
 from .progress import ProgressStore
 from .skills import build_matrix
 from .study import NEW_ITEMS_PER_SESSION, StudyStore, build_deck_items, score_dictation
+from .writing import check_text, noun_heads
 
 PORT = 8766
 CORPUS_PATH = ROOT / "content" / "corpus" / "clips.jsonl"
@@ -145,6 +147,13 @@ class PlacementSubmission(BaseModel):
     """The options a learner chose in the placement test, by question id."""
 
     answers: dict[str, str] = Field(default_factory=dict)
+
+
+class WritingSubmission(BaseModel):
+    """A short learner text to check against the local writing rules."""
+
+    lesson_id: str = Field(min_length=1)
+    text: str = ""
 
 
 def _public_item(item: dict) -> dict:
@@ -591,6 +600,20 @@ def create_app(
     def study_skills() -> dict:
         """The skill matrix: practice and accuracy per skill and CEFR level."""
         return build_matrix(study.review_events(), study.skill_events())
+
+    @app.post("/api/writing/check")
+    def writing_check(submission: WritingSubmission) -> dict:
+        """Check a short learner text with deterministic local rules."""
+        detail = catalogue.detail(submission.lesson_id)
+        if detail is None:
+            raise HTTPException(status_code=404, detail=f"no such lesson: {submission.lesson_id}")
+        seed = load_seed(app.state.dictionary_path)
+        entries = [entry.model_dump(mode="json") for entry in seed.entries] if seed else []
+        return check_text(
+            submission.text,
+            lesson=detail["lesson"],
+            noun_heads=noun_heads(entries),
+        )
 
     # ---- placement test ------------------------------------------------
 
