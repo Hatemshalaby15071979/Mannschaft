@@ -45,15 +45,22 @@ reading, shadowing → speaking); `GET /api/study/skills` serves the matrix with
 cells as `None`, `POST /api/study/shadow` records every speaking attempt, deck items
 carry a `level` (lesson level; corpus cards the sentence's highest content band) with
 an automatic `ALTER TABLE` migration, and `#/skills` (Fertigkeiten) renders the table.
-Next: the rest of the P2 tier — dictionary depth, writing practice with offline rule
-checks, offline corpus clips.
+The P2 dictionary depth is **DONE** (2026-12-15): `src/v5/dictionary/forms.py`
+provides the standard definite-article case table for nouns (der/die/das ×
+Nominativ/Akkusativ/Dativ/Genitiv, singular + plural; no invented noun or verb forms),
+`src/v5/dictionary/attest.py` finds up to three real lesson sentences containing the
+entry's head word (cached by lesson mtimes), `GET /api/dict` enriches each entry with
+`forms` and `attestations`, and the Wörterbuch screen shows gender/plural, the case
+table, lesson evidence links and de-DE browser speech (`Wort hören` / `Beispiel hören`).
+Next: the rest of the P2 tier — writing practice with offline rule checks, offline
+corpus clips.
 
 The UI was redesigned on 2026-11-21 in the **Specimen** system (Hallmark v2.0.0,
 app scope): paper, Bodoni over Geist, hairlines, self-hosted fonts. The system
 lives in `src/v5/client/css/{tokens,base,specimen}.css` and is **not locked**
 (no `design.md`); say "lock the system" if later work should share it.
 
-Re-verify at any time with: `make check` (311 tests), `make validate`,
+Re-verify at any time with: `make check` (321 tests), `make validate`,
 `make dist-check`, `make serve-bg` + `/api/health`.
 
 ---
@@ -119,6 +126,7 @@ advisory — objective waveform-distinctness passed 6/6.
 | M14 | Placement test | DONE | `src/v5/server/placement.py` builds **18** deterministic multiple-choice vocabulary questions (3 per CEFR level A1–C2) from the 18 lessons' glossaries, with same-POS distractors and no answer leak in `GET /api/study/placement`; `POST /api/study/placement` grades server-side, recommends the first level below 2/3 (C2 when all pass), and stores the result in `user/study.sqlite` (`placement_result`). The plan picks the first unstarted lesson at/above the placed level. New screen `#/placement` (Einstufung) in the shell and service-worker precache (cache `v11`). `make check` → **295 passed** (12 new tests incl. a browser test); `make validate --all` 18/0/0; `make dist-check` OK. |
 | M15 | Shadowing | DONE | New screen `#/shadow/<id>` (`src/v5/client/js/screens/shadow.js`): one line at a time with rendered audio (or `speechSynthesis` de-DE fallback), browser `SpeechRecognition` (de-DE) when available scored by `/api/study/dictation`, deliberate error-log logging (`kind: shadow`), and a self-assessment fallback with an honest privacy note. Linked from the lesson page; service-worker cache `v12`. `make check` → **298 passed** (3 new browser tests with mocked recognition and fallback); `make validate --all` 18/0/0; `make dist-check` OK. |
 | M16 | Skill matrix | DONE | `src/v5/server/skills.py` builds the skill × CEFR matrix from recorded reviews and shadowing attempts: dictation → Hören + Schreiben, corpus cloze → Lesen + Schreiben, recall/word → Lesen, shadowing → Sprechen. `GET /api/study/skills` returns levels A1–C2, four skills, cells `{attempts, correct, rate}` with `rate: null` when empty; `POST /api/study/shadow` scores via `score_dictation` and records every attempt in `skill_event`; `study_item.level` is seeded from the lesson level (corpus: sentence ceiling band) with an automatic `ALTER TABLE` migration for old databases. New screen `#/skills` (Fertigkeiten), sidebar link, service-worker cache `v13`. `make check` → **311 passed** (13 new tests incl. a browser test); `make validate --all` 18/0/0; `make dist-check` OK. |
+| M17 | Dictionary depth | DONE | `src/v5/dictionary/forms.py` (`article_paradigm`: definite-article table der/die/das × 4 cases × singular/plural), `src/v5/dictionary/attest.py` (`attestations`: up to 3 real lesson sentences containing the head word, cached by lesson mtimes), enriched `GET /api/dict` (`forms`, `attestations`); Wörterbuch shows gender/plural, case table, lesson evidence links and de-DE browser speech (`Wort hören` / `Beispiel hören`). No invented genitive/verb forms; service-worker cache `v14`. `make check` → **321 passed** (10 new tests incl. a browser test); `make validate --all` 18/0/0; `make dist-check` OK. |
 | V6-0 | Guard — legacy hash snapshot | DONE | `tools/hash_legacy.py` → **2,657 files** hashed (2,438 audio + clips.jsonl + voices.toml + 11 server files); `app.py`/`main.js` carved out as the sanctioned additive surface. Snapshot: `/tmp/v6_legacy_before.sha256`. Baseline gate re-measured: **188 passed in 18.02s**, `ruff` clean. |
 | V6-1 | Design shell + media + cards + dictionary + journey | DONE | `e1603d9` — matrix-derived dark shell (sidebar index, masthead, KPI tiles, level tabs, expandable rows, theme/motion/focus), 12/12 lessons have a `youtube-nocookie` clip, 120 cards (10/lesson), 542 dictionary entries, 4 new read-only routes. **221 passed**, `validate` 12/0/0, browser walkthrough 0 console errors, position restored after reload. |
 | V6-2 | CI, packaging, docs | DONE | GitHub Actions (3.11–3.13, ruff + pytest + validate, core artifact), `dist-core` 571 KB / `dist-full` 213 MB, `dist-check` clean-install **OK**, `README.md`, `docs/archive/V6-REPORT.md`, serve/stop scripts. |
@@ -220,3 +228,4 @@ advisory — objective waveform-distinctness passed 6/6.
 | 2026-12-15 | M14 | **Placement test (P1).** `src/v5/server/placement.py` builds 18 multiple-choice vocabulary questions (3 per level A1–C2) from the lessons' glossaries; deterministic options, server-side grading, result in `placement_result`; first unpassed level recommended; plan picks next lesson at/above the placed level. New `#/placement` screen (Einstufung), service-worker cache `v11`. `make check` → 295 passed; `make validate --all` 18/0/0; `make dist-check` OK. |
 | 2026-12-15 | M15 | **Shadowing (P1).** `#/shadow/<id>` plays a lesson line, repeats it with the browser's `SpeechRecognition` (de-DE), scores via `/api/study/dictation`, logs a deliberate mismatch as `kind: shadow`, and falls back to self-assessment without recognition. Service-worker cache `v12`. `make check` → 298 passed; `make validate --all` 18/0/0; `make dist-check` OK. |
 | 2026-12-15 | M16 | **Skill matrix (P2).** `src/v5/server/skills.py` derives Hören/Lesen/Schreiben/Sprechen × A1–C2 from recorded reviews and shadowing attempts (no fake rates: empty cells are `None`). `GET /api/study/skills`; `POST /api/study/shadow` scores and records speaking attempts in `skill_event`; deck items gain `level` (corpus: sentence ceiling band) with an `ALTER TABLE` migration; new `#/skills` screen (Fertigkeiten), cache `v13`. `make check` → 311 passed; `make validate --all` 18/0/0; `make dist-check` OK. |
+| 2026-12-15 | M17 | **Dictionary depth (P2).** `forms.py` adds the standard definite-article case table for nouns; `attest.py` finds real lesson sentences containing each head word; `/api/dict` entries carry `forms` and `attestations`; the Wörterbuch shows gender/plural, case table, lesson evidence and de-DE browser speech. No invented noun/verb forms. Cache `v14`. `make check` → 321 passed; `make validate --all` 18/0/0; `make dist-check` OK. |

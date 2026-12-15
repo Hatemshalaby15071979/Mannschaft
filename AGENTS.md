@@ -699,3 +699,84 @@ force push, no secrets.
 
 Next for any agent: read this entry; build the next P2 step (dictionary depth or
 writing practice); do not rescan skill-matrix measurements.
+
+## [2026-12-15 23:09 EET] — Deepseek (CodeBuddy Code), dictionary depth (P2)
+
+STATUS: SIGN-IN (landing in progress)
+
+Task: Build the next P2 step — dictionary depth: gender/case display, the
+definite-article case table for nouns, per-word browser speech (de-DE), and real
+lesson attestations for each entry.
+
+Plan: new `src/v5/dictionary/forms.py` (`article_paradigm`: standard definite-article
+declension for der/die/das, singular + plural, no invented noun/verb forms because the
+seed has no genitive or principal parts); new `src/v5/dictionary/attest.py` (real
+sentences from lesson segments and glossary examples containing the entry's head word,
+cached by lesson mtimes, cap 3); enrich `/api/dict` entries with `forms` and
+`attestations`; dictionary screen shows gender, plural, case table, lesson evidence
+links, and `Wort hören` / `Beispiel hören` via `speechSynthesis` de-DE (client-only,
+app sends nothing).
+
+Boundaries: no new dependency, no server network call, no invented content or grammar
+tables beyond the standard article paradigm, Lesson Script v1 stays frozen.
+
+Touched: will create `src/v5/dictionary/forms.py`, `src/v5/dictionary/attest.py`,
+`tests/test_dictionary_depth.py`; edit `src/v5/server/app.py`,
+`src/v5/client/js/screens/dictionary.js`, `src/v5/client/css/v6.css`, `src/v5/client/sw.js`
+(cache `v14`), `README.md`, `STATUS.md`, `CHANGELOG.md`, `GOVERNANCE.md`, this ledger,
+workspace `agents.md`, portfolio `README.md`.
+
+Verification: planned — `make check`, `make validate`, `scripts/check_root_docs.py`,
+`make dist-check`, live server check of `/api/dict`.
+
+Sensitive: `git commit`, `git push origin main`, workspace/portfolio doc edits; no
+force push, no secrets.
+
+## [2026-12-15 23:14 EET] — Deepseek (CodeBuddy Code), dictionary depth (P2)
+
+STATUS: SIGN-OUT (landing complete)
+
+Task: Build the next P2 step — dictionary depth: gender/case display, the
+definite-article case table for nouns, per-word browser speech (de-DE), and real
+lesson attestations. Done.
+
+Touched: `src/v5/dictionary/forms.py` (new — `article_paradigm`, standard
+definite-article table for der/die/das × Nominativ/Akkusativ/Dativ/Genitiv, singular
++ plural), `src/v5/dictionary/attest.py` (new — `search_term`, `attestations` over
+lesson segments + glossary examples, whole-word/phrase case-insensitive, cached by
+lesson mtimes, cap 3, skips the entry's own example), `src/v5/server/app.py`
+(`GET /api/dict` enriches local entries with `forms` and `attestations`),
+`src/v5/client/js/screens/dictionary.js` (gender + `Plural:` badges, collapsible
+`Fälle` table, `In den Lektionen` links, `Wort hören` / `Beispiel hören` via
+`speechSynthesis` de-DE, privacy note), `src/v5/client/css/v6.css` (`.dict-forms`,
+`.dict-attest`), `src/v5/client/sw.js` (cache `v14`), `tests/test_dictionary_depth.py`
+(new, 10 tests incl. a browser test with mocked speech), `README.md`, `STATUS.md`
+(M17 + NEXT ACTION), `CHANGELOG.md`, `GOVERNANCE.md`, this ledger; workspace
+`agents.md` and portfolio `README.md`.
+
+Why: the dictionary only listed meaning and example; the seed already holds article
+and plural but no genitive or verb principal parts, so the landing adds only what is
+honest — the standard article paradigm, real lesson sentences containing the head
+word, and client-side speech — with no new dependency, no server network call and no
+invented grammar forms.
+
+Verification:
+- `ruff check --no-cache src tests` → "All checks passed!".
+- `make check` → **321 passed** (10 new tests: paradigm, search terms, whole-word and
+  phrase attestations, API enrichment, browser card + mocked de-DE speech).
+- `make validate` → 18 lessons, 0 errors, 0 warnings.
+- `scripts/check_root_docs.py` → OK; `make dist-check` → OK; `git diff --check` clean.
+- Live check on real content: `der Zug` → maskulin, 3 attestations (first from the
+  lessons, ~15 ms); `abhängen von` → `forms: null`, 3 attestations; `die Anmeldung`
+  → feminin, 3 attestations; `hallo` → 3 attestations; unknown word → no local
+  entries, 4 outbound links.
+
+Left undone: P2 — writing practice with offline rule checks, offline corpus clips;
+audio for six `-03` lessons; remaining 54 lessons toward 72 (M10); M11 release tag.
+
+Sensitive: `git commit`, `git push origin main`, workspace/portfolio doc edits; no
+force push, no secrets.
+
+Next for any agent: read this entry; build the next P2 step (writing practice with
+offline rule checks, then offline corpus clips); do not rescan dictionary-depth
+measurements.

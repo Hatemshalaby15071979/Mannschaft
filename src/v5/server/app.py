@@ -28,6 +28,8 @@ from pydantic import BaseModel, Field
 
 from ..config import ROOT, load_voices, missing_profiles
 from ..corpus.bank import build_corpus_items
+from ..dictionary.attest import attestations
+from ..dictionary.forms import article_paradigm
 from ..dictionary.lookup import lookup as dictionary_lookup
 from ..events import EventStore
 from ..media.manifest import load_manifest_cached
@@ -713,7 +715,11 @@ def create_app(
 
     @app.get("/api/dict")
     def dictionary(q: str = Query(default=""), limit: int = Query(default=20, ge=1, le=100)) -> dict:
-        return dictionary_lookup(q, path=app.state.dictionary_path, limit=limit)
+        payload = dictionary_lookup(q, path=app.state.dictionary_path, limit=limit)
+        for entry in payload.get("local", []):
+            entry["forms"] = article_paradigm(entry.get("article"))
+            entry["attestations"] = attestations(entry, catalogue.lessons_dir)
+        return payload
 
     @app.get("/api/lesson/{lesson_id}/context")
     def lesson_context(lesson_id: str) -> dict:

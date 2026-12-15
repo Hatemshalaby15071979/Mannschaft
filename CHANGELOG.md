@@ -53,6 +53,18 @@ are `v6.0.0` and `v6.0.1`, both dated 2026-11-21.
   `#/skills` (Fertigkeiten), sidebar link, service-worker cache `v13`. `make check` →
   **311 passed** (13 new tests incl. a browser test); `make validate --all` → 18
   lessons 0/0; `make dist-check` OK.
+- **Dictionary depth (P2).** `src/v5/dictionary/forms.py` provides the standard
+  definite-article case table for nouns (der/die/das × Nominativ/Akkusativ/Dativ/
+  Genitiv, singular + plural); `src/v5/dictionary/attest.py` finds up to three real
+  lesson sentences containing the entry's head word (whole word/phrase, case-
+  insensitive, cached by lesson mtimes). `GET /api/dict` enriches each local entry
+  with `forms` and `attestations`. The Wörterbuch screen shows gender and plural, the
+  collapsible case table, lesson evidence links, and de-DE browser speech
+  (`Wort hören` / `Beispiel hören`, `speechSynthesis`; the app sends nothing). The
+  seed has no genitive or verb principal parts, so no noun declension or verb
+  conjugation table is invented — verbs show lesson attestations instead.
+  Service-worker cache `v14`. `make check` → **321 passed** (10 new tests incl. a
+  browser test); `make validate --all` → 18 lessons 0/0; `make dist-check` OK.
 - **Correction:** the clips carry **no** `grammar_exhibits` (all 790 are empty) and
   no local audio; the bank is text-only and makes no network call. The earlier
   "1,243 cards" figure is superseded by the measured 1,368 breakdown above.

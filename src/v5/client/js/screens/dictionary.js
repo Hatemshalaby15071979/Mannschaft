@@ -1,6 +1,8 @@
-/* Screen 11, Wörterbuch. Local seed first (built from the 12 lessons' own
+/* Screen 11, Wörterbuch. Local seed first (built from the 18 lessons' own
    glossaries, with source attribution), then clearly labelled outbound links.
-   The app never scrapes or stores a dictionary page. */
+   Each entry shows its gender/plural, the definite-article case table for nouns,
+   real lesson sentences containing the word, and browser speech (de-DE). The app
+   never scrapes or stores a dictionary page and never calls the network itself. */
 
 import { api } from '../api.js';
 import { el, link, statusBlock, toast } from '../ui.js';
@@ -24,6 +26,8 @@ export async function render(_params, query) {
       payload.count
         ? `${payload.count} Einträge aus den eigenen Lektionen. Erst lokal, dann Links zu DWDS, Wiktionary, Cambridge und Collins.`
         : 'Der lokale Bestand ist noch nicht erzeugt. Die Links funktionieren trotzdem.'),
+    el('p', { class: 'muted' },
+      'Wort und Beispiel lassen sich über die Stimmen deines Browsers vorlesen (de-DE); Mannschaft sendet nichts.'),
   );
 
   const input = el('input', {
@@ -95,16 +99,39 @@ function sourceLabel(source) {
 }
 
 function entryCard(entry) {
+  const forms = entry.forms;
+  const badges = [
+    entry.pos ? el('span', { class: 'dict-pos' }, entry.pos) : null,
+    forms ? el('span', { class: 'dict-pos' }, forms.gender) : null,
+    entry.plural ? el('span', { class: 'dict-pos' }, `Plural: ${entry.plural}`) : null,
+  ].filter(Boolean);
   return el('article', { class: 'dict-result', style: { marginBottom: '0.75rem' } },
     el('div', { style: { display: 'flex', gap: '0.5rem', alignItems: 'baseline', flexWrap: 'wrap' } },
       el('h2', {}, entry.de),
-      entry.pos ? el('span', { class: 'dict-pos' }, entry.pos) : null,
-      entry.plural ? el('span', { class: 'dict-pos' }, entry.plural) : null,
+      ...badges,
     ),
     el('p', { class: 'dict-en' }, entry.en),
     entry.example_de ? el('p', { class: 'dict-example' }, entry.example_de) : null,
     entry.example_en ? el('p', { class: 'dict-example' }, entry.example_en) : null,
     entry.note_de ? el('p', { class: 'muted' }, entry.note_de) : null,
+    el('div', { class: 'button-row' },
+      el('button', {
+        class: 'button quiet',
+        type: 'button',
+        onClick: () => speakText(entry.de),
+      }, 'Wort hören'),
+      entry.example_de
+        ? el('button', {
+          class: 'button quiet',
+          type: 'button',
+          onClick: () => speakText(entry.example_de),
+        }, 'Beispiel hören')
+        : null,
+    ),
+    forms ? formsBlock(forms) : null,
+    entry.attestations && entry.attestations.length
+      ? attestationBlock(entry.attestations)
+      : null,
     el('p', { class: 'dict-source' },
       `Quelle: ${sourceLabel(entry.source)}, ${(entry.sources || [entry.source_lesson]).join(', ')}`),
     el('div', { class: 'button-row' },
@@ -114,6 +141,54 @@ function entryCard(entry) {
         onClick: () => addToDeck(entry),
       }, 'Zum Wiederholungsdeck')),
   );
+}
+
+/* The seed carries der/die/das but no genitive or verb principal parts, so the
+   table is the standard definite-article paradigm for the noun's gender — never
+   an invented word form. */
+function formsBlock(forms) {
+  return el('details', { class: 'dict-forms' },
+    el('summary', {}, `Fälle · ${forms.gender} (bestimmter Artikel)`),
+    el('table', {},
+      el('thead', {}, el('tr', {},
+        el('th', { scope: 'col' }, 'Fall'),
+        el('th', { scope: 'col' }, 'Singular'),
+        el('th', { scope: 'col' }, 'Plural'),
+      )),
+      el('tbody', {}, ...forms.rows.map((row) =>
+        el('tr', {},
+          el('th', { scope: 'row' }, row.case),
+          el('td', {}, row.singular),
+          el('td', {}, row.plural),
+        ))),
+    ),
+  );
+}
+
+function attestationBlock(rows) {
+  return el('div', { class: 'dict-attest' },
+    el('p', { class: 'mono-label' }, 'In den Lektionen'),
+    el('ul', { class: 'dict-attest-list' },
+      ...rows.map((row) =>
+        el('li', {},
+          el('a', { href: `#/lesson/${encodeURIComponent(row.lesson_id)}` }, row.text),
+          el('span', { class: 'dict-source' },
+            `${row.lesson_id}${row.segment_id && row.segment_id !== 'glossary' ? ` · ${row.segment_id}` : ''}`),
+        )),
+    ),
+  );
+}
+
+function speakText(text) {
+  if (!('speechSynthesis' in window)) {
+    toast('Keine Browser-Sprachausgabe verfügbar.');
+    return;
+  }
+  const utterance = new SpeechSynthesisUtterance(text);
+  utterance.lang = 'de-DE';
+  utterance.rate = 0.9;
+  window.speechSynthesis.cancel();
+  window.speechSynthesis.speak(utterance);
 }
 
 /* A word the learner wants to keep goes into the spaced-repetition deck, so it

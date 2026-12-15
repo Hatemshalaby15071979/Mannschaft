@@ -53,7 +53,7 @@ record live here.
 | Corpus | 790 scored candidate clips from Easy German, **synthetic/uneven** (A1 has 3, B2 has 455); the comprehension bank derives **126** cloze exercises (35 gap words; A1 25 / A2 50 / B1 48 / B2 0 / C1 0 / C2 3) |
 | Voices | Six VoiceStudio design profiles; needed only for the six lessons not yet rendered |
 | Scale-out | M10 (72 lessons) **in progress**: 18/72 authored; M11 release deferred |
-| Dictionary | Local seed built from the lessons' own glossaries (789 entries) + outbound links only |
+| Dictionary | Local seed built from the lessons' own glossaries (789 entries), with gender/plural, the definite-article case table for nouns, real lesson attestations per entry, de-DE browser speech, and outbound links only |
 | Learning loop | Spaced repetition (SM-2) over **1,368** cards (789 recall, 453 dictation, 126 corpus cloze), dictation from the rendered audio, an error log, a daily session (`#/session`), placement test, shadowing and a skill matrix (`#/skills`) |
 | Certification | None. This is not a certified course and does not claim to be |
 
@@ -167,6 +167,13 @@ again. Nothing leaves the computer.
   shadowing for speaking. Empty cells stay a dash — never a fabricated 0 %. Deck
   items carry their lesson level (corpus cards the sentence's highest content
   band); an existing `user/study.sqlite` gains the `level` column on start-up.
+- **A deeper dictionary.** Every entry shows its gender and plural, the standard
+  definite-article case table for nouns (Nominativ/Akkusativ/Dativ/Genitiv,
+  singular and plural), up to three real sentences from the lessons where the
+  word occurs (linked to the lesson), and browser speech (de-DE) for the word and
+  its example. The seed has no genitive or verb principal parts, so no noun
+  declension or verb conjugation table is invented; verbs show lesson
+  attestations instead. The app itself sends nothing.
 - **An error log.** Every answer you marked wrong is written down, with the
   expected answer beside it, and comes back in the next session.
 - **A daily session.** `#/session` mixes what is due with what is new and asks you
@@ -216,7 +223,7 @@ src/v5/server       FastAPI app, catalogue, progress, jobs (frozen except app.py
 src/v5/client       vanilla ES modules, PWA, 15 screens
 src/v5/media        V6 clip selector + manifest contract
 src/v5/cards        V6 card generator + contract
-src/v5/dictionary   V6 seed + local lookup + outbound links
+src/v5/dictionary   V6 seed + local lookup + outbound links + forms + lesson attestations
 src/v5/events       V6 card_graded / clip_opened event store
 ```
 
@@ -271,7 +278,7 @@ content/dictionary/    generated seed
 content/corpus/        clips.jsonl (committed) + sqlite/cache (ignored)
 config/                voices.toml, levels.toml, corpus.toml
 tools/                 hash guard, packaging, dist check, serve scripts, logo + icons
-tests/                 311 tests: contract, render, server, client, V6, study
+tests/                 321 tests: contract, render, server, client, V6, study
 ```
 
 See `STATUS.md` for the milestone log and the current next action.
