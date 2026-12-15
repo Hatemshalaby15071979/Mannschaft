@@ -118,7 +118,8 @@ make corpus-suggest LEVEL=B1 SITUATION=work
 
 Screens: `#/` (Heute), `#/library`, `#/lesson/<id>`, `#/play/<id>`,
 `#/transcript/<id>`, `#/glossary/<id>`, `#/drill/<id>`, `#/progress`,
-`#/clip/<id>`, `#/cards/<id>`, `#/dict?q=…`, `#/session` (Wiederholung).
+`#/clip/<id>`, `#/cards/<id>`, `#/dict?q=…`, `#/session` (Wiederholung),
+`#/placement` (Einstufung).
 
 ---
 
@@ -146,6 +147,12 @@ again. Nothing leaves the computer.
   umlaut-folding comparison scores it. The answer never reaches the client before
   the attempt. The clips have no local audio, so the bank is text-only and makes no
   network call.
+- **A placement test.** `#/placement` asks 18 multiple-choice questions — three
+  per CEFR level A1–C2 — drawn from the lessons' own glossaries, with answers
+  graded server-side and never sent before submission. A level is passed at 2 of
+  3; the recommended level is the first one not passed. The result is stored in
+  `user/study.sqlite` and the daily plan starts at or above that level. It is a
+  vocabulary-based estimate, not a certificate.
 - **An error log.** Every answer you marked wrong is written down, with the
   expected answer beside it, and comes back in the next session.
 - **A daily session.** `#/session` mixes what is due with what is new and asks you

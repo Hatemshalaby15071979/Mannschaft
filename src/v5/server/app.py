@@ -43,6 +43,12 @@ from ..render import (
 from .catalog import Catalogue
 from .health import DEFAULT_VOICESTUDIO_URL, probe
 from .jobs import JobQueue
+from .placement import (
+    LEVEL_ORDER,
+    build_questions,
+    grade_placement,
+    public_question,
+)
 from .progress import ProgressStore
 from .study import NEW_ITEMS_PER_SESSION, StudyStore, build_deck_items, score_dictation
 
@@ -122,6 +128,12 @@ class CorpusAttempt(BaseModel):
 
     item_id: str = Field(min_length=1)
     given: str = ""
+
+
+class PlacementSubmission(BaseModel):
+    """The options a learner chose in the placement test, by question id."""
+
+    answers: dict[str, str] = Field(default_factory=dict)
 
 
 def _public_item(item: dict) -> dict:
@@ -416,6 +428,7 @@ def create_app(
         """The plan for today: what is due, what is new, what to read next."""
         counts = study.summary()
         resume = store.resume()
+        placement = study.latest_placement()
         next_lesson = None
         if resume:
             summary = catalogue.get(resume["lesson_id"])
@@ -423,15 +436,25 @@ def create_app(
                 next_lesson = summary.as_dict()
         if next_lesson is None:
             started = {row["lesson_id"] for row in store.all()}
+            floor = LEVEL_ORDER.get(placement["level"], 0) if placement else 0
             for summary in catalogue.summaries():
-                if summary.id not in started:
-                    next_lesson = summary.as_dict()
-                    break
+                if summary.id in started:
+                    continue
+                if LEVEL_ORDER.get(summary.level, 0) < floor:
+                    continue
+                next_lesson = summary.as_dict()
+                break
+            if next_lesson is None:
+                for summary in catalogue.summaries():
+                    if summary.id not in started:
+                        next_lesson = summary.as_dict()
+                        break
         session_items = counts["due"] + min(counts["new"], NEW_ITEMS_PER_SESSION)
         return {
             "counts": counts,
             "session": {"items": min(session_items, 15), "minutes": 10},
             "next_lesson": next_lesson,
+            "placement": placement,
             "errors": study.errors(limit=5),
         }
 
@@ -518,6 +541,31 @@ def create_app(
             "similarity": result["similarity"],
             "expected": expected,
         }
+
+    # ---- placement test ------------------------------------------------
+
+    @app.get("/api/study/placement")
+    def study_placement() -> dict:
+        """The placement questions (no answers) and the latest result."""
+        questions = build_questions(catalogue.lessons_dir)
+        return {
+            "questions": [public_question(question) for question in questions],
+            "count": len(questions),
+            "latest": study.latest_placement(),
+        }
+
+    @app.post("/api/study/placement")
+    def study_placement_submit(submission: PlacementSubmission) -> dict:
+        """Score a placement submission and remember the recommended level."""
+        questions = build_questions(catalogue.lessons_dir)
+        if not questions:
+            raise HTTPException(
+                status_code=404,
+                detail="no lesson glossaries to build a placement test",
+            )
+        result = grade_placement(questions, submission.answers)
+        saved = study.save_placement(result)
+        return {"result": saved}
 
     # ---- render jobs ---------------------------------------------------
 

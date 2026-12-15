@@ -75,6 +75,14 @@ CREATE TABLE IF NOT EXISTS study_error (
     created_at  TEXT NOT NULL,
     resolved_at TEXT
 );
+CREATE TABLE IF NOT EXISTS placement_result (
+    id         INTEGER PRIMARY KEY AUTOINCREMENT,
+    taken_at   TEXT NOT NULL,
+    score      INTEGER NOT NULL,
+    total      INTEGER NOT NULL,
+    level      TEXT NOT NULL,
+    detail     TEXT NOT NULL DEFAULT '{}'
+);
 """
 
 
@@ -464,6 +472,41 @@ class StudyStore:
             )
         return cur.rowcount > 0
 
+    def save_placement(self, result: dict) -> dict:
+        """Store one placement-test result and return it with its id."""
+        detail = json.dumps(
+            {
+                "per_level": result.get("per_level", []),
+                "details": result.get("details", []),
+            },
+            ensure_ascii=False,
+        )
+        with self._conn:
+            cur = self._conn.execute(
+                """
+                INSERT INTO placement_result (taken_at, score, total, level, detail)
+                VALUES (?, ?, ?, ?, ?)
+                """,
+                (
+                    _now(),
+                    int(result.get("score", 0)),
+                    int(result.get("total", 0)),
+                    str(result.get("level", "")),
+                    detail,
+                ),
+            )
+        row = self._conn.execute(
+            "SELECT * FROM placement_result WHERE id = ?", (cur.lastrowid,)
+        ).fetchone()
+        return _placement_row(row) if row else {}
+
+    def latest_placement(self) -> dict | None:
+        """The most recent placement result, or None before the first test."""
+        row = self._conn.execute(
+            "SELECT * FROM placement_result ORDER BY id DESC LIMIT 1"
+        ).fetchone()
+        return _placement_row(row) if row else None
+
     # ---- counts -------------------------------------------------------
 
     def summary(self, now: float | None = None) -> dict:
@@ -513,6 +556,19 @@ def _interleave(rows: list[dict], limit: int) -> list[dict]:
         if not progressed:
             break
     return picked
+
+
+def _placement_row(row: sqlite3.Row) -> dict:
+    data = dict(row)
+    try:
+        detail = json.loads(data.pop("detail", "{}") or "{}")
+    except (TypeError, ValueError):
+        detail = {}
+    if not isinstance(detail, dict):
+        detail = {}
+    data["per_level"] = detail.get("per_level", [])
+    data["details"] = detail.get("details", [])
+    return data
 
 
 def _now() -> str:

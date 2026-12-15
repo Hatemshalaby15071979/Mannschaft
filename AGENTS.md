@@ -469,3 +469,76 @@ audio for the six `-03` lessons; remaining 54 lessons toward 72 (M10).
 
 Sensitive: `git commit`, `git push origin main`, workspace/portfolio doc edits; no
 force push, no secrets.
+
+## [2026-12-15 22:42 EET] — Deepseek (CodeBuddy Code), the placement test (P1)
+
+STATUS: SIGN-IN (landing in progress)
+
+Task: Build the next P1 step recorded in STATUS.md — a placement test / level exam
+derived from the existing lesson glossaries across A1–C2, integrated into the study
+state and the PWA, then update docs and gates.
+
+Plan: new `src/v5/server/placement.py` builds 18 multiple-choice vocabulary questions
+(3 per CEFR level) from the 18 lessons' glossaries with deterministic distractors and
+options, grades answers server-side, and recommends the first level scoring below 2/3.
+New endpoints `GET/POST /api/study/placement`; result stored in `user/study.sqlite`;
+`study_plan` uses the placed level to pick the next lesson; new `#/placement` screen
+(Einstufung) in the shell and service worker.
+
+Boundaries: no new dependency, no network call, no invented content — every question
+is an existing glossary entry; the result is an honest estimate, not a certificate.
+
+Touched: will create `src/v5/server/placement.py`, `src/v5/client/js/screens/placement.js`,
+`tests/test_placement.py`; edit `src/v5/server/study.py`, `src/v5/server/app.py`,
+`src/v5/client/js/{api.js,main.js,shell.js}`, `src/v5/client/{index.html,sw.js}`,
+`tests/test_client_assets.py`, `README.md`, `STATUS.md`, `CHANGELOG.md`,
+`GOVERNANCE.md`, this ledger, workspace `agents.md`, portfolio `README.md`.
+
+Verification: planned — `make check`, `make validate --all`, `scripts/check_root_docs.py`,
+`make dist-check`, live server check of the placement endpoints.
+
+Sensitive: `git commit`, `git push origin main`, workspace/portfolio doc edits; no
+force push, no secrets.
+
+## [2026-12-15 22:46 EET] — Deepseek (CodeBuddy Code), the placement test (P1)
+
+STATUS: SIGN-OUT (landing complete)
+
+Task: Build the next P1 step — a placement test / level exam derived from the lessons'
+glossaries, stored in the study state, used by the plan, and shown in the PWA. Done.
+
+Touched: `src/v5/server/placement.py` (new — deterministic 18-question builder, public
+view without answers, grading, first-unpassed-level recommendation),
+`src/v5/server/study.py` (`placement_result` table, `save_placement`,
+`latest_placement`), `src/v5/server/app.py` (`GET/POST /api/study/placement`, plan
+picks the next unstarted lesson at/above the placed level, `placement` in the plan
+payload), `src/v5/client/js/screens/placement.js` (new Einstufung screen),
+`src/v5/client/js/api.js` (`studyPlacement`, `studyPlacementSubmit`),
+`src/v5/client/js/{main.js,shell.js}`, `src/v5/client/index.html` (sidebar link),
+`src/v5/client/sw.js` (precache + `VERSION = 'v11'`), `tests/test_placement.py` (new,
+12 tests incl. a browser test), `tests/test_client_assets.py`, `README.md`,
+`STATUS.md` (M14 + NEXT ACTION), `CHANGELOG.md`, `GOVERNANCE.md` (repo map), this
+ledger; workspace `agents.md` and portfolio `README.md`.
+
+Why: the app could measure practice (SRS, error log) but never told a learner where to
+start. The placement test uses existing glossary content across all six levels — no
+invented content, no new dependency, no network call — and its stored level steers the
+daily plan.
+
+Verification:
+- `make check` → ruff "All checks passed!"; pytest **295 passed** (12 new placement
+  tests incl. a Playwright run of `#/placement`).
+- `make validate --all` → 18 lessons, 0 errors, 0 warnings.
+- `scripts/check_root_docs.py` → OK (8 table rows, 7 allowed); `make dist-check` → OK.
+- Live check on real content: `GET /api/study/placement` → 18 questions, 3 per level,
+  no `answer` key; all-correct submission → `level: C2`, 18/18, plan next `C2-01`;
+  passing A1/A2/B1 and failing B2 → `level: B2`, plan next `B2-01`.
+- Result persisted in `placement_result` (`taken_at`, `score`, `total`, `level`,
+  `per_level`, `details`).
+
+Left undone: shadowing with Web Speech API (de-DE); P2 tier — dictionary depth, skill
+matrix, writing practice with offline rule checks, offline corpus clips; audio for the
+six `-03` lessons; remaining 54 lessons toward 72 (M10).
+
+Sensitive: `git commit`, `git push origin main`, workspace/portfolio doc edits; no
+force push, no secrets.

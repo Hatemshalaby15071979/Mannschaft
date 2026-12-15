@@ -22,6 +22,15 @@ are `v6.0.0` and `v6.0.1`, both dated 2026-11-21.
   The fresh deck is **1,368 cards** (789 recall + 453 dictation + 126 corpus).
   `make check` → **283 passed** (16 new tests, including a corpus browser test);
   `make validate --all` → 18 lessons 0/0; `make dist-check` OK.
+- **The placement test (P1).** `src/v5/server/placement.py` builds **18**
+  deterministic multiple-choice vocabulary questions (3 per CEFR level A1–C2) from
+  the lessons' own glossaries, with same-POS distractors and no answer in the GET
+  payload. `POST /api/study/placement` grades server-side, recommends the first
+  level below 2/3 (C2 when all pass), and stores the result in `user/study.sqlite`;
+  the daily plan starts at or above the placed level. New screen `#/placement`
+  (Einstufung), sidebar link, service-worker cache `v11`. `make check` →
+  **295 passed** (12 new tests, including a browser test); `make validate --all` →
+  18 lessons 0/0; `make dist-check` OK.
 - **Correction:** the clips carry **no** `grammar_exhibits` (all 790 are empty) and
   no local audio; the bank is text-only and makes no network call. The earlier
   "1,243 cards" figure is superseded by the measured 1,368 breakdown above.

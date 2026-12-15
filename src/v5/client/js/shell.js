@@ -112,6 +112,7 @@ const NAV_FOR_PATH = [
   [/^\/glossary/, ['woerter']],
   [/^\/progress/, ['fortschritt', 'progress']],
   [/^\/session/, ['wiederholung']],
+  [/^\/placement/, ['einstufung']],
   [/^\/lesson\//, ['lektion']],
   [/^\/play\//, ['lektion']],
   [/^\/transcript\//, ['lektion']],
