@@ -295,9 +295,21 @@ class StudyStore:
             if lesson_ids:
                 placeholders = ", ".join("?" for _ in lesson_ids)
                 self._conn.execute(
-                    f"DELETE FROM study_item WHERE kind != 'word' AND lesson_id NOT IN ({placeholders})",
+                    "DELETE FROM study_item "
+                    "WHERE kind IN ('recall', 'dictation') "
+                    f"AND lesson_id NOT IN ({placeholders})",
                     tuple(lesson_ids),
                 )
+            corpus_ids = [item["item_id"] for item in items if item["kind"] == "corpus"]
+            if corpus_ids:
+                placeholders = ", ".join("?" for _ in corpus_ids)
+                self._conn.execute(
+                    "DELETE FROM study_item "
+                    f"WHERE kind = 'corpus' AND item_id NOT IN ({placeholders})",
+                    tuple(corpus_ids),
+                )
+            else:
+                self._conn.execute("DELETE FROM study_item WHERE kind = 'corpus'")
         return len(rows)
 
     def due_items(self, limit: int = 15, now: float | None = None) -> list[dict]:
@@ -313,7 +325,7 @@ class StudyStore:
         ).fetchall()
         due = [dict(row) for row in rows if row["state"] != STATE_NEW]
         fresh = [dict(row) for row in rows if row["state"] == STATE_NEW]
-        return (due + fresh[:NEW_ITEMS_PER_SESSION])[:limit]
+        return (due + _interleave(fresh, NEW_ITEMS_PER_SESSION))[:limit]
 
     def item(self, item_id: str) -> dict | None:
         row = self._conn.execute(
@@ -463,6 +475,7 @@ class StudyStore:
                 (SELECT COUNT(*) FROM study_item WHERE state = ?) AS new,
                 (SELECT COUNT(*) FROM study_item WHERE state != ? AND due_at <= ?) AS due,
                 (SELECT COUNT(*) FROM study_item WHERE kind = 'dictation') AS dictation,
+                (SELECT COUNT(*) FROM study_item WHERE kind = 'corpus') AS corpus,
                 (SELECT COUNT(*) FROM study_error WHERE resolved_at IS NULL) AS errors,
                 (SELECT COUNT(*) FROM study_review WHERE date(reviewed_at) = date('now')) AS reviewed_today
             """,
@@ -474,6 +487,32 @@ class StudyStore:
 
     def close(self) -> None:
         self._conn.close()
+
+
+def _interleave(rows: list[dict], limit: int) -> list[dict]:
+    """Take up to `limit` new items, rotating through kinds.
+
+    Without this the alphabetically first prefix (`corpus:` before `dictation:`
+    before `recall:`) would fill every session with one kind; a session should mix
+    corpus sentences, dictation and words.
+    """
+    buckets: dict[str, list[dict]] = {}
+    for row in rows:
+        buckets.setdefault(row["kind"], []).append(row)
+    picked: list[dict] = []
+    while len(picked) < limit:
+        progressed = False
+        for kind in sorted(buckets):
+            bucket = buckets[kind]
+            if not bucket:
+                continue
+            picked.append(bucket.pop(0))
+            progressed = True
+            if len(picked) >= limit:
+                break
+        if not progressed:
+            break
+    return picked
 
 
 def _now() -> str:

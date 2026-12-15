@@ -398,3 +398,74 @@ speech-recognition shadowing, no writing practice — those are the next tier.
 
 Sensitive: `git commit`, `git push origin main`, workspace and portfolio doc edits; no
 force push, no secrets.
+
+## [2026-12-15 22:33 EET] — Deepseek (CodeBuddy Code), the corpus comprehension bank (P1)
+
+STATUS: SIGN-IN (landing in progress)
+
+Task: Continue the P1 work recorded as the next step — build the corpus comprehension bank
+from the 790 real Easy German clips and wire it into the existing learning loop (deck →
+SRS → error log → `#/session`), then update the repo, workspace and portfolio docs.
+
+Plan: a new pure module `src/v5/corpus/bank.py` derives cloze exercises from
+`content/corpus/clips.jsonl`, `config/de_bands.json` and `content/dictionary/seed.json`
+with the measured policy (coverage floor 0.3, ceiling tolerance 1, dictionary-known gap,
+no repeated adjacent bigram, repetition cap 6). New deck kind `corpus` alongside
+`recall`/`dictation`; answer hidden before the attempt; a scoring endpoint reusing
+`score_dictation`'s normalisation; a corpus card in `#/session`.
+
+Boundaries: the Lesson Script v1 contract stays frozen; no new dependency; no network
+call in the learning path. The inherited ledger note that clips carry `grammar_exhibits`
+is false (measured empty for all 790) and is corrected in the docs.
+
+Touched: will create `src/v5/corpus/bank.py` and `tests/test_corpus_bank.py`; edit
+`src/v5/server/study.py`, `src/v5/server/app.py`, `src/v5/client/js/{api.js,screens/session.js}`,
+`tests/test_study.py`, `README.md`, `STATUS.md`, `CHANGELOG.md`, `GOVERNANCE.md`, this
+ledger, workspace `agents.md` and portfolio `README.md`.
+
+Verification: planned — `make check`, `make validate --all`, `scripts/check_root_docs.py`,
+`make dist-check`, live server check of `/api/study/*`.
+
+Sensitive: `git commit`, `git push origin main`, workspace and portfolio doc edits; no
+force push, no secrets.
+
+## [2026-12-15 22:39 EET] — Deepseek (CodeBuddy Code), the corpus comprehension bank (P1)
+
+STATUS: SIGN-OUT (landing complete)
+
+Task: Build the P1 corpus comprehension bank from the 790 Easy German clips and wire it
+into the learning loop, then update the docs. Done.
+
+Touched: `src/v5/corpus/bank.py` (new — pure cloze derivation), `src/v5/server/study.py`
+(corpus retention, kind-interleaved new items, `corpus` count), `src/v5/server/app.py`
+(`seed_study_deck` folds the bank, `_public_item` hides the corpus answer,
+`POST /api/study/corpus`), `src/v5/client/js/api.js` (`studyCorpus`),
+`src/v5/client/js/screens/session.js` (*Lückentext* card), `tests/test_study.py`
+(corpus fixtures + a corpus browser test), `tests/test_corpus_bank.py` (new, 15 tests),
+`README.md`, `STATUS.md` (M13 + NEXT ACTION), `CHANGELOG.md`, `GOVERNANCE.md` (repo
+map), this ledger.
+
+Why: the P0 loop trained recall and dictation only; the 790 mined clips were unused
+content. The bank turns them into 126 fill-the-gap sentences derived at read time,
+never a second copy.
+
+Verification:
+- `make check` → ruff "All checks passed!"; pytest **283 passed** (16 new tests incl.
+  a Playwright corpus-card test).
+- `make validate --all` → 18 lessons, 0 errors, 0 warnings.
+- `scripts/check_root_docs.py` → OK (8 table rows, 7 allowed); `--self-test` → 7/7.
+- `make dist-check` → OK.
+- Live check on real content: `/api/study/summary` → `total: 1368` (789 recall, 453
+  dictation, 126 corpus); `/api/study/due?limit=15` interleaves corpus/dictation/
+  recall; a corpus item carries no `back`; `/api/study/corpus` scored a wrong word
+  false and the expected word true.
+- Measured corpus bank: 126 exercises, 35 gap words, 126 unique stable ids, band
+  spread A1 25 / A2 50 / B1 48 / B2 0 / C1 0 / C2 3. `grammar_exhibits` empty for all
+  790 clips; no local corpus audio.
+
+Left undone: placement test / level exam (next P1 step); speech-recognition
+shadowing; writing practice with offline rule checks; dictionary depth; skill matrix;
+audio for the six `-03` lessons; remaining 54 lessons toward 72 (M10).
+
+Sensitive: `git commit`, `git push origin main`, workspace/portfolio doc edits; no
+force push, no secrets.

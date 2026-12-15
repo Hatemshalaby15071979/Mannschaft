@@ -1,6 +1,7 @@
 /* Screen 12, Wiederholung. The daily session: what is due, what was wrong, and
-   one step of practice at a time — a word to recall, or a sentence to type from
-   the audio. The machine schedules; the learner judges every answer. */
+   one step of practice at a time — a word to recall, a sentence to type from
+   the audio, or a missing word in a real corpus sentence. The machine schedules;
+   the learner judges every answer. */
 
 import { api } from '../api.js';
 import { el, link, setPill, statusBlock, toast } from '../ui.js';
@@ -115,6 +116,8 @@ async function startSession(stage, startButton) {
     stage.replaceChildren(el('p', { class: 'card-progress' }, `${index + 1} von ${items.length}`));
     if (item.kind === 'dictation') {
       showDictation(item);
+    } else if (item.kind === 'corpus') {
+      showCorpus(item);
     } else {
       showRecall(item);
     }
@@ -161,6 +164,59 @@ async function startSession(stage, startButton) {
       reveal.remove();
     });
     card.append(reveal);
+    stage.append(card);
+  }
+
+  function showCorpus(item) {
+    const lines = String(item.front || '').split('\n');
+    const sentence = lines[0] || '';
+    const gloss = lines.slice(1).join(' ').trim();
+    const card = el('div', { class: 'card' },
+      el('p', { class: 'card-kind' }, 'Lückentext'),
+      el('p', { class: 'card-prompt', lang: 'de' }, sentence),
+      gloss ? el('p', { class: 'muted' }, `Gesucht: ${gloss}`) : null,
+      el('p', { class: 'muted' }, 'Schreibe das fehlende Wort.'),
+    );
+    const input = el('input', {
+      type: 'text',
+      class: 'card-tokens',
+      placeholder: 'Fehlendes Wort …',
+      'aria-label': 'Fehlendes Wort',
+      autocomplete: 'off',
+    });
+    const check = el('button', { class: 'button primary', type: 'button' }, 'Prüfen');
+
+    const submit = async () => {
+      const given = input.value.trim();
+      if (!given) {
+        toast('Schreibe das Wort zuerst auf.');
+        return;
+      }
+      check.disabled = true;
+      try {
+        const result = await api.studyCorpus({ item_id: item.item_id, given });
+        card.append(
+          el('p', { class: 'card-answer' },
+            result.correct ? 'Richtig.' : (result.close ? 'Fast richtig.' : 'Falsch.')),
+          el('p', { class: 'card-hint' }, `Richtig wäre: ${result.expected}`),
+          gradeRow(item),
+        );
+        check.remove();
+      } catch (error) {
+        check.disabled = false;
+        toast(error.message);
+      }
+    };
+
+    check.addEventListener('click', submit);
+    input.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter') {
+        event.preventDefault();
+        submit();
+      }
+    });
+
+    card.append(input, el('div', { class: 'button-row' }, check));
     stage.append(card);
   }
 

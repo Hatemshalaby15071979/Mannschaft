@@ -118,6 +118,7 @@ def client(tmp_path, lessons_dir) -> TestClient:
         audio_dir=tmp_path / "audio",
         progress_db=tmp_path / "progress.sqlite",
         study_db=tmp_path / "study.sqlite",
+        corpus_path=tmp_path / "corpus.jsonl",
     )
     with TestClient(app) as test_client:
         yield test_client
@@ -420,6 +421,7 @@ def live_app(tmp_path, lessons_dir):
         audio_dir=tmp_path / "audio",
         progress_db=tmp_path / "progress.sqlite",
         study_db=tmp_path / "study.sqlite",
+        corpus_path=tmp_path / "corpus.jsonl",
     )
     with socket.socket() as probe:
         probe.bind(("127.0.0.1", 0))
@@ -468,6 +470,101 @@ def test_the_session_screen_runs_in_the_browser(live_app):
             page.click("text=Antwort zeigen")
             page.wait_for_selector(".card-answer", timeout=15_000)
 
+        page.click("text=Okay")
+        page.wait_for_selector("text=2 von", timeout=15_000)
+
+        assert not failures, failures
+        browser.close()
+
+
+CORPUS_SENTENCE = "Der Zug fährt morgen früh nach Berlin."
+
+
+@pytest.fixture
+def live_corpus_app(tmp_path, lessons_dir):
+    """The app on an ephemeral port with one synthetic corpus sentence."""
+    import socket
+    import threading
+    import time
+    import urllib.request
+
+    import uvicorn
+
+    audio = tmp_path / "audio" / "A1-90"
+    (audio / "lines").mkdir(parents=True)
+    (audio / "lesson.mp3").write_bytes(b"not real audio")
+    (audio / "manifest.json").write_text(json.dumps({"lesson_id": "A1-90"}), encoding="utf-8")
+    for segment in ("s1", "s2"):
+        (audio / "lines" / f"{segment}.mp3").write_bytes(b"not real audio")
+
+    corpus = tmp_path / "corpus.jsonl"
+    corpus.write_text(
+        json.dumps(
+            {
+                "clip_id": "eg:test:0.0-5.0",
+                "video_id": "test",
+                "situation": "transport",
+                "text_de": CORPUS_SENTENCE,
+            }
+        )
+        + "\n",
+        encoding="utf-8",
+    )
+    dictionary = tmp_path / "seed.json"
+    dictionary.write_text(
+        json.dumps({"entries": [{"de": "der Zug", "en": "the train", "pos": "noun"}]}),
+        encoding="utf-8",
+    )
+    app = create_app(
+        lessons_dir=lessons_dir,
+        audio_dir=tmp_path / "audio",
+        progress_db=tmp_path / "progress.sqlite",
+        study_db=tmp_path / "study.sqlite",
+        corpus_path=corpus,
+        dictionary_path=dictionary,
+    )
+    with socket.socket() as probe:
+        probe.bind(("127.0.0.1", 0))
+        port = probe.getsockname()[1]
+    server = uvicorn.Server(uvicorn.Config(app, host="127.0.0.1", port=port, log_level="error"))
+    thread = threading.Thread(target=server.run, daemon=True)
+    thread.start()
+    deadline = time.time() + 15
+    while time.time() < deadline:
+        try:
+            urllib.request.urlopen(f"http://127.0.0.1:{port}/api/health", timeout=0.5)
+            break
+        except Exception:
+            time.sleep(0.1)
+    else:
+        pytest.fail("server did not come up")
+
+    yield f"http://127.0.0.1:{port}"
+
+    server.should_exit = True
+    thread.join(timeout=5)
+
+
+def test_the_corpus_card_runs_in_the_browser(live_corpus_app):
+    """A real corpus sentence with a missing word: type it, check it, grade it."""
+    sync_playwright = pytest.importorskip("playwright.sync_api").sync_playwright
+    with sync_playwright() as p:
+        browser = p.chromium.launch()
+        page = browser.new_page()
+        failures: list[str] = []
+        page.on("pageerror", lambda err: failures.append(str(err)))
+
+        page.goto(live_corpus_app, wait_until="load")
+        page.evaluate("location.hash = '#/session'")
+        page.wait_for_selector("text=Session starten", timeout=15_000)
+        page.click("text=Session starten")
+        page.wait_for_selector(".card", timeout=15_000)
+        assert page.inner_text(".card-kind") == "Lückentext"
+        assert "___" in page.inner_text(".card-prompt")
+
+        page.fill(".card input", "Zug")
+        page.click("text=Prüfen")
+        page.wait_for_selector("text=Richtig.", timeout=15_000)
         page.click("text=Okay")
         page.wait_for_selector("text=2 von", timeout=15_000)
 

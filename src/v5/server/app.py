@@ -27,6 +27,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from ..config import ROOT, load_voices, missing_profiles
+from ..corpus.bank import build_corpus_items
 from ..dictionary.lookup import lookup as dictionary_lookup
 from ..events import EventStore
 from ..media.manifest import load_manifest_cached
@@ -116,11 +117,18 @@ class DictationAttempt(BaseModel):
     given: str = ""
 
 
+class CorpusAttempt(BaseModel):
+    """The missing word a learner typed into a corpus sentence."""
+
+    item_id: str = Field(min_length=1)
+    given: str = ""
+
+
 def _public_item(item: dict) -> dict:
     """What the client is allowed to see.
 
-    A dictation card must not give the answer away before the learner has
-    written it, so its answer stays out until the attempt is scored.
+    A dictation card and a corpus card must not give the answer away before the
+    learner has written it, so their answers stay out until the attempt is scored.
     """
     public = {
         "item_id": item.get("item_id"),
@@ -136,7 +144,7 @@ def _public_item(item: dict) -> dict:
         "interval_days": item.get("interval_days"),
         "due_at": item.get("due_at"),
     }
-    if item.get("kind") != "dictation":
+    if item.get("kind") not in ("dictation", "corpus"):
         public["back"] = item.get("back")
     return public
 
@@ -193,15 +201,27 @@ def make_render_fn(catalogue: Catalogue):
     return render
 
 
-def seed_study_deck(catalogue: Catalogue, study: StudyStore) -> int:
-    """Fold the lessons into the learner's deck.
+def seed_study_deck(
+    catalogue: Catalogue,
+    study: StudyStore,
+    corpus_path: Path | None = None,
+    dictionary_path: Path | None = None,
+) -> int:
+    """Fold the lessons and the corpus bank into the learner's deck.
 
     Called at start-up, so a new lesson or a reworded line reaches the deck on
-    its own — the deck is derived, never a second copy of the content.
+    its own — the deck is derived, never a second copy of the content. The
+    corpus exercises are derived from the mined clips the same way.
     """
     summaries = catalogue.summaries()
     rendered = {summary.id for summary in summaries if summary.rendered}
     items = build_deck_items(catalogue.lessons_dir, rendered)
+    items.extend(
+        build_corpus_items(
+            Path(corpus_path or CORPUS_PATH),
+            Path(dictionary_path or DICTIONARY_PATH),
+        )
+    )
     return study.seed(items, [summary.id for summary in summaries])
 
 
@@ -252,7 +272,7 @@ def create_app(
     app.state.dictionary_path = Path(dictionary_path or DICTIONARY_PATH)
 
     # The deck follows the content, so it is folded in at start-up.
-    seed_study_deck(catalogue, study)
+    seed_study_deck(catalogue, study, corpus_path, app.state.dictionary_path)
 
     def configured_voices():
         return voices if voices is not None else load_voices()
@@ -474,6 +494,23 @@ def create_app(
                 detail=f"{attempt.lesson_id} has no segment {attempt.segment_id!r}",
             )
         expected = str(segment.get("text") or "")
+        result = score_dictation(attempt.given, expected)
+        return {
+            "correct": result["correct"],
+            "close": result["close"],
+            "similarity": result["similarity"],
+            "expected": expected,
+        }
+
+    @app.post("/api/study/corpus")
+    def study_corpus(attempt: CorpusAttempt) -> dict:
+        """Score the missing word the learner typed into a corpus sentence."""
+        item = study.item(attempt.item_id)
+        if item is None or item.get("kind") != "corpus":
+            raise HTTPException(
+                status_code=404, detail=f"no such corpus item: {attempt.item_id}"
+            )
+        expected = str(item.get("back") or "")
         result = score_dictation(attempt.given, expected)
         return {
             "correct": result["correct"],

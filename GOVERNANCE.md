@@ -15,6 +15,7 @@ delete gets reflected here in the same landing.
 |---|---|
 | `src/v5/` | The application tree (internal name `v5`): FastAPI server, engines, CLI (`python -m v5`), client assets and CSS. |
 | `src/v5/server/study.py` | The learner's own study state: the spaced-repetition deck, the error log and the daily plan. |
+| `src/v5/corpus/bank.py` | The corpus comprehension bank: cloze exercises derived at read time from the mined clips, the band map and the dictionary seed. |
 | `content/` | Authored lessons, cards, the dictionary seed, the lesson-media manifest and the corpus working files (`clips.jsonl`). |
 | `config/` | Runtime configuration. |
 | `tests/` | The test suite (`make check` runs ruff plus pytest). |

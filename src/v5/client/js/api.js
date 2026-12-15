@@ -122,4 +122,10 @@ export const api = {
       headers: { 'Content-Type': 'application/json', ...JSON_HEADERS },
       body: JSON.stringify(body),
     }),
+  studyCorpus: (body) =>
+    request('/api/study/corpus', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', ...JSON_HEADERS },
+      body: JSON.stringify(body),
+    }),
 };

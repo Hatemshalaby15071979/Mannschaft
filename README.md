@@ -32,7 +32,8 @@ Mannschaft is a single-user, localhost, listening-first German learning app for
 A1–C2: eighteen hand-authored lessons (three per level), six German TTS voices,
 rendered audio with measured timelines for twelve of them, a YouTube clip per
 lesson, sentence cards, and an offline-capable PWA. On top of the lessons it runs
-a learning loop: every word comes back when it is about to be forgotten.
+a learning loop: every word comes back when it is about to be forgotten, and the
+mined corpus adds 126 real-sentence cloze exercises.
 
 It exists because listening input is the scarcest resource for a self-learner.
 Everything runs on your own machine: `127.0.0.1:8766`, nothing phones home,
@@ -49,11 +50,11 @@ record live here.
 |---|---|
 | Lessons | **18** (3 per level, A1–C2), 49–141 segments each, authored by hand |
 | Audio | Rendered and verified for **12 of 18** (`content/audio/`, ~251 MB, not in git); A1-03, A2-03, B1-03, B2-03, C1-03, C2-03 await a VoiceStudio render |
-| Corpus | 790 scored candidate clips from Easy German, **synthetic/uneven** (A1 has 3, B2 has 455) |
+| Corpus | 790 scored candidate clips from Easy German, **synthetic/uneven** (A1 has 3, B2 has 455); the comprehension bank derives **126** cloze exercises (35 gap words; A1 25 / A2 50 / B1 48 / B2 0 / C1 0 / C2 3) |
 | Voices | Six VoiceStudio design profiles; needed only for the six lessons not yet rendered |
 | Scale-out | M10 (72 lessons) **in progress**: 18/72 authored; M11 release deferred |
 | Dictionary | Local seed built from the lessons' own glossaries (789 entries) + outbound links only |
-| Learning loop | Spaced repetition (SM-2) over 1,243 cards drawn from the lessons, dictation from the rendered audio, an error log, and a daily session (`#/session`) |
+| Learning loop | Spaced repetition (SM-2) over **1,368** cards (789 recall, 453 dictation, 126 corpus cloze), dictation from the rendered audio, an error log, and a daily session (`#/session`) |
 | Certification | None. This is not a certified course and does not claim to be |
 
 The app is additive over the original eight-screen build: those screens, `/api/render`,
@@ -137,6 +138,14 @@ again. Nothing leaves the computer.
 - **Dictation.** A card that plays a line and asks you to write it down. Your
   sentence is compared with the original; "München" and "Muenchen" both count as
   understood, a different sentence does not.
+- **Corpus cloze.** The 790 mined Easy German clips yield 126 fill-the-gap
+  sentences (35 distinct gap words) at read time. The gap is always a
+  dictionary-known, glossed word at position ≥ 1; a sentence needs at least 30 %
+  known content words and may sit at most one CEFR band above the gap; at most six
+  exercises share one gap word. You type the missing word and the same
+  umlaut-folding comparison scores it. The answer never reaches the client before
+  the attempt. The clips have no local audio, so the bank is text-only and makes no
+  network call.
 - **An error log.** Every answer you marked wrong is written down, with the
   expected answer beside it, and comes back in the next session.
 - **A daily session.** `#/session` mixes what is due with what is new and asks you

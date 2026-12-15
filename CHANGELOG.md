@@ -7,6 +7,25 @@ Release history before this file existed is recorded in `STATUS.md` (the milesto
 and `docs/archive/V6-REPORT.md` (the V6 evidence report); the two release tags on GitHub
 are `v6.0.0` and `v6.0.1`, both dated 2026-11-21.
 
+## 2026-12-15
+
+### Added
+
+- **The corpus comprehension bank (P1).** `src/v5/corpus/bank.py` derives **126**
+  cloze exercises at read time from the 790 mined Easy German clips, the CEFR band
+  map and the dictionary seed: **35** distinct gap words, band spread A1 25 / A2 50 /
+  B1 48 / B2 0 / C1 0 / C2 3. The gap is always a dictionary-known, glossed word at
+  position ≥ 1; a sentence needs ≥ 30 % known content words and may sit at most one
+  band above the gap; at most 6 exercises share one gap word. New deck kind `corpus`,
+  a fail-closed `POST /api/study/corpus` endpoint that scores with the dictation
+  normaliser, and a *Lückentext* card in `#/session`; new sessions interleave kinds.
+  The fresh deck is **1,368 cards** (789 recall + 453 dictation + 126 corpus).
+  `make check` → **283 passed** (16 new tests, including a corpus browser test);
+  `make validate --all` → 18 lessons 0/0; `make dist-check` OK.
+- **Correction:** the clips carry **no** `grammar_exhibits` (all 790 are empty) and
+  no local audio; the bank is text-only and makes no network call. The earlier
+  "1,243 cards" figure is superseded by the measured 1,368 breakdown above.
+
 ## 2026-12-14
 
 ### Added
