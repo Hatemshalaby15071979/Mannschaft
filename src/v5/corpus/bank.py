@@ -16,6 +16,8 @@ The policy is measured, not guessed (2026-12-14 measurements over the real corpu
   dictionary, so an exercise is never mostly noise;
 * the sentence's highest content band may sit at most one band above the gap's band,
   so a card is never labelled far below its own reading load;
+* each item carries a `level`: the sentence's highest content band, falling back to
+  the gap band;
 * at most 6 exercises per distinct gap word, so one word cannot flood the deck.
 
 Measured at these constants: 126 exercises, 35 distinct gap words, 39 source videos,
@@ -275,11 +277,11 @@ def build_corpus_items(
             best = max(candidates, key=lambda c: (_ORDER[c["band"]], bool(c["gloss"])))
             if ceiling is not None and _ORDER[ceiling] - _ORDER[best["band"]] > tolerance:
                 continue
-            rows.append((clip, sentence, best))
+            rows.append((clip, sentence, best, ceiling))
 
     repeats: Counter[str] = Counter()
     items: list[dict] = []
-    for clip, sentence, gap in rows:
+    for clip, sentence, gap, ceiling in rows:
         if repeats[gap["low"]] >= cap:
             continue
         repeats[gap["low"]] += 1
@@ -294,6 +296,10 @@ def build_corpus_items(
                 "kind": "corpus",
                 "lesson_id": None,
                 "segment_id": None,
+                # The card is labelled by its reading load — the sentence's highest
+                # content band — not only by the gap word's band, which may sit one
+                # band lower.
+                "level": ceiling or gap["band"],
                 # The gloss is the hint; the answer itself stays in `back` and is
                 # never sent to the client before the attempt.
                 "front": f"{gapped}\n{gap['gloss']}",

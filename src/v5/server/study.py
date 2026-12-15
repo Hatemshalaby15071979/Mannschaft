@@ -44,6 +44,7 @@ CREATE TABLE IF NOT EXISTS study_item (
     kind          TEXT NOT NULL,
     lesson_id     TEXT,
     segment_id    TEXT,
+    level         TEXT,
     front         TEXT NOT NULL,
     back          TEXT NOT NULL,
     has_audio     INTEGER NOT NULL DEFAULT 0,
@@ -82,6 +83,16 @@ CREATE TABLE IF NOT EXISTS placement_result (
     total      INTEGER NOT NULL,
     level      TEXT NOT NULL,
     detail     TEXT NOT NULL DEFAULT '{}'
+);
+CREATE TABLE IF NOT EXISTS skill_event (
+    id         INTEGER PRIMARY KEY AUTOINCREMENT,
+    skill      TEXT NOT NULL,
+    level      TEXT NOT NULL,
+    correct    INTEGER NOT NULL,
+    close      INTEGER NOT NULL DEFAULT 0,
+    lesson_id  TEXT,
+    segment_id TEXT,
+    created_at TEXT NOT NULL
 );
 """
 
@@ -201,6 +212,7 @@ def build_deck_items(lessons_dir: Path, rendered: set[str] | None = None) -> lis
         except (OSError, json.JSONDecodeError):
             continue
         lesson_id = lesson.get("id") or path.stem.replace(".lesson", "")
+        level = str(lesson.get("level") or lesson_id.split("-")[0] or "") or None
         # Dictation needs a voice. A lesson without rendered audio has no way to
         # play the sentence, so it contributes words only.
         has_audio = rendered is None or lesson_id in rendered
@@ -222,6 +234,7 @@ def build_deck_items(lessons_dir: Path, rendered: set[str] | None = None) -> lis
                     "kind": "recall",
                     "lesson_id": lesson_id,
                     "segment_id": None,
+                    "level": level,
                     "front": term,
                     "back": back,
                     "has_audio": 0,
@@ -242,6 +255,7 @@ def build_deck_items(lessons_dir: Path, rendered: set[str] | None = None) -> lis
                     "kind": "dictation",
                     "lesson_id": lesson_id,
                     "segment_id": segment.get("id"),
+                    "level": level,
                     "front": f"{lesson_id} · {speaker} · {words} Wörter",
                     "back": text,
                     "has_audio": 1 if rendered is None or lesson_id in rendered else 0,
@@ -260,6 +274,12 @@ class StudyStore:
         self._conn = sqlite3.connect(str(self.path), check_same_thread=False)
         self._conn.row_factory = sqlite3.Row
         self._conn.executescript(_SCHEMA)
+        columns = {row["name"] for row in self._conn.execute("PRAGMA table_info(study_item)")}
+        if "level" not in columns:
+            # Databases created before the skill matrix have no level column; the
+            # next seed fills it from the lesson/corpus content.
+            self._conn.execute("ALTER TABLE study_item ADD COLUMN level TEXT")
+            self._conn.commit()
 
     # ---- deck ---------------------------------------------------------
 
@@ -277,6 +297,7 @@ class StudyStore:
                 "kind": item["kind"],
                 "lesson_id": item.get("lesson_id"),
                 "segment_id": item.get("segment_id"),
+                "level": item.get("level"),
                 "front": item["front"],
                 "back": item["back"],
                 "has_audio": 1 if item.get("has_audio") else 0,
@@ -288,14 +309,15 @@ class StudyStore:
             self._conn.executemany(
                 """
                 INSERT INTO study_item
-                    (item_id, kind, lesson_id, segment_id, front, back, has_audio, created_at)
+                    (item_id, kind, lesson_id, segment_id, level, front, back, has_audio, created_at)
                 VALUES
-                    (:item_id, :kind, :lesson_id, :segment_id, :front, :back, :has_audio, :created_at)
+                    (:item_id, :kind, :lesson_id, :segment_id, :level, :front, :back, :has_audio, :created_at)
                 ON CONFLICT(item_id) DO UPDATE SET
                     front = excluded.front,
                     back = excluded.back,
                     lesson_id = excluded.lesson_id,
                     segment_id = excluded.segment_id,
+                    level = excluded.level,
                     has_audio = excluded.has_audio
                 """,
                 rows,
@@ -506,6 +528,57 @@ class StudyStore:
             "SELECT * FROM placement_result ORDER BY id DESC LIMIT 1"
         ).fetchone()
         return _placement_row(row) if row else None
+
+    # ---- skill events -------------------------------------------------
+
+    def record_skill_event(
+        self,
+        *,
+        skill: str,
+        level: str,
+        correct: bool,
+        close: bool = False,
+        lesson_id: str | None = None,
+        segment_id: str | None = None,
+    ) -> dict:
+        """Store one scored attempt that is not a deck review (shadowing)."""
+        with self._conn:
+            cur = self._conn.execute(
+                """
+                INSERT INTO skill_event
+                    (skill, level, correct, close, lesson_id, segment_id, created_at)
+                VALUES (?, ?, ?, ?, ?, ?, ?)
+                """,
+                (
+                    skill,
+                    level,
+                    1 if correct else 0,
+                    1 if close else 0,
+                    lesson_id,
+                    segment_id,
+                    _now(),
+                ),
+            )
+        row = self._conn.execute(
+            "SELECT * FROM skill_event WHERE id = ?", (cur.lastrowid,)
+        ).fetchone()
+        return dict(row) if row else {}
+
+    def review_events(self) -> list[dict]:
+        """Every recorded review with its item's kind and level."""
+        rows = self._conn.execute(
+            """
+            SELECT i.kind AS kind, i.level AS level, r.correct AS correct
+            FROM study_review r
+            JOIN study_item i ON i.item_id = r.item_id
+            """
+        ).fetchall()
+        return [dict(row) for row in rows]
+
+    def skill_events(self) -> list[dict]:
+        """Every recorded non-deck skill attempt (shadowing)."""
+        rows = self._conn.execute("SELECT skill, level, correct FROM skill_event").fetchall()
+        return [dict(row) for row in rows]
 
     # ---- counts -------------------------------------------------------
 

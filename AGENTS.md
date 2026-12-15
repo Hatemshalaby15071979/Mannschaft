@@ -614,3 +614,88 @@ force push, no secrets.
 
 Next for any agent: read this entry; start the P2 tier next (dictionary depth or skill
 matrix); do not rescan shadowing measurements.
+
+## [2026-12-15 22:52 EET] — Deepseek (CodeBuddy Code), skill matrix (P2)
+
+STATUS: SIGN-IN (landing in progress)
+
+Task: Build the first P2 step — a skill matrix (Hören, Lesen, Schreiben, Sprechen ×
+CEFR A1–C2) derived from the learner's own recorded reviews and shadowing attempts.
+
+Plan: add `level` to study items (lesson level for recall/dictation, sentence ceiling
+band for corpus cloze) with an `ALTER TABLE` migration for existing databases; record
+every shadowing attempt in a new `skill_event` table via `POST /api/study/shadow`
+(the endpoint scores like dictation and stores correct/close); new pure module
+`src/v5/server/skills.py` maps deck kinds and shadow events to the four skills and
+builds the level × skill matrix (empty cells stay `None`, never a fake 0 %);
+`GET /api/study/skills`; new screen `#/skills` (Fertigkeiten) in the sidebar, shell
+nav and service worker (cache `v13`).
+
+Boundaries: no new dependency, no server network call, no invented content or
+statistics, Lesson Script v1 stays frozen.
+
+Touched: will create `src/v5/server/skills.py`, `src/v5/client/js/screens/skills.js`,
+`tests/test_skills.py`; edit `src/v5/server/study.py`, `src/v5/server/app.py`,
+`src/v5/corpus/bank.py`, `src/v5/client/js/{api.js,main.js,shell.js}`,
+`src/v5/client/index.html`, `src/v5/client/sw.js`, `src/v5/client/js/screens/shadow.js`,
+`tests/test_client_assets.py`, `tests/test_corpus_bank.py`, `tests/test_shadow.py`,
+`README.md`, `STATUS.md`, `CHANGELOG.md`, `GOVERNANCE.md` (if needed), this ledger,
+workspace `agents.md`, portfolio `README.md`.
+
+Verification: planned — `make check`, `make validate --all`, `scripts/check_root_docs.py`,
+`make dist-check`, live server check of the skills matrix and shadow endpoint.
+
+Sensitive: `git commit`, `git push origin main`, workspace/portfolio doc edits; no
+force push, no secrets.
+
+## [2026-12-15 23:07 EET] — Deepseek (CodeBuddy Code), skill matrix (P2)
+
+STATUS: SIGN-OUT (landing complete)
+
+Task: Build the first P2 step — a skill matrix (Hören, Lesen, Schreiben, Sprechen ×
+CEFR A1–C2) from recorded reviews and shadowing attempts. Done.
+
+Touched: `src/v5/server/skills.py` (new — `build_matrix`, `LEVELS`, `SKILLS`,
+`KIND_SKILLS`: dictation → listening + writing, corpus → reading + writing, recall/word
+→ reading, shadow skill events → speaking; empty cells `None`), `src/v5/server/study.py`
+(`study_item.level` column + `ALTER TABLE` migration, `skill_event` table,
+`record_skill_event`, `review_events`, `skill_events`, deck items carry lesson level),
+`src/v5/corpus/bank.py` (corpus item `level` = sentence ceiling band),
+`src/v5/server/app.py` (`GET /api/study/skills`, `POST /api/study/shadow` scoring +
+recording), `src/v5/client/js/screens/skills.js` (new Fertigkeiten screen),
+`src/v5/client/js/screens/shadow.js` (calls `studyShadow`),
+`src/v5/client/js/api.js` (`studyShadow`, `studySkills`),
+`src/v5/client/js/{main.js,shell.js}`, `src/v5/client/index.html` (sidebar link),
+`src/v5/client/css/v6.css` (`.skill-matrix`), `src/v5/client/sw.js` (precache +
+`VERSION = 'v13'`), `tests/test_skills.py` (new, 13 tests incl. browser),
+`tests/test_client_assets.py`, `tests/test_corpus_bank.py`, `README.md`, `STATUS.md`
+(M16 + NEXT ACTION), `CHANGELOG.md`, `GOVERNANCE.md`, this ledger; workspace
+`agents.md` and portfolio `README.md`.
+
+Why: the loop recorded answers per item but never showed which skills and levels the
+learner had actually practised. The matrix is derived from recorded reviews and
+shadowing attempts only — empty cells stay a dash, never a fabricated 0 %; no new
+dependency, no network call, no invented content.
+
+Verification:
+- `ruff check --no-cache src tests` → "All checks passed!".
+- `make check` → **311 passed** (13 new tests: pure matrix mapping/totals/ignored rows,
+  old-DB migration, API per kind, shadow endpoint scoring/404s, browser test of
+  `#/skills` empty → filled).
+- `make validate` → 18 lessons, 0 errors, 0 warnings.
+- `scripts/check_root_docs.py` → OK; `make dist-check` → OK; `git diff --check` clean.
+- Live check on real content: `GET /api/study/skills` empty (0 attempts, 6 levels,
+  4 skills); graded a dictation, a corpus card and a matching shadow attempt on A1-01
+  → Hören 1/1, Lesen 0/1, Schreiben 1/2, Sprechen 1/1; deck 1,368 cards. Corpus item
+  level spread pinned: A1 22 / A2 41 / B1 60 / C2 3 (gap-band spread unchanged:
+  A1 25 / A2 50 / B1 48 / C2 3).
+
+Left undone: P2 — dictionary depth (gender/case, declension/conjugation tables,
+per-word TTS), writing practice with offline rule checks, offline corpus clips; audio
+for six `-03` lessons; remaining 54 lessons toward 72 (M10); M11 release tag.
+
+Sensitive: `git commit`, `git push origin main`, workspace/portfolio doc edits; no
+force push, no secrets.
+
+Next for any agent: read this entry; build the next P2 step (dictionary depth or
+writing practice); do not rescan skill-matrix measurements.

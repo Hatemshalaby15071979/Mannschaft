@@ -40,6 +40,19 @@ are `v6.0.0` and `v6.0.1`, both dated 2026-11-21.
   the app itself sends nothing. Linked from the lesson page; service-worker cache
   `v12`. `make check` → **298 passed** (3 new browser tests with mocked recognition
   and the fallback); `make validate --all` → 18 lessons 0/0; `make dist-check` OK.
+- **Skill matrix (P2).** `src/v5/server/skills.py` builds practice and accuracy per
+  skill (*Hören, Lesen, Schreiben, Sprechen*) and CEFR level (A1–C2) from recorded
+  reviews and shadowing attempts: a dictation counts for listening and writing, a
+  corpus cloze for reading and writing, recall cards for reading, shadowing for
+  speaking. `GET /api/study/skills` returns `{levels, skills, matrix, totals,
+  attempts}` with empty cells as `None` (shown as a dash, never a fake 0 %).
+  `POST /api/study/shadow` scores a spoken line with the same comparison as dictation
+  and records every attempt in the new `skill_event` table. Deck items gain a `level`
+  column (lesson level; corpus cards the sentence's highest content band), filled on
+  seed with an automatic `ALTER TABLE` migration for existing databases. New screen
+  `#/skills` (Fertigkeiten), sidebar link, service-worker cache `v13`. `make check` →
+  **311 passed** (13 new tests incl. a browser test); `make validate --all` → 18
+  lessons 0/0; `make dist-check` OK.
 - **Correction:** the clips carry **no** `grammar_exhibits` (all 790 are empty) and
   no local audio; the bank is text-only and makes no network call. The earlier
   "1,243 cards" figure is superseded by the measured 1,368 breakdown above.

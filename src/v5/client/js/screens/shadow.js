@@ -1,6 +1,7 @@
 /* Screen 14, Shadowing. Listen to a lesson line, repeat it aloud, and let the
    browser's speech recognition (de-DE) compare what it heard with the line.
-   Scoring reuses POST /api/study/dictation; a wrong attempt can be sent to the
+   Scoring reuses the dictation comparison via POST /api/study/shadow, which
+   records the attempt for the skill matrix; a wrong attempt can be sent to the
    error log deliberately. When the browser has no SpeechRecognition the screen
    says so and falls back to honest self-assessment. */
 
@@ -237,7 +238,7 @@ export async function render([id]) {
   async function scoreAttempt(segment, transcript) {
     let result;
     try {
-      result = await api.studyDictation({
+      result = await api.studyShadow({
         lesson_id: id,
         segment_id: segment.id,
         given: transcript,

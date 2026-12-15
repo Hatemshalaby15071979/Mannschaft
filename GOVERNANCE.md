@@ -17,6 +17,7 @@ delete gets reflected here in the same landing.
 | `src/v5/server/study.py` | The learner's own study state: the spaced-repetition deck, the error log and the daily plan. |
 | `src/v5/corpus/bank.py` | The corpus comprehension bank: cloze exercises derived at read time from the mined clips, the band map and the dictionary seed. |
 | `src/v5/server/placement.py` | The placement test: deterministic A1–C2 vocabulary questions from lesson glossaries, server-side grading and level recommendation. |
+| `src/v5/server/skills.py` | The skill matrix: practice and accuracy per skill and CEFR level, derived from recorded reviews and shadowing attempts. |
 | `content/` | Authored lessons, cards, the dictionary seed, the lesson-media manifest and the corpus working files (`clips.jsonl`). |
 | `config/` | Runtime configuration. |
 | `tests/` | The test suite (`make check` runs ruff plus pytest). |

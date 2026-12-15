@@ -117,6 +117,7 @@ def test_build_derives_a_cloze_item_with_a_hint(tmp_path):
     assert item["kind"] == "corpus"
     assert item["front"] == "Der ___ fährt morgen früh nach Berlin.\nthe train"
     assert item["back"] == "Zug"
+    assert item["level"] == "A1"
     assert item["has_audio"] == 0
 
 
@@ -168,6 +169,12 @@ def test_real_corpus_matches_the_measured_figures():
         "A1": 25,
         "A2": 50,
         "B1": 48,
+        "C2": 3,
+    }
+    assert Counter(item["level"] for item in items) == {
+        "A1": 22,
+        "A2": 41,
+        "B1": 60,
         "C2": 3,
     }
     assert all("___" in item["front"] and "\n" in item["front"] for item in items)

@@ -54,7 +54,7 @@ record live here.
 | Voices | Six VoiceStudio design profiles; needed only for the six lessons not yet rendered |
 | Scale-out | M10 (72 lessons) **in progress**: 18/72 authored; M11 release deferred |
 | Dictionary | Local seed built from the lessons' own glossaries (789 entries) + outbound links only |
-| Learning loop | Spaced repetition (SM-2) over **1,368** cards (789 recall, 453 dictation, 126 corpus cloze), dictation from the rendered audio, an error log, and a daily session (`#/session`) |
+| Learning loop | Spaced repetition (SM-2) over **1,368** cards (789 recall, 453 dictation, 126 corpus cloze), dictation from the rendered audio, an error log, a daily session (`#/session`), placement test, shadowing and a skill matrix (`#/skills`) |
 | Certification | None. This is not a certified course and does not claim to be |
 
 The app is additive over the original eight-screen build: those screens, `/api/render`,
@@ -119,7 +119,7 @@ make corpus-suggest LEVEL=B1 SITUATION=work
 Screens: `#/` (Heute), `#/library`, `#/lesson/<id>`, `#/play/<id>`,
 `#/transcript/<id>`, `#/glossary/<id>`, `#/drill/<id>`, `#/progress`,
 `#/clip/<id>`, `#/cards/<id>`, `#/dict?q=…`, `#/session` (Wiederholung),
-`#/placement` (Einstufung), `#/shadow/<id>` (Shadowing).
+`#/placement` (Einstufung), `#/shadow/<id>` (Shadowing), `#/skills` (Fertigkeiten).
 
 ---
 
@@ -160,6 +160,13 @@ again. Nothing leaves the computer.
   the error log (`kind: shadow`). When the browser has no speech recognition the
   screen says so and falls back to self-assessment. The app itself sends nothing;
   depending on the browser, its recognition service may run online.
+- **A skill matrix.** `#/skills` shows practice and accuracy per skill
+  (*Hören, Lesen, Schreiben, Sprechen*) and CEFR level, derived from your own
+  recorded reviews and shadowing attempts. A dictation counts for listening and
+  writing, a corpus cloze for reading and writing, recall cards for reading, and
+  shadowing for speaking. Empty cells stay a dash — never a fabricated 0 %. Deck
+  items carry their lesson level (corpus cards the sentence's highest content
+  band); an existing `user/study.sqlite` gains the `level` column on start-up.
 - **An error log.** Every answer you marked wrong is written down, with the
   expected answer beside it, and comes back in the next session.
 - **A daily session.** `#/session` mixes what is due with what is new and asks you
@@ -206,7 +213,7 @@ src/v5/render       segment renderer, cache, ffmpeg assembler (frozen)
 src/v5/adapters     longform + SRT (frozen)
 src/v5/corpus       stages A–C, scoring, suggest (frozen)
 src/v5/server       FastAPI app, catalogue, progress, jobs (frozen except app.py)
-src/v5/client       vanilla ES modules, PWA, 11 screens
+src/v5/client       vanilla ES modules, PWA, 15 screens
 src/v5/media        V6 clip selector + manifest contract
 src/v5/cards        V6 card generator + contract
 src/v5/dictionary   V6 seed + local lookup + outbound links
@@ -257,14 +264,14 @@ both. The asset is precached, so the brand survives offline.
 ## Layout
 
 ```
-content/lessons/       12 authored lessons
+content/lessons/       18 authored lessons
 content/audio/         rendered MP3s + timeline + SRT + per-line clips (not in git)
 content/cards/         generated card decks
 content/dictionary/    generated seed
 content/corpus/        clips.jsonl (committed) + sqlite/cache (ignored)
 config/                voices.toml, levels.toml, corpus.toml
 tools/                 hash guard, packaging, dist check, serve scripts, logo + icons
-tests/                 227 tests: contract, render, server, client, V6
+tests/                 311 tests: contract, render, server, client, V6, study
 ```
 
 See `STATUS.md` for the milestone log and the current next action.

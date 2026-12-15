@@ -50,6 +50,7 @@ from .placement import (
     public_question,
 )
 from .progress import ProgressStore
+from .skills import build_matrix
 from .study import NEW_ITEMS_PER_SESSION, StudyStore, build_deck_items, score_dictation
 
 PORT = 8766
@@ -127,6 +128,14 @@ class CorpusAttempt(BaseModel):
     """The missing word a learner typed into a corpus sentence."""
 
     item_id: str = Field(min_length=1)
+    given: str = ""
+
+
+class ShadowAttempt(BaseModel):
+    """What the browser's speech recognition heard for a lesson line."""
+
+    lesson_id: str = Field(min_length=1)
+    segment_id: str = Field(min_length=1)
     given: str = ""
 
 
@@ -541,6 +550,45 @@ def create_app(
             "similarity": result["similarity"],
             "expected": expected,
         }
+
+    @app.post("/api/study/shadow")
+    def study_shadow(attempt: ShadowAttempt) -> dict:
+        """Score a spoken line and record the attempt for the skill matrix."""
+        detail = catalogue.detail(attempt.lesson_id)
+        if detail is None:
+            raise HTTPException(status_code=404, detail=f"no such lesson: {attempt.lesson_id}")
+        segment = next(
+            (item for item in detail["lesson"]["segments"] if item["id"] == attempt.segment_id),
+            None,
+        )
+        if segment is None:
+            raise HTTPException(
+                status_code=404,
+                detail=f"{attempt.lesson_id} has no segment {attempt.segment_id!r}",
+            )
+        expected = str(segment.get("text") or "")
+        result = score_dictation(attempt.given, expected)
+        level = str(detail["lesson"].get("level") or attempt.lesson_id.split("-")[0])
+        event = study.record_skill_event(
+            skill="speaking",
+            level=level,
+            correct=result["correct"],
+            close=result["close"],
+            lesson_id=attempt.lesson_id,
+            segment_id=attempt.segment_id,
+        )
+        return {
+            "correct": result["correct"],
+            "close": result["close"],
+            "similarity": result["similarity"],
+            "expected": expected,
+            "recorded": bool(event),
+        }
+
+    @app.get("/api/study/skills")
+    def study_skills() -> dict:
+        """The skill matrix: practice and accuracy per skill and CEFR level."""
+        return build_matrix(study.review_events(), study.skill_events())
 
     # ---- placement test ------------------------------------------------
 

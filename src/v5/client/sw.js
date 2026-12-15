@@ -7,7 +7,7 @@
    - /api/lessons/*: network-first with cache fallback (lesson content can be
      re-authored; audio is immutable once rendered). */
 
-const VERSION = 'v12';
+const VERSION = 'v13';
 const SHELL = `mannschaft-${VERSION}`;
 const DATA = `mannschaft-data-${VERSION}`;
 
@@ -52,6 +52,7 @@ const SHELL_URLS = [
   '/js/screens/session.js',
   '/js/screens/placement.js',
   '/js/screens/shadow.js',
+  '/js/screens/skills.js',
 ];
 
 self.addEventListener('install', (event) => {

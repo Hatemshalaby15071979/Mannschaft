@@ -34,17 +34,26 @@ the result in `user/study.sqlite`, and the plan starts at or above the placed le
 New screen `#/placement` (Einstufung). The P1 shadowing screen is **DONE** (2026-12-15): `#/shadow/<id>` plays a lesson line
 (rendered audio, else `speechSynthesis` de-DE), records the learner's repetition with
 the browser's `SpeechRecognition` (de-DE) when available, scores it through
-`/api/study/dictation`, offers deliberate error-log logging (`kind: shadow`), and falls
-back to honest self-assessment when recognition is missing. Linked from the lesson page;
-service-worker cache `v12`. Next: the P2 tier — dictionary depth, skill matrix, writing
-practice with offline rule checks, offline corpus clips.
+`/api/study/shadow` (same comparison as dictation, recorded for the skill matrix),
+offers deliberate error-log logging (`kind: shadow`), and falls back to honest
+self-assessment when recognition is missing. Linked from the lesson page;
+service-worker cache `v12`.
+The P2 skill matrix is **DONE** (2026-12-15): `src/v5/server/skills.py` maps recorded
+reviews and shadowing attempts to **Hören, Lesen, Schreiben, Sprechen** across A1–C2
+(dictation → listening + writing, corpus cloze → reading + writing, recall cards →
+reading, shadowing → speaking); `GET /api/study/skills` serves the matrix with empty
+cells as `None`, `POST /api/study/shadow` records every speaking attempt, deck items
+carry a `level` (lesson level; corpus cards the sentence's highest content band) with
+an automatic `ALTER TABLE` migration, and `#/skills` (Fertigkeiten) renders the table.
+Next: the rest of the P2 tier — dictionary depth, writing practice with offline rule
+checks, offline corpus clips.
 
 The UI was redesigned on 2026-11-21 in the **Specimen** system (Hallmark v2.0.0,
 app scope): paper, Bodoni over Geist, hairlines, self-hosted fonts. The system
 lives in `src/v5/client/css/{tokens,base,specimen}.css` and is **not locked**
 (no `design.md`); say "lock the system" if later work should share it.
 
-Re-verify at any time with: `make check` (298 tests), `make validate`,
+Re-verify at any time with: `make check` (311 tests), `make validate`,
 `make dist-check`, `make serve-bg` + `/api/health`.
 
 ---
@@ -109,6 +118,7 @@ advisory — objective waveform-distinctness passed 6/6.
 | M13 | Corpus comprehension bank | DONE | `src/v5/corpus/bank.py` derives **126** cloze exercises from the 790 mined clips, `config/de_bands.json` and `content/dictionary/seed.json`: 35 distinct gap words, band spread A1 25 / A2 50 / B1 48 / B2 0 / C1 0 / C2 3; policy coverage floor 0.3, ceiling tolerance 1, dictionary-known gap at position ≥ 1, no repeated adjacent bigram, repetition cap 6. New deck kind `corpus`, `/api/study/corpus` scoring reusing `score_dictation`, answer hidden before the attempt, corpus card in `#/session`; sessions interleave kinds. Fresh deck **1,368 cards** (789 recall + 453 dictation + 126 corpus). `make check` → **283 passed** (16 new tests incl. a corpus browser test); `make validate --all` 18/0/0; `make dist-check` OK. |
 | M14 | Placement test | DONE | `src/v5/server/placement.py` builds **18** deterministic multiple-choice vocabulary questions (3 per CEFR level A1–C2) from the 18 lessons' glossaries, with same-POS distractors and no answer leak in `GET /api/study/placement`; `POST /api/study/placement` grades server-side, recommends the first level below 2/3 (C2 when all pass), and stores the result in `user/study.sqlite` (`placement_result`). The plan picks the first unstarted lesson at/above the placed level. New screen `#/placement` (Einstufung) in the shell and service-worker precache (cache `v11`). `make check` → **295 passed** (12 new tests incl. a browser test); `make validate --all` 18/0/0; `make dist-check` OK. |
 | M15 | Shadowing | DONE | New screen `#/shadow/<id>` (`src/v5/client/js/screens/shadow.js`): one line at a time with rendered audio (or `speechSynthesis` de-DE fallback), browser `SpeechRecognition` (de-DE) when available scored by `/api/study/dictation`, deliberate error-log logging (`kind: shadow`), and a self-assessment fallback with an honest privacy note. Linked from the lesson page; service-worker cache `v12`. `make check` → **298 passed** (3 new browser tests with mocked recognition and fallback); `make validate --all` 18/0/0; `make dist-check` OK. |
+| M16 | Skill matrix | DONE | `src/v5/server/skills.py` builds the skill × CEFR matrix from recorded reviews and shadowing attempts: dictation → Hören + Schreiben, corpus cloze → Lesen + Schreiben, recall/word → Lesen, shadowing → Sprechen. `GET /api/study/skills` returns levels A1–C2, four skills, cells `{attempts, correct, rate}` with `rate: null` when empty; `POST /api/study/shadow` scores via `score_dictation` and records every attempt in `skill_event`; `study_item.level` is seeded from the lesson level (corpus: sentence ceiling band) with an automatic `ALTER TABLE` migration for old databases. New screen `#/skills` (Fertigkeiten), sidebar link, service-worker cache `v13`. `make check` → **311 passed** (13 new tests incl. a browser test); `make validate --all` 18/0/0; `make dist-check` OK. |
 | V6-0 | Guard — legacy hash snapshot | DONE | `tools/hash_legacy.py` → **2,657 files** hashed (2,438 audio + clips.jsonl + voices.toml + 11 server files); `app.py`/`main.js` carved out as the sanctioned additive surface. Snapshot: `/tmp/v6_legacy_before.sha256`. Baseline gate re-measured: **188 passed in 18.02s**, `ruff` clean. |
 | V6-1 | Design shell + media + cards + dictionary + journey | DONE | `e1603d9` — matrix-derived dark shell (sidebar index, masthead, KPI tiles, level tabs, expandable rows, theme/motion/focus), 12/12 lessons have a `youtube-nocookie` clip, 120 cards (10/lesson), 542 dictionary entries, 4 new read-only routes. **221 passed**, `validate` 12/0/0, browser walkthrough 0 console errors, position restored after reload. |
 | V6-2 | CI, packaging, docs | DONE | GitHub Actions (3.11–3.13, ruff + pytest + validate, core artifact), `dist-core` 571 KB / `dist-full` 213 MB, `dist-check` clean-install **OK**, `README.md`, `docs/archive/V6-REPORT.md`, serve/stop scripts. |
@@ -209,3 +219,4 @@ advisory — objective waveform-distinctness passed 6/6.
 | 2026-12-15 | M13 | **Corpus comprehension bank (P1).** `src/v5/corpus/bank.py` derives 126 cloze exercises from the 790 Easy German clips + `config/de_bands.json` + `content/dictionary/seed.json` at read time (35 gap words; A1 25 / A2 50 / B1 48 / B2 0 / C1 0 / C2 3). New deck kind `corpus`, fail-closed `/api/study/corpus` scoring, corpus card in `#/session`, kind-interleaved sessions. Fresh deck 1,368 cards (789 recall + 453 dictation + 126 corpus). Corrected inherited false claim: clips carry **no** `grammar_exhibits` (all 790 empty) and no local audio. `make check` → 283 passed; `make validate --all` 18/0/0; `make dist-check` OK. |
 | 2026-12-15 | M14 | **Placement test (P1).** `src/v5/server/placement.py` builds 18 multiple-choice vocabulary questions (3 per level A1–C2) from the lessons' glossaries; deterministic options, server-side grading, result in `placement_result`; first unpassed level recommended; plan picks next lesson at/above the placed level. New `#/placement` screen (Einstufung), service-worker cache `v11`. `make check` → 295 passed; `make validate --all` 18/0/0; `make dist-check` OK. |
 | 2026-12-15 | M15 | **Shadowing (P1).** `#/shadow/<id>` plays a lesson line, repeats it with the browser's `SpeechRecognition` (de-DE), scores via `/api/study/dictation`, logs a deliberate mismatch as `kind: shadow`, and falls back to self-assessment without recognition. Service-worker cache `v12`. `make check` → 298 passed; `make validate --all` 18/0/0; `make dist-check` OK. |
+| 2026-12-15 | M16 | **Skill matrix (P2).** `src/v5/server/skills.py` derives Hören/Lesen/Schreiben/Sprechen × A1–C2 from recorded reviews and shadowing attempts (no fake rates: empty cells are `None`). `GET /api/study/skills`; `POST /api/study/shadow` scores and records speaking attempts in `skill_event`; deck items gain `level` (corpus: sentence ceiling band) with an `ALTER TABLE` migration; new `#/skills` screen (Fertigkeiten), cache `v13`. `make check` → 311 passed; `make validate --all` 18/0/0; `make dist-check` OK. |

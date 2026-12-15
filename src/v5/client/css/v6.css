@@ -271,6 +271,46 @@
 
 .streak-tile .kpi-value { color: var(--accent-fortschritt); }
 
+/* --------------------------------------------------------------- skills */
+
+.skill-matrix {
+  width: 100%;
+  border-collapse: collapse;
+  margin-block: var(--space-md);
+  font-size: 0.9rem;
+}
+.skill-matrix caption {
+  text-align: left;
+  padding-bottom: var(--space-2xs);
+  color: var(--on-surface-variant);
+  font-family: var(--font-label);
+  font-size: 0.72rem;
+}
+.skill-matrix th,
+.skill-matrix td {
+  padding: 0.45rem 0.5rem;
+  border-bottom: 1px solid var(--color-rule);
+  text-align: left;
+  vertical-align: top;
+}
+.skill-matrix thead th {
+  color: var(--on-surface-variant);
+  font-family: var(--font-label);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.skill-matrix tbody th { font-weight: 600; }
+.skill-matrix tbody th .muted {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+.skill-matrix td {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
 /* --------------------------------------------------------------- mobile */
 
 @media (max-width: 639px) {
