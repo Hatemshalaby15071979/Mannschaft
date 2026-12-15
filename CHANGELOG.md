@@ -86,6 +86,13 @@ are `v6.0.0` and `v6.0.1`, both dated 2026-11-21.
   downloaded or re-hosted. Reacts to `online`/`offline` events. Service-worker cache
   `v16`. `make check` → **340 passed** (5 new tests incl. 2 browser tests);
   `make validate --all` → 18 lessons 0/0; `make dist-check` OK.
+- **Audio for the six `-03` lessons.** VoiceStudio rendered A1-03, A2-03, B1-03,
+  B2-03, C1-03 and C2-03 through `make render` (527 segments total, 49–121 per
+  lesson): drift −6…+3 ms, loudness −16.22…−17.17 LUFS, SRT cues present, and each
+  manifest `script_hash` matches its current lesson JSON. All 18 lessons now have
+  rendered audio (`/api/health` → `rendered: 18`; `/api/audio/<id>` 200 / Range 206);
+  the audio remains git-ignored (372 MB total, full zip 304.19 MiB). `make check` →
+  340 passed; `make validate --all` → 18 lessons 0/0; `make dist-check` OK.
 - **Correction:** the clips carry **no** `grammar_exhibits` (all 790 are empty) and
   no local audio; the bank is text-only and makes no network call. The earlier
   "1,243 cards" figure is superseded by the measured 1,368 breakdown above.

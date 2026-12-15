@@ -14,10 +14,11 @@ is **overridden by explicit owner instruction** (2026-12-14). M10 (scale to 72)
 and M11 (release) are **resumed**. New lessons are being authored beyond the 12
 pilots following the full §9.1 depth contract (55–141 segments per lesson).
 **18 of 72 lessons are authored** (the 12 pilots plus A1-03, A2-03, B1-03, B2-03, C1-03 and C2-03).
-**Audio: 12 of 18 rendered.** The 12 pilots have `content/audio/<id>/` (restored
-2026-12-14 from the byte-identical sibling checkout; timelines match segment ids).
-A1-03, A2-03, B1-03, B2-03, C1-03 and C2-03 are text-only until VoiceStudio renders
-them; `/api/audio/<id>` returns 404 for those six, which is expected.
+**Audio: 18 of 18 rendered.** All eighteen lessons have `content/audio/<id>/` (the 12
+pilots restored 2026-12-14 from the byte-identical sibling checkout; the six `-03`
+lessons rendered 2026-12-15 via VoiceStudio: 527 segments, drift −6…+3 ms,
+−16.22…−17.17 LUFS, `script_hash` matches every current lesson JSON). `/api/health`
+reports `rendered: 18`; `/api/audio/<id>` returns 200/206 for all eighteen.
 Gitlink: Mannschaft is now a submodule in the root portfolio repo
 (`Hatemshalaby15071979`). The LICENSE decision is **resolved** (MIT, added
 2026-12-10; `pyproject.toml` now carries `license = {file = "LICENSE"}`).
@@ -66,9 +67,8 @@ picks; `#/clip/<id>` keeps the YouTube embed online, shows the selected clip's l
 transcript with a `Vorlesen` button (`speechSynthesis` de-DE), and when the browser
 is offline swaps the iframe for an explicit offline card (no downloaded or re-hosted
 media). Service-worker cache `v16`.
-The P2 tier is now **DONE**. Next: audio for the six `-03` lessons (needs
-VoiceStudio with a loaded model), the remaining 54 lessons toward 72 (M10), then the
-M11 release tag.
+The P2 tier is now **DONE**. Audio for all 18 lessons is **DONE** (2026-12-15). Next:
+the remaining 54 lessons toward 72 (M10), then the M11 release tag.
 
 The UI was redesigned on 2026-11-21 in the **Specimen** system (Hallmark v2.0.0,
 app scope): paper, Bodoni over Geist, hairlines, self-hosted fonts. The system
@@ -144,6 +144,7 @@ advisory — objective waveform-distinctness passed 6/6.
 | M17 | Dictionary depth | DONE | `src/v5/dictionary/forms.py` (`article_paradigm`: definite-article table der/die/das × 4 cases × singular/plural), `src/v5/dictionary/attest.py` (`attestations`: up to 3 real lesson sentences containing the head word, cached by lesson mtimes), enriched `GET /api/dict` (`forms`, `attestations`); Wörterbuch shows gender/plural, case table, lesson evidence links and de-DE browser speech (`Wort hören` / `Beispiel hören`). No invented genitive/verb forms; service-worker cache `v14`. `make check` → **321 passed** (10 new tests incl. a browser test); `make validate --all` 18/0/0; `make dist-check` OK. |
 | M18 | Writing practice | DONE | `src/v5/server/writing.py` checks a learner's text with six deterministic local rules — length (≥12 words, ≥2 sentences), sentence start, sentence end, noun capitalisation (dictionary-seed noun heads minus noun/other-POS collisions), spacing, lesson glossary (≥2 glossary words) — no model, no network. `POST /api/writing/check` returns `{lesson_id, word_count, sentence_count, passed, checks[{id,label,ok,detail}], glossary_hits, glossary_total}`; unknown lesson → 404. New screen `#/writing/<id>` (Schreiben) with lesson picker, prompt + glossary chips, localStorage draft `v6.writing.<lessonId>`, and a per-rule result list; sidebar link, lesson-page link, service-worker cache `v15`. `make check` → **335 passed** (14 new tests incl. a browser test); `make validate --all` 18/0/0; `make dist-check` OK. |
 | M19 | Offline corpus clips | DONE | `src/v5/corpus/bank.py` gains `clip_transcripts(path)` (clip_id → `text_de`, cached by mtime); `GET /api/media/{lesson_id}` returns a `transcripts` map for the primary and alternate picks (all 54 manifest picks resolve in the real corpus). `#/clip/<id>` keeps the privacy-enhanced YouTube embed online, shows the selected clip's local transcript with a `Vorlesen` button (`speechSynthesis` de-DE), and when the browser is offline replaces the iframe with an explicit offline card (video needs internet, never downloaded/re-hosted). Reacts to `online`/`offline` events; service-worker cache `v16`. `make check` → **340 passed** (5 new tests incl. 2 browser tests); `make validate --all` 18/0/0; `make dist-check` OK. |
+| M20 | Audio for the six `-03` lessons | DONE | Rendered A1-03 (61 segs, 286.2 s), A2-03 (49, 246.4 s), B1-03 (96, 353.2 s), B2-03 (105, 404.2 s), C1-03 (95, 388.2 s) and C2-03 (121, 556.9 s) via `make render` against VoiceStudio (`127.0.0.1:3900`, rocm, omnivoice 0.5.8): 527 segments synthesised, drift −6…+3 ms, loudness −16.22…−17.17 LUFS, SRT cues present, `script_hash` matches each current lesson JSON, timeline ids equal segment ids. `/api/health` → `lessons: {total: 18, rendered: 18}`; all six `/api/audio/<id>` → 200 and Range → 206. Audio stays git-ignored (372 MB total); full zip 304.19 MiB. `make check` → 340 passed; `make validate --all` 18/0/0; `make dist-check` OK. |
 | V6-0 | Guard — legacy hash snapshot | DONE | `tools/hash_legacy.py` → **2,657 files** hashed (2,438 audio + clips.jsonl + voices.toml + 11 server files); `app.py`/`main.js` carved out as the sanctioned additive surface. Snapshot: `/tmp/v6_legacy_before.sha256`. Baseline gate re-measured: **188 passed in 18.02s**, `ruff` clean. |
 | V6-1 | Design shell + media + cards + dictionary + journey | DONE | `e1603d9` — matrix-derived dark shell (sidebar index, masthead, KPI tiles, level tabs, expandable rows, theme/motion/focus), 12/12 lessons have a `youtube-nocookie` clip, 120 cards (10/lesson), 542 dictionary entries, 4 new read-only routes. **221 passed**, `validate` 12/0/0, browser walkthrough 0 console errors, position restored after reload. |
 | V6-2 | CI, packaging, docs | DONE | GitHub Actions (3.11–3.13, ruff + pytest + validate, core artifact), `dist-core` 571 KB / `dist-full` 213 MB, `dist-check` clean-install **OK**, `README.md`, `docs/archive/V6-REPORT.md`, serve/stop scripts. |
@@ -248,3 +249,4 @@ advisory — objective waveform-distinctness passed 6/6.
 | 2026-12-15 | M17 | **Dictionary depth (P2).** `forms.py` adds the standard definite-article case table for nouns; `attest.py` finds real lesson sentences containing each head word; `/api/dict` entries carry `forms` and `attestations`; the Wörterbuch shows gender/plural, case table, lesson evidence and de-DE browser speech. No invented noun/verb forms. Cache `v14`. `make check` → 321 passed; `make validate --all` 18/0/0; `make dist-check` OK. |
 | 2026-12-15 | M18 | **Writing practice (P2).** `src/v5/server/writing.py` runs six deterministic local rules (length, sentence start, sentence end, noun capitalisation, spacing, lesson glossary) on the learner's own text — no model, no network; `POST /api/writing/check` returns every check; new `#/writing/<id>` screen (Schreiben) with prompt, glossary chips, localStorage draft and per-rule result; linked from lesson page and sidebar. Cache `v15`. `make check` → 335 passed; `make validate --all` 18/0/0; `make dist-check` OK. |
 | 2026-12-15 | M19 | **Offline corpus clips (P2).** `clip_transcripts` in `bank.py` maps `clip_id` → transcript; `/api/media/{lesson_id}` carries `transcripts` for primary + alternates; `#/clip/<id>` shows the local transcript with `Vorlesen` (de-DE speech) and swaps the YouTube iframe for an explicit offline card when offline. No media downloaded or re-hosted. Cache `v16`. `make check` → 340 passed; `make validate --all` 18/0/0; `make dist-check` OK. |
+| 2026-12-15 | M20 | **Audio for the six `-03` lessons.** Rendered A1-03, A2-03, B1-03, B2-03, C1-03 and C2-03 via `make render` (VoiceStudio 127.0.0.1:3900, rocm): 527 segments, drift −6…+3 ms, −16.22…−17.17 LUFS, `script_hash` matches, timeline ids equal segment ids. `/api/health` → 18/18 rendered; `/api/audio/<id>` 200/206 for all six. Audio git-ignored (372 MB); full zip 304.19 MiB. `make check` → 340 passed; `make validate --all` 18/0/0; `make dist-check` OK. |

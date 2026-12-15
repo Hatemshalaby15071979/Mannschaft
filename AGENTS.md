@@ -931,3 +931,70 @@ not rescan offline-clip measurements.
 
 Sensitive: `git commit`, `git push origin main`, workspace/portfolio doc edits; no
 force push, no secrets.
+
+## [2026-12-15 23:36 EET] — Deepseek (CodeBuddy Code), render the six `-03` lessons
+
+STATUS: SIGN-IN (landing in progress)
+
+Task: VoiceStudio is running; render audio for the six text-only `-03` lessons
+(A1-03, A2-03, B1-03, B2-03, C1-03, C2-03 — 527 segments total) so all 18 lessons
+have audio, then verify and record it.
+
+Plan: run `make render ID=<lesson>` sequentially for the six lessons with the
+existing pipeline (VoiceStudio `http://127.0.0.1:3900`, six design profiles present,
+all six voice profile ids confirmed in `/v1/audio/voices`); verify each manifest
+`script_hash`, timeline, per-segment lines, SRT and ffprobe duration; update docs
+(README audio 12→18, STATUS, CHANGELOG, portfolio README) and run the gates.
+
+Boundaries: no new dependency, no Lesson Script v1 changes, `content/audio/` stays
+git-ignored and is never committed.
+
+Touched: will create `content/audio/{A1-03,A2-03,B1-03,B2-03,C1-03,C2-03}/`
+(derived, ignored); update `README.md`, `STATUS.md`, `CHANGELOG.md`, this ledger,
+workspace `agents.md`, portfolio `README.md`.
+
+Verification: planned — `make render` per lesson, `make validate`, `make check`,
+`scripts/check_root_docs.py`, `make dist-check`, `/api/health` rendered 18/18 and
+`/api/audio/<id>` for each new lesson.
+
+Sensitive: local audio writes (git-ignored), `git commit`, `git push origin main`,
+workspace/portfolio doc edits; no force push, no secrets.
+
+## [2026-12-16 00:00 EET] — Deepseek (CodeBuddy Code), render the six `-03` lessons
+
+STATUS: SIGN-OUT (landing complete)
+
+Task: VoiceStudio is running; render audio for the six text-only `-03` lessons
+(A1-03, A2-03, B1-03, B2-03, C1-03, C2-03 — 527 segments total) so all 18 lessons
+have audio, then verify and record it. Done.
+
+Touched: `content/audio/{A1-03,A2-03,B1-03,B2-03,C1-03,C2-03}/` (derived,
+git-ignored: `lesson.mp3`, `lesson.srt`, `timeline.json`, `manifest.json`,
+`lines/*.wav`; 372 MB total audio; `dist/mannschaft-full.zip` built locally,
+git-ignored, 304.19 MiB), `README.md` (Audio 18/18, Voices, full zip size/text),
+`STATUS.md` (NEXT ACTION audio 18/18, M20 row, log row), `CHANGELOG.md` (audio
+bullet), this ledger; workspace `agents.md` and portfolio `README.md` (all 18 with
+rendered audio, full 304 MB).
+
+Why: the six `-03` lessons were the only lessons without audio, and the owner
+confirmed VoiceStudio was running (127.0.0.1:3900, `/health` ok, rocm, omnivoice
+0.5.8; all six design profile ids present in `/v1/audio/voices`).
+
+Verification: `make render` per lesson → A1-03 61 segs 286.2 s −16.22 LUFS −6 ms,
+A2-03 49 segs 246.4 s −16.71 LUFS +1 ms, B1-03 96 segs 353.2 s −16.87 LUFS +1 ms,
+B2-03 105 segs 404.2 s −16.51 LUFS +1 ms, C1-03 95 segs 388.2 s −16.80 LUFS
+−2 ms, C2-03 121 segs 556.9 s −17.17 LUFS −3 ms; every manifest `script_hash`
+matches its current lesson JSON, timeline ids equal segment ids, line count equals
+segment count, SRT cues present, ffprobe vs manifest drift −6…+3 ms. `/api/health`
+→ `lessons: {total: 18, rendered: 18}`; `/api/audio/<id>` 200 and Range 206 for all
+six; `/api/lessons/<id>` summary `rendered: true`. `make check` → **340 passed**;
+`make validate` → 18 lessons 0/0; `check_root_docs` OK; `make dist-check` OK;
+`git diff --check` clean.
+
+Left undone: remaining 54 lessons toward 72 (M10); M11 release tag.
+
+Next for any agent: read this entry; continue lesson authoring toward 72 (M10) or
+prepare M11 release; do not re-render the 18 lessons — all are current.
+
+Sensitive: local audio writes (git-ignored), `git commit`, `git push origin main`,
+workspace/portfolio doc edits; no force push, no secrets.

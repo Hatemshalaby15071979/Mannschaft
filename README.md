@@ -30,7 +30,7 @@
 
 Mannschaft is a single-user, localhost, listening-first German learning app for
 A1–C2: eighteen hand-authored lessons (three per level), six German TTS voices,
-rendered audio with measured timelines for twelve of them, a YouTube clip per
+rendered audio with measured timelines for all eighteen lessons, a YouTube clip per
 lesson, sentence cards, and an offline-capable PWA. On top of the lessons it runs
 a learning loop: every word comes back when it is about to be forgotten, and the
 mined corpus adds 126 real-sentence cloze exercises.
@@ -49,9 +49,9 @@ record live here.
 | Fact | State |
 |---|---|
 | Lessons | **18** (3 per level, A1–C2), 49–141 segments each, authored by hand |
-| Audio | Rendered and verified for **12 of 18** (`content/audio/`, ~251 MB, not in git); A1-03, A2-03, B1-03, B2-03, C1-03, C2-03 await a VoiceStudio render |
+| Audio | Rendered and verified for **18 of 18** (`content/audio/`, ~372 MB, not in git); the six `-03` lessons rendered 2026-12-15 (527 segments, drift ≤ 6 ms, −16.22…−17.17 LUFS) |
 | Corpus | 790 scored candidate clips from Easy German, **synthetic/uneven** (A1 has 3, B2 has 455); the comprehension bank derives **126** cloze exercises (35 gap words; A1 25 / A2 50 / B1 48 / B2 0 / C1 0 / C2 3) |
-| Voices | Six VoiceStudio design profiles; needed only for the six lessons not yet rendered |
+| Voices | Six VoiceStudio design profiles; used to render the eighteen lessons (not needed at runtime) |
 | Scale-out | M10 (72 lessons) **in progress**: 18/72 authored; M11 release deferred |
 | Dictionary | Local seed built from the lessons' own glossaries (789 entries), with gender/plural, the definite-article case table for nouns, real lesson attestations per entry, de-DE browser speech, and outbound links only |
 | Learning loop | Spaced repetition (SM-2) over **1,368** cards (789 recall, 453 dictation, 126 corpus cloze), dictation from the rendered audio, an error log, a daily session (`#/session`), placement test, shadowing, writing practice (`#/writing`) and a skill matrix (`#/skills`) |
@@ -80,7 +80,7 @@ The core zip contains code, lessons, cards, the dictionary seed, the media
 manifest, config and `clips.jsonl`. It does **not** contain rendered audio, so
 lessons show their transcript and cards but no MP3 until you render.
 
-### From the full zip (with rendered audio, ~213 MB)
+### From the full zip (with rendered audio, ~304 MB)
 
 ```bash
 unzip mannschaft-full.zip -d Mannschaft
@@ -89,9 +89,9 @@ pip install -e '.[dev]'
 make serve
 ```
 
-The full zip adds `content/audio/` and the corpus working files. The twelve
-lessons with rendered audio (A1-01…C2-02) play immediately; VoiceStudio is not
-needed for them. The six `-03` lessons still need one render each.
+The full zip adds `content/audio/` and the corpus working files. All eighteen
+lessons have rendered audio (A1-01…C2-03) and play immediately; VoiceStudio is not
+needed for them.
 
 ### From source
 
