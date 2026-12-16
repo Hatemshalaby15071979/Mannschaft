@@ -33,7 +33,7 @@ A1–C2: seventy-two hand-authored lessons (twelve per level), six German TTS vo
 rendered audio with measured timelines for all seventy-two lessons, a YouTube clip per
 lesson, sentence cards, and an offline-capable PWA. On top of the lessons it runs
 a learning loop: every word comes back when it is about to be forgotten, and the
-mined corpus adds 226 real-sentence cloze exercises.
+mined corpus adds 860 real-sentence cloze exercises.
 
 It exists because listening input is the scarcest resource for a self-learner.
 Everything runs on your own machine: `127.0.0.1:8766`, nothing phones home,
@@ -50,11 +50,11 @@ record live here.
 |---|---|
 | Lessons | **72** (12 per level, A1–C2), 41–181 segments each, authored by hand |
 | Audio | Rendered and verified for **72 of 72** (`content/audio/`, ~2.0 GB, not in git); the last 54 rendered 2026-12-16 in a two-worker batch, every manifest `script_hash` matching its lesson JSON |
-| Corpus | 790 scored candidate clips from Easy German, **synthetic/uneven** (A1 has 3, B2 has 455); the comprehension bank derives **226** cloze exercises (63 gap words; A1 62 / A2 76 / B1 82 / B2 3 / C2 3) |
+| Corpus | 790 scored candidate clips from Easy German, **synthetic/uneven** (A1 has 3, B2 has 455, none C2); the comprehension bank derives **860** cloze exercises (364 gap words; A1 7 / A2 165 / B1 207 / B2 473 / C1 8 / C2 0 — the spread follows the clips, so no C2 cards exist and C2 practice comes from the lessons) |
 | Voices | Six VoiceStudio design profiles; used to render the seventy-two lessons (not needed at runtime) |
 | Scale-out | M10 (72 lessons) **DONE**: 72/72 authored and rendered; **M11 released as `v6.2.0`** |
 | Dictionary | Local seed built from the lessons' own glossaries (2,034 entries), with gender/plural, the definite-article case table for nouns, real lesson attestations per entry, de-DE browser speech, and outbound links only |
-| Learning loop | Spaced repetition (SM-2) over **5,610** cards (2,032 recall, 3,352 dictation, 226 corpus cloze), dictation from the rendered audio, an error log, a daily session (`#/session`), placement test, shadowing, writing practice (`#/writing`) and a skill matrix (`#/skills`) |
+| Learning loop | Spaced repetition (SM-2) over **6,243** cards (2,031 recall, 3,352 dictation, 860 corpus cloze), dictation from the rendered audio, an error log, a daily session (`#/session`), placement test, shadowing, writing practice (`#/writing`) and a skill matrix (`#/skills`) |
 | Certification | None. This is not a certified course and does not claim to be |
 
 The app is additive over the original eight-screen build: those screens, `/api/render`,
@@ -140,11 +140,15 @@ again. Nothing leaves the computer.
 - **Dictation.** A card that plays a line and asks you to write it down. Your
   sentence is compared with the original; "München" and "Muenchen" both count as
   understood, a different sentence does not.
-- **Corpus cloze.** The 790 mined Easy German clips yield 226 fill-the-gap
-  sentences (63 distinct gap words) at read time. The gap is always a
-  dictionary-known, glossed word at position ≥ 1; a sentence needs at least 30 %
-  known content words and may sit at most one CEFR band above the gap; at most six
-  exercises share one gap word. You type the missing word and the same
+- **Corpus cloze.** The 790 mined Easy German clips yield 860 fill-the-gap
+  sentences (364 distinct gap words) at read time. The gap is always a
+  dictionary-known, glossed word at position ≥ 1 whose capitalisation matches its
+  part of speech (a noun gap is capitalised, a verb gap is not); a sentence needs
+  at least 30 % known content words, and a banded gap word may sit at most one CEFR
+  band above the card's level; at most six exercises share one gap word. Each card
+  is labelled by the level of the playlist its clip was mined from, so the deck
+  follows the corpus instead of a thin 552-word band map: B2-heavy, no C2 clip, so
+  no C2 card. You type the missing word and the same
   umlaut-folding comparison scores it. The answer never reaches the client before
   the attempt. The clips have no local audio, so the bank is text-only and makes no
   network call.
@@ -166,8 +170,9 @@ again. Nothing leaves the computer.
   recorded reviews and shadowing attempts. A dictation counts for listening and
   writing, a corpus cloze for reading and writing, recall cards for reading, and
   shadowing for speaking. Empty cells stay a dash — never a fabricated 0 %. Deck
-  items carry their lesson level (corpus cards the sentence's highest content
-  band); an existing `user/study.sqlite` gains the `level` column on start-up.
+  items carry their lesson level (corpus cards the level of the playlist their
+  clip was mined from); an existing `user/study.sqlite` gains the `level` column
+  on start-up.
 - **A deeper dictionary.** Every entry shows its gender and plural, the standard
   definite-article case table for nouns (Nominativ/Akkusativ/Dativ/Genitiv,
   singular and plural), up to three real sentences from the lessons where the

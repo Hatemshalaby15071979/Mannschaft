@@ -1354,3 +1354,58 @@ committed (it is 2.0 GB); the full zip is built locally from it.
 Sensitive: `git commit`, annotated tag `v6.2.0`, `git push origin main` and
 `git push origin v6.2.0` (owner's instruction, 2026-12-16). No force push, no history
 rewrite, no secrets.
+
+## [2026-12-16 07:09 EET] — GLM 5.3 (opencode) — M21 corpus band rebalance
+
+STATUS: SIGN-IN / SIGN-OUT (single landing, complete)
+
+Task: Owner's post-release instruction — "fix the corpus imbalance": the cloze deck
+measured A1 62 / A2 76 / B1 82 / B2 3 / C2 3 while the 790 clips are A1 3 / A2 139 /
+B1 181 / B2 455 / C1 12 / C2 0, so upper-band practice was starved. No invented
+content, no scraping, no re-hosted media, no weakened tests.
+
+Touched: `src/v5/corpus/bank.py` (level + gap policy, `pos_map` +
+`surface_matches_pos`, docstring re-measured), `src/v5/server/study.py` (seed prunes
+recall/dictation rows the content no longer produces, temp-table `seed_ids`),
+`tests/test_corpus_bank.py` (re-pinned snapshot + 6 new tests),
+`tests/test_study.py` (1 new regression test), `README.md`, `STATUS.md` (M21 row +
+NEXT ACTION + log row), `CHANGELOG.md` (new `[Unreleased]` section), this ledger;
+workspace root `agents.md`. No clip, band-map, lesson or audio content touched.
+
+Why: Two policy errors caused the imbalance, both measured before the fix. (1) A card
+was levelled by its sentence's band-map ceiling, but `config/de_bands.json` is a
+552-word glossary-first-appearance map that barely knows upper-band vocabulary, so a
+B2 clip's sentences scored A1/B1 ceilings and the deck inverted. (2) The gap had to
+be in band map ∩ dictionary heads — 163 words, 63 of which ever appeared. Fix: the
+card's level is its clip's mined `level_est` (playlist level, honest reading load,
+fallback ceiling → gap band); any glossed dictionary head is a legal answer; a banded
+gap may sit at most one band above the level; and the gap's capitalisation must match
+its part of speech, which kills noun-glosses-on-verb-forms (9 such cards existed,
+e.g. `macht` → "the power"). Companion fix: `StudyStore.seed` now also prunes
+recall/dictation rows the content stopped producing (the lesson-level delete could
+not see them — the lesson remains), because the real `user/study.sqlite` carried one
+pilot-era stale row (`recall:A1-01:g1`, front "Test") and the live deck counted
+6,244 while the derived deck is 6,243.
+
+Verification (actual): measured before — clips A1 3/A2 139/B1 181/B2 455/C1 12,
+clean-sentence coverage, band∩heads = 163 words, 9 POS-case-violating cards. Measured
+after — `build_corpus_items` → **860 items, 364 distinct gap words, 45 source videos,
+860 unique ids**, levels A1 7 / A2 165 / B1 207 / B2 473 / C1 8 / C2 0 (the corpus
+holds no C2 clip, so no C2 card exists — nothing invented to fill it); zero
+POS-case violations. Fresh-deck live check (`create_app` on a temp DB):
+`/api/study/summary` → total **6,243** (2,031 recall / 3,352 dictation / 860 corpus),
+`/api/study/due` interleaves kinds, `/api/study/skills` → 200. Real-DB convergence
+check on a copy of `user/study.sqlite`: 2,032 → 2,031 recall, total 6,244 → 6,243,
+stale row gone, corpus levels re-spread. Gates: `make check` → **402 passed,
+0 failed** (7 new tests); `make validate` → 72 lessons 0/0; `tools/dist_check.py` →
+OK (packaged health `rendered: 0` by design — audio not shipped); 
+`scripts/check_root_docs.py` → OK; `--self-test` 7/7.
+
+Left undone: nothing for this landing. C2 corpus coverage needs C2-level source
+clips, which the corpus does not hold — that is a mining-scope decision for the
+owner, not something this landing can fix. Version bump for the `[Unreleased]`
+CHANGELOG section is the owner's call.
+
+Sensitive: `git commit` + `git push origin main` (repo sync policy); workspace
+`agents.md` edit. No force push, no history rewrite, no secrets, no remote writes
+beyond `origin`.

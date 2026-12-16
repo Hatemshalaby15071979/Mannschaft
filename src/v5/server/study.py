@@ -274,6 +274,11 @@ class StudyStore:
         self._conn = sqlite3.connect(str(self.path), check_same_thread=False)
         self._conn.row_factory = sqlite3.Row
         self._conn.executescript(_SCHEMA)
+        # Scratch space for `seed`: the produced deck is thousands of item ids,
+        # beyond the classic 999-parameter SQLite limit for one `NOT IN` list.
+        self._conn.execute(
+            "CREATE TEMP TABLE IF NOT EXISTS seed_ids (item_id TEXT PRIMARY KEY)"
+        )
         columns = {row["name"] for row in self._conn.execute("PRAGMA table_info(study_item)")}
         if "level" not in columns:
             # Databases created before the skill matrix have no level column; the
@@ -287,8 +292,10 @@ class StudyStore:
         """Fold the derived deck into the store.
 
         Existing items keep their scheduling; only the wording is refreshed, so a
-        corrected line keeps the history it earned. Items of a lesson that no
-        longer exists are removed — they would sit in the deck for ever.
+        corrected line keeps the history it earned. Items the content no longer
+        produces are removed — a lesson that is gone, and equally an item that went
+        away while its lesson remained (a renumbered glossary id, a reworded line)
+        — they would sit in the deck for ever.
         """
         stamp = _now()
         rows = [
@@ -330,6 +337,24 @@ class StudyStore:
                     f"AND lesson_id NOT IN ({placeholders})",
                     tuple(lesson_ids),
                 )
+            # And an item the content stopped producing goes too, even when its
+            # lesson remains — a renumbered glossary id or a reworded line that
+            # left the dictation length window would otherwise sit in the deck
+            # for ever. The deck is derived; the database converges to it.
+            self._conn.execute("DELETE FROM seed_ids")
+            self._conn.executemany(
+                "INSERT OR IGNORE INTO seed_ids (item_id) VALUES (?)",
+                (
+                    (item["item_id"],)
+                    for item in items
+                    if item["kind"] in ("recall", "dictation")
+                ),
+            )
+            self._conn.execute(
+                "DELETE FROM study_item "
+                "WHERE kind IN ('recall', 'dictation') "
+                "AND item_id NOT IN (SELECT item_id FROM seed_ids)"
+            )
             corpus_ids = [item["item_id"] for item in items if item["kind"] == "corpus"]
             if corpus_ids:
                 placeholders = ", ".join("?" for _ in corpus_ids)

@@ -1,8 +1,8 @@
 """The corpus comprehension bank: cloze exercises derived from the mined clips.
 
-These tests pin the measured policy (126 exercises, 35 gap words, the band spread),
-the fairness rules (gap not at position 0, dictionary-known gap, repetition cap),
-the fail-closed answer rule, and the scoring endpoint.
+These tests pin the measured policy (860 exercises, 364 gap words, the band spread),
+the fairness rules (gap not at position 0, dictionary-known gap, POS-matching
+capitalisation, repetition cap), the fail-closed answer rule, and the scoring endpoint.
 """
 
 from __future__ import annotations
@@ -21,7 +21,10 @@ from v5.corpus.bank import (
     head_word,
     is_clean,
     load_clips,
+    load_entries,
+    pos_map,
     split_sentences,
+    surface_matches_pos,
 )
 from v5.corpus.score import word_bands
 from v5.server import create_app
@@ -43,13 +46,14 @@ BANDS = {
 ENTRIES = [{"de": "der Zug", "en": "the train", "pos": "noun"}]
 
 
-def _write_clips(path: Path, sentences: list[str]) -> Path:
+def _write_clips(path: Path, sentences: list[str], level: str | None = None) -> Path:
     lines = [
         json.dumps(
             {
                 "clip_id": f"eg:vid{index}:0.0-5.0",
                 "video_id": f"vid{index}",
                 "situation": "transport",
+                **({"level_est": level} if level else {}),
                 "text_de": sentence,
             }
         )
@@ -145,6 +149,80 @@ def test_coverage_floor_rejects_unknown_sentences(tmp_path):
     assert items == []
 
 
+def test_the_clip_level_is_the_card_level(tmp_path):
+    """The mined `level_est` is the playlist the clip came from: the honest load."""
+    clips = _write_clips(
+        tmp_path / "clips.jsonl", ["Der Zug fährt morgen früh nach Berlin."], level="B2"
+    )
+    items = build_corpus_items(clips, tmp_path / "seed.json", bands=BANDS, entries=ENTRIES)
+    assert len(items) == 1
+    assert items[0]["level"] == "B2"
+
+
+def test_a_gap_word_far_above_the_card_level_is_rejected(tmp_path):
+    """A banded gap may sit at most one band above the level the clip carries."""
+    clips = _write_clips(
+        tmp_path / "clips.jsonl", ["Der Zug fährt morgen früh nach Berlin."], level="A1"
+    )
+    bands = {**BANDS, "zug": "C1"}
+    assert (
+        build_corpus_items(clips, tmp_path / "seed.json", bands=bands, entries=ENTRIES) == []
+    )
+
+
+def test_a_dictionary_known_gap_needs_no_band_map_entry(tmp_path):
+    """A word an authored lesson teaches is a legal answer without a band."""
+    clips = _write_clips(
+        tmp_path / "clips.jsonl",
+        ["Der Zug fährt morgen früh nach Berlin.", "Der Zug kommt heute Abend nach Hause."],
+    )
+    bands = {key: band for key, band in BANDS.items() if key != "zug"}
+    entries = [{"de": "der Zug", "en": "the train", "pos": "noun"}]
+    items = build_corpus_items(clips, tmp_path / "seed.json", bands=bands, entries=entries)
+    assert len(items) == 2
+    assert {item["back"] for item in items} == {"Zug"}
+    assert all(item["level"] == "A1" for item in items)  # ceiling fallback, no level_est
+
+
+def test_a_noun_entry_never_glosses_a_lowercase_verb_surface(tmp_path):
+    """`die Macht` must not put "the power" on the finite verb `macht`."""
+    clips = _write_clips(
+        tmp_path / "clips.jsonl", ["Er macht heute Abend die Tür zu und geht heim."]
+    )
+    entries = [{"de": "der Zug", "en": "the train", "pos": "noun"},
+               {"de": "die Macht", "en": "the power", "pos": "noun"}]
+    bands = {**BANDS, "macht": "A2"}
+    items = build_corpus_items(clips, tmp_path / "seed.json", bands=bands, entries=entries)
+    assert items == []
+    # The same sentence with a capitalised noun is fine.
+    clips = _write_clips(
+        tmp_path / "clips.jsonl", ["Heute Abend geht die Macht an das neue Team über."]
+    )
+    items = build_corpus_items(clips, tmp_path / "seed.json", bands=bands, entries=entries)
+    assert [item["back"] for item in items] == ["Macht"]
+    assert items[0]["front"].endswith("\nthe power")
+
+
+def test_surface_matches_pos_reads_german_capitalisation():
+    assert surface_matches_pos("Zug", "noun")
+    assert not surface_matches_pos("zug", "noun")
+    assert not surface_matches_pos("Zug", "verb")
+    assert surface_matches_pos("fährt", "verb")
+    assert not surface_matches_pos("Fährt", "verb")
+    assert surface_matches_pos("Zug", "")  # nothing recorded, nothing contradicted
+
+
+def test_pos_map_keeps_the_first_entry_for_a_head():
+    entries = [
+        {"de": "der Zug", "en": "the train", "pos": "noun"},
+        {"de": "der Zug", "en": "the train", "pos": "noun", "plural": "die Züge"},
+        {"de": "bis später", "en": "see you later", "pos": "phrase"},
+    ]
+    assert pos_map(entries) == {"zug": "noun"}
+
+
+
+
 def test_item_ids_are_unique_and_stable(tmp_path):
     clips = _write_clips(
         tmp_path / "clips.jsonl",
@@ -163,26 +241,46 @@ def test_real_corpus_matches_the_measured_figures():
     """Pins the real measured figures. Update when seed/corpus content changes."""
     items = build_corpus_items(CLIPS, DICTIONARY)
     bands = word_bands()
-    assert len(items) == 226
-    assert len({item["back"].lower() for item in items}) == 63
-    assert len({item["item_id"] for item in items}) == 226
-    assert Counter(bands[item["back"].lower()] for item in items) == {
-        "A1": 62,
-        "A2": 76,
-        "B1": 82,
-        "B2": 3,
-        "C2": 3,
-    }
+    assert len(items) == 860
+    assert len({item["back"].lower() for item in items}) == 364
+    assert len({item["item_id"] for item in items}) == 860
+    assert len({item["item_id"].split(":")[2] for item in items}) == 45  # source videos
     assert Counter(item["level"] for item in items) == {
-        "A1": 57,
-        "A2": 67,
-        "B1": 96,
-        "B2": 3,
-        "C2": 3,
+        "A1": 7,
+        "A2": 165,
+        "B1": 207,
+        "B2": 473,
+        "C1": 8,
     }
+    # The upper bands must actually be exercised: the old band-map-ceiling policy
+    # measured B2 3 / C1 0 while 455 of the 790 clips are B2.
+    levels = Counter(item["level"] for item in items)
+    assert levels["B2"] >= 400
+    assert levels["C1"] >= 5
+    assert all(item["level"] in {"A1", "A2", "B1", "B2", "C1", "C2"} for item in items)
     assert all("___" in item["front"] and "\n" in item["front"] for item in items)
     assert all(not item["front"].startswith("___") for item in items)
     assert all(item["back"] for item in items)
+    # Every gap is a real, glossed, band-mapped-or-dictionary-known answer.
+    gloss, heads = gloss_map(load_entries(DICTIONARY))
+    assert all(item["back"].lower() in heads for item in items)
+    assert all(gloss[item["back"].lower()] for item in items)
+    # ...and its capitalisation agrees with the entry's part of speech.
+    parts = pos_map(load_entries(DICTIONARY))
+    assert all(
+        surface_matches_pos(item["back"], parts.get(item["back"].lower(), ""))
+        for item in items
+    )
+    # The corpus holds no C2 clip, so the bank honestly produces no C2 card.
+    assert {clip.get("level_est") for clip in load_clips(CLIPS)} == {
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+    }
+    assert not [item for item in items if item["level"] == "C2"]
+    assert bands  # the band map is still loaded; it no longer decides the level
 
 
 def test_real_clips_have_no_grammar_exhibits():

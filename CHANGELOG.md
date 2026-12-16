@@ -53,6 +53,61 @@ authored to the §9.1 depth contract, validated, and audio-rendered.
 - Live `/api/health` on the real tree → `rendered: 72`; `/api/audio/A1-04` and
   `/api/audio/C2-12` → 200.
 
+## [Unreleased] — 2026-12-16 — M21: corpus bank rebalanced to the clips' own levels
+
+### Changed
+
+- **A corpus card is now levelled by its source clip, not by a band-map ceiling.**
+  The old policy labelled each cloze with the highest CEFR band that
+  `config/de_bands.json` (a 552-word glossary-first map) assigned to the sentence's
+  words. That inverted the deck — measured A1 62 / A2 76 / B1 82 / B2 3 / C2 3 while
+  the 790 clips are A1 3 / A2 139 / B1 181 / B2 455 / C1 12 / C2 0 — because the map
+  barely knows upper-band vocabulary, so a B2 clip's sentences looked like A1/B1
+  reading. `src/v5/corpus/bank.py` now uses the clip's mined `level_est` (the
+  playlist level the clip came from), falling back to the ceiling, then to the gap's
+  band.
+- **A gap word no longer needs a band-map entry.** The old policy required the gap to
+  be in the band map ∩ dictionary heads — 163 words, of which 63 ever appeared. Any
+  glossed dictionary head is now a legal answer: a word an authored lesson teaches is
+  a known answer whether or not the thin band map lists it. A banded gap word may sit
+  at most one band above the card's level (`GAP_BAND_TOLERANCE`, renamed from
+  `CEILING_TOLERANCE`).
+- **The gap's capitalisation must match its part of speech.** New `pos_map` and
+  `surface_matches_pos` in `bank.py`: a noun gap is capitalised mid-sentence, a
+  verb/adjective/adverb gap is not. This removes 9 existing cards where a finite
+  verb was glossed with a noun's meaning (e.g. `macht` → "the power" from
+  `die Macht`).
+- **Seeding converges the stored deck to the derived one.** `StudyStore.seed` now
+  prunes recall/dictation rows the content no longer produces, not only rows of a
+  lesson that is gone — a renumbered glossary id would otherwise sit in the deck
+  for ever. Pinned by
+  `tests/test_study.py::test_seeding_drops_an_item_the_content_stopped_producing`.
+- **New measured figures** (pinned in `tests/test_corpus_bank.py`, which also asserts
+  B2 ≥ 400 and C1 ≥ 5): **860 exercises, 364 distinct gap words, 45 source videos**,
+  band spread A1 7 / A2 165 / B1 207 / B2 473 / C1 8 / C2 0. The corpus holds no C2
+  clip, so the bank honestly produces no C2 card; C2 practice comes from the authored
+  lessons. No clip, band-map or lesson content was touched.
+- **Learning loop totals:** 6,243 cards (2,031 recall, 3,352 dictation, 860 corpus
+  cloze) — the recall figure is the deck builder's own count on the current tree; the
+  2,032 recorded at release included one stale row an accumulated `user/study.sqlite`
+  retained (`recall:A1-01:g1`, front "Test", a glossary id renumbered since the pilot
+  era). Seeding now prunes recall/dictation rows the content no longer produces —
+  not only rows of a lesson that is gone — so the database converges to the derived
+  deck (verified on a copy of the real `user/study.sqlite`: 2,032 → 2,031 recall,
+  total 6,244 → 6,243, stale row gone).
+
+### Verified
+
+- `make check` → **402 passed, 0 failed** (7 new tests: clip-level levelling, band
+  tolerance, dictionary-known gaps without a band entry, POS-case matching, the
+  seed-prune convergence, and the re-pinned real-corpus snapshot).
+- `make validate --all` → 72 lessons, 0 errors, 0 warnings.
+- `make dist-check` → OK; `scripts/check_root_docs.py` → OK.
+- Fresh-deck live check: `/api/study/summary` → `total: 6243` (`dictation: 3352`,
+  `corpus: 860`); `/api/study/due` interleaves kinds; `/api/study/skills` → 200.
+  Re-seeding a copy of the real `user/study.sqlite` converges it to the same
+  6,243 (2,031 recall; the stale pilot-era row gone).
+
 ## [2026-12-16] — M10 curriculum map + A1-04..A1-06 authored (Iceman Free)
 
 ### Added (batch 2)

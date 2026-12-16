@@ -246,6 +246,26 @@ def test_seeding_drops_items_of_a_lesson_that_is_gone(store, lessons_dir):
     assert store.summary()["total"] == 0
 
 
+def test_seeding_drops_an_item_the_content_stopped_producing(store, lessons_dir):
+    """A renumbered glossary id must not sit in the deck for ever.
+
+    The lesson-level delete cannot see it — the lesson still exists — so the
+    real `user/study.sqlite` carried one such row (`recall:A1-01:g1`, front
+    "Test") from the pilot era and the live deck counted one card more than the
+    content produces.
+    """
+    items = build_deck_items(lessons_dir, {"A1-90"})
+    store.seed(items, ["A1-90"])
+    kept = items[0]
+    store.grade(kept["item_id"], 5)
+
+    renumbered = [item for item in items if item["item_id"] != kept["item_id"]]
+    store.seed(renumbered, ["A1-90"])
+
+    assert store.item(kept["item_id"]) is None
+    assert store.summary()["total"] == len(renumbered)
+
+
 def test_due_items_caps_the_new_items(store):
     store.seed(
         [
