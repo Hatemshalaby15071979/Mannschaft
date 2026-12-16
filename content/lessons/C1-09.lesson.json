@@ -1,0 +1,1677 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C1-09",
+  "level": "C1",
+  "title": {
+    "de": "Politik und Gesellschaft",
+    "en": "Politics and society"
+  },
+  "minutes": 22,
+  "scene": {
+    "setting_de": "Bürgerforum in einem Kulturzentrum in Freiburg. Bürgermeisterin Dr. Ulrike Schulz moderiert die Debatte: Soll die Innenstadt ab nächstem Jahr autofrei werden? Die Studentin Lena Hartmann spricht für die Bürgerinitiative „Freie Mitte“, der Ladeninhaber Herr Berg für die Anwohner und Geschäftsleute. Stadtrat Dr. Neumann vertritt die Stadtverwaltung.",
+    "setting_en": "Citizens' forum in a cultural centre in Freiburg. Mayor Dr Ulrike Schulz moderates the debate: should the city centre become car-free from next year? Student Lena Hartmann speaks for the citizens' initiative “Free Centre”, shop owner Mr Berg for the residents and businesses. Councillor Dr Neumann represents the city administration.",
+    "register": "public-political",
+    "can_do_de": "Ich kann politische Positionen sachlich vertreten, Forderungen begründen, Gegenargumente entkräften und einen mehrheitsfähigen Kompromiss formulieren.",
+    "can_do_en": "I can represent political positions factually, justify demands, rebut counter-arguments and formulate a compromise capable of winning a majority.",
+    "situation_tags": [
+      "politics",
+      "society",
+      "debate",
+      "participation"
+    ],
+    "grammar_focus": [
+      "konjunktiv-zwei",
+      "passiv",
+      "konnektoren",
+      "nominalisierung"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "schulz",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "lena",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "berg",
+      "voice": "de_older_m",
+      "lang": "de"
+    },
+    {
+      "role": "neumann",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Freiburg, ein Kulturzentrum mit vollem Saal. Auf der Bühne stehen vier Stühle. Bürgermeisterin Dr. Schulz begrüßt das Publikum. Es geht um die Frage, ob die Innenstadt ab nächstem Jahr autofrei werden soll.",
+      "translation": "Freiburg, a cultural centre with a full hall. Four chairs stand on the stage. Mayor Dr Schulz welcomes the audience. The question is whether the city centre should become car-free from next year.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_politik",
+        "g_pol_gesellschaft",
+        "g_pol_oeffentlichkeit"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "schulz",
+      "text": "Meine Damen und Herren, willkommen zum Bürgerforum. Wir wollen heute sachlich diskutieren, nicht gegeneinander kämpfen. Frau Hartmann, Sie beginnen.",
+      "translation": "Ladies and gentlemen, welcome to the citizens' forum. Today we want to discuss factually, not fight each other. Ms Hartmann, you begin.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_pol_diskutieren",
+        "g_pol_buerger"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "lena",
+      "text": "Vielen Dank. Unsere Forderung ist klar: Die Innenstadt soll ab nächstem Jahr autofrei werden. Das schafft Platz, Sicherheit und Lebensqualität für alle.",
+      "translation": "Thank you. Our demand is clear: the city centre should become car-free from next year. That creates space, safety and quality of life for everyone.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pol_forderung",
+        "g_pol_gemeinwohl"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "berg",
+      "text": "Und meine Forderung ist genauso klar: Wir brauchen weiterhin Zufahrt für Kunden, Lieferanten und Menschen, die auf das Auto angewiesen sind.",
+      "translation": "And my demand is just as clear: we continue to need access for customers, suppliers and people who depend on a car.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pol_forderung",
+        "g_pol_interesse"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "lena",
+      "text": "Herr Berg, unsere Studie zeigt: Fußgängerzonen bringen dem Einzelhandel langfristig mehr Umsatz, nicht weniger.",
+      "translation": "Mr Berg, our study shows: pedestrian zones bring retail more revenue in the long run, not less.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_pol_argument"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "berg",
+      "text": "Das mag in Großstädten stimmen. Aber wir sind keine Großstadt. Viele unserer Kunden kommen aus dem Umland und parken direkt vor dem Laden.",
+      "translation": "That may be true in big cities. But we are not a big city. Many of our customers come from the surrounding area and park right in front of the shop.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pol_gegenargument"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "neumann",
+      "text": "Ich möchte eine dritte Perspektive einbringen: Die Stadtverwaltung hat die Kosten geprüft. Eine autofreie Zone mit Lieferzeiten und Parkhäusern wäre technisch machbar.",
+      "translation": "I would like to bring in a third perspective: the city administration has examined the costs. A car-free zone with delivery windows and car parks would be technically feasible.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pol_entscheidung"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "lena",
+      "text": "Und die Bürgerinnen und Bürger sollen darüber abstimmen. Wir fordern einen Bürgerentscheid, damit die Entscheidung demokratisch legitimiert ist.",
+      "translation": "And the citizens should vote on it. We demand a citizens' referendum so that the decision is democratically legitimised.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pol_abstimmen",
+        "g_pol_buergerentscheid",
+        "g_pol_demokratie"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "schulz",
+      "text": "Herr Berg, wie stehen Sie zu einem Bürgerentscheid?",
+      "translation": "Mr Berg, what is your position on a citizens' referendum?",
+      "pause_after_ms": 750,
+      "gloss": [
+        "g_pol_buergerentscheid"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "line",
+      "speaker": "berg",
+      "text": "Wenn er verbindlich ist, bin ich einverstanden. Aber die Frage muss ehrlich gestellt werden, ohne dass ältere Menschen oder Behinderte benachteiligt werden.",
+      "translation": "If it is binding, I agree. But the question must be put honestly, without disadvantaging older people or people with disabilities.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pol_verbindlich"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "line",
+      "speaker": "lena",
+      "text": "Das sehen wir genauso. Wir wollen Ausnahmen für Menschen mit Gehbehinderung und für Lieferungen am Morgen.",
+      "translation": "We see it the same way. We want exceptions for people with walking disabilities and for deliveries in the morning.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_pol_minderheit"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "line",
+      "speaker": "neumann",
+      "text": "Dann sollten wir über die genaue Ausgestaltung sprechen: Zeitfenster, Park-and-Ride-Plätze und die Finanzierung der Umstellung.",
+      "translation": "Then we should talk about the exact design: time windows, park-and-ride spaces and the financing of the changeover.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_pol_loesung"
+      ],
+      "id": "s012"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Politische Debatte: Position (These) – Begründung – Beispiel – Gegenargument aufgreifen – abwägen – Kompromiss vorschlagen. Redemittel: Wir fordern … – Aus unserer Sicht … – Dem stimme ich nur teilweise zu, weil … – Lassen Sie mich differenzieren.",
+      "translation": "Political debate: position (thesis) – justification – example – take up counter-argument – weigh up – propose compromise. Phrases: We demand … – From our perspective … – I only partly agree because … – Let me differentiate.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_pol_debatte",
+        "g_pol_argument"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Forderung vertritt Lena, welche vertritt Herr Berg?",
+      "translation": "Which demand does Lena represent, which does Mr Berg represent?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_pol_forderung"
+      ],
+      "answers": [
+        "Lena: autofreie Innenstadt; Herr Berg: Zufahrt für Kunden, Lieferanten und Autofahrer erhalten"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s014"
+    },
+    {
+      "type": "echo",
+      "speaker": "lena",
+      "text": "Das schafft Platz, Sicherheit und Lebensqualität für alle.",
+      "translation": "That creates space, safety and quality of life for everyone.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s015"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Die Diskussion wird hitziger, als eine Zuhörerin ins Mikrofon ruft: Die Politiker machten doch ohnehin, was sie wollten. Dr. Schulz bittet um Ruhe und gibt Herrn Berg das Wort.",
+      "translation": "The discussion heats up when a member of the audience shouts into the microphone: the politicians do whatever they want anyway. Dr Schulz calls for calm and gives Mr Berg the floor.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_pol_vertrauen"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "berg",
+      "text": "Was die Dame da sagt, höre ich oft. Und ehrlich: Auch ich habe manchmal das Gefühl, dass unsere Stimme nicht zählt.",
+      "translation": "I often hear what the lady there says. And honestly: sometimes I too feel that our voice does not count.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_pol_vertrauen",
+        "g_pol_meinung"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "schulz",
+      "text": "Das ist ein ernstes Wort. Vertrauen in die Politik entsteht nicht durch Sprüche, sondern durch nachvollziehbare Entscheidungen.",
+      "translation": "That is a serious word. Trust in politics does not arise through slogans but through traceable decisions.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_pol_vertrauen",
+        "g_pol_entscheidung"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "neumann",
+      "text": "Deshalb hat der Stadtrat die Anwohner frühzeitig beteiligt. Die Unterlagen liegen seit Februar öffentlich aus.",
+      "translation": "That is why the city council involved residents at an early stage. The documents have been publicly available since February.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_pol_stadtrat",
+        "g_pol_beteiligung"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "lena",
+      "text": "Beteiligung ist mehr als eine Auslage. Die Menschen müssen das Gefühl haben, dass ihre Argumente gehört werden und Folgen haben.",
+      "translation": "Participation is more than a display of documents. People must feel that their arguments are heard and have consequences.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pol_beteiligung",
+        "g_pol_argument"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "schulz",
+      "text": "Frau Hartmann, was unterscheidet Ihre Haltung von Populismus? Populismus verspricht einfache Lösungen und spaltet die Gesellschaft.",
+      "translation": "Ms Hartmann, what distinguishes your stance from populism? Populism promises simple solutions and divides society.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pol_populismus",
+        "g_pol_gesellschaft"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "lena",
+      "text": "Der Unterschied ist, dass wir Zahlen nennen, Ausnahmen anerkennen und auch unbequeme Fragen zulassen. Unsere Ziele mögen radikal klingen, aber unsere Vorschläge sind konkret.",
+      "translation": "The difference is that we name figures, acknowledge exceptions and also allow uncomfortable questions. Our goals may sound radical, but our proposals are concrete.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pol_loesung"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "berg",
+      "text": "Das lasse ich gelten. Aber ich sehe einen Interessenkonflikt: Die einen wollen Ruhe vor dem Auto, die anderen wollen Läden, die man mit dem Auto erreicht.",
+      "translation": "I accept that. But I see a conflict of interest: some want peace from cars, others want shops that one can reach by car.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pol_interessenkonflikt"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "neumann",
+      "text": "Und beides ist legitim. Die Frage ist, wie wir abwägen: Was nutzt dem Gemeinwohl am meisten, und wer trägt die Lasten?",
+      "translation": "And both are legitimate. The question is how we weigh things up: what benefits the common good most, and who bears the burdens?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pol_gemeinwohl",
+        "g_pol_gerechtigkeit"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "lena",
+      "text": "Wenn wir die Lasten fair verteilen, dann ist das eine Frage der Gerechtigkeit. Die autofreie Zone ist keine Strafe für Autofahrer, sondern eine Investition in lebendige Straßen.",
+      "translation": "If we distribute the burdens fairly, then it is a question of justice. The car-free zone is not a punishment for drivers but an investment in living streets.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pol_gerechtigkeit"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "berg",
+      "text": "Aber die Freiheit des Einzelnen endet nicht an der Bordsteinkante. Wer im Rollstuhl oder mit einem schweren Einkauf unterwegs ist, braucht verlässliche Wege.",
+      "translation": "But individual freedom does not end at the kerb. Anyone in a wheelchair or carrying heavy shopping needs reliable routes.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pol_freiheit"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "line",
+      "speaker": "lena",
+      "text": "Genau deshalb schlagen wir Ausnahmen und einen kostenlosen Bürgerbus vor. Sicherheit und Teilhabe gelten für alle.",
+      "translation": "Exactly because of that we propose exceptions and a free citizens' bus. Safety and participation apply to everyone.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_pol_teilhabe",
+        "g_pol_loesung"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "schulz",
+      "text": "Das klingt nach einem Ansatz, der mehrheitsfähig sein könnte. Herr Neumann, wie würde die Verwaltung so einen Kompromiss bewerten?",
+      "translation": "That sounds like an approach that could be capable of winning a majority. Mr Neumann, how would the administration assess such a compromise?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pol_mehrheitsfaehig",
+        "g_pol_kompromiss"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Demokratische Grundbegriffe: Mehrheit und Minderheit, Gleichheit und Freiheit, Gemeinwohl und Interessenkonflikt, Beteiligung und Öffentlichkeit, verbindlicher Bürgerentscheid. Populismus vereinfacht, Deliberation differenziert.",
+      "translation": "Basic democratic concepts: majority and minority, equality and freedom, common good and conflict of interest, participation and public, binding citizens' referendum. Populism simplifies, deliberation differentiates.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_pol_demokratie",
+        "g_pol_mehrheit",
+        "g_pol_minderheit"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welchen Interessenkonflikt beschreibt Herr Berg?",
+      "translation": "Which conflict of interest does Mr Berg describe?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_pol_interessenkonflikt"
+      ],
+      "answers": [
+        "Die einen wollen Ruhe vor dem Auto, die anderen wollen Läden, die man mit dem Auto erreicht"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s030"
+    },
+    {
+      "type": "echo",
+      "speaker": "neumann",
+      "text": "Was nutzt dem Gemeinwohl am meisten, und wer trägt die Lasten?",
+      "translation": "What benefits the common good most, and who bears the burdens?",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_pol_gemeinwohl"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Dr. Neumann legt einen Kompromissvorschlag auf den Tisch: ein einjähriger Pilotversuch mit autofreien Wochenenden, Lieferzeiten und einer Bürgerbefragung. Lena und Herr Berg sehen sich zum ersten Mal in dieser Runde an.",
+      "translation": "Dr Neumann puts a compromise proposal on the table: a one-year pilot with car-free weekends, delivery windows and a citizens' survey. Lena and Mr Berg look at each other for the first time in this round.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_pol_kompromiss"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "neumann",
+      "text": "Unser Vorschlag: Die Innenstadt wird von April bis Oktober an den Wochenenden autofrei. Unter der Woche bleiben die Zufahrten für Lieferungen und Anwohner bestehen.",
+      "translation": "Our proposal: the city centre becomes car-free at weekends from April to October. On weekdays the access routes for deliveries and residents remain.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pol_kompromiss"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "berg",
+      "text": "Das wäre für uns tragbar, wenn die Lieferzeiten großzügig sind und die Parkhäuser kostenlos bleiben.",
+      "translation": "That would be tolerable for us if the delivery windows are generous and the car parks remain free.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_pol_kompromiss"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "lena",
+      "text": "Ich halte den Pilot für zu halbherzig. Aber ich bin kompromissbereit, wenn er unabhängig evaluiert und ein verbindlicher Bürgerentscheid folgt.",
+      "translation": "I consider the pilot too half-hearted. But I am willing to compromise if it is independently evaluated and a binding citizens' referendum follows.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pol_kompromissbereit",
+        "g_pol_verbindlich",
+        "g_pol_buergerentscheid"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "neumann",
+      "text": "Eine unabhängige Evaluation ist vorgesehen. Die Ergebnisse werden veröffentlicht und dem Stadtrat vorgelegt.",
+      "translation": "An independent evaluation is planned. The results will be published and presented to the city council.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_pol_stadtrat",
+        "g_pol_oeffentlichkeit"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "berg",
+      "text": "Und wer zahlt das Ganze?",
+      "translation": "And who pays for all of this?",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_pol_interesse"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "neumann",
+      "text": "Die Kosten von etwa 400.000 Euro werden je zur Hälfte von der Stadt und einem Landesförderprogramm getragen. Die Parkhäuser werden in der Pilotphase kostenlos angeboten.",
+      "translation": "The costs of about 400,000 euros are borne half by the city and half by a state funding programme. The car parks will be offered free of charge during the pilot phase.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_pol_loesung",
+        "g_pol_verhandlung"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "lena",
+      "text": "Und die älteren Menschen und Menschen mit Behinderung?",
+      "translation": "And older people and people with disabilities?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_pol_minderheit"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "neumann",
+      "text": "Für sie richtet die Stadt einen kostenlosen Shuttle-Anrufservice ein. Die Ausnahme ist an einen Schwerbehindertenausweis gebunden und unbürokratisch.",
+      "translation": "For them the city will set up a free on-demand shuttle service. The exception is linked to a disability card and unbureaucratic.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pol_gleichheit"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "schulz",
+      "text": "Herr Berg, Frau Hartmann, können Sie mit diesem Kompromiss leben?",
+      "translation": "Mr Berg, Ms Hartmann, can you live with this compromise?",
+      "pause_after_ms": 750,
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "berg",
+      "text": "Ich kann damit leben, wenn wir im Herbst nachverhandeln und die Umsatzzahlen gemeinsam prüfen.",
+      "translation": "I can live with it if we renegotiate in autumn and review the revenue figures together.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_pol_verhandlung",
+        "g_pol_kompromiss"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "line",
+      "speaker": "lena",
+      "text": "Ich trage ihn mit, auch wenn er mir nicht weit genug geht. Ein Kompromiss ist besser als eine Blockade, und der Bürgerentscheid bleibt unser Ziel.",
+      "translation": "I support it, even if it does not go far enough for me. A compromise is better than a blockade, and the citizens' referendum remains our goal.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pol_kompromiss",
+        "g_pol_buergerentscheid"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "schulz",
+      "text": "Dann halten wir fest: Der Stadtrat berät nächste Woche über den Pilotversuch. Die Bürgerinitiative und die Geschäftsleute bringen je eine Vertrauensperson in die Begleitgruppe.",
+      "translation": "Then we record: the city council will deliberate on the pilot next week. The citizens' initiative and the businesses will each send a trusted representative to the accompanying group.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pol_stadtrat",
+        "g_pol_beteiligung"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "berg",
+      "text": "Einverstanden. Und wir informieren unsere Kunden ehrlich über die Änderungen.",
+      "translation": "Agreed. And we will inform our customers honestly about the changes.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_buerger"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche vier Elemente enthält der Kompromissvorschlag von Dr. Neumann?",
+      "translation": "Which four elements does Dr Neumann's compromise proposal contain?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_pol_kompromiss"
+      ],
+      "answers": [
+        "autofreie Wochenenden im Sommer, Lieferzeiten und Anwohnerzufahrten unter der Woche, kostenlose Parkhäuser, unabhängige Evaluation und Bürgerentscheid"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s046"
+    },
+    {
+      "type": "echo",
+      "speaker": "lena",
+      "text": "Ein Kompromiss ist besser als eine Blockade.",
+      "translation": "A compromise is better than a blockade.",
+      "pause_after_ms": 1300,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_pol_kompromiss"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Zum Schluss fragt Dr. Schulz das Publikum nach einer Einschätzung. Eine Zuhörerin meldet sich und sagt, sie sei zum ersten Mal bei so einem Forum. Sie habe das Gefühl, etwas gelernt zu haben.",
+      "translation": "At the end Dr Schulz asks the audience for an assessment. An audience member reports that it is her first time at such a forum. She feels she has learned something.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_pol_beteiligung"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "schulz",
+      "text": "Was hat sich für Sie heute verändert?",
+      "translation": "What has changed for you today?",
+      "pause_after_ms": 650,
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "lena",
+      "text": "Ich habe gemerkt, dass Herr Berg nicht gegen den Klimaschutz ist. Er hat einfach Angst um seine Existenz.",
+      "translation": "I noticed that Mr Berg is not against climate protection. He is simply afraid for his livelihood.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_pol_meinung"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "berg",
+      "text": "Und ich habe gemerkt, dass Frau Hartmann keine Verbotspolitik will, sondern einen sicheren Weg sucht.",
+      "translation": "And I noticed that Ms Hartmann does not want a policy of bans but is looking for a safe path.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_pol_meinung"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "schulz",
+      "text": "Das ist der Kern von Demokratie: den anderen hören, bevor man urteilt. Mehrheiten entstehen durch bessere Argumente, nicht durch lauteres Rufen.",
+      "translation": "That is the core of democracy: listening to the other before judging. Majorities arise through better arguments, not through louder shouting.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pol_demokratie",
+        "g_pol_mehrheit",
+        "g_pol_argument"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "neumann",
+      "text": "Und Vertrauen entsteht, wenn Bürgerinnen und Bürger sehen, dass ihre Beteiligung Folgen hat und Entscheidungen verlässlich sind.",
+      "translation": "And trust arises when citizens see that their participation has consequences and decisions are reliable.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pol_vertrauen",
+        "g_pol_beteiligung",
+        "g_pol_entscheidung"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "lena",
+      "text": "Ich nehme mit: Gerechtigkeit heißt nicht, allen dasselbe zu geben, sondern allen das zu geben, was sie zum Mitmachen brauchen.",
+      "translation": "I take with me: justice does not mean giving everyone the same but giving everyone what they need to take part.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pol_gerechtigkeit",
+        "g_pol_teilhabe"
+      ],
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "berg",
+      "text": "Und Freiheit heißt nicht, dass jeder tun kann, was er will. Freiheit heißt, Verantwortung zu übernehmen.",
+      "translation": "And freedom does not mean that everyone can do what they want. Freedom means taking responsibility.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pol_freiheit",
+        "g_pol_verantwortung"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "line",
+      "speaker": "schulz",
+      "text": "Danke. Wir haben heute gezeigt, dass eine Stadt keine Mehrheit braucht, die den anderen überstimmt, sondern einen Kompromiss, der die Minderheit schützt.",
+      "translation": "Thank you. We have shown today that a city does not need a majority that outvotes the others but a compromise that protects the minority.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pol_mehrheit",
+        "g_pol_minderheit",
+        "g_pol_kompromiss"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist laut Dr. Schulz der Kern der Demokratie?",
+      "translation": "What is the core of democracy according to Dr Schulz?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_pol_demokratie"
+      ],
+      "answers": [
+        "den anderen hören, bevor man urteilt; Mehrheiten durch bessere Argumente, nicht durch lauteres Rufen"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s057"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bedeutet Freiheit für Herrn Berg?",
+      "translation": "What does freedom mean to Mr Berg?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_pol_freiheit"
+      ],
+      "answers": [
+        "nicht, dass jeder tut, was er will, sondern Verantwortung zu übernehmen"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s058"
+    },
+    {
+      "type": "echo",
+      "speaker": "schulz",
+      "text": "Mehrheiten entstehen durch bessere Argumente, nicht durch lauteres Rufen.",
+      "translation": "Majorities arise through better arguments, not through louder shouting.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_pol_mehrheit"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Politik und Gesellschaft: Politik, Gesellschaft, Demokratie, Parlament, Stadtrat, Bürger, Beteiligung, Öffentlichkeit, Meinung, Mehrheit, Minderheit, Kompromiss, Interesse, Interessenkonflikt, Gemeinwohl, Forderung, Argument, Gegenargument, Debatte, Bürgerentscheid, Vertrauen, Gerechtigkeit, Freiheit, Gleichheit, Verantwortung, Teilhabe, Populismus, umstritten, verbindlich.",
+      "translation": "Word field politics and society: politics, society, democracy, parliament, city council, citizen, participation, public, opinion, majority, minority, compromise, interest, conflict of interest, common good, demand, argument, counter-argument, debate, citizens' referendum, trust, justice, freedom, equality, responsibility, participation, populism, controversial, binding.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_pol_politik",
+        "g_pol_gesellschaft"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Das Bürgerforum hat gezeigt, wie Politik in einer Demokratie funktioniert: Forderungen werden begründet, Gegenargumente gehört, Interessen abgewogen und Entscheidungen so erklärt, dass die Öffentlichkeit sie nachvollziehen kann.",
+      "translation": "The citizens' forum showed how politics works in a democracy: demands are justified, counter-arguments are heard, interests are weighed up and decisions are explained in such a way that the public can understand them.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pol_demokratie",
+        "g_pol_oeffentlichkeit",
+        "g_pol_entscheidung"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei Elemente einer fairen politischen Debatte.",
+      "translation": "Name three elements of a fair political debate.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_pol_debatte"
+      ],
+      "answers": [
+        "sachliche Argumente, Gegenargumente aufgreifen, Ausnahmen anerkennen, Kompromiss suchen, Minderheitenschutz"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s062"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Innenstadt soll ab nächstem Jahr autofrei werden.",
+      "translation": "Repeat: The city centre should become car-free from next year.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s063"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Beides ist legitim, aber wir müssen die Lasten fair verteilen.",
+      "translation": "Repeat: Both are legitimate, but we must distribute the burdens fairly.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s064"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ein Kompromiss ist besser als eine Blockade.",
+      "translation": "Repeat: A compromise is better than a blockade.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s065"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Mehrheiten entstehen durch bessere Argumente.",
+      "translation": "Repeat: Majorities arise through better arguments.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s066"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: We demand a binding citizens' referendum.",
+      "translation": "Say: We demand a binding citizens' referendum.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Wir fordern einen verbindlichen Bürgerentscheid"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s067"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The decision should serve the common good.",
+      "translation": "Say: The decision should serve the common good.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Entscheidung soll dem Gemeinwohl dienen"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s068"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The rights of the minority must be protected.",
+      "translation": "Say: The rights of the minority must be protected.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Rechte der Minderheit müssen geschützt werden"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s069"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Trust in politics must be earned.",
+      "translation": "Say: Trust in politics must be earned.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Vertrauen in die Politik muss verdient werden"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s070"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Politik",
+      "translation": "politics",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_politik"
+      ],
+      "id": "s071"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gesellschaft",
+      "translation": "society",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_gesellschaft"
+      ],
+      "id": "s072"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Demokratie",
+      "translation": "democracy",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_demokratie"
+      ],
+      "id": "s073"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Parlament",
+      "translation": "parliament",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_parlament"
+      ],
+      "id": "s074"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Stadtrat",
+      "translation": "city council",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_stadtrat"
+      ],
+      "id": "s075"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Bürger",
+      "translation": "citizen",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_buerger"
+      ],
+      "id": "s076"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Bürgerin",
+      "translation": "citizen (f)",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_buergerin"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Beteiligung",
+      "translation": "participation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_beteiligung"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Öffentlichkeit",
+      "translation": "the public",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_oeffentlichkeit"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Meinung",
+      "translation": "opinion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_meinung"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Mehrheit",
+      "translation": "majority",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_mehrheit"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Minderheit",
+      "translation": "minority",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_minderheit"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Kompromiss",
+      "translation": "compromise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_kompromiss"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Interesse",
+      "translation": "interest",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_interesse"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Interessenkonflikt",
+      "translation": "conflict of interest",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_interessenkonflikt"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Gemeinwohl",
+      "translation": "common good",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_gemeinwohl"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Forderung",
+      "translation": "demand",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_forderung"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "fordern",
+      "translation": "to demand",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_fordern"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Argument",
+      "translation": "argument",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_argument"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Gegenargument",
+      "translation": "counter-argument",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_gegenargument"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Debatte",
+      "translation": "debate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_debatte"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "diskutieren",
+      "translation": "to discuss",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_diskutieren"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "entscheiden",
+      "translation": "to decide",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_entscheiden"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Entscheidung",
+      "translation": "decision",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_entscheidung"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "abstimmen",
+      "translation": "to vote",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_abstimmen"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Abstimmung",
+      "translation": "vote",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_abstimmung"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Bürgerentscheid",
+      "translation": "citizens' referendum",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_buergerentscheid"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Vertrauen",
+      "translation": "trust",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_vertrauen"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gerechtigkeit",
+      "translation": "justice",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_gerechtigkeit"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Freiheit",
+      "translation": "freedom",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_freiheit"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gleichheit",
+      "translation": "equality",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_gleichheit"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verantwortung",
+      "translation": "responsibility",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_verantwortung"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Teilhabe",
+      "translation": "participation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_teilhabe"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Populismus",
+      "translation": "populism",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_populismus"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "kompromissbereit",
+      "translation": "willing to compromise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_kompromissbereit"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "mehrheitsfähig",
+      "translation": "able to win a majority",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_mehrheitsfaehig"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "umstritten",
+      "translation": "controversial",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_umstritten"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "verbindlich",
+      "translation": "binding",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_verbindlich"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Lösung",
+      "translation": "solution",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_loesung"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verhandlung",
+      "translation": "negotiation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pol_verhandlung"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie politische Positionen sachlich vertreten, Interessen abwägen und einen mehrheitsfähigen Kompromiss formulieren.",
+      "translation": "Well done. Now you can represent political positions factually, weigh up interests and formulate a compromise capable of winning a majority.",
+      "pause_after_ms": 900,
+      "id": "s111"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Forderungen zu begründen, Gegenargumente zu hören, Interessenkonflikte zu benennen, Gemeinwohl und Minderheitenschutz abzuwägen und einen Kompromiss zu formulieren, der von der Öffentlichkeit nachvollzogen werden kann. Bis zum nächsten Mal!",
+      "translation": "Today we learned: to justify demands, to hear counter-arguments, to name conflicts of interest, to weigh up common good and minority protection and to formulate a compromise that the public can understand. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s112"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_pol_politik",
+      "de": "die Politik",
+      "en": "politics",
+      "pos": "noun",
+      "example_de": "Politik betrifft das Zusammenleben aller.",
+      "example_en": "Politics concerns the coexistence of all."
+    },
+    {
+      "id": "g_pol_gesellschaft",
+      "de": "die Gesellschaft",
+      "en": "society",
+      "pos": "noun",
+      "example_de": "Die Gesellschaft verändert sich langsam.",
+      "example_en": "Society changes slowly."
+    },
+    {
+      "id": "g_pol_demokratie",
+      "de": "die Demokratie",
+      "en": "democracy",
+      "pos": "noun",
+      "example_de": "Demokratie lebt vom Streit der Meinungen.",
+      "example_en": "Democracy thrives on the clash of opinions."
+    },
+    {
+      "id": "g_pol_parlament",
+      "de": "das Parlament",
+      "en": "parliament",
+      "pos": "noun",
+      "example_de": "Das Parlament berät über das Gesetz.",
+      "example_en": "Parliament debates the law."
+    },
+    {
+      "id": "g_pol_stadtrat",
+      "de": "der Stadtrat",
+      "en": "city council",
+      "pos": "noun",
+      "example_de": "Der Stadtrat entscheidet über die Innenstadt.",
+      "example_en": "The city council decides on the city centre."
+    },
+    {
+      "id": "g_pol_buerger",
+      "de": "der Bürger",
+      "en": "citizen",
+      "pos": "noun",
+      "example_de": "Jeder Bürger kann eine Frage stellen.",
+      "example_en": "Every citizen can ask a question."
+    },
+    {
+      "id": "g_pol_buergerin",
+      "de": "die Bürgerin",
+      "en": "citizen (f)",
+      "pos": "noun",
+      "example_de": "Eine Bürgerin schlug eine Alternative vor.",
+      "example_en": "A citizen proposed an alternative."
+    },
+    {
+      "id": "g_pol_beteiligung",
+      "de": "die Beteiligung",
+      "en": "participation",
+      "pos": "noun",
+      "example_de": "Die Beteiligung der Anwohner ist wichtig.",
+      "example_en": "The participation of residents is important."
+    },
+    {
+      "id": "g_pol_oeffentlichkeit",
+      "de": "die Öffentlichkeit",
+      "en": "the public",
+      "pos": "noun",
+      "example_de": "Die Debatte findet in der Öffentlichkeit statt.",
+      "example_en": "The debate takes place in public."
+    },
+    {
+      "id": "g_pol_meinung",
+      "de": "die Meinung",
+      "en": "opinion",
+      "pos": "noun",
+      "example_de": "Jeder hat das Recht auf eine eigene Meinung.",
+      "example_en": "Everyone has the right to their own opinion."
+    },
+    {
+      "id": "g_pol_mehrheit",
+      "de": "die Mehrheit",
+      "en": "majority",
+      "pos": "noun",
+      "example_de": "Die Mehrheit stimmte für den Vorschlag.",
+      "example_en": "The majority voted for the proposal."
+    },
+    {
+      "id": "g_pol_minderheit",
+      "de": "die Minderheit",
+      "en": "minority",
+      "pos": "noun",
+      "example_de": "Die Rechte der Minderheit müssen geschützt werden.",
+      "example_en": "The rights of the minority must be protected."
+    },
+    {
+      "id": "g_pol_kompromiss",
+      "de": "der Kompromiss",
+      "en": "compromise",
+      "pos": "noun",
+      "example_de": "Der Kompromiss ist besser als ein Streit ohne Ende.",
+      "example_en": "The compromise is better than an endless dispute."
+    },
+    {
+      "id": "g_pol_interesse",
+      "de": "das Interesse",
+      "en": "interest",
+      "pos": "noun",
+      "example_de": "Jede Gruppe vertritt eigene Interessen.",
+      "example_en": "Each group represents its own interests."
+    },
+    {
+      "id": "g_pol_interessenkonflikt",
+      "de": "der Interessenkonflikt",
+      "en": "conflict of interest",
+      "pos": "noun",
+      "example_de": "Der Interessenkonflikt ist offensichtlich.",
+      "example_en": "The conflict of interest is obvious."
+    },
+    {
+      "id": "g_pol_gemeinwohl",
+      "de": "das Gemeinwohl",
+      "en": "common good",
+      "pos": "noun",
+      "example_de": "Die Entscheidung soll dem Gemeinwohl dienen.",
+      "example_en": "The decision should serve the common good."
+    },
+    {
+      "id": "g_pol_forderung",
+      "de": "die Forderung",
+      "en": "demand",
+      "pos": "noun",
+      "example_de": "Die Forderung der Initiative ist klar.",
+      "example_en": "The demand of the initiative is clear."
+    },
+    {
+      "id": "g_pol_fordern",
+      "de": "fordern",
+      "en": "to demand",
+      "pos": "verb",
+      "example_de": "Die Bürger fordern mehr Grünflächen.",
+      "example_en": "The citizens demand more green spaces."
+    },
+    {
+      "id": "g_pol_argument",
+      "de": "das Argument",
+      "en": "argument",
+      "pos": "noun",
+      "example_de": "Sein Argument war sachlich und überzeugend.",
+      "example_en": "His argument was factual and convincing."
+    },
+    {
+      "id": "g_pol_gegenargument",
+      "de": "das Gegenargument",
+      "en": "counter-argument",
+      "pos": "noun",
+      "example_de": "Sie brachte ein starkes Gegenargument.",
+      "example_en": "She raised a strong counter-argument."
+    },
+    {
+      "id": "g_pol_debatte",
+      "de": "die Debatte",
+      "en": "debate",
+      "pos": "noun",
+      "example_de": "Die Debatte war lebhaft, aber fair.",
+      "example_en": "The debate was lively but fair."
+    },
+    {
+      "id": "g_pol_diskutieren",
+      "de": "diskutieren",
+      "en": "to discuss",
+      "pos": "verb",
+      "example_de": "Wir diskutieren den Vorschlag bis neun Uhr.",
+      "example_en": "We will discuss the proposal until nine o'clock."
+    },
+    {
+      "id": "g_pol_entscheiden",
+      "de": "entscheiden",
+      "en": "to decide",
+      "pos": "verb",
+      "example_de": "Der Rat muss bis November entscheiden.",
+      "example_en": "The council must decide by November."
+    },
+    {
+      "id": "g_pol_entscheidung",
+      "de": "die Entscheidung",
+      "en": "decision",
+      "pos": "noun",
+      "example_de": "Die Entscheidung fiel knapp aus.",
+      "example_en": "The decision was close."
+    },
+    {
+      "id": "g_pol_abstimmen",
+      "de": "abstimmen",
+      "en": "to vote",
+      "pos": "verb",
+      "example_de": "Im Frühjahr wird die Stadt abstimmen.",
+      "example_en": "In spring the city will vote."
+    },
+    {
+      "id": "g_pol_abstimmung",
+      "de": "die Abstimmung",
+      "en": "vote",
+      "pos": "noun",
+      "example_de": "Die Abstimmung brachte eine Mehrheit.",
+      "example_en": "The vote produced a majority."
+    },
+    {
+      "id": "g_pol_buergerentscheid",
+      "de": "der Bürgerentscheid",
+      "en": "citizens' referendum",
+      "pos": "noun",
+      "example_de": "Die Initiative fordert einen Bürgerentscheid.",
+      "example_en": "The initiative calls for a citizens' referendum."
+    },
+    {
+      "id": "g_pol_vertrauen",
+      "de": "das Vertrauen",
+      "en": "trust",
+      "pos": "noun",
+      "example_de": "Vertrauen in die Politik muss verdient werden.",
+      "example_en": "Trust in politics must be earned."
+    },
+    {
+      "id": "g_pol_gerechtigkeit",
+      "de": "die Gerechtigkeit",
+      "en": "justice",
+      "pos": "noun",
+      "example_de": "Gerechtigkeit verlangt gleiche Chancen.",
+      "example_en": "Justice requires equal opportunities."
+    },
+    {
+      "id": "g_pol_freiheit",
+      "de": "die Freiheit",
+      "en": "freedom",
+      "pos": "noun",
+      "example_de": "Die Freiheit des Einzelnen hat Grenzen.",
+      "example_en": "Individual freedom has limits."
+    },
+    {
+      "id": "g_pol_gleichheit",
+      "de": "die Gleichheit",
+      "en": "equality",
+      "pos": "noun",
+      "example_de": "Gleichheit vor dem Gesetz ist ein Grundrecht.",
+      "example_en": "Equality before the law is a fundamental right."
+    },
+    {
+      "id": "g_pol_verantwortung",
+      "de": "die Verantwortung",
+      "en": "responsibility",
+      "pos": "noun",
+      "example_de": "Wer entscheidet, trägt Verantwortung.",
+      "example_en": "Whoever decides bears responsibility."
+    },
+    {
+      "id": "g_pol_teilhabe",
+      "de": "die Teilhabe",
+      "en": "participation",
+      "pos": "noun",
+      "example_de": "Teilhabe beginnt mit Information.",
+      "example_en": "Participation begins with information."
+    },
+    {
+      "id": "g_pol_populismus",
+      "de": "der Populismus",
+      "en": "populism",
+      "pos": "noun",
+      "example_de": "Populismus bietet einfache Antworten auf schwere Fragen.",
+      "example_en": "Populism offers simple answers to hard questions."
+    },
+    {
+      "id": "g_pol_kompromissbereit",
+      "de": "kompromissbereit",
+      "en": "willing to compromise",
+      "pos": "adjective",
+      "example_de": "Beide Seiten zeigten sich kompromissbereit.",
+      "example_en": "Both sides showed willingness to compromise."
+    },
+    {
+      "id": "g_pol_mehrheitsfaehig",
+      "de": "mehrheitsfähig",
+      "en": "able to win a majority",
+      "pos": "adjective",
+      "example_de": "Der Vorschlag ist nicht mehrheitsfähig.",
+      "example_en": "The proposal cannot win a majority."
+    },
+    {
+      "id": "g_pol_umstritten",
+      "de": "umstritten",
+      "en": "controversial",
+      "pos": "adjective",
+      "example_de": "Die autofreie Innenstadt ist umstritten.",
+      "example_en": "The car-free city centre is controversial."
+    },
+    {
+      "id": "g_pol_verbindlich",
+      "de": "verbindlich",
+      "en": "binding",
+      "pos": "adjective",
+      "example_de": "Das Ergebnis ist nicht verbindlich.",
+      "example_en": "The result is not binding."
+    },
+    {
+      "id": "g_pol_loesung",
+      "de": "die Lösung",
+      "en": "solution",
+      "pos": "noun",
+      "example_de": "Gibt es eine tragfähige Lösung?",
+      "example_en": "Is there a sustainable solution?"
+    },
+    {
+      "id": "g_pol_verhandlung",
+      "de": "die Verhandlung",
+      "en": "negotiation",
+      "pos": "noun",
+      "example_de": "Die Verhandlungen dauerten bis Mitternacht.",
+      "example_en": "The negotiations lasted until midnight."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1320,
+    "version": 1
+  }
+}

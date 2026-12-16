@@ -1,0 +1,1654 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C2-06",
+  "level": "C2",
+  "title": {
+    "de": "Sprachkritik und Stil",
+    "en": "Language criticism and style"
+  },
+  "minutes": 22,
+  "scene": {
+    "setting_de": "Hamburg, das Studio einer Radiosendung über Sprache. Die Redakteurin Dr. Ingrid Sommer moderiert die Sendung „Wortwechsel“. Zu Gast sind der Sprachkritiker und Kolumnist Ralf Brückner, die junge Autorin Yara Lindqvist und der Linguist Timo Hartwig. Das Thema: „Muss man die deutsche Sprache schützen?“",
+    "setting_en": "Hamburg, the studio of a radio programme about language. Editor Dr Ingrid Sommer hosts the programme “Wortwechsel”. The guests are language critic and columnist Ralf Brückner, young author Yara Lindqvist and linguist Timo Hartwig. The topic: “Does German need protecting?”",
+    "register": "media-analytical",
+    "can_do_de": "Ich kann stilistische Merkmale von Texten analysieren, Nominal- und Verbalstil vergleichen, Beschönigungen und Framing entlarven, Anglizismen und Sprachwandel sachlich beurteilen und eigene Texte klarer und präziser formulieren.",
+    "can_do_en": "I can analyse stylistic features of texts, compare nominal and verbal style, expose euphemisms and framing, judge anglicisms and language change objectively and formulate my own texts more clearly and precisely.",
+    "situation_tags": [
+      "language",
+      "style",
+      "media",
+      "critique"
+    ],
+    "grammar_focus": [
+      "nominalisierung",
+      "passiv",
+      "konnektoren",
+      "konjunktiv-zwei"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "sommer",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "ralf",
+      "voice": "de_older_m",
+      "lang": "de"
+    },
+    {
+      "role": "yara",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "timo",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Hamburg, ein Radiostudio mit rot leuchtendem On-Air-Schild. Dr. Ingrid Sommer sitzt am Mikrofon, vor ihr ein Manuskript mit zwei Fassungen desselben Satzes. Ihre drei Gäste tragen Kopfhörer. Die Sendung beginnt mit einem Zitat.",
+      "translation": "Hamburg, a radio studio with a glowing red on-air sign. Dr Ingrid Sommer sits at the microphone, in front of her a manuscript with two versions of the same sentence. Her three guests wear headphones. The programme begins with a quotation.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_sprach_sprachkritik"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Willkommen zu „Wortwechsel“. Unser Thema heute: Muss man die deutsche Sprache schützen? Ralf Brückner, Sie schreiben eine viel gelesene Sprachkolumne. Was stört Sie?",
+      "translation": "Welcome to “Wortwechsel”. Our topic today: does German need protecting? Ralf Brückner, you write a widely read language column. What bothers you?",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_sprach_sprachkritik",
+        "g_sprach_sprachkultur"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "ralf",
+      "text": "Mich stört nicht jedes neue Wort. Mich stört der Verlust an Präzision. Aus einer Kündigung wird eine „Restrukturierung“, aus einer Erhöhung eine „Anpassung“. Die Sprache wird weich, wo die Sache hart ist.",
+      "translation": "I am not bothered by every new word. I am bothered by the loss of precision. A dismissal becomes a “restructuring”, an increase an “adjustment”. Language becomes soft where the matter is hard.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_sprach_praezision",
+        "g_sprach_beschoenigung"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "timo",
+      "text": "Da muss ich als Linguist widersprechen. Sprachwandel ist kein Verfall. Jede Generation hat über den Untergang der Sprache geklagt. Anglizismen füllen oft Lücken, die das Deutsche selbst erst schaffen muss.",
+      "translation": "As a linguist I must disagree. Language change is not decline. Every generation has lamented the downfall of language. Anglicisms often fill gaps that German itself first has to create.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_sprach_sprachwandel",
+        "g_sprach_anglizismus",
+        "g_sprach_fremdwort"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "ralf",
+      "text": "Aber nicht jedes „Meeting“ ist eine Bereicherung, wenn es „Besprechung“ gibt. Es geht nicht um Reinheit, es geht um Bewusstsein. Wer schreibt, soll wissen, was er wählt.",
+      "translation": "But not every “meeting” is an enrichment if “Besprechung” exists. It is not about purity, it is about awareness. Whoever writes should know what they choose.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_sprach_sprachpurismus",
+        "g_sprach_wortwahl"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "yara",
+      "text": "Ich glaube, die Herkunft eines Wortes ist weniger wichtig als seine Wirkung. Ein Anglizismus kann in einem Start-up-Zeitungstext perfekt funktionieren – und in einer amtlichen Broschüre völlig fehl am Platz wirken.",
+      "translation": "I believe the origin of a word is less important than its effect. An anglicism can work perfectly in a start-up piece – and seem utterly misplaced in an official brochure.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_sprach_anglizismus",
+        "g_sprach_stilebene"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Das Stichwort ist also nicht Reinheit, sondern Stil. Timo, was sagt die Linguistik zum Verhältnis von Norm und Gebrauch?",
+      "translation": "So the keyword is not purity but style. Timo, what does linguistics say about the relationship between norm and usage?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sprach_stil",
+        "g_sprach_sprachnorm",
+        "g_sprach_sprachgebrauch"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "timo",
+      "text": "Normen sind nützlich: Sie ermöglichen Verständigung über Regionen und Schichten hinweg. Aber Sprache lebt im Gebrauch. Das Wörterbuch hinkt der Wirklichkeit immer hinterher. Der Sprachpurist verwechselt oft den Wandel mit einem Fehler.",
+      "translation": "Norms are useful: they enable communication across regions and classes. But language lives in usage. The dictionary always lags behind reality. The purist often confuses change with error.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_sprach_sprachnorm",
+        "g_sprach_sprachgebrauch",
+        "g_sprach_sprachwandel",
+        "g_sprach_sprachpurismus"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "ralf",
+      "text": "Ich bin kein Purist, der neue Wörter verbietet. Mir geht es um Sprachkultur: die Frage, ob wir unsere Wörter noch ernst nehmen. Wer alles „super“ nennt, sagt am Ende nichts mehr.",
+      "translation": "I am no purist who bans new words. I care about language culture: the question whether we still take our words seriously. Whoever calls everything “super” ultimately says nothing anymore.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_sprach_sprachpurismus",
+        "g_sprach_sprachkultur",
+        "g_sprach_wortwahl"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "line",
+      "speaker": "yara",
+      "text": "Aber „super“ ist ehrlich. Es ist Umgangssprache und öffnet im Text Nähe. Ein Stilbruch kann Spaß machen – wenn man ihn bewusst setzt.",
+      "translation": "But “super” is honest. It is colloquial language and creates closeness in a text. A stylistic break can be fun – if one sets it deliberately.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sprach_umgangssprache",
+        "g_sprach_stilbruch"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Sprachwandel und Sprachkritik: Sprache verändert sich durch Gebrauch – Normen sorgen für Verständigung. Sprachkritik darf nicht mit Sprachpurismus verwechselt werden. Kritisch fragen: Was sagt ein Begriff – und was verschweigt er? Wer profitiert von einer Beschönigung?",
+      "translation": "Language change and language criticism: language changes through use – norms ensure understanding. Language criticism must not be confused with purism. Ask critically: what does a term say – and what does it conceal? Who benefits from a euphemism?",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_sprach_sprachwandel",
+        "g_sprach_sprachkritik",
+        "g_sprach_sprachpurismus"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Positionen vertreten Ralf Brückner und Timo Hartwig zum Sprachwandel?",
+      "translation": "Which positions do Ralf Brückner and Timo Hartwig take on language change?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_sprach_sprachwandel"
+      ],
+      "answers": [
+        "Ralf: Verlust an Präzision und Sprachkultur durch Beschönigungen; Timo: Sprachwandel ist kein Verfall, Normen dienen der Verständigung, Wörterbuch hinkt dem Gebrauch nach"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s012"
+    },
+    {
+      "type": "echo",
+      "speaker": "ralf",
+      "text": "Die Sprache wird weich, wo die Sache hart ist.",
+      "translation": "Language becomes soft where the matter is hard.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_sprach_praezision"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Ingrid Sommer deckt das Manuskript auf. Darauf stehen zwei Sätze, die dasselbe ausdrücken sollen. Der erste ist lang und voller Hauptwörter, der zweite kurz und aktiv. Die Gäste sollen den Unterschied erklären.",
+      "translation": "Ingrid Sommer uncovers the manuscript. On it are two sentences meant to express the same thing. The first is long and full of nouns, the second short and active. The guests are to explain the difference.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_sprach_nominalstil",
+        "g_sprach_verbalstil"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Variante A: „Die Durchführung der geplanten Maßnahme erfolgt nach Prüfung der Unterlagen durch die zuständige Abteilung.“ Variante B: „Die Abteilung prüft die Unterlagen und führt die Maßnahme durch.“ Was ist der Unterschied?",
+      "translation": "Version A: “The implementation of the planned measure takes place after examination of the documents by the responsible department.” Version B: “The department checks the documents and carries out the measure.” What is the difference?",
+      "pause_after_ms": 1200,
+      "gloss": [
+        "g_sprach_nominalstil",
+        "g_sprach_nominalisierung",
+        "g_sprach_verbalstil"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "yara",
+      "text": "Variante B ist kürzer, verständlicher und sagt, wer handelt. Variante A verschleiert den Akteur im Passiv und häuft Nominalisierungen. Man muss den Satz zweimal lesen.",
+      "translation": "Version B is shorter, more comprehensible and says who acts. Version A obscures the actor in the passive and piles up nominalisations. One has to read the sentence twice.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_sprach_verstaendlichkeit",
+        "g_sprach_verschleiern",
+        "g_sprach_passiv",
+        "g_sprach_nominalisierung"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "ralf",
+      "text": "Aber Vorsicht: Variante A ist nicht nur schlecht. In Gesetzestexten oder Verträgen kann der Nominalstil präzise sein, weil er alle Bedingungen genau festlegt. Es kommt auf die Textsorte an.",
+      "translation": "But caution: version A is not simply bad. In legal texts or contracts the nominal style can be precise because it specifies all conditions exactly. It depends on the text type.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_sprach_nominalstil",
+        "g_sprach_praezise"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "timo",
+      "text": "Genau. Fachsprache dient der Kürze und Genauigkeit. Problematisch wird sie, wenn sie in eine allgemeine Pressemitteilung wandert und niemand mehr versteht, was gemeint ist. Stil ist immer auch eine Frage der Adressaten.",
+      "translation": "Exactly. Specialist language serves brevity and accuracy. It becomes problematic when it wanders into a general press release and nobody understands what is meant. Style is always a question of addressees.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_sprach_fachsprache",
+        "g_sprach_stil",
+        "g_sprach_verstaendlichkeit"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Wie übersetzt man eine solche Behördensprache in einen verständlichen Text, ohne den Inhalt zu verlieren?",
+      "translation": "How does one translate such officialese into an understandable text without losing the content?",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_sprach_verstaendlich"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "yara",
+      "text": "Drei Schritte: Erstens die Hauptwörter in Verben zurückverwandeln. Zweitens den Akteur nennen. Drittens lange Sätze in zwei kurze zerlegen. „Nach Prüfung“ wird dann zu „Die Abteilung prüft zuerst“.",
+      "translation": "Three steps: first turn the nouns back into verbs. Second name the actor. Third split long sentences into two short ones. “After examination” then becomes “The department first checks”.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_sprach_nominalisierung",
+        "g_sprach_verbalstil",
+        "g_sprach_verstaendlichkeit"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "ralf",
+      "text": "Und die Lesbarkeit leidet unter verschachtelten Sätzen. Gute Sprache bedeutet nicht, einfach zu sprechen, sondern klar zu denken. Wer klar denkt, braucht weniger Wörter.",
+      "translation": "And readability suffers under nested sentences. Good language does not mean speaking simply but thinking clearly. Whoever thinks clearly needs fewer words.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sprach_lesbarkeit",
+        "g_sprach_klarheit"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Yara, Sie arbeiten als Lektorin. Wie überarbeiten Sie einen Text, der wie Variante A klingt?",
+      "translation": "Yara, you work as an editor. How do you revise a text that sounds like version A?",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_sprach_stilanalyse"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "yara",
+      "text": "Ich lese ihn einmal laut. Wenn ich ins Stocken komme, ist der Satz zu lang. Dann frage ich: Wer tut was? Und ich streiche jede Floskel, die nur nach Wichtigkeit klingt.",
+      "translation": "I read it aloud once. If I stumble, the sentence is too long. Then I ask: who does what? And I cut every cliché that only sounds important.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_sprach_floskel",
+        "g_sprach_stilanalyse"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Nominalstil und Verbalstil: Nominalisierungen (Durchführung, Prüfung, Anpassung) machen Texte kompakt, aber schwer. Verbalstil (durchführen, prüfen, anpassen) ist lebendiger und verständlicher. Das Passiv verschweigt oft den Handelnden. Drei Schritte zur Vereinfachung: Verben statt Hauptwörter – Akteur nennen – Sätze teilen.",
+      "translation": "Nominal and verbal style: nominalisations (implementation, examination, adjustment) make texts compact but heavy. Verbal style (to implement, to examine, to adjust) is livelier and more comprehensible. The passive often conceals the actor. Three steps to simplification: verbs instead of nouns – name the actor – split sentences.",
+      "pause_after_ms": 1050,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_sprach_nominalstil",
+        "g_sprach_verbalstil",
+        "g_sprach_passiv",
+        "g_sprach_vereinfachung"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Schritte nennt Yara, um Behördensprache verständlich zu machen?",
+      "translation": "Which three steps does Yara name to make officialese comprehensible?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_sprach_verstaendlichkeit"
+      ],
+      "answers": [
+        "Hauptwörter in Verben zurückverwandeln, den Akteur nennen, lange Sätze in zwei kurze zerlegen"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s025"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wann kann der Nominalstil laut Ralf sinnvoll sein?",
+      "translation": "When can the nominal style be sensible according to Ralf?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_sprach_nominalstil"
+      ],
+      "answers": [
+        "In Gesetzestexten oder Verträgen, weil er Bedingungen genau festlegt; es kommt auf die Textsorte an"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s026"
+    },
+    {
+      "type": "echo",
+      "speaker": "yara",
+      "text": "Wer klar denkt, braucht weniger Wörter.",
+      "translation": "Whoever thinks clearly needs fewer words.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_sprach_klarheit"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Nach der Musikpause legt Ingrid Sommer drei Zeitungsausschnitte auf den Tisch. Es geht um Wirtschaft, Politik und Werbung. Ralf Brückner liest die Überschriften vor und schüttelt den Kopf.",
+      "translation": "After the music break Ingrid Sommer puts three newspaper clippings on the table. They concern business, politics and advertising. Ralf Brückner reads the headlines aloud and shakes his head.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_sprach_beschoenigung",
+        "g_sprach_framing"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "ralf",
+      "text": "Hier: „Unternehmen passt Preise an.“ Das heißt: Es erhöht sie. Dort: „Restrukturierung sichert Zukunft.“ Das heißt: Menschen verlieren ihren Arbeitsplatz. Beschönigung ist keine Höflichkeit, sie ist eine Täuschung.",
+      "translation": "Here: “Company adjusts prices.” That means: it raises them. There: “Restructuring secures the future.” That means: people lose their jobs. Euphemism is not politeness, it is deception.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_sprach_beschoenigung",
+        "g_sprach_beschoenigen",
+        "g_sprach_wortwahl"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "timo",
+      "text": "Man muss aber unterscheiden: Manche Begriffe sind juristische oder fachliche Konventionen, keine böse Absicht. „Restrukturierung“ kann ein echter betriebswirtschaftlicher Vorgang sein. Sprachkritik sollte nicht jeden Begriff zum Skandal erklären.",
+      "translation": "But one must distinguish: some terms are legal or professional conventions, not malice. “Restructuring” can be a genuine business process. Language criticism should not declare every term a scandal.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_sprach_sprachkritik",
+        "g_sprach_fachsprache"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "yara",
+      "text": "Und trotzdem entscheidet die Wortwahl, welches Bild im Kopf entsteht. „Beschönigung“ und „Framing“ wirken über die Wahl der Begriffe. Wer „Klimaschutz“ sagt, stellt es anders dar als jemand, der „Klimabürokratie“ sagt.",
+      "translation": "And yet the choice of words decides which image arises in the mind. “Euphemism” and “framing” work through the choice of terms. Whoever says “climate protection” frames it differently from someone saying “climate bureaucracy”.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_sprach_wortwahl",
+        "g_sprach_beschoenigung",
+        "g_sprach_framing"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Das ist der Kern der Sprachkritik: nicht die Wörter zu verbieten, sondern ihre Wirkung sichtbar zu machen. Ralf, wie gehen Sie in Ihrer Kolumne vor?",
+      "translation": "That is the core of language criticism: not banning words but making their effect visible. Ralf, how do you proceed in your column?",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_sprach_sprachkritik"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "ralf",
+      "text": "Ich stelle die offizielle Formulierung neben eine klare Übersetzung. „Preisanpassung“ – „Erhöhung“. „Freisetzung“ – „Entlassung“. Die Leser sehen dann selbst, was verschleiert wird. Das ist wirksamer als jede Klage.",
+      "translation": "I put the official formulation next to a clear translation. “Price adjustment” – “increase”. “Release” – “dismissal”. The readers then see for themselves what is being obscured. That is more effective than any complaint.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_sprach_verschleierung",
+        "g_sprach_beschoenigung"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "timo",
+      "text": "Und manchmal ist der offizielle Begriff mehrdeutig. Mehrdeutigkeit ist nicht immer ein Fehler. In der Literatur ist sie ein Stilmittel. In einer Verbraucherinformation ist sie ein Problem.",
+      "translation": "And sometimes the official term is ambiguous. Ambiguity is not always a mistake. In literature it is a stylistic device. In consumer information it is a problem.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sprach_mehrdeutigkeit"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "yara",
+      "text": "In der Werbung ist Beschönigung sogar ein Geschäftsmodell. „Bis zu 70 Prozent“ heißt: meistens deutlich weniger. „Klimaneutral“ heißt oft: durch Zertifikate ausgeglichen, nicht durch weniger Ausstoß.",
+      "translation": "In advertising euphemism is even a business model. “Up to 70 percent” means: usually considerably less. “Climate neutral” often means: offset through certificates, not through lower emissions.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_sprach_beschoenigung",
+        "g_sprach_verschleierung"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "ralf",
+      "text": "Dort liegt die Grenze zwischen Poesie und Manipulation: Wo die Mehrdeutigkeit absichtlich die Information verdeckt, wird aus Sprache Werkzeug der Täuschung.",
+      "translation": "There lies the boundary between poetry and manipulation: where ambiguity deliberately hides the information, language becomes a tool of deception.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sprach_mehrdeutigkeit",
+        "g_sprach_verschleierung"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Beschönigen – Verschleiern – Framing: Beschönigung ersetzt ein hartes Wort durch ein weiches (Preisanpassung). Verschleierung tarnt den Handelnden (Passiv, Nominalisierung). Framing wählt den Rahmen („Klimaschutz“ vs. „Klimabürokratie“). Prüffragen: Welches Wort fehlt? Wer handelt? Welches Bild wird erzeugt? Ist die Mehrdeutigkeit beabsichtigt?",
+      "translation": "Glossing over – obscuring – framing: euphemism replaces a harsh word with a soft one (price adjustment). Obscuring hides the actor (passive, nominalisation). Framing chooses the frame (“climate protection” vs “climate bureaucracy”). Test questions: which word is missing? Who acts? Which image is created? Is the ambiguity intended?",
+      "pause_after_ms": 1050,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_sprach_beschoenigung",
+        "g_sprach_verschleierung",
+        "g_sprach_framing",
+        "g_sprach_mehrdeutigkeit"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Prüffragen stellt die Sprachkritik an beschönigende Formulierungen?",
+      "translation": "Which three test questions does language criticism ask of euphemistic formulations?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_sprach_beschoenigung"
+      ],
+      "answers": [
+        "Welches Wort fehlt? Wer handelt? Welches Bild wird erzeugt? – und ob die Mehrdeutigkeit beabsichtigt ist"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s038"
+    },
+    {
+      "type": "echo",
+      "speaker": "ralf",
+      "text": "Sprachkritik macht die Wirkung der Wörter sichtbar.",
+      "translation": "Language criticism makes the effect of words visible.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_sprach_sprachkritik"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Zum Abschluss erhalten die Gäste eine Aufgabe. Yara soll eine Pressemitteilung überarbeiten, die vor Floskeln und Stilbrüchen nur so strotzt. Timo und Ralf kommentieren, was sie streicht. Ingrid Sommer moderiert.",
+      "translation": "Finally the guests receive a task. Yara is to revise a press release packed with clichés and stylistic breaks. Timo and Ralf comment on what she cuts. Ingrid Sommer moderates.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_sprach_floskel",
+        "g_sprach_stilbruch"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "yara",
+      "text": "Der Text beginnt: „Wir freuen uns sehr, heute voller Stolz verkünden zu dürfen, dass …“ – Den ganzen Satz streiche ich. Ich schreibe: „Die Firma eröffnet am Montag eine neue Werkstatt.“",
+      "translation": "The text begins: “We are very pleased, full of pride, to announce today that …” – I cut the whole sentence. I write: “The company opens a new workshop on Monday.”",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_sprach_floskel",
+        "g_sprach_phrase"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "ralf",
+      "text": "Wunderbar. Und dann kommt bestimmt die Redensart „am Puls der Zeit“. Die ist so abgenutzt, dass sie kein Bild mehr erzeugt. Besser ein konkretes Beispiel: die neue Werkstatt mit zwölf Mitarbeitenden.",
+      "translation": "Wonderful. And then surely comes the idiom “at the pulse of time”. It is so worn out that it creates no image anymore. Better a concrete example: the new workshop with twelve employees.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_sprach_redensart",
+        "g_sprach_wortwahl"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "line",
+      "speaker": "timo",
+      "text": "Und der Stilbruch: Mitten im sachlichen Bericht steht plötzlich „Das wird richtig krass!“. Das passt nicht zur Stilebene einer Pressemitteilung. In einem Blogbeitrag könnte es funktionieren.",
+      "translation": "And the stylistic break: in the middle of the factual report suddenly stands “That will be really sick!” That does not fit the register of a press release. In a blog post it could work.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sprach_stilbruch",
+        "g_sprach_stilebene",
+        "g_sprach_umgangssprache"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "yara",
+      "text": "Stil ist also auch eine Frage der Erwartung. Ein Leser erwartet je nach Textsorte einen bestimmten Ton. Jargon und Fachsprache können Zugehörigkeit zeigen – aber auch ausschließen.",
+      "translation": "So style is also a question of expectation. Depending on the text type a reader expects a certain tone. Jargon and specialist language can signal belonging – but also exclude.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_sprach_stil",
+        "g_sprach_jargon",
+        "g_sprach_fachsprache"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Was empfehlen Sie unseren Hörerinnen und Hörern, wenn sie selbst schreiben? Sollen sie jede Regel lernen?",
+      "translation": "What do you advise our listeners when they write themselves? Should they learn every rule?",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_sprach_sprachnorm"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "timo",
+      "text": "Nein. Sie sollen die drei Grundfragen stellen: Versteht mich der Adressat? Sage ich wirklich, was ich meine? Und brauche ich dieses Wort, oder ist es nur Gewohnheit gewesen?",
+      "translation": "No. They should ask the three basic questions: will the addressee understand me? Am I really saying what I mean? And do I need this word, or was it only habit?",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_sprach_verstaendlichkeit",
+        "g_sprach_praezision",
+        "g_sprach_sprachgebrauch"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "ralf",
+      "text": "Und lesen Sie laut. Sprachkultur beginnt im Ohr. Wenn ein Satz holpert oder nach Werbung klingt, ist er noch nicht fertig. Klarheit ist eine Form von Respekt gegenüber dem Leser.",
+      "translation": "And read aloud. Language culture begins in the ear. If a sentence stumbles or sounds like advertising, it is not finished yet. Clarity is a form of respect towards the reader.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_sprach_sprachkultur",
+        "g_sprach_klarheit",
+        "g_sprach_lesbarkeit"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "yara",
+      "text": "Und vergessen wir die Freude nicht. Sprache ist nicht nur Werkzeug, sie ist auch Spiel. Ein bewusster Stilbruch kann Leserinnen und Leser näher bringen, wenn er nicht zur Manipulation wird.",
+      "translation": "And let us not forget the joy. Language is not only a tool, it is also play. A deliberate stylistic break can bring readers closer if it does not become manipulation.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_sprach_stilbruch",
+        "g_sprach_sprachkultur"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Damit sind wir am Ende unserer Sendung. Die deutsche Sprache muss nicht geschützt werden wie ein Museum – aber sie braucht Menschen, die ihren Gebrauch kritisch und sorgfältig gestalten.",
+      "translation": "That brings us to the end of our programme. The German language does not have to be protected like a museum – but it needs people who shape its use critically and carefully.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_sprach_sprachkritik",
+        "g_sprach_sprachgebrauch",
+        "g_sprach_sprachkultur"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Werkzeuge der Stilanalyse: Wortwahl (präzise oder vage?), Satzbau (verbal oder nominal?), Passiv (Akteur verborgen?), Stilebene (Fachsprache, Umgangssprache, Schriftsprache), Floskeln und Redensarten, Framing, Mehrdeutigkeit, Lesbarkeit. Immer fragen: Textsorte, Adressat, Wirkung.",
+      "translation": "Tools of stylistic analysis: word choice (precise or vague?), syntax (verbal or nominal?), passive (actor hidden?), register (specialist, colloquial, written), clichés and idioms, framing, ambiguity, readability. Always ask: text type, addressee, effect.",
+      "pause_after_ms": 1050,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_sprach_stilanalyse",
+        "g_sprach_wortwahl",
+        "g_sprach_stilebene",
+        "g_sprach_lesbarkeit"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Grundfragen empfiehlt Timo beim Schreiben?",
+      "translation": "Which three basic questions does Timo recommend when writing?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_sprach_sprachgebrauch"
+      ],
+      "answers": [
+        "Versteht mich der Adressat? Sage ich wirklich, was ich meine? Brauche ich dieses Wort, oder ist es nur Gewohnheit?"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s051"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist der Unterschied zwischen Sprachkritik und Sprachpurismus?",
+      "translation": "What is the difference between language criticism and language purism?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_sprach_sprachpurismus"
+      ],
+      "answers": [
+        "Sprachkritik macht die Wirkung von Wörtern sichtbar und fragt nach Präzision und Verständigung; Sprachpurismus will fremde Wörter verdrängen oder verbieten"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s052"
+    },
+    {
+      "type": "echo",
+      "speaker": "ralf",
+      "text": "Klarheit ist eine Form von Respekt gegenüber dem Leser.",
+      "translation": "Clarity is a form of respect towards the reader.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_sprach_klarheit"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Sprachkritik und Stil: Sprachkritik, sprachkritisch, Sprachkultur, Stil, stilistisch, Stilbruch, Stilebene, Redensart, Floskel, Phrase, Wortwahl, Anglizismus, Fremdwort, Sprachpurismus, Nominalisierung, Nominalstil, Verbalstil, Passiv, Verständlichkeit, verständlich, Präzision, präzise, Vereinfachung, vereinfachen, Beschönigung, beschönigen, Verschleierung, verschleiern, Framing, Jargon, Fachsprache, Umgangssprache, Schriftsprache, Sprachwandel, Sprachnorm, Sprachgebrauch, Stilanalyse, Lesbarkeit, Klarheit, Mehrdeutigkeit.",
+      "translation": "Word field language criticism and style: language criticism, critical of language, language culture, style, stylistic, stylistic break, register, idiom, cliché, formula, choice of words, anglicism, loanword, language purism, nominalisation, nominal style, verbal style, passive voice, comprehensibility, comprehensible, precision, precise, simplification, to simplify, euphemism, to gloss over, obfuscation, to obscure, framing, jargon, specialist language, colloquial language, written language, language change, language norm, language use, stylistic analysis, readability, clarity, ambiguity.",
+      "pause_after_ms": 1050,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_sprach_sprachkritik"
+      ],
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Die Sendung endet mit dem Jingle. Im Studio bleibt ein Stapel Manuskripte zurück, voller Korrekturen in roter Tinte. Sprachkritik ist keine Klage über die Jugend – sie ist eine Einladung, genauer hinzuhören. Und der Anfang ist oft ein einziger Satz, den man laut liest.",
+      "translation": "The programme ends with the jingle. A pile of manuscripts remains in the studio, full of corrections in red ink. Language criticism is not a complaint about the young – it is an invitation to listen more closely. And the beginning is often a single sentence read aloud.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_sprach_sprachkritik",
+        "g_sprach_stilanalyse"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie zwei Beispiele für Beschönigungen und ihre klaren Übersetzungen.",
+      "translation": "Name two examples of euphemisms and their clear translations.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_sprach_beschoenigung"
+      ],
+      "answers": [
+        "Preisanpassung – Preiserhöhung; Restrukturierung – Entlassung; Freisetzung – Kündigung"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s056"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Sprache wird weich, wo die Sache hart ist.",
+      "translation": "Repeat: Language becomes soft where the matter is hard.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s057"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wer klar denkt, braucht weniger Wörter.",
+      "translation": "Repeat: Whoever thinks clearly needs fewer words.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s058"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Stil ist auch eine Frage der Adressaten.",
+      "translation": "Repeat: Style is also a question of the addressees.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s059"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Sprachkritik macht die Wirkung der Wörter sichtbar.",
+      "translation": "Repeat: Language criticism makes the effect of words visible.",
+      "pause_after_ms": 2000,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s060"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Language criticism asks how language shapes reality.",
+      "translation": "Say: Language criticism asks how language shapes reality.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Sprachkritik fragt, wie Sprache Wirklichkeit formt"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s061"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Short sentences increase a text's readability.",
+      "translation": "Say: Short sentences increase a text's readability.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Kurze Sätze erhöhen die Lesbarkeit eines Textes"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s062"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Within a specific register, brevity is a virtue.",
+      "translation": "Say: Within a specific register, brevity is a virtue.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Auf einer bestimmten Stilebene ist Kürze eine Tugend"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s063"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Ambiguity can be a stylistic device or a mistake.",
+      "translation": "Say: Ambiguity can be a stylistic device or a mistake.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Mehrdeutigkeit kann ein Stilmittel sein oder ein Fehler"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s064"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Sprachkritik",
+      "translation": "language criticism",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_sprachkritik"
+      ],
+      "id": "s065"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "sprachkritisch",
+      "translation": "critical of language",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_sprachkritisch"
+      ],
+      "id": "s066"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Sprachkultur",
+      "translation": "language culture",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_sprachkultur"
+      ],
+      "id": "s067"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Stil",
+      "translation": "style",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_stil"
+      ],
+      "id": "s068"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "stilistisch",
+      "translation": "stylistic",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_stilistisch"
+      ],
+      "id": "s069"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Stilbruch",
+      "translation": "stylistic break",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_stilbruch"
+      ],
+      "id": "s070"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Stilebene",
+      "translation": "register / style level",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_stilebene"
+      ],
+      "id": "s071"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Redensart",
+      "translation": "set phrase / idiom",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_redensart"
+      ],
+      "id": "s072"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Floskel",
+      "translation": "cliché / empty phrase",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_floskel"
+      ],
+      "id": "s073"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Phrase",
+      "translation": "formulaic phrase / cliché",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_phrase"
+      ],
+      "id": "s074"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Wortwahl",
+      "translation": "choice of words",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_wortwahl"
+      ],
+      "id": "s075"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Anglizismus",
+      "translation": "anglicism",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_anglizismus"
+      ],
+      "id": "s076"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Fremdwort",
+      "translation": "loanword / foreign word",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_fremdwort"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Sprachpurismus",
+      "translation": "language purism",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_sprachpurismus"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Nominalisierung",
+      "translation": "nominalisation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_nominalisierung"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Nominalstil",
+      "translation": "nominal style",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_nominalstil"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Verbalstil",
+      "translation": "verbal style",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_verbalstil"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Passiv",
+      "translation": "passive voice",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_passiv"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verständlichkeit",
+      "translation": "comprehensibility",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_verstaendlichkeit"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "verständlich",
+      "translation": "comprehensible",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_verstaendlich"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Präzision",
+      "translation": "precision",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_praezision"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "präzise",
+      "translation": "precise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_praezise"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Vereinfachung",
+      "translation": "simplification",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_vereinfachung"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "vereinfachen",
+      "translation": "to simplify",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_vereinfachen"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Beschönigung",
+      "translation": "euphemism / glossing over",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_beschoenigung"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "beschönigen",
+      "translation": "to gloss over",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_beschoenigen"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verschleierung",
+      "translation": "obfuscation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_verschleierung"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "verschleiern",
+      "translation": "to obscure",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_verschleiern"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Framing",
+      "translation": "framing",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_framing"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Jargon",
+      "translation": "jargon",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_jargon"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Fachsprache",
+      "translation": "specialist language",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_fachsprache"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Umgangssprache",
+      "translation": "colloquial language",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_umgangssprache"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Schriftsprache",
+      "translation": "written language",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_schriftsprache"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Sprachwandel",
+      "translation": "language change",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_sprachwandel"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Sprachnorm",
+      "translation": "language norm",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_sprachnorm"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Sprachgebrauch",
+      "translation": "language use",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_sprachgebrauch"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Stilanalyse",
+      "translation": "stylistic analysis",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_stilanalyse"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Lesbarkeit",
+      "translation": "readability",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_lesbarkeit"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Klarheit",
+      "translation": "clarity",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_klarheit"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Mehrdeutigkeit",
+      "translation": "ambiguity",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprach_mehrdeutigkeit"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie Texte stilistisch analysieren, Nominal- und Verbalstil unterscheiden, Beschönigungen und Framing erkennen und selbst klarer und präziser formulieren.",
+      "translation": "Well done. Now you can analyse texts stylistically, distinguish nominal and verbal style, recognise euphemisms and framing and write more clearly and precisely yourself.",
+      "pause_after_ms": 900,
+      "id": "s105"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Sprachwandel von Sprachverfall zu unterscheiden, Nominalstil und Verbalstil zu vergleichen, Beschönigungen, Verschleierung und Framing zu entlarven, Anglizismen und Normen sachlich zu beurteilen und mithilfe von Stilanalyse verständlicher zu schreiben. Bis zum nächsten Mal!",
+      "translation": "Today we learned: to distinguish language change from language decline, to compare nominal and verbal style, to expose euphemisms, obfuscation and framing, to judge anglicisms and norms objectively and to write more comprehensibly with the help of stylistic analysis. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s106"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_sprach_sprachkritik",
+      "de": "die Sprachkritik",
+      "en": "language criticism",
+      "pos": "noun",
+      "example_de": "Sprachkritik fragt, wie Sprache Wirklichkeit formt.",
+      "example_en": "Language criticism asks how language shapes reality."
+    },
+    {
+      "id": "g_sprach_sprachkritisch",
+      "de": "sprachkritisch",
+      "en": "critical of language",
+      "pos": "adjective",
+      "example_de": "Der Artikel betrachtet die Werbesprache sprachkritisch.",
+      "example_en": "The article examines advertising language critically."
+    },
+    {
+      "id": "g_sprach_sprachkultur",
+      "de": "die Sprachkultur",
+      "en": "language culture",
+      "pos": "noun",
+      "example_de": "Eine gepflegte Sprachkultur beginnt beim Verstehen.",
+      "example_en": "A cultivated language culture begins with understanding."
+    },
+    {
+      "id": "g_sprach_stil",
+      "de": "der Stil",
+      "en": "style",
+      "pos": "noun",
+      "example_de": "Der Stil eines Textes verrät viel über seine Adressaten.",
+      "example_en": "A text's style reveals a lot about its addressees."
+    },
+    {
+      "id": "g_sprach_stilistisch",
+      "de": "stilistisch",
+      "en": "stylistic",
+      "pos": "adjective",
+      "example_de": "Der Entwurf ist stilistisch noch nicht überzeugend.",
+      "example_en": "The draft is not yet stylistically convincing."
+    },
+    {
+      "id": "g_sprach_stilbruch",
+      "de": "der Stilbruch",
+      "en": "stylistic break",
+      "pos": "noun",
+      "example_de": "Der plötzliche Witz in der Trauerrede wirkte wie ein Stilbruch.",
+      "example_en": "The sudden joke in the funeral speech felt like a stylistic break."
+    },
+    {
+      "id": "g_sprach_stilebene",
+      "de": "die Stilebene",
+      "en": "register / style level",
+      "pos": "noun",
+      "example_de": "Fachsprache und Umgangssprache liegen auf verschiedenen Stilebenen.",
+      "example_en": "Specialist language and colloquial language lie on different registers."
+    },
+    {
+      "id": "g_sprach_redensart",
+      "de": "die Redensart",
+      "en": "set phrase / idiom",
+      "pos": "noun",
+      "example_de": "Am Ende des Textes steht eine abgenutzte Redensart.",
+      "example_en": "At the end of the text there is a worn-out idiom."
+    },
+    {
+      "id": "g_sprach_floskel",
+      "de": "die Floskel",
+      "en": "cliché / empty phrase",
+      "pos": "noun",
+      "example_de": "Die Floskel „Wir freuen uns auf eine gute Zusammenarbeit“ sagt wenig aus.",
+      "example_en": "The phrase “We look forward to good cooperation” says little."
+    },
+    {
+      "id": "g_sprach_phrase",
+      "de": "die Phrase",
+      "en": "formulaic phrase / cliché",
+      "pos": "noun",
+      "example_de": "Der Text klingt wie eine Aneinanderreihung von Phrasen.",
+      "example_en": "The text sounds like a string of formulas."
+    },
+    {
+      "id": "g_sprach_wortwahl",
+      "de": "die Wortwahl",
+      "en": "choice of words",
+      "pos": "noun",
+      "example_de": "Eine genaue Wortwahl verändert die Wirkung sofort.",
+      "example_en": "A precise choice of words immediately changes the effect."
+    },
+    {
+      "id": "g_sprach_anglizismus",
+      "de": "der Anglizismus",
+      "en": "anglicism",
+      "pos": "noun",
+      "example_de": "Manche Anglizismen füllen Lücken, andere klingen nur modern.",
+      "example_en": "Some anglicisms fill gaps, others merely sound modern."
+    },
+    {
+      "id": "g_sprach_fremdwort",
+      "de": "das Fremdwort",
+      "en": "loanword / foreign word",
+      "pos": "noun",
+      "example_de": "Ein Fremdwort ist kein Fehler, wenn es verstanden wird.",
+      "example_en": "A loanword is not a mistake if it is understood."
+    },
+    {
+      "id": "g_sprach_sprachpurismus",
+      "de": "der Sprachpurismus",
+      "en": "language purism",
+      "pos": "noun",
+      "example_de": "Sprachpurismus setzt oft auf Verbote statt auf Verständigung.",
+      "example_en": "Language purism often relies on bans instead of understanding."
+    },
+    {
+      "id": "g_sprach_nominalisierung",
+      "de": "die Nominalisierung",
+      "en": "nominalisation",
+      "pos": "noun",
+      "example_de": "Die Nominalisierung „Durchführung“ ersetzt das Verb „durchführen“.",
+      "example_en": "The nominalisation “implementation” replaces the verb “to implement”."
+    },
+    {
+      "id": "g_sprach_nominalstil",
+      "de": "der Nominalstil",
+      "en": "nominal style",
+      "pos": "noun",
+      "example_de": "In Behörden dominiert oft der Nominalstil.",
+      "example_en": "In public authorities the nominal style often dominates."
+    },
+    {
+      "id": "g_sprach_verbalstil",
+      "de": "der Verbalstil",
+      "en": "verbal style",
+      "pos": "noun",
+      "example_de": "Der Verbalstil ist meist leichter zu lesen.",
+      "example_en": "The verbal style is usually easier to read."
+    },
+    {
+      "id": "g_sprach_passiv",
+      "de": "das Passiv",
+      "en": "passive voice",
+      "pos": "noun",
+      "example_de": "Im Passiv verschwindet, wer gehandelt hat.",
+      "example_en": "In the passive voice it disappears who acted."
+    },
+    {
+      "id": "g_sprach_verstaendlichkeit",
+      "de": "die Verständlichkeit",
+      "en": "comprehensibility",
+      "pos": "noun",
+      "example_de": "Verständlichkeit ist ein Ziel des guten Stils.",
+      "example_en": "Comprehensibility is a goal of good style."
+    },
+    {
+      "id": "g_sprach_verstaendlich",
+      "de": "verständlich",
+      "en": "comprehensible",
+      "pos": "adjective",
+      "example_de": "Schreiben Sie so verständlich wie möglich.",
+      "example_en": "Write as comprehensibly as possible."
+    },
+    {
+      "id": "g_sprach_praezision",
+      "de": "die Präzision",
+      "en": "precision",
+      "pos": "noun",
+      "example_de": "Die Präzision der Aussage litt unter den vielen Floskeln.",
+      "example_en": "The precision of the statement suffered under the many clichés."
+    },
+    {
+      "id": "g_sprach_praezise",
+      "de": "präzise",
+      "en": "precise",
+      "pos": "adjective",
+      "example_de": "Ein präzises Wort ist besser als drei ungenaue.",
+      "example_en": "One precise word is better than three imprecise ones."
+    },
+    {
+      "id": "g_sprach_vereinfachung",
+      "de": "die Vereinfachung",
+      "en": "simplification",
+      "pos": "noun",
+      "example_de": "Vereinfachung kann aufklären – oder täuschen.",
+      "example_en": "Simplification can enlighten – or deceive."
+    },
+    {
+      "id": "g_sprach_vereinfachen",
+      "de": "vereinfachen",
+      "en": "to simplify",
+      "pos": "verb",
+      "example_de": "Sie vereinfachten den Sachverhalt zu stark.",
+      "example_en": "They simplified the facts too much."
+    },
+    {
+      "id": "g_sprach_beschoenigung",
+      "de": "die Beschönigung",
+      "en": "euphemism / glossing over",
+      "pos": "noun",
+      "example_de": "„Preisanpassung“ ist eine Beschönigung für „Preiserhöhung“.",
+      "example_en": "“Price adjustment” is a euphemism for “price increase”."
+    },
+    {
+      "id": "g_sprach_beschoenigen",
+      "de": "beschönigen",
+      "en": "to gloss over",
+      "pos": "verb",
+      "example_de": "Die Presseerklärung beschönigt die schlechten Zahlen.",
+      "example_en": "The press release glosses over the poor figures."
+    },
+    {
+      "id": "g_sprach_verschleierung",
+      "de": "die Verschleierung",
+      "en": "obfuscation",
+      "pos": "noun",
+      "example_de": "Die Verschleierung im Behördendeutsch stiftet Verwirrung.",
+      "example_en": "Obfuscation in officialese creates confusion."
+    },
+    {
+      "id": "g_sprach_verschleiern",
+      "de": "verschleiern",
+      "en": "to obscure",
+      "pos": "verb",
+      "example_de": "Lange nominalisierte Sätze verschleiern den Handelnden.",
+      "example_en": "Long nominalised sentences obscure who is acting."
+    },
+    {
+      "id": "g_sprach_framing",
+      "de": "das Framing",
+      "en": "framing",
+      "pos": "noun",
+      "example_de": "Wie man eine Steuer nennt, ist auch eine Frage des Framings.",
+      "example_en": "What one calls a tax is also a matter of framing."
+    },
+    {
+      "id": "g_sprach_jargon",
+      "de": "der Jargon",
+      "en": "jargon",
+      "pos": "noun",
+      "example_de": "Interner Jargon schließt Außenstehende aus.",
+      "example_en": "Internal jargon excludes outsiders."
+    },
+    {
+      "id": "g_sprach_fachsprache",
+      "de": "die Fachsprache",
+      "en": "specialist language",
+      "pos": "noun",
+      "example_de": "Fachsprache ist nützlich, wenn sie erklärt, nicht nur verweist.",
+      "example_en": "Specialist language is useful when it explains, not just refers."
+    },
+    {
+      "id": "g_sprach_umgangssprache",
+      "de": "die Umgangssprache",
+      "en": "colloquial language",
+      "pos": "noun",
+      "example_de": "In der Umgangssprache sagen wir einfach „kaputt“.",
+      "example_en": "In colloquial language we simply say “broken”."
+    },
+    {
+      "id": "g_sprach_schriftsprache",
+      "de": "die Schriftsprache",
+      "en": "written language",
+      "pos": "noun",
+      "example_de": "Die Schriftsprache kennt strengere Normen als die gesprochene Sprache.",
+      "example_en": "Written language knows stricter norms than spoken language."
+    },
+    {
+      "id": "g_sprach_sprachwandel",
+      "de": "der Sprachwandel",
+      "en": "language change",
+      "pos": "noun",
+      "example_de": "Sprachwandel lässt sich nicht per Gesetz stoppen.",
+      "example_en": "Language change cannot be stopped by law."
+    },
+    {
+      "id": "g_sprach_sprachnorm",
+      "de": "die Sprachnorm",
+      "en": "language norm",
+      "pos": "noun",
+      "example_de": "Sprachnormen erleichtern die Verständigung über Regionen hinweg.",
+      "example_en": "Language norms make communication across regions easier."
+    },
+    {
+      "id": "g_sprach_sprachgebrauch",
+      "de": "der Sprachgebrauch",
+      "en": "language use",
+      "pos": "noun",
+      "example_de": "Der Sprachgebrauch verändert sich schneller als das Wörterbuch.",
+      "example_en": "Language use changes faster than the dictionary."
+    },
+    {
+      "id": "g_sprach_stilanalyse",
+      "de": "die Stilanalyse",
+      "en": "stylistic analysis",
+      "pos": "noun",
+      "example_de": "Eine Stilanalyse untersucht Wortwahl, Satzbau und Ton.",
+      "example_en": "A stylistic analysis examines word choice, syntax and tone."
+    },
+    {
+      "id": "g_sprach_lesbarkeit",
+      "de": "die Lesbarkeit",
+      "en": "readability",
+      "pos": "noun",
+      "example_de": "Kurze Sätze erhöhen die Lesbarkeit eines Textes.",
+      "example_en": "Short sentences increase a text's readability."
+    },
+    {
+      "id": "g_sprach_klarheit",
+      "de": "die Klarheit",
+      "en": "clarity",
+      "pos": "noun",
+      "example_de": "Klarheit bedeutet nicht, dass alles einfach wäre.",
+      "example_en": "Clarity does not mean that everything would be simple."
+    },
+    {
+      "id": "g_sprach_mehrdeutigkeit",
+      "de": "die Mehrdeutigkeit",
+      "en": "ambiguity",
+      "pos": "noun",
+      "example_de": "Mehrdeutigkeit kann ein Stilmittel sein oder ein Fehler.",
+      "example_en": "Ambiguity can be a stylistic device or a mistake."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1320,
+    "version": 1
+  }
+}

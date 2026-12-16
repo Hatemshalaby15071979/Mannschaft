@@ -1,0 +1,923 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A1-12",
+  "level": "A1",
+  "title": {
+    "de": "Reise und Wiederholung",
+    "en": "Travel and review"
+  },
+  "minutes": 12,
+  "scene": {
+    "setting_de": "Anna packt ihren Koffer für eine Reise nach München. Tom hilft ihr und sie wiederholen wichtige A1-Sätze.",
+    "setting_en": "Anna packs her suitcase for a trip to Munich. Tom helps her and they review important A1 phrases.",
+    "register": "informal",
+    "can_do_de": "Ich kann eine einfache Reise planen, packen und wichtige A1-Sätze benutzen.",
+    "can_do_en": "I can plan a simple trip, pack, and use important A1 phrases.",
+    "situation_tags": [
+      "travel",
+      "review",
+      "packing",
+      "train"
+    ],
+    "grammar_focus": [
+      "wiederholung-a1",
+      "modalverben",
+      "perfekt-light",
+      "trennbare-verben"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna fährt am Wochenende nach München. Sie packt ihren Koffer.",
+      "pause_after_ms": 800,
+      "translation": "Anna is going to Munich on the weekend. She is packing her suitcase."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wohin fährst du?",
+      "pause_after_ms": 600,
+      "translation": "Where are you traveling to?",
+      "gloss": [
+        "g_wohin"
+      ]
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich fahre nach München.",
+      "pause_after_ms": 700,
+      "translation": "I'm going to Munich.",
+      "gloss": [
+        "g_nach",
+        "g_muenchen"
+      ]
+    },
+    {
+      "id": "s004",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich fahre nach München.",
+      "pause_after_ms": 1200,
+      "translation": "I'm going to Munich.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s005",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wohin fährt Anna?",
+      "pause_after_ms": 400,
+      "translation": "Where is Anna going?",
+      "answers": [
+        "nach München",
+        "München"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s006",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Fährst du mit dem Zug?",
+      "pause_after_ms": 600,
+      "translation": "Are you going by train?",
+      "gloss": [
+        "g_zug"
+      ]
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ich fahre mit dem Zug. Der Zug fährt um neun Uhr.",
+      "pause_after_ms": 800,
+      "translation": "Yes, I'm going by train. The train leaves at nine o'clock."
+    },
+    {
+      "id": "s008",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Der Zug fährt um neun Uhr.",
+      "pause_after_ms": 1200,
+      "translation": "The train leaves at nine o'clock.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s009",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Hast du schon ein Ticket?",
+      "pause_after_ms": 600,
+      "translation": "Do you already have a ticket?",
+      "gloss": [
+        "g_ticket"
+      ]
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ich habe ein Ticket auf meinem Handy.",
+      "pause_after_ms": 700,
+      "translation": "Yes, I have a ticket on my phone.",
+      "gloss": [
+        "g_handy"
+      ]
+    },
+    {
+      "id": "s011",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Hat Anna ein Ticket?",
+      "pause_after_ms": 400,
+      "translation": "Does Anna have a ticket?",
+      "answers": [
+        "ja",
+        "Ja",
+        "auf dem Handy"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s012",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Reise-Wörter: der Zug, das Ticket, der Koffer, der Pass, der Bahnhof.",
+      "pause_after_ms": 800,
+      "translation": "Travel words: train, ticket, suitcase, passport, train station.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was packst du ein?",
+      "pause_after_ms": 600,
+      "translation": "What are you packing?",
+      "gloss": [
+        "g_packen"
+      ]
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich packe Kleidung, Schuhe und mein Ladegerät ein.",
+      "pause_after_ms": 800,
+      "translation": "I'm packing clothes, shoes, and my charger.",
+      "gloss": [
+        "g_kleidung",
+        "g_schuhe",
+        "g_ladegeraet"
+      ]
+    },
+    {
+      "id": "s015",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich packe Kleidung und Schuhe ein.",
+      "pause_after_ms": 1200,
+      "translation": "I'm packing clothes and shoes.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Vergiss deinen Pass nicht!",
+      "pause_after_ms": 600,
+      "translation": "Don't forget your passport!",
+      "gloss": [
+        "g_pass",
+        "g_vergiss"
+      ]
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gute Idee. Der Pass ist wichtig.",
+      "pause_after_ms": 700,
+      "translation": "Good idea. The passport is important.",
+      "gloss": [
+        "g_wichtig"
+      ]
+    },
+    {
+      "id": "s018",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist wichtig?",
+      "pause_after_ms": 400,
+      "translation": "What is important?",
+      "answers": [
+        "der Pass",
+        "Pass"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wie lange bleibst du in München?",
+      "pause_after_ms": 700,
+      "translation": "How long are you staying in Munich?",
+      "gloss": [
+        "g_bleiben",
+        "g_wie_lange"
+      ]
+    },
+    {
+      "id": "s020",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich bleibe drei Tage.",
+      "pause_after_ms": 600,
+      "translation": "I'm staying three days.",
+      "gloss": [
+        "g_drei_tage"
+      ]
+    },
+    {
+      "id": "s021",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich bleibe drei Tage.",
+      "pause_after_ms": 1200,
+      "translation": "I'm staying three days.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wo übernachtest du?",
+      "pause_after_ms": 600,
+      "translation": "Where are you staying overnight?",
+      "gloss": [
+        "g_uebernachten"
+      ]
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich übernachte in einem Hotel.",
+      "pause_after_ms": 700,
+      "translation": "I'm staying in a hotel.",
+      "gloss": [
+        "g_hotel"
+      ]
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ist das Hotel in der Nähe vom Zentrum?",
+      "pause_after_ms": 700,
+      "translation": "Is the hotel near the center?",
+      "gloss": [
+        "g_zentrum"
+      ]
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, es ist in der Nähe vom Bahnhof und vom Zentrum.",
+      "pause_after_ms": 800,
+      "translation": "Yes, it is near the station and the center."
+    },
+    {
+      "id": "s026",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wo übernachtet Anna?",
+      "pause_after_ms": 400,
+      "translation": "Where is Anna staying overnight?",
+      "answers": [
+        "in einem Hotel",
+        "Hotel",
+        "im Hotel"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was möchtest du in München machen?",
+      "pause_after_ms": 700,
+      "translation": "What do you want to do in Munich?"
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich möchte die Stadt sehen und Fotos machen.",
+      "pause_after_ms": 800,
+      "translation": "I want to see the city and take photos.",
+      "gloss": [
+        "g_stadt",
+        "g_fotos_machen"
+      ]
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und ich möchte ein Museum besuchen.",
+      "pause_after_ms": 700,
+      "translation": "And I want to visit a museum.",
+      "gloss": [
+        "g_museum",
+        "g_besuchen"
+      ]
+    },
+    {
+      "id": "s030",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich möchte die Stadt sehen.",
+      "pause_after_ms": 1200,
+      "translation": "I want to see the city.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s031",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wiederholung: Ich möchte... (I would like). Ich kann... (I can). Ich muss... (I must).",
+      "pause_after_ms": 800,
+      "translation": "Review: I would like... I can... I must...",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s032",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Musst du früh aufstehen?",
+      "pause_after_ms": 600,
+      "translation": "Do you have to get up early?",
+      "gloss": [
+        "g_musst"
+      ]
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ich muss um sechs Uhr aufstehen.",
+      "pause_after_ms": 700,
+      "translation": "Yes, I have to get up at six o'clock."
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Dann schlaf gut heute Nacht.",
+      "pause_after_ms": 600,
+      "translation": "Then sleep well tonight.",
+      "gloss": [
+        "g_schlaf_gut"
+      ]
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke! Kannst du mich zum Bahnhof bringen?",
+      "pause_after_ms": 800,
+      "translation": "Thanks! Can you take me to the station?",
+      "gloss": [
+        "g_bringen"
+      ]
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja, klar. Ich bringe dich morgen zum Bahnhof.",
+      "pause_after_ms": 800,
+      "translation": "Yes, sure. I'll take you to the station tomorrow.",
+      "gloss": [
+        "g_klar"
+      ]
+    },
+    {
+      "id": "s037",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wer bringt Anna zum Bahnhof?",
+      "pause_after_ms": 400,
+      "translation": "Who takes Anna to the station?",
+      "answers": [
+        "Tom"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s038",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Am nächsten Morgen stehen Anna und Tom früh auf.",
+      "pause_after_ms": 700,
+      "translation": "The next morning Anna and Tom get up early."
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Habe ich alles? Ticket, Pass, Handy, Ladegerät.",
+      "pause_after_ms": 800,
+      "translation": "Do I have everything? Ticket, passport, phone, charger."
+    },
+    {
+      "id": "s040",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja, alles ist da. Gute Reise!",
+      "pause_after_ms": 700,
+      "translation": "Yes, everything is there. Have a good trip!",
+      "gloss": [
+        "g_gute_reise"
+      ]
+    },
+    {
+      "id": "s041",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke! Bis bald!",
+      "pause_after_ms": 500,
+      "translation": "Thanks! See you soon!",
+      "gloss": [
+        "g_bis_bald"
+      ]
+    },
+    {
+      "id": "s042",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Gute Reise! Bis bald!",
+      "pause_after_ms": 1200,
+      "translation": "Have a good trip! See you soon!",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s043",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich fahre nach München.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I'm going to Munich.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s044",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich habe ein Ticket auf meinem Handy.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I have a ticket on my phone.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s045",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Vergiss deinen Pass nicht!",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: Don't forget your passport!",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s046",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Gute Reise!",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: Have a good trip!",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s047",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: I'm going to Munich.",
+      "pause_after_ms": 400,
+      "translation": "Say: I'm going to Munich.",
+      "answers": [
+        "Ich fahre nach München"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s048",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was sagt man vor einer Reise?",
+      "pause_after_ms": 400,
+      "translation": "What do you say before a trip?",
+      "answers": [
+        "Gute Reise",
+        "Gute Reise!"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s049",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Herzlichen Glückwunsch! Sie haben A1 gut geübt.",
+      "pause_after_ms": 900,
+      "translation": "Congratulations! You practiced A1 well."
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Nimmst du auch einen Regenschirm mit?",
+      "translation": "Are you also taking an umbrella?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_regenschirm"
+      ]
+    },
+    {
+      "id": "s051",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, gute Idee. Das Wetter kann sich ändern.",
+      "translation": "Yes, good idea. The weather can change.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_aendern"
+      ]
+    },
+    {
+      "id": "s052",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Das Wetter kann sich ändern.",
+      "translation": "The weather can change.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s053",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Hast du genug Geld dabei?",
+      "translation": "Do you have enough money with you?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_geld",
+        "g_genug"
+      ]
+    },
+    {
+      "id": "s054",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ich habe etwas Bargeld und meine Karte.",
+      "translation": "Yes, I have some cash and my card.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_bargeld"
+      ]
+    },
+    {
+      "id": "s055",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was hat Anna dabei?",
+      "translation": "What does Anna have with her?",
+      "pause_after_ms": 400,
+      "answers": [
+        "Bargeld und Karte",
+        "Geld und Karte",
+        "Bargeld"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s056",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Das war die A1-Wiederholung. Gut gemacht! Machen Sie weiter mit A2.",
+      "pause_after_ms": 900,
+      "translation": "That was the A1 review. Well done! Continue with A2."
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_wohin",
+      "de": "wohin",
+      "en": "where to",
+      "pos": "adverb",
+      "example_de": "Wohin fährst du?",
+      "example_en": "Where are you traveling to?"
+    },
+    {
+      "id": "g_nach",
+      "de": "nach",
+      "en": "to (city/country)",
+      "pos": "preposition",
+      "example_de": "Ich fahre nach München.",
+      "example_en": "I'm going to Munich."
+    },
+    {
+      "id": "g_muenchen",
+      "de": "München",
+      "en": "Munich",
+      "pos": "name",
+      "example_de": "nach München",
+      "example_en": "to Munich"
+    },
+    {
+      "id": "g_zug",
+      "de": "der Zug",
+      "en": "train",
+      "pos": "noun",
+      "example_de": "Fährst du mit dem Zug?",
+      "example_en": "Are you going by train?"
+    },
+    {
+      "id": "g_ticket",
+      "de": "das Ticket",
+      "en": "ticket",
+      "pos": "noun",
+      "example_de": "Hast du schon ein Ticket?",
+      "example_en": "Do you already have a ticket?"
+    },
+    {
+      "id": "g_handy",
+      "de": "das Handy",
+      "en": "mobile phone",
+      "pos": "noun",
+      "example_de": "auf meinem Handy",
+      "example_en": "on my phone"
+    },
+    {
+      "id": "g_packen",
+      "de": "packen",
+      "en": "to pack",
+      "pos": "verb",
+      "example_de": "Was packst du ein?",
+      "example_en": "What are you packing?"
+    },
+    {
+      "id": "g_kleidung",
+      "de": "die Kleidung",
+      "en": "clothes",
+      "pos": "noun",
+      "example_de": "Ich packe Kleidung ein.",
+      "example_en": "I'm packing clothes."
+    },
+    {
+      "id": "g_schuhe",
+      "de": "die Schuhe (Pl.)",
+      "en": "shoes",
+      "pos": "noun",
+      "example_de": "Kleidung, Schuhe",
+      "example_en": "clothes, shoes"
+    },
+    {
+      "id": "g_ladegeraet",
+      "de": "das Ladegerät",
+      "en": "charger",
+      "pos": "noun",
+      "example_de": "mein Ladegerät",
+      "example_en": "my charger"
+    },
+    {
+      "id": "g_pass",
+      "de": "der Pass",
+      "en": "passport",
+      "pos": "noun",
+      "example_de": "Vergiss deinen Pass nicht!",
+      "example_en": "Don't forget your passport!"
+    },
+    {
+      "id": "g_vergiss",
+      "de": "vergessen",
+      "en": "to forget",
+      "pos": "verb",
+      "example_de": "Vergiss deinen Pass nicht!",
+      "example_en": "Don't forget your passport!"
+    },
+    {
+      "id": "g_wichtig",
+      "de": "wichtig",
+      "en": "important",
+      "pos": "adjective",
+      "example_de": "Der Pass ist wichtig.",
+      "example_en": "The passport is important."
+    },
+    {
+      "id": "g_bleiben",
+      "de": "bleiben",
+      "en": "to stay",
+      "pos": "verb",
+      "example_de": "Wie lange bleibst du in München?",
+      "example_en": "How long are you staying in Munich?"
+    },
+    {
+      "id": "g_wie_lange",
+      "de": "wie lange",
+      "en": "how long",
+      "pos": "phrase",
+      "example_de": "Wie lange bleibst du?",
+      "example_en": "How long are you staying?"
+    },
+    {
+      "id": "g_drei_tage",
+      "de": "drei Tage",
+      "en": "three days",
+      "pos": "phrase",
+      "example_de": "Ich bleibe drei Tage.",
+      "example_en": "I'm staying three days."
+    },
+    {
+      "id": "g_uebernachten",
+      "de": "übernachten",
+      "en": "to stay overnight",
+      "pos": "verb",
+      "example_de": "Wo übernachtest du?",
+      "example_en": "Where are you staying overnight?"
+    },
+    {
+      "id": "g_hotel",
+      "de": "das Hotel",
+      "en": "hotel",
+      "pos": "noun",
+      "example_de": "in einem Hotel",
+      "example_en": "in a hotel"
+    },
+    {
+      "id": "g_zentrum",
+      "de": "das Zentrum",
+      "en": "center",
+      "pos": "noun",
+      "example_de": "in der Nähe vom Zentrum",
+      "example_en": "near the center"
+    },
+    {
+      "id": "g_stadt",
+      "de": "die Stadt",
+      "en": "city",
+      "pos": "noun",
+      "example_de": "Ich möchte die Stadt sehen.",
+      "example_en": "I want to see the city."
+    },
+    {
+      "id": "g_fotos_machen",
+      "de": "Fotos machen",
+      "en": "to take photos",
+      "pos": "phrase",
+      "example_de": "Fotos machen",
+      "example_en": "take photos"
+    },
+    {
+      "id": "g_museum",
+      "de": "das Museum",
+      "en": "museum",
+      "pos": "noun",
+      "example_de": "ein Museum besuchen",
+      "example_en": "visit a museum"
+    },
+    {
+      "id": "g_besuchen",
+      "de": "besuchen",
+      "en": "to visit",
+      "pos": "verb",
+      "example_de": "ein Museum besuchen",
+      "example_en": "visit a museum"
+    },
+    {
+      "id": "g_musst",
+      "de": "müssen",
+      "en": "must/have to",
+      "pos": "verb",
+      "example_de": "Musst du früh aufstehen?",
+      "example_en": "Do you have to get up early?"
+    },
+    {
+      "id": "g_schlaf_gut",
+      "de": "Schlaf gut!",
+      "en": "Sleep well!",
+      "pos": "phrase",
+      "example_de": "Dann schlaf gut heute Nacht.",
+      "example_en": "Then sleep well tonight."
+    },
+    {
+      "id": "g_bringen",
+      "de": "bringen",
+      "en": "to bring/take",
+      "pos": "verb",
+      "example_de": "Kannst du mich zum Bahnhof bringen?",
+      "example_en": "Can you take me to the station?"
+    },
+    {
+      "id": "g_klar",
+      "de": "klar",
+      "en": "sure/of course",
+      "pos": "adverb",
+      "example_de": "Ja, klar.",
+      "example_en": "Yes, sure."
+    },
+    {
+      "id": "g_gute_reise",
+      "de": "Gute Reise!",
+      "en": "Have a good trip!",
+      "pos": "phrase",
+      "example_de": "Gute Reise!",
+      "example_en": "Have a good trip!"
+    },
+    {
+      "id": "g_bis_bald",
+      "de": "Bis bald!",
+      "en": "See you soon!",
+      "pos": "phrase",
+      "example_de": "Bis bald!",
+      "example_en": "See you soon!"
+    },
+    {
+      "id": "g_regenschirm",
+      "de": "der Regenschirm",
+      "en": "umbrella",
+      "pos": "noun",
+      "example_de": "Nimmst du auch einen Regenschirm mit?",
+      "example_en": "Are you also taking an umbrella?"
+    },
+    {
+      "id": "g_aendern",
+      "de": "sich ändern",
+      "en": "to change",
+      "pos": "verb",
+      "example_de": "Das Wetter kann sich ändern.",
+      "example_en": "The weather can change."
+    },
+    {
+      "id": "g_geld",
+      "de": "das Geld",
+      "en": "money",
+      "pos": "noun",
+      "example_de": "Hast du genug Geld dabei?",
+      "example_en": "Do you have enough money with you?"
+    },
+    {
+      "id": "g_genug",
+      "de": "genug",
+      "en": "enough",
+      "pos": "adverb",
+      "example_de": "genug Geld",
+      "example_en": "enough money"
+    },
+    {
+      "id": "g_bargeld",
+      "de": "das Bargeld",
+      "en": "cash",
+      "pos": "noun",
+      "example_de": "Ich habe etwas Bargeld.",
+      "example_en": "I have some cash."
+    }
+  ]
+}

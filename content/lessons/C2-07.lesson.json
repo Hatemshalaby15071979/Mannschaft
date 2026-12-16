@@ -1,0 +1,1791 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C2-07",
+  "level": "C2",
+  "title": {
+    "de": "Ambiguität und Mehrdeutigkeit",
+    "en": "Ambiguity and multiple meaning"
+  },
+  "minutes": 22,
+  "scene": {
+    "setting_de": "München, ein Seminarraum des Instituts für Sprach- und Rechtswissenschaft. Prof. Dr. Elisabeth Kranz leitet einen Workshop für Übersetzerinnen, Juristen und Studierende. Thema: „Mehrdeutigkeit – Fluch oder Segen?“ Teilnehmende sind Aylin, Simultandolmetscherin, Dr. Milos Jovanović, Anwalt für Vertragsrecht, und Paul, Student der Philosophie.",
+    "setting_en": "Munich, a seminar room at the Institute of Linguistics and Law. Prof Dr Elisabeth Kranz leads a workshop for translators, lawyers and students. Topic: “Ambiguity – curse or blessing?” The participants are Aylin, simultaneous interpreter, Dr Milos Jovanović, contract lawyer, and Paul, philosophy student.",
+    "register": "academic-analytical",
+    "can_do_de": "Ich kann lexikalische, syntaktische und pragmatische Mehrdeutigkeit unterscheiden, mehrdeutige Sätze analysieren und auflösen, zwischen Vagheit und Ambiguität unterscheiden und in Beruf und Alltag gezielt nachfragen und klarstellen.",
+    "can_do_en": "I can distinguish lexical, syntactic and pragmatic ambiguity, analyse and resolve ambiguous sentences, distinguish vagueness from ambiguity and ask back and clarify deliberately in work and everyday life.",
+    "situation_tags": [
+      "linguistics",
+      "law",
+      "ambiguity",
+      "communication"
+    ],
+    "grammar_focus": [
+      "konnektoren",
+      "passiv",
+      "konjunktiv-zwei",
+      "nominalisierung"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "kranz",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "aylin",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "milos",
+      "voice": "de_older_m",
+      "lang": "de"
+    },
+    {
+      "role": "paul",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "München, ein heller Seminarraum mit Blick auf den Englischen Garten. An der Tafel stehen drei Sätze, die alle eines gemeinsam haben: Man kann sie unterschiedlich verstehen. Prof. Dr. Elisabeth Kranz begrüßt die Teilnehmenden.",
+      "translation": "Munich, a bright seminar room overlooking the English Garden. On the board are three sentences that all share one thing: they can be understood differently. Prof Dr Elisabeth Kranz welcomes the participants.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_ambig_ambiguitaet",
+        "g_ambig_mehrdeutig"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "kranz",
+      "text": "Willkommen. Mehrdeutigkeit ist kein Fehler der Sprache, sondern ihre Normalität. Fast jeder Satz lässt theoretisch mehrere Deutungen zu. Erst der Kontext macht ihn eindeutig – meistens.",
+      "translation": "Welcome. Ambiguity is not a defect of language but its normal condition. Almost every sentence theoretically allows several readings. Only context makes it unambiguous – mostly.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_ambig_mehrdeutigkeit",
+        "g_ambig_kontext",
+        "g_ambig_eindeutig"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "aylin",
+      "text": "Für mich als Dolmetscherin ist Mehrdeutigkeit oft ein Albtraum. Ich muss in Sekunden entscheiden, welche Bedeutung gemeint ist – und darf nicht einfach nachfragen.",
+      "translation": "For me as an interpreter ambiguity is often a nightmare. I have to decide within seconds which meaning is intended – and I cannot simply ask back.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_mehrdeutigkeit",
+        "g_ambig_nachfragen"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "milos",
+      "text": "Und in der Vertragsgestaltung kostet Mehrdeutigkeit Geld. Ein unklarer Satz kann jahrelange Prozesse auslösen. Wir versuchen, jede Formulierung eindeutig zu machen – was nie ganz gelingt.",
+      "translation": "And in contract drafting ambiguity costs money. An unclear sentence can trigger years of litigation. We try to make every formulation unambiguous – which never fully succeeds.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_ambig_mehrdeutigkeit",
+        "g_ambig_unklar",
+        "g_ambig_eindeutig",
+        "g_ambig_vertrag"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "paul",
+      "text": "Ich sehe das anders. Ohne Mehrdeutigkeit gäbe es keine Poesie, keine Witze und keine Ironie. Ambiguität ist der Stoff, aus dem Kreativität entsteht.",
+      "translation": "I see it differently. Without ambiguity there would be no poetry, no jokes and no irony. Ambiguity is the stuff creativity is made of.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_ambiguitaet",
+        "g_ambig_witz",
+        "g_ambig_ironie"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "kranz",
+      "text": "Damit haben wir die Spannung, um die es heute geht. Wir unterscheiden drei Ebenen: lexikalische, syntaktische und pragmatische Mehrdeutigkeit. Und wir trennen Ambiguität von Vagheit.",
+      "translation": "So we have the tension that today is about. We distinguish three levels: lexical, syntactic and pragmatic ambiguity. And we separate ambiguity from vagueness.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_lexikalisch",
+        "g_ambig_syntaktisch",
+        "g_ambig_pragmatisch",
+        "g_ambig_ambiguitaet"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "kranz",
+      "text": "Beginnen wir lexikalisch. Das Wort „Bank“ kann ein Geldinstitut oder eine Sitzgelegenheit meinen. „Schloss“ kann ein Gebäude oder eine Türsicherung sein. Solche Wörter nennt man Homonyme.",
+      "translation": "Let us begin lexically. The word “Bank” can mean a financial institution or a seat. “Schloss” can be a castle or a door lock. Such words are called homonyms.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_ambig_lexikalisch",
+        "g_ambig_homonym"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "paul",
+      "text": "Und wo liegt der Unterschied zur Polysemie? Bei „Flügel“ sind Vogel-, Klavier- und Gebäudeflügel doch verwandt. Sie gehören zusammen, auch wenn sie verschieden aussehen.",
+      "translation": "And where is the difference from polysemy? In “Flügel”, the bird wing, piano wing and building wing are related, aren't they? They belong together even if they look different.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_polysemie",
+        "g_ambig_bedeutung"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "kranz",
+      "text": "Genau. Bei Homonymen sind die Bedeutungen zufällig gleich lautend, bei Polysemie sind sie historisch verwandt. Für die Praxis ist der Unterschied klein: In beiden Fällen muss der Kontext entscheiden.",
+      "translation": "Exactly. With homonyms the meanings are accidentally identical in sound, with polysemy they are historically related. For practice the difference is small: in both cases context must decide.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_ambig_homonym",
+        "g_ambig_polysemie",
+        "g_ambig_kontext"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "line",
+      "speaker": "aylin",
+      "text": "Aber der Kontext ist manchmal kontextabhängig – das klingt komisch, ist aber wahr. Bei „Bitte bald antworten“ habe ich Probleme, weil „bald“ je nach Beziehung und Situation etwas anderes bedeutet.",
+      "translation": "But context is sometimes context-dependent – that sounds odd but is true. With “Please reply soon” I have problems because “soon” means something different depending on relationship and situation.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_kontext",
+        "g_ambig_kontextabhaengig",
+        "g_ambig_bedeuten"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Lexikalische Ambiguität: ein Wort – mehrere Bedeutungen. Homonyme (Bank, Schloss, Ton) sind zufällig gleich, polyseme Wörter (Flügel, Kopf, Lauf) sind verwandt. Kontrast: Vagheit ist keine Ambiguität – ein vages Wort hat eine unscharfe Grenze (bald, groß, angemessen), kein mehrdeutiges zweites Lexem.",
+      "translation": "Lexical ambiguity: one word – several meanings. Homonyms (Bank, Schloss, Ton) are accidentally identical, polysemous words (Flügel, Kopf, Lauf) are related. Contrast: vagueness is not ambiguity – a vague word has a fuzzy boundary (soon, large, appropriate), not an ambiguous second lexeme.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_ambig_lexikalisch",
+        "g_ambig_homonym",
+        "g_ambig_polysemie",
+        "g_ambig_kontextabhaengig"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Worin unterscheiden sich Homonyme und polyseme Wörter?",
+      "translation": "How do homonyms and polysemous words differ?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ambig_homonym"
+      ],
+      "answers": [
+        "Homonyme sind zufällig gleich lautend; polyseme Wörter sind historisch verwandt. Kontrast: Vagheit hat eine unscharfe Grenze statt einer zweiten Bedeutung"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s012"
+    },
+    {
+      "type": "echo",
+      "speaker": "kranz",
+      "text": "Erst der Kontext macht einen Satz eindeutig – meistens.",
+      "translation": "Only context makes a sentence unambiguous – mostly.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_ambig_kontext",
+        "g_ambig_eindeutig"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Die Professorin schreibt einen berühmten Beispielsatz an die Tafel: „Der Mann sah die Frau mit dem Fernglas.“ Sie bittet die Teilnehmenden, beide Lesarten zu erklären. Paul meldet sich zuerst.",
+      "translation": "The professor writes a famous example sentence on the board: “The man saw the woman with the binoculars.” She asks the participants to explain both readings. Paul raises his hand first.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_ambig_syntaktisch"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "kranz",
+      "text": "„Der Mann sah die Frau mit dem Fernglas.“ Wie viele Bedeutungen hat der Satz? Und woran liegt die Mehrdeutigkeit?",
+      "translation": "“The man saw the woman with the binoculars.” How many meanings does the sentence have? And what causes the ambiguity?",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_mehrdeutigkeit"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "paul",
+      "text": "Zwei Lesarten: Entweder benutzt der Mann das Fernglas, oder die Frau hat ein Fernglas bei sich. Die Frage ist, worauf sich „mit dem Fernglas“ bezieht – auf das Sehen oder auf die Frau.",
+      "translation": "Two readings: either the man uses the binoculars, or the woman has binoculars with her. The question is what “with the binoculars” refers to – the seeing or the woman.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_bezug",
+        "g_ambig_syntaktisch"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "kranz",
+      "text": "Sehr gut. Das ist syntaktische Ambiguität: Die Satzstruktur erlaubt zwei Bezüge. Sie kann oft durch ein Komma oder eine Umformulierung aufgelöst werden.",
+      "translation": "Very good. That is syntactic ambiguity: the sentence structure allows two references. It can often be resolved by a comma or a reformulation.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_ambig_syntaktisch",
+        "g_ambig_bezug",
+        "g_ambig_aufloesen"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "milos",
+      "text": "„Der Mann sah die Frau durch ein Fernglas“ wäre eindeutig für die erste Lesart. Aber auch das ist nicht immer so einfach. In Verträgen entstehen solche Bezugsprobleme ständig.",
+      "translation": "“The man saw the woman through binoculars” would be unambiguous for the first reading. But even that is not always so simple. In contracts such reference problems arise constantly.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_eindeutig",
+        "g_ambig_bezug",
+        "g_ambig_vertrag"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "kranz",
+      "text": "Dann kommen wir zur pragmatischen Ebene. Der Satz „Kannst du mir mal helfen?“ ist grammatisch eine Ja-Nein-Frage über eine Fähigkeit. In der Praxis ist er aber eine Bitte.",
+      "translation": "Then let us come to the pragmatic level. The sentence “Can you give me a hand?” is grammatically a yes-no question about an ability. In practice, however, it is a request.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_pragmatisch",
+        "g_ambig_bedeutung"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "aylin",
+      "text": "Das ist eigentlich keine Mehrdeutigkeit, die mich verwirrt. Jeder versteht, dass es eine Bitte ist. Problematisch wird es, wenn Absicht und wörtliche Bedeutung auseinanderfallen – bei Ironie oder Sarkasmus.",
+      "translation": "That is not really an ambiguity that confuses me. Everyone understands it is a request. It becomes problematic when intention and literal meaning diverge – with irony or sarcasm.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_mehrdeutigkeit",
+        "g_ambig_absicht",
+        "g_ambig_bedeutung",
+        "g_ambig_ironie",
+        "g_ambig_sarkasmus"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "paul",
+      "text": "Und die Absicht muss nicht absichtlich mehrdeutig sein. Oft entsteht eine Zweideutigkeit unabsichtlich, und der Sprecher merkt es nicht einmal. Dann entsteht ein Missverständnis.",
+      "translation": "And the intention need not be deliberately ambiguous. Often a double meaning arises unintentionally and the speaker does not even notice. Then a misunderstanding arises.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_absicht",
+        "g_ambig_absichtlich",
+        "g_ambig_unabsichtlich",
+        "g_ambig_zweideutig",
+        "g_ambig_missverstaendnis"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "milos",
+      "text": "In der Verhandlung ist Zweideutigkeit manchmal sogar nützlich. Eine Formulierung, die beide Seiten unterschiedlich interpretieren können, gibt Spielraum. Aber sie ist ein Risiko, wenn später gestritten wird.",
+      "translation": "In negotiation ambiguity is sometimes even useful. A formulation that both sides can interpret differently gives room for manoeuvre. But it is a risk if it is disputed later.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_ambig_zweideutig",
+        "g_ambig_interpretieren",
+        "g_ambig_spielraum"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Syntaktische Ambiguität: Die Satzstruktur lässt mehrere Bezüge zu („die Frau mit dem Fernglas“ – wer hat es?). Auflösung: Komma, Umformulierung, Kontext. Pragmatische Mehrdeutigkeit: wörtliche Bedeutung vs. gemeinte Absicht („Kannst du mal helfen?“ = Bitte, „Schöne Grüße“ = evtl. Ironie). Unterscheide absichtlich und unabsichtlich.",
+      "translation": "Syntactic ambiguity: the sentence structure allows several references (“the woman with the binoculars” – who has them?). Resolution: comma, reformulation, context. Pragmatic ambiguity: literal meaning vs intended intention (“Can you help?” = request, “Best regards” = possibly irony). Distinguish deliberate and unintentional.",
+      "pause_after_ms": 1050,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_ambig_syntaktisch",
+        "g_ambig_pragmatisch",
+        "g_ambig_absicht",
+        "g_ambig_unabsichtlich"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Erklären Sie die zwei Lesarten von „Der Mann sah die Frau mit dem Fernglas“.",
+      "translation": "Explain the two readings of “The man saw the woman with the binoculars”.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ambig_syntaktisch"
+      ],
+      "answers": [
+        "Entweder benutzt der Mann das Fernglas, oder die Frau hat es bei sich – der Bezug von „mit dem Fernglas“ ist nicht eindeutig"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s024"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist der Unterschied zwischen Ambiguität und Vagheit?",
+      "translation": "What is the difference between ambiguity and vagueness?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ambig_ambiguitaet"
+      ],
+      "answers": [
+        "Ambiguität: ein Ausdruck hat mehrere klar unterscheidbare Bedeutungen; Vagheit: die Grenze einer Bedeutung ist unscharf (bald, groß, angemessen)"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s025"
+    },
+    {
+      "type": "echo",
+      "speaker": "paul",
+      "text": "Ambiguität ist der Stoff, aus dem Kreativität entsteht.",
+      "translation": "Ambiguity is the stuff creativity is made of.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_ambig_ambiguitaet"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Nach einer kurzen Pause verteilt Dr. Kranz einen Auszug aus einem Mietvertrag. Eine Klausel ist hervorgehoben. Milos liest sie langsam vor und schüttelt den Kopf. Aylin und Paul beugen sich über das Blatt.",
+      "translation": "After a short break Dr Kranz hands out an excerpt from a tenancy agreement. One clause is highlighted. Milos reads it slowly and shakes his head. Aylin and Paul lean over the sheet.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_ambig_klausel",
+        "g_ambig_vertrag"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "milos",
+      "text": "„Der Mieter haftet für Schäden an der Wohnung, die er verursacht hat.“ Grammatisch kann sich „die er verursacht hat“ auf die Schäden oder auf die Wohnung beziehen. Der gesunde Menschenverstand entscheidet für die Schäden.",
+      "translation": "“The tenant is liable for damage to the flat that he has caused.” Grammatically “that he has caused” can refer to the damage or to the flat. Common sense decides in favour of the damage.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_ambig_bezug",
+        "g_ambig_syntaktisch",
+        "g_ambig_vertrag"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "aylin",
+      "text": "Aber der gesunde Menschenverstand ist kein juristisches Argument. Im Prozess würde die Gegenseite genau diese Mehrdeutigkeit ausnutzen und eine andere Auslegung versuchen.",
+      "translation": "But common sense is not a legal argument. In court the other side would exploit precisely this ambiguity and attempt a different interpretation.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_mehrdeutigkeit",
+        "g_ambig_auslegung",
+        "g_ambig_interpretieren"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "kranz",
+      "text": "Was macht ein Gericht in so einem Fall? Milos, wie legt man einen unklaren Vertrag aus?",
+      "translation": "What does a court do in such a case? Milos, how does one interpret an unclear contract?",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_ambig_auslegen",
+        "g_ambig_vertrag"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "milos",
+      "text": "Man fragt nach dem wirklichen Willen der Parteien, nach dem Zweck der Regelung und nach der Verkehrssitte. Ein Vertrag ist keine mathematische Formel. Auslegung ist immer auch eine Auslegungssache.",
+      "translation": "One asks about the real intention of the parties, the purpose of the provision and customary practice. A contract is not a mathematical formula. Interpretation is always also a matter of interpretation.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_ambig_auslegen",
+        "g_ambig_auslegung",
+        "g_ambig_auslegungssache",
+        "g_ambig_vertrag"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "paul",
+      "text": "Dann gibt es also keine eindeutige Bedeutung, die im Text versteckt liegt? Sondern Bedeutungen entstehen erst beim Lesen?",
+      "translation": "Then there is no unambiguous meaning hidden in the text? Rather meanings arise only in reading?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_ambig_eindeutig",
+        "g_ambig_bedeutung"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "kranz",
+      "text": "Das ist die philosophische Frage dahinter. In der Praxis gibt es eine Konvention: Der Text allein reicht selten. Man braucht Kontext, Absicht und Verständigung. Deshalb fängt ein guter Vertrag Mehrdeutigkeiten nicht nur ab – er definiert Begriffe ausdrücklich.",
+      "translation": "That is the philosophical question behind it. In practice there is a convention: the text alone rarely suffices. One needs context, intention and communication. That is why a good contract does not just catch ambiguities – it defines terms explicitly.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_ambig_kontext",
+        "g_ambig_absicht",
+        "g_ambig_mehrdeutigkeit"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "milos",
+      "text": "Und trotzdem bleibt ein Rest. Das Gesetz lässt bewusst Spielraum, etwa bei „angemessener Frist“. Das ist nicht mehrdeutig, sondern vage. Der Richter entscheidet, was angemessen ist.",
+      "translation": "And yet a residue remains. The law deliberately leaves scope, for instance with “reasonable period”. That is not ambiguous but vague. The judge decides what is reasonable.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_ambig_gesetz",
+        "g_ambig_spielraum",
+        "g_ambig_mehrdeutig"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "aylin",
+      "text": "Für mich als Dolmetscherin ist das eine wichtige Unterscheidung. Ein mehrdeutiges Wort kann ich oft mit einem anderen mehrdeutigen Wort übersetzen. Eine vage Formulierung muss ich genauso vage lassen – sonst ändere ich den Inhalt.",
+      "translation": "For me as an interpreter that is an important distinction. I can often translate an ambiguous word with another ambiguous word. A vague formulation must be left just as vague – otherwise I change the content.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_ambig_mehrdeutig",
+        "g_ambig_auslegungssache"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "kranz",
+      "text": "Richtig. Vagheit ist eine Eigenschaft von Grenzziehungen: Wie groß ist „groß“, wie bald ist „bald“, was ist „angemessen“? Ambiguität dagegen heißt: zwei oder mehr unterscheidbare Lesarten. Darum kümmern wir uns gleich noch einmal.",
+      "translation": "Right. Vagueness is a property of boundaries: how large is “large”, how soon is “soon”, what is “appropriate”? Ambiguity, by contrast, means two or more distinguishable readings. We will take care of that again shortly.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_ambig_eindeutigkeit",
+        "g_ambig_ambiguitaet"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Vagheit vs. Ambiguität: vage = unscharfe Grenze einer einzigen Bedeutung (bald, groß, angemessen, Frist). mehrdeutig = mehrere Lesarten (Bank, Bezug, Ironie). Vertragssprache soll eindeutig sein; wo das nicht geht, definiert man Begriffe. Auslegung fragt nach Wille, Zweck und Verkehrssitte.",
+      "translation": "Vagueness vs ambiguity: vague = fuzzy boundary of a single meaning (soon, large, reasonable, period). Ambiguous = several readings (bank, reference, irony). Contract language should be unambiguous; where that is impossible, terms are defined. Interpretation asks about intention, purpose and customary practice.",
+      "pause_after_ms": 1050,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_ambig_eindeutig",
+        "g_ambig_mehrdeutig",
+        "g_ambig_auslegung",
+        "g_ambig_vertrag"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist der Unterschied zwischen Vagheit und Mehrdeutigkeit? Nennen Sie je ein Beispiel.",
+      "translation": "What is the difference between vagueness and ambiguity? Give one example each.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ambig_mehrdeutigkeit"
+      ],
+      "answers": [
+        "Vagheit: unscharfe Grenze (angemessene Frist); Mehrdeutigkeit: zwei unterscheidbare Lesarten (Bank = Geldinstitut oder Sitzbank; Bezug von „die er verursacht hat“)"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s038"
+    },
+    {
+      "type": "echo",
+      "speaker": "milos",
+      "text": "Auslegung ist immer auch eine Auslegungssache.",
+      "translation": "Interpretation is always also a matter of interpretation.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_ambig_auslegungssache"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Der letzte Teil des Workshops widmet sich der Frage, wie man mit Mehrdeutigkeit umgeht. Paul hat ein Beispiel aus der Werbung mitgebracht. Aylin berichtet von einer heiklen Situation beim Übersetzen. Die Gruppe sammelt Strategien.",
+      "translation": "The last part of the workshop is devoted to how to deal with ambiguity. Paul has brought an example from advertising. Aylin reports a delicate situation while translating. The group collects strategies.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_ambig_mehrdeutigkeit"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "paul",
+      "text": "Die Werbung sagt: „Wir machen Ihre Küche schöner.“ Das ist eindeutig. Aber ein Witz lebt oft von der Zweideutigkeit: „Was ist der Unterschied zwischen einer Bank und einem Fluss?“ – Ohne beide Bedeutungen funktioniert er nicht.",
+      "translation": "Advertising says: “We make your kitchen nicer.” That is unambiguous. But a joke often lives on the double meaning: “What is the difference between a bank and a river?” – Without both meanings it does not work.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_ambig_witz",
+        "g_ambig_zweideutig",
+        "g_ambig_homonym"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "aylin",
+      "text": "Ich hatte einmal einen Satz bei einer Konferenz: „The proposal leaves room for interpretation.“ Das englische Wort „room“ kann Raum oder Zimmer heißen. Ich musste sofort entscheiden und wählte „Spielraum“ – und hoffte, dass es stimmt.",
+      "translation": "I once had a sentence at a conference: “The proposal leaves room for interpretation.” The English word “room” can mean space or room. I had to decide immediately and chose “Spielraum” – and hoped it was right.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_ambig_spielraum",
+        "g_ambig_interpretation"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "line",
+      "speaker": "kranz",
+      "text": "Und was tun Sie, wenn Sie unsicher sind? Im Alltag und im Beruf gibt es klare Strategien gegen ungewollte Mehrdeutigkeit.",
+      "translation": "And what do you do when you are unsure? In everyday life and at work there are clear strategies against unintended ambiguity.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ambig_mehrdeutigkeit"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "aylin",
+      "text": "Erstens: nachfragen, wenn es möglich ist. Zweitens: klarstellen, was ich verstanden habe – „Sie meinen also, wir sollten das bis Freitag erledigen?“ Drittens: den Kontext nutzen und im Zweifel die wahrscheinlichste Lesart wählen.",
+      "translation": "First: ask back when possible. Second: clarify what I have understood – “So you mean we should deal with it by Friday?” Third: use context and in case of doubt choose the most likely reading.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_ambig_nachfragen",
+        "g_ambig_klarstellen",
+        "g_ambig_kontext"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "milos",
+      "text": "Im Vertrag definiere ich Begriffe lieber am Anfang. Statt „bald“ schreibe ich „innerhalb von zehn Werktagen“. Das ist keine Schikane, sondern Klarheit. Eindeutigkeit schafft Vertrauen.",
+      "translation": "In a contract I prefer to define terms at the start. Instead of “soon” I write “within ten working days”. That is not harassment but clarity. Unambiguity creates trust.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_eindeutigkeit",
+        "g_ambig_eindeutig",
+        "g_ambig_unklar"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "paul",
+      "text": "Und in der Literatur dürfen wir die Mehrdeutigkeit stehen lassen. Ein Gedicht, das nur eine Bedeutung hat, ist kein Gedicht mehr. Es ist eine Gebrauchsanweisung.",
+      "translation": "And in literature we may leave ambiguity standing. A poem with only one meaning is no longer a poem. It is an instruction manual.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_mehrdeutigkeit",
+        "g_ambig_bedeutung"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "kranz",
+      "text": "Das ist der Unterschied zwischen Poesie und Vertrag. In der Poesie ist Mehrdeutigkeit ein Gewinn. Im Vertrag ist sie ein Risiko. Der Stil richtet sich nach dem Zweck – und das Bewusstsein dafür schärft den Blick.",
+      "translation": "That is the difference between poetry and contract. In poetry ambiguity is a gain. In a contract it is a risk. Style follows purpose – and awareness of this sharpens one's eye.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_mehrdeutigkeit",
+        "g_ambig_vertrag"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "aylin",
+      "text": "Und manchmal hilft nur Humor. Wenn ich eine Anspielung nicht verstehe, frage ich höflich: „Ich vermute, das war ironisch gemeint?“ Meist bekomme ich ein Lächeln und eine eindeutige Antwort.",
+      "translation": "And sometimes only humour helps. If I do not understand an allusion, I ask politely: “I assume that was meant ironically?” Usually I get a smile and an unambiguous answer.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_anspielung",
+        "g_ambig_ironie",
+        "g_ambig_eindeutig"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "paul",
+      "text": "Und die Ironie in E-Mails ist besonders gefährlich. Was mündlich durch Tonfall eindeutig ist, kann schriftlich als Zweideutigkeit ankommen. Deshalb lieber ein Wort mehr zur Klarstellung.",
+      "translation": "And irony in emails is particularly dangerous. What is unambiguous orally through tone of voice can arrive as ambiguity in writing. So better one word more for clarification.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_ironie",
+        "g_ambig_zweideutig",
+        "g_ambig_klarstellen"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Strategien gegen ungewollte Mehrdeutigkeit: 1. nachfragen („Wie meinen Sie das?“). 2. klarstellen durch Rückfrage („Ich verstehe: …“). 3. Kontext nutzen. 4. Begriffe definieren, präzise Angaben („innerhalb von zehn Werktagen“ statt „bald“). 5. Umformulieren („mit dem Fernglas“ auflösen). 6. Bei Humor, Ironie und Poesie: Mehrdeutigkeit bewusst zulassen.",
+      "translation": "Strategies against unintended ambiguity: 1. ask back (“What do you mean?”). 2. clarify by checking (“I understand: …”). 3. use context. 4. define terms, give precise details (“within ten working days” instead of “soon”). 5. reformulate (resolve “with the binoculars”). 6. With humour, irony and poetry: deliberately allow ambiguity.",
+      "pause_after_ms": 1050,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_ambig_nachfragen",
+        "g_ambig_klarstellen",
+        "g_ambig_aufloesen",
+        "g_ambig_kontext"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Strategien gegen ungewollte Mehrdeutigkeit nennen die Teilnehmenden?",
+      "translation": "Which strategies against unintended ambiguity do the participants name?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ambig_mehrdeutigkeit"
+      ],
+      "answers": [
+        "Nachfragen, Klarstellen durch Rückfrage, Kontext nutzen, Begriffe definieren, präzise Angaben, Umformulieren – bei Literatur/Ironie bewusst zulassen"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s051"
+    },
+    {
+      "type": "echo",
+      "speaker": "kranz",
+      "text": "In der Poesie ist Mehrdeutigkeit ein Gewinn, im Vertrag ein Risiko.",
+      "translation": "In poetry ambiguity is a gain, in a contract a risk.",
+      "pause_after_ms": 2100,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_ambig_mehrdeutigkeit",
+        "g_ambig_vertrag"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Zum Abschluss spielt die Gruppe eine kurze Übung. Prof. Kranz liest mehrdeutige Sätze vor, die Teilnehmenden benennen die Art der Ambiguität und formulieren eine eindeutige Fassung. Die Stimmung ist gelöst, alle lachen über ein Wortspiel.",
+      "translation": "Finally the group plays a short exercise. Prof Kranz reads out ambiguous sentences, the participants name the type of ambiguity and formulate an unambiguous version. The mood is relaxed, everyone laughs at a pun.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_ambig_ambiguitaet",
+        "g_ambig_wortspiel"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "kranz",
+      "text": "Erster Satz: „Er sah den Mann mit dem Hut.“ Welche Art von Ambiguität – und wie würden Sie es eindeutig formulieren?",
+      "translation": "First sentence: “He saw the man with the hat.” Which kind of ambiguity – and how would you formulate it unambiguously?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_ambig_ambiguitaet",
+        "g_ambig_eindeutig"
+      ],
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "paul",
+      "text": "Syntaktisch: Entweder trug der Mann den Hut, oder er hatte den Hut in der Hand. Eindeutig wäre: „Er sah den Mann, der einen Hut trug.“ Oder: „Er sah den Mann, während er selbst einen Hut trug.“",
+      "translation": "Syntactic: either the man wore the hat or he held it in his hand. Unambiguous would be: “He saw the man who was wearing a hat.” Or: “He saw the man while he himself was wearing a hat.”",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_ambig_syntaktisch",
+        "g_ambig_eindeutig"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "line",
+      "speaker": "kranz",
+      "text": "Zweiter Satz: „Die Firma prüft die Unterlagen mit großer Sorgfalt.“ Ist das mehrdeutig?",
+      "translation": "Second sentence: “The company checks the documents with great care.” Is that ambiguous?",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_ambig_mehrdeutig"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "line",
+      "speaker": "aylin",
+      "text": "Nein, das ist eindeutig. Höchstens ein bisschen vage, weil „große Sorgfalt“ nicht definiert ist. Aber es gibt nur eine Lesart: Die Sorgfalt bezieht sich auf das Prüfen.",
+      "translation": "No, that is unambiguous. At most a little vague because “great care” is not defined. But there is only one reading: the care refers to the checking.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_eindeutig",
+        "g_ambig_bezug"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "kranz",
+      "text": "Dritter Satz, ein Klassiker: „Er traf sie vor dem Kino.“ Wo ist die Ambiguität? – Sie ist nicht im Satz, sondern höchstens in der Frage, wer „sie“ ist, wenn der Kontext fehlt. Und genau das ist der Punkt: Mehrdeutigkeit ist oft eine Frage des fehlenden Bezugs.",
+      "translation": "Third sentence, a classic: “He met her in front of the cinema.” Where is the ambiguity? – It is not in the sentence but at most in the question who “her” is when context is missing. And that is exactly the point: ambiguity is often a question of missing reference.",
+      "pause_after_ms": 1150,
+      "gloss": [
+        "g_ambig_ambiguitaet",
+        "g_ambig_bezug",
+        "g_ambig_kontext"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "milos",
+      "text": "Und manchmal rettet uns die Welt, nicht die Grammatik. Manche Mehrdeutigkeiten sind logisch möglich, aber praktisch absurd. Der Kontext löst sie auf, bevor wir sie bemerken.",
+      "translation": "And sometimes the world saves us, not the grammar. Some ambiguities are logically possible but practically absurd. Context resolves them before we notice them.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_mehrdeutigkeit",
+        "g_ambig_kontext",
+        "g_ambig_aufloesen"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "kranz",
+      "text": "Abschließend eine Bitte für Ihren Beruf und Ihren Alltag: Seien Sie misstrauisch gegenüber Ihrer ersten Lesart. Fragen Sie sich, ob der andere es auch so verstehen könnte. Und wenn nicht: nachfragen, klarstellen, umformulieren.",
+      "translation": "Finally a request for your work and everyday life: be suspicious of your first reading. Ask yourself whether the other person could understand it the same way. And if not: ask back, clarify, reformulate.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_ambig_nachfragen",
+        "g_ambig_klarstellen"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "line",
+      "speaker": "aylin",
+      "text": "Mein Fazit: Ambiguität ist weder Fluch noch Segen. Sie ist eine Tatsache. Wer sie erkennt, kann mit ihr umgehen – als Dolmetscherin, als Jurist, als Mensch.",
+      "translation": "My conclusion: ambiguity is neither curse nor blessing. It is a fact. Whoever recognises it can deal with it – as interpreter, as lawyer, as a human being.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ambig_ambiguitaet"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Ambiguität: Ambiguität, mehrdeutig, Mehrdeutigkeit, Eindeutigkeit, eindeutig, zweideutig, lexikalisch, syntaktisch, semantisch, pragmatisch, Homonym, Polysemie, Kontext, kontextabhängig, Bezug, Interpretation, interpretieren, Auslegung, auslegen, Missverständnis, missverstehen, Bedeutung, bedeuten, Absicht, absichtlich, unabsichtlich, Anspielung, Wortspiel, Witz, Ironie, Sarkasmus, Vertrag, Gesetz, Klausel, Auslegungssache, unklar, klarstellen, nachfragen, auflösen, Spielraum.",
+      "translation": "Word field ambiguity: ambiguity, ambiguous, multiple meaning, unambiguity, unambiguous, double-edged, lexical, syntactic, semantic, pragmatic, homonym, polysemy, context, context-dependent, reference, interpretation, to interpret, interpretation, to interpret, misunderstanding, to misunderstand, meaning, to mean, intention, deliberate, unintentional, allusion, pun, joke, irony, sarcasm, contract, law, clause, matter of interpretation, unclear, to clarify, to ask again, to resolve, scope.",
+      "pause_after_ms": 1050,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_ambig_ambiguitaet"
+      ],
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Der Workshop endet mit Applaus. Draußen regnet es leicht, und die Teilnehmenden gehen mit ihren Notizen zum Mittagessen. Eine Teilnehmerin sagt im Gehen zu einer Freundin: „Das war eindeutig ein guter Vormittag.“ Beide lachen – denn auch das kann zweideutig sein.",
+      "translation": "The workshop ends with applause. Outside it is raining lightly and the participants head to lunch with their notes. On the way out a participant says to a friend: “That was definitely a good morning.” Both laugh – because even that can be ambiguous.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_ambig_zweideutig",
+        "g_ambig_eindeutig"
+      ],
+      "id": "s063"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wann nennen wir einen Ausdruck mehrdeutig, wann vage?",
+      "translation": "When do we call an expression ambiguous, when vague?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ambig_mehrdeutigkeit"
+      ],
+      "answers": [
+        "Mehrdeutig: mehrere unterscheidbare Lesarten; vage: eine Bedeutung mit unscharfer Grenze"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s064"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was rät Prof. Kranz für den Alltag im Umgang mit Mehrdeutigkeit?",
+      "translation": "What does Prof Kranz advise for everyday life in dealing with ambiguity?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ambig_mehrdeutigkeit"
+      ],
+      "answers": [
+        "Misstrauisch gegenüber der ersten Lesart sein; prüfen, ob andere es auch so verstehen könnten; sonst nachfragen, klarstellen, umformulieren"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s065"
+    },
+    {
+      "type": "echo",
+      "speaker": "kranz",
+      "text": "Seien Sie misstrauisch gegenüber Ihrer ersten Lesart.",
+      "translation": "Be suspicious of your first reading.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_ambig_interpretation"
+      ],
+      "id": "s066"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Der Kontext löst die Mehrdeutigkeit meist auf.",
+      "translation": "Repeat: Context usually resolves the ambiguity.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s067"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: In der Poesie ist Mehrdeutigkeit ein Gewinn, im Vertrag ein Risiko.",
+      "translation": "Repeat: In poetry ambiguity is a gain, in a contract a risk.",
+      "pause_after_ms": 2300,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s068"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Homonyme sind zufällig gleich, polyseme Wörter sind verwandt.",
+      "translation": "Repeat: Homonyms are accidentally identical, polysemous words are related.",
+      "pause_after_ms": 2100,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s069"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Bei Unklarheit sollte man höflich nachfragen.",
+      "translation": "Repeat: When something is unclear one should politely ask back.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s070"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Ambiguity belongs to language just like unambiguity.",
+      "translation": "Say: Ambiguity belongs to language just like unambiguity.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Ambiguität gehört zur Sprache wie die Eindeutigkeit"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s071"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Context usually resolves the ambiguity.",
+      "translation": "Say: Context usually resolves the ambiguity.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Der Kontext löst die Mehrdeutigkeit meist auf"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s072"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The wording is unclear and must be made more precise.",
+      "translation": "Say: The wording is unclear and must be made more precise.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Formulierung ist unklar und muss präzisiert werden"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s073"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Ambiguity arose unintentionally.",
+      "translation": "Say: Ambiguity arose unintentionally.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Zweideutigkeit entstand unabsichtlich"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s074"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Ambiguität",
+      "translation": "ambiguity",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_ambiguitaet"
+      ],
+      "id": "s075"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "mehrdeutig",
+      "translation": "ambiguous",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_mehrdeutig"
+      ],
+      "id": "s076"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Mehrdeutigkeit",
+      "translation": "multiple meaning / ambiguity",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_mehrdeutigkeit"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Eindeutigkeit",
+      "translation": "unambiguity",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_eindeutigkeit"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "eindeutig",
+      "translation": "unambiguous",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_eindeutig"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "zweideutig",
+      "translation": "double-edged / ambiguous",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_zweideutig"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "lexikalisch",
+      "translation": "lexical",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_lexikalisch"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "syntaktisch",
+      "translation": "syntactic",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_syntaktisch"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "semantisch",
+      "translation": "semantic",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_semantisch"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "pragmatisch",
+      "translation": "pragmatic",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_pragmatisch"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Homonym",
+      "translation": "homonym",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_homonym"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Polysemie",
+      "translation": "polysemy",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_polysemie"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Kontext",
+      "translation": "context",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_kontext"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "kontextabhängig",
+      "translation": "context-dependent",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_kontextabhaengig"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Bezug",
+      "translation": "reference",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_bezug"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Interpretation",
+      "translation": "interpretation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_interpretation"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "interpretieren",
+      "translation": "to interpret",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_interpretieren"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Auslegung",
+      "translation": "interpretation / construction",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_auslegung"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "auslegen",
+      "translation": "to interpret",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_auslegen"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Missverständnis",
+      "translation": "misunderstanding",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_missverstaendnis"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "missverstehen",
+      "translation": "to misunderstand",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_missverstehen"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Bedeutung",
+      "translation": "meaning",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_bedeutung"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "bedeuten",
+      "translation": "to mean",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_bedeuten"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Absicht",
+      "translation": "intention",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_absicht"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "absichtlich",
+      "translation": "deliberate / intentional",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_absichtlich"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "unabsichtlich",
+      "translation": "unintentional",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_unabsichtlich"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Anspielung",
+      "translation": "allusion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_anspielung"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Wortspiel",
+      "translation": "pun / wordplay",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_wortspiel"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Witz",
+      "translation": "joke",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_witz"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Ironie",
+      "translation": "irony",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_ironie"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Sarkasmus",
+      "translation": "sarcasm",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_sarkasmus"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Vertrag",
+      "translation": "contract",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_vertrag"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Gesetz",
+      "translation": "law / statute",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_gesetz"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Klausel",
+      "translation": "clause",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_klausel"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Auslegungssache",
+      "translation": "matter of interpretation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_auslegungssache"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "unklar",
+      "translation": "unclear",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_unklar"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "klarstellen",
+      "translation": "to clarify",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_klarstellen"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "nachfragen",
+      "translation": "to ask again / to check back",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_nachfragen"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "auflösen",
+      "translation": "to resolve",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_aufloesen"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Spielraum",
+      "translation": "scope / margin of interpretation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ambig_spielraum"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie Mehrdeutigkeit erkennen, ihre Ebenen unterscheiden, von Vagheit abgrenzen und durch Nachfragen, Klarstellen und Umformulieren auflösen.",
+      "translation": "Well done. Now you can recognise ambiguity, distinguish its levels, separate it from vagueness and resolve it by asking back, clarifying and reformulating.",
+      "pause_after_ms": 900,
+      "id": "s115"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: lexikalische, syntaktische und pragmatische Mehrdeutigkeit zu unterscheiden, mehrdeutige Sätze zu analysieren, Vagheit von Ambiguität abzugrenzen, Auslegung in Verträgen zu verstehen und Strategien wie Nachfragen, Klarstellen und Umformulieren anzuwenden. Bis zum nächsten Mal!",
+      "translation": "Today we learned: to distinguish lexical, syntactic and pragmatic ambiguity, to analyse ambiguous sentences, to separate vagueness from ambiguity, to understand interpretation in contracts and to apply strategies such as asking back, clarifying and reformulating. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s116"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_ambig_ambiguitaet",
+      "de": "die Ambiguität",
+      "en": "ambiguity",
+      "pos": "noun",
+      "example_de": "Ambiguität gehört zur Sprache wie die Eindeutigkeit.",
+      "example_en": "Ambiguity belongs to language just like unambiguity."
+    },
+    {
+      "id": "g_ambig_mehrdeutig",
+      "de": "mehrdeutig",
+      "en": "ambiguous",
+      "pos": "adjective",
+      "example_de": "Der Satz ist mehrdeutig und lässt zwei Lesarten zu.",
+      "example_en": "The sentence is ambiguous and allows two readings."
+    },
+    {
+      "id": "g_ambig_mehrdeutigkeit",
+      "de": "die Mehrdeutigkeit",
+      "en": "multiple meaning / ambiguity",
+      "pos": "noun",
+      "example_de": "Mehrdeutigkeit ist in der Dichtung oft beabsichtigt.",
+      "example_en": "Multiple meaning is often intended in poetry."
+    },
+    {
+      "id": "g_ambig_eindeutigkeit",
+      "de": "die Eindeutigkeit",
+      "en": "unambiguity",
+      "pos": "noun",
+      "example_de": "In einem Vertrag ist Eindeutigkeit wichtiger als Eleganz.",
+      "example_en": "In a contract unambiguity is more important than elegance."
+    },
+    {
+      "id": "g_ambig_eindeutig",
+      "de": "eindeutig",
+      "en": "unambiguous",
+      "pos": "adjective",
+      "example_de": "Die Anweisung war eindeutig und ließ keinen Zweifel.",
+      "example_en": "The instruction was unambiguous and left no doubt."
+    },
+    {
+      "id": "g_ambig_zweideutig",
+      "de": "zweideutig",
+      "en": "double-edged / ambiguous",
+      "pos": "adjective",
+      "example_de": "Seine Antwort war zweideutig und verärgerte den Kunden.",
+      "example_en": "His answer was ambiguous and annoyed the customer."
+    },
+    {
+      "id": "g_ambig_lexikalisch",
+      "de": "lexikalisch",
+      "en": "lexical",
+      "pos": "adjective",
+      "example_de": "Die lexikalische Ambiguität entsteht durch ein einzelnes Wort.",
+      "example_en": "Lexical ambiguity arises from a single word."
+    },
+    {
+      "id": "g_ambig_syntaktisch",
+      "de": "syntaktisch",
+      "en": "syntactic",
+      "pos": "adjective",
+      "example_de": "Der Satz ist syntaktisch mehrdeutig, weil der Bezug fehlt.",
+      "example_en": "The sentence is syntactically ambiguous because the reference is missing."
+    },
+    {
+      "id": "g_ambig_semantisch",
+      "de": "semantisch",
+      "en": "semantic",
+      "pos": "adjective",
+      "example_de": "Semantische Mehrdeutigkeit betrifft die Bedeutung ganzer Sätze.",
+      "example_en": "Semantic ambiguity concerns the meaning of whole sentences."
+    },
+    {
+      "id": "g_ambig_pragmatisch",
+      "de": "pragmatisch",
+      "en": "pragmatic",
+      "pos": "adjective",
+      "example_de": "Pragmatische Ambiguität entsteht aus dem Kontext und der Situation.",
+      "example_en": "Pragmatic ambiguity arises from context and situation."
+    },
+    {
+      "id": "g_ambig_homonym",
+      "de": "das Homonym",
+      "en": "homonym",
+      "pos": "noun",
+      "example_de": "„Bank“ ist ein Homonym: Es bezeichnet ein Geldinstitut und eine Sitzgelegenheit.",
+      "example_en": "“Bank” is a homonym: it denotes a financial institution and a bench."
+    },
+    {
+      "id": "g_ambig_polysemie",
+      "de": "die Polysemie",
+      "en": "polysemy",
+      "pos": "noun",
+      "example_de": "Polysemie bedeutet, dass ein Wort mehrere verwandte Bedeutungen hat.",
+      "example_en": "Polysemy means that one word has several related meanings."
+    },
+    {
+      "id": "g_ambig_kontext",
+      "de": "der Kontext",
+      "en": "context",
+      "pos": "noun",
+      "example_de": "Der Kontext entscheidet meistens, welche Bedeutung gemeint ist.",
+      "example_en": "Context usually decides which meaning is intended."
+    },
+    {
+      "id": "g_ambig_kontextabhaengig",
+      "de": "kontextabhängig",
+      "en": "context-dependent",
+      "pos": "adjective",
+      "example_de": "Die Bedeutung von „bald“ ist kontextabhängig.",
+      "example_en": "The meaning of “soon” is context-dependent."
+    },
+    {
+      "id": "g_ambig_bezug",
+      "de": "der Bezug",
+      "en": "reference",
+      "pos": "noun",
+      "example_de": "Der Bezug des Fürworts „sie“ ist unklar.",
+      "example_en": "The reference of the pronoun “she” is unclear."
+    },
+    {
+      "id": "g_ambig_interpretation",
+      "de": "die Interpretation",
+      "en": "interpretation",
+      "pos": "noun",
+      "example_de": "Für den Text gibt es mehrere plausible Interpretationen.",
+      "example_en": "There are several plausible interpretations of the text."
+    },
+    {
+      "id": "g_ambig_interpretieren",
+      "de": "interpretieren",
+      "en": "to interpret",
+      "pos": "verb",
+      "example_de": "Man kann die Stelle auf zwei Weisen interpretieren.",
+      "example_en": "One can interpret the passage in two ways."
+    },
+    {
+      "id": "g_ambig_auslegung",
+      "de": "die Auslegung",
+      "en": "interpretation / construction",
+      "pos": "noun",
+      "example_de": "Die Auslegung des Vertrags führte zu einem Streit.",
+      "example_en": "The interpretation of the contract led to a dispute."
+    },
+    {
+      "id": "g_ambig_auslegen",
+      "de": "auslegen",
+      "en": "to interpret",
+      "pos": "verb",
+      "example_de": "Juristen legen unklare Formulierungen nach festen Regeln aus.",
+      "example_en": "Lawyers interpret unclear formulations according to fixed rules."
+    },
+    {
+      "id": "g_ambig_missverstaendnis",
+      "de": "das Missverständnis",
+      "en": "misunderstanding",
+      "pos": "noun",
+      "example_de": "Das Missverständnis klärte sich erst im Gespräch.",
+      "example_en": "The misunderstanding only cleared up in conversation."
+    },
+    {
+      "id": "g_ambig_missverstehen",
+      "de": "missverstehen",
+      "en": "to misunderstand",
+      "pos": "verb",
+      "example_de": "Ich habe Ihre Frage missverstanden.",
+      "example_en": "I misunderstood your question."
+    },
+    {
+      "id": "g_ambig_bedeutung",
+      "de": "die Bedeutung",
+      "en": "meaning",
+      "pos": "noun",
+      "example_de": "Die Bedeutung eines Wortes ändert sich mit dem Zusammenhang.",
+      "example_en": "The meaning of a word changes with the context."
+    },
+    {
+      "id": "g_ambig_bedeuten",
+      "de": "bedeuten",
+      "en": "to mean",
+      "pos": "verb",
+      "example_de": "Was bedeutet das Wort in diesem Satz?",
+      "example_en": "What does the word mean in this sentence?"
+    },
+    {
+      "id": "g_ambig_absicht",
+      "de": "die Absicht",
+      "en": "intention",
+      "pos": "noun",
+      "example_de": "Der Sprecher hatte eine ganz andere Absicht.",
+      "example_en": "The speaker had a completely different intention."
+    },
+    {
+      "id": "g_ambig_absichtlich",
+      "de": "absichtlich",
+      "en": "deliberate / intentional",
+      "pos": "adjective",
+      "example_de": "Die Doppeldeutigkeit war absichtlich eingesetzt.",
+      "example_en": "The double meaning was used deliberately."
+    },
+    {
+      "id": "g_ambig_unabsichtlich",
+      "de": "unabsichtlich",
+      "en": "unintentional",
+      "pos": "adjective",
+      "example_de": "Die Zweideutigkeit entstand unabsichtlich.",
+      "example_en": "The ambiguity arose unintentionally."
+    },
+    {
+      "id": "g_ambig_anspielung",
+      "de": "die Anspielung",
+      "en": "allusion",
+      "pos": "noun",
+      "example_de": "Die Anspielung auf den Streit verstanden nur wenige.",
+      "example_en": "Only a few understood the allusion to the quarrel."
+    },
+    {
+      "id": "g_ambig_wortspiel",
+      "de": "das Wortspiel",
+      "en": "pun / wordplay",
+      "pos": "noun",
+      "example_de": "Der Komiker lebt von Wortspielen.",
+      "example_en": "The comedian lives on puns."
+    },
+    {
+      "id": "g_ambig_witz",
+      "de": "der Witz",
+      "en": "joke",
+      "pos": "noun",
+      "example_de": "Der Witz funktioniert nur, wenn man beide Bedeutungen kennt.",
+      "example_en": "The joke only works if one knows both meanings."
+    },
+    {
+      "id": "g_ambig_ironie",
+      "de": "die Ironie",
+      "en": "irony",
+      "pos": "noun",
+      "example_de": "Seine Ironie war in der E-Mail schwer zu erkennen.",
+      "example_en": "His irony was hard to recognise in the email."
+    },
+    {
+      "id": "g_ambig_sarkasmus",
+      "de": "der Sarkasmus",
+      "en": "sarcasm",
+      "pos": "noun",
+      "example_de": "Sarkasmus kann verletzen, auch wenn er witzig gemeint ist.",
+      "example_en": "Sarcasm can hurt even when meant humorously."
+    },
+    {
+      "id": "g_ambig_vertrag",
+      "de": "der Vertrag",
+      "en": "contract",
+      "pos": "noun",
+      "example_de": "Im Vertrag fehlte eine klare Regelung für diesen Fall.",
+      "example_en": "The contract lacked a clear rule for this case."
+    },
+    {
+      "id": "g_ambig_gesetz",
+      "de": "das Gesetz",
+      "en": "law / statute",
+      "pos": "noun",
+      "example_de": "Das Gesetz lässt dem Richter einen gewissen Spielraum.",
+      "example_en": "The law leaves the judge a certain margin of discretion."
+    },
+    {
+      "id": "g_ambig_klausel",
+      "de": "die Klausel",
+      "en": "clause",
+      "pos": "noun",
+      "example_de": "Die Klausel war so formuliert, dass beide Seiten sie anders lasen.",
+      "example_en": "The clause was phrased so that both sides read it differently."
+    },
+    {
+      "id": "g_ambig_auslegungssache",
+      "de": "die Auslegungssache",
+      "en": "matter of interpretation",
+      "pos": "noun",
+      "example_de": "Ob das erlaubt ist, ist reine Auslegungssache.",
+      "example_en": "Whether that is permitted is purely a matter of interpretation."
+    },
+    {
+      "id": "g_ambig_unklar",
+      "de": "unklar",
+      "en": "unclear",
+      "pos": "adjective",
+      "example_de": "Die Formulierung ist unklar und muss präzisiert werden.",
+      "example_en": "The wording is unclear and must be made more precise."
+    },
+    {
+      "id": "g_ambig_klarstellen",
+      "de": "klarstellen",
+      "en": "to clarify",
+      "pos": "verb",
+      "example_de": "Bitte stellen Sie klar, was Sie mit „bald“ meinen.",
+      "example_en": "Please clarify what you mean by “soon”."
+    },
+    {
+      "id": "g_ambig_nachfragen",
+      "de": "nachfragen",
+      "en": "to ask again / to check back",
+      "pos": "verb",
+      "example_de": "Bei Unklarheit sollte man höflich nachfragen.",
+      "example_en": "When something is unclear one should politely ask."
+    },
+    {
+      "id": "g_ambig_aufloesen",
+      "de": "auflösen",
+      "en": "to resolve",
+      "pos": "verb",
+      "example_de": "Der Kontext löst die Mehrdeutigkeit meist auf.",
+      "example_en": "Context usually resolves the ambiguity."
+    },
+    {
+      "id": "g_ambig_spielraum",
+      "de": "der Spielraum",
+      "en": "scope / margin of interpretation",
+      "pos": "noun",
+      "example_de": "Die vage Formulierung lässt der Verwaltung großen Spielraum.",
+      "example_en": "The vague wording leaves the administration great scope."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1320,
+    "version": 1
+  }
+}

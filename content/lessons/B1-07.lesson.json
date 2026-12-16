@@ -1,0 +1,1121 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B1-07",
+  "level": "B1",
+  "title": {
+    "de": "Versicherung und Vertrag",
+    "en": "Insurance and contracts"
+  },
+  "minutes": 18,
+  "scene": {
+    "setting_de": "Anna zieht in eine neue Wohnung und spricht mit einem Versicherungsberater über Hausratversicherung, Haftpflicht und den Mietvertrag.",
+    "setting_en": "Anna is moving into a new flat and talks to an insurance adviser about household insurance, liability and the tenancy agreement.",
+    "register": "formal",
+    "can_do_de": "Ich kann Versicherungsangebote vergleichen, Vertragsbedingungen verstehen, Bedingungen formulieren und Fragen zum Vertrag stellen.",
+    "can_do_en": "I can compare insurance offers, understand contract terms, formulate conditions and ask questions about a contract.",
+    "situation_tags": [
+      "insurance",
+      "contract",
+      "housing",
+      "formal"
+    ],
+    "grammar_focus": [
+      "relativsaetze",
+      "falls-sofern",
+      "passiv-mit-modalverben",
+      "fachwortschatz"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "berater",
+      "voice": "de_older_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna hat eine neue Wohnung gefunden. Vor dem Einzug möchte sie sich über Versicherungen informieren.",
+      "pause_after_ms": 800,
+      "translation": "Anna has found a new flat. Before moving in she wants to find out about insurance."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Guten Tag. Ich ziehe nächsten Monat in eine neue Wohnung und brauche eine Beratung.",
+      "pause_after_ms": 900,
+      "translation": "Good day. I'm moving into a new flat next month and need some advice."
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Gern. Welche Versicherungen haben Sie schon?",
+      "pause_after_ms": 800,
+      "translation": "Certainly. Which insurance policies do you already have?"
+    },
+    {
+      "id": "s004",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe nur eine Krankenversicherung. Der Rest fehlt noch.",
+      "pause_after_ms": 800,
+      "translation": "I only have health insurance. The rest is still missing."
+    },
+    {
+      "id": "s005",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Dann empfehle ich zuerst eine Hausratversicherung.",
+      "pause_after_ms": 800,
+      "translation": "Then I recommend household contents insurance first."
+    },
+    {
+      "id": "s006",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was genau ist in der Hausratversicherung enthalten?",
+      "pause_after_ms": 800,
+      "translation": "What exactly is included in household contents insurance?"
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Sie deckt Möbel, Kleidung und Geräte gegen Feuer, Wasser und Einbruch.",
+      "pause_after_ms": 1000,
+      "translation": "It covers furniture, clothing and devices against fire, water and burglary."
+    },
+    {
+      "id": "s008",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Was ist in der Hausratversicherung enthalten?",
+      "pause_after_ms": 1200,
+      "translation": "What is included in household contents insurance?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s009",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Gegen welche Gefahren schützt die Hausratversicherung?",
+      "pause_after_ms": 400,
+      "translation": "Against which risks does household insurance protect?",
+      "answers": [
+        "Feuer, Wasser und Einbruch",
+        "Feuer, Wasser, Einbruch"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gilt die Versicherung auch für Fahrräder?",
+      "pause_after_ms": 700,
+      "translation": "Does the insurance also apply to bicycles?"
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Nur wenn der Fahrraddiebstahl ausdrücklich eingeschlossen ist.",
+      "pause_after_ms": 800,
+      "translation": "Only if bicycle theft is explicitly included."
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was kostet die Versicherung im Monat?",
+      "pause_after_ms": 700,
+      "translation": "How much does the insurance cost per month?"
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Das hängt von der Wohnfläche und der Ausstattung ab.",
+      "pause_after_ms": 900,
+      "translation": "That depends on the floor area and the furnishings."
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Meine Wohnung hat etwa sechzig Quadratmeter.",
+      "pause_after_ms": 700,
+      "translation": "My flat has about sixty square metres."
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Dann liegen wir bei ungefähr zwölf Euro monatlich.",
+      "pause_after_ms": 800,
+      "translation": "Then we are at about twelve euros a month."
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist günstiger, als ich erwartet habe.",
+      "pause_after_ms": 700,
+      "translation": "That is cheaper than I expected."
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Es gibt aber eine Selbstbeteiligung von dreihundert Euro.",
+      "pause_after_ms": 800,
+      "translation": "However, there is a deductible of three hundred euros."
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was bedeutet Selbstbeteiligung genau?",
+      "pause_after_ms": 700,
+      "translation": "What exactly does deductible mean?"
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Bei einem Schaden zahlen Sie die ersten dreihundert Euro selbst.",
+      "pause_after_ms": 900,
+      "translation": "In the event of damage you pay the first three hundred euros yourself."
+    },
+    {
+      "id": "s020",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie hoch ist die Selbstbeteiligung?",
+      "pause_after_ms": 400,
+      "translation": "How high is the deductible?",
+      "answers": [
+        "dreihundert Euro",
+        "300 Euro"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s021",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gibt es auch eine Variante ohne Selbstbeteiligung?",
+      "pause_after_ms": 800,
+      "translation": "Is there also a variant without a deductible?"
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Ja, aber die ist etwa vier Euro teurer pro Monat.",
+      "pause_after_ms": 900,
+      "translation": "Yes, but it is about four euros more expensive per month."
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das lohnt sich wahrscheinlich bei kleinen Schäden.",
+      "pause_after_ms": 800,
+      "translation": "That probably pays off for small damages."
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Genau. Viele Kunden wählen die Variante ohne Selbstbeteiligung.",
+      "pause_after_ms": 900,
+      "translation": "Exactly. Many customers choose the variant without a deductible."
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und was ist mit der Haftpflichtversicherung?",
+      "pause_after_ms": 700,
+      "translation": "And what about liability insurance?"
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Die Privathaftpflicht ist fast unverzichtbar. Sie deckt Schäden, die Sie anderen zufügen.",
+      "pause_after_ms": 1000,
+      "translation": "Private liability is almost indispensable. It covers damage you cause to others."
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Zum Beispiel, wenn ich das Eigentum des Vermieters beschädige?",
+      "pause_after_ms": 800,
+      "translation": "For example, if I damage the landlord's property?"
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Ja, genau. Auch Wasserschäden in der Nachbarwohnung sind eingeschlossen.",
+      "pause_after_ms": 900,
+      "translation": "Yes, exactly. Water damage in the neighbouring flat is also included."
+    },
+    {
+      "id": "s029",
+      "type": "echo",
+      "speaker": "berater",
+      "text": "Sie deckt Schäden, die Sie anderen zufügen.",
+      "pause_after_ms": 1400,
+      "translation": "It covers damage you cause to others.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s030",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wofür ist die Privathaftpflicht wichtig?",
+      "pause_after_ms": 400,
+      "translation": "What is private liability insurance important for?",
+      "answers": [
+        "für Schäden an anderen",
+        "Schäden, die man anderen zufügt"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s031",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Relativsätze: Schäden, die Sie anderen zufügen. Die Versicherung, die ich empfehle. Der Vertrag, den ich unterschreibe.",
+      "pause_after_ms": 1000,
+      "translation": "Relative clauses: damage that you cause to others. The insurance that I recommend. The contract that I sign.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s032",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie läuft ein Schadenfall ab?",
+      "pause_after_ms": 700,
+      "translation": "How does a claim proceed?"
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Sie melden den Schaden sofort und dokumentieren ihn mit Fotos.",
+      "pause_after_ms": 900,
+      "translation": "You report the damage immediately and document it with photos."
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Muss ich die Polizei rufen?",
+      "pause_after_ms": 700,
+      "translation": "Do I have to call the police?"
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Bei Einbruch oder Diebstahl ist eine Anzeige erforderlich.",
+      "pause_after_ms": 900,
+      "translation": "In case of burglary or theft a police report is required."
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie lange habe ich Zeit für die Meldung?",
+      "pause_after_ms": 700,
+      "translation": "How much time do I have to report it?"
+    },
+    {
+      "id": "s037",
+      "type": "line",
+      "speaker": "berater",
+      "text": "In der Regel innerhalb von sieben Tagen.",
+      "pause_after_ms": 700,
+      "translation": "As a rule within seven days."
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und wenn ich den Schaden erst später bemerke?",
+      "pause_after_ms": 800,
+      "translation": "And if I only notice the damage later?"
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Dann melden Sie ihn, sobald Sie ihn entdecken.",
+      "pause_after_ms": 800,
+      "translation": "Then you report it as soon as you discover it."
+    },
+    {
+      "id": "s040",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wann muss ein Schaden gemeldet werden?",
+      "pause_after_ms": 400,
+      "translation": "When must damage be reported?",
+      "answers": [
+        "innerhalb von sieben Tagen",
+        "sofort"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s041",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Jetzt habe ich noch Fragen zum Mietvertrag.",
+      "pause_after_ms": 800,
+      "translation": "Now I still have questions about the tenancy agreement."
+    },
+    {
+      "id": "s042",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Den prüfe ich gern mit Ihnen. Haben Sie ihn dabei?",
+      "pause_after_ms": 800,
+      "translation": "I'll gladly check it with you. Do you have it with you?"
+    },
+    {
+      "id": "s043",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, hier ist der Entwurf. Der Vermieter verlangt eine Kaution von drei Monatsmieten.",
+      "pause_after_ms": 1000,
+      "translation": "Yes, here is the draft. The landlord requires a deposit of three months' rent."
+    },
+    {
+      "id": "s044",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Das ist zulässig, sofern die Kaution in drei Raten gezahlt werden darf.",
+      "pause_after_ms": 1000,
+      "translation": "That is permissible provided the deposit may be paid in three instalments."
+    },
+    {
+      "id": "s045",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Steht das im Vertrag?",
+      "pause_after_ms": 600,
+      "translation": "Does it say that in the contract?"
+    },
+    {
+      "id": "s046",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Nein, das sollte ergänzt werden. Sonst zahlen Sie alles sofort.",
+      "pause_after_ms": 900,
+      "translation": "No, that should be added. Otherwise you pay everything at once."
+    },
+    {
+      "id": "s047",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gibt es noch andere Punkte, die ich prüfen sollte?",
+      "pause_after_ms": 800,
+      "translation": "Are there other points I should check?"
+    },
+    {
+      "id": "s048",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Achten Sie auf die Nebenkosten und auf die Kündigungsfrist.",
+      "pause_after_ms": 900,
+      "translation": "Pay attention to the ancillary costs and the notice period."
+    },
+    {
+      "id": "s049",
+      "type": "echo",
+      "speaker": "berater",
+      "text": "Achten Sie auf die Nebenkosten und die Kündigungsfrist.",
+      "pause_after_ms": 1400,
+      "translation": "Pay attention to the ancillary costs and the notice period.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie lange ist die Kündigungsfrist hier?",
+      "pause_after_ms": 700,
+      "translation": "How long is the notice period here?"
+    },
+    {
+      "id": "s051",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Drei Monate, sofern nichts anderes vereinbart wurde.",
+      "pause_after_ms": 900,
+      "translation": "Three months, unless something else was agreed."
+    },
+    {
+      "id": "s052",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann der Vermieter den Vertrag vorzeitig beenden?",
+      "pause_after_ms": 800,
+      "translation": "Can the landlord end the contract early?"
+    },
+    {
+      "id": "s053",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Nur bei berechtigtem Interesse, zum Beispiel bei Zahlungsverzug.",
+      "pause_after_ms": 900,
+      "translation": "Only for legitimate interest, for example in case of payment default."
+    },
+    {
+      "id": "s054",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was sollte Anna im Vertrag ergänzen lassen?",
+      "pause_after_ms": 400,
+      "translation": "What should Anna have added to the contract?",
+      "answers": [
+        "die Zahlung der Kaution in drei Raten",
+        "Ratenzahlung der Kaution"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s055",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Darf ich die Wohnung untervermieten?",
+      "pause_after_ms": 700,
+      "translation": "Am I allowed to sublet the flat?"
+    },
+    {
+      "id": "s056",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Nur mit Zustimmung des Vermieters. Diese Zustimmung darf er nicht grundlos verweigern.",
+      "pause_after_ms": 1000,
+      "translation": "Only with the landlord's consent. He may not refuse this consent without reason."
+    },
+    {
+      "id": "s057",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Muss ich eine Schönheitsreparatur übernehmen?",
+      "pause_after_ms": 800,
+      "translation": "Do I have to take on cosmetic repairs?"
+    },
+    {
+      "id": "s058",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Nur wenn die Klausel wirksam ist. Viele solcher Klauseln sind unwirksam.",
+      "pause_after_ms": 900,
+      "translation": "Only if the clause is valid. Many such clauses are invalid."
+    },
+    {
+      "id": "s059",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Woran erkenne ich eine unwirksame Klausel?",
+      "pause_after_ms": 800,
+      "translation": "How do I recognise an invalid clause?"
+    },
+    {
+      "id": "s060",
+      "type": "line",
+      "speaker": "berater",
+      "text": "An starren Fristen, die keine Rücksicht auf den Zustand nehmen.",
+      "pause_after_ms": 900,
+      "translation": "By rigid deadlines that take no account of the condition."
+    },
+    {
+      "id": "s061",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Vertragssprache: sofern, zulässig, Zustimmung, Klausel, Kündigungsfrist, Nebenkosten, Zahlungsverzug, Schönheitsreparatur.",
+      "pause_after_ms": 1000,
+      "translation": "Contract language: provided that, permissible, consent, clause, notice period, ancillary costs, payment default, cosmetic repair.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s062",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was passiert, wenn ich die Miete einmal zu spät zahle?",
+      "pause_after_ms": 800,
+      "translation": "What happens if I pay the rent late once?"
+    },
+    {
+      "id": "s063",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Einmal ist meist unproblematisch. Bei zwei Monaten kann gekündigt werden.",
+      "pause_after_ms": 900,
+      "translation": "Once is usually unproblematic. With two months it can be terminated."
+    },
+    {
+      "id": "s064",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann richte ich einen Dauerauftrag ein.",
+      "pause_after_ms": 700,
+      "translation": "Then I'll set up a standing order."
+    },
+    {
+      "id": "s065",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Das ist die sicherste Lösung.",
+      "pause_after_ms": 600,
+      "translation": "That is the safest solution."
+    },
+    {
+      "id": "s066",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann ich die Versicherung später erweitern?",
+      "pause_after_ms": 700,
+      "translation": "Can I extend the insurance later?"
+    },
+    {
+      "id": "s067",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Ja, zum Beispiel um Glasbruch oder Fahrraddiebstahl.",
+      "pause_after_ms": 800,
+      "translation": "Yes, for example to include glass breakage or bicycle theft."
+    },
+    {
+      "id": "s068",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was kostet die Erweiterung für Fahrraddiebstahl?",
+      "pause_after_ms": 700,
+      "translation": "What does the extension for bicycle theft cost?"
+    },
+    {
+      "id": "s069",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Etwa drei Euro pro Monat, sofern das Rad mit einem Schloss gesichert ist.",
+      "pause_after_ms": 900,
+      "translation": "About three euros a month, provided the bike is secured with a lock."
+    },
+    {
+      "id": "s070",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist ein fairer Preis.",
+      "pause_after_ms": 600,
+      "translation": "That is a fair price."
+    },
+    {
+      "id": "s071",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gibt es eine Wartezeit bei neuen Verträgen?",
+      "pause_after_ms": 800,
+      "translation": "Is there a waiting period for new contracts?"
+    },
+    {
+      "id": "s072",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Bei Elementarschäden ja. Da gilt oft eine Wartezeit von zwei Wochen.",
+      "pause_after_ms": 900,
+      "translation": "For natural hazards, yes. There is often a waiting period of two weeks."
+    },
+    {
+      "id": "s073",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was gilt oft bei Elementarschäden?",
+      "pause_after_ms": 400,
+      "translation": "What often applies to natural hazards?",
+      "answers": [
+        "eine Wartezeit",
+        "Wartezeit von zwei Wochen"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s074",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sind Schäden durch Starkregen eingeschlossen?",
+      "pause_after_ms": 700,
+      "translation": "Is damage from heavy rain included?"
+    },
+    {
+      "id": "s075",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Nur mit dem Zusatzbaustein für Elementarschäden.",
+      "pause_after_ms": 900,
+      "translation": "Only with the additional module for natural hazards."
+    },
+    {
+      "id": "s076",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Den nehme ich mit auf. Das Risiko wächst ja.",
+      "pause_after_ms": 900,
+      "translation": "I'll include that. The risk is growing, after all."
+    },
+    {
+      "id": "s077",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Eine vernünftige Entscheidung.",
+      "pause_after_ms": 600,
+      "translation": "A sensible decision."
+    },
+    {
+      "id": "s078",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie kündige ich die Versicherung, falls ich sie nicht mehr brauche?",
+      "pause_after_ms": 800,
+      "translation": "How do I cancel the insurance if I no longer need it?"
+    },
+    {
+      "id": "s079",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Mit einer Frist von drei Monaten zum Ende des Versicherungsjahres.",
+      "pause_after_ms": 1000,
+      "translation": "With a notice period of three months to the end of the insurance year."
+    },
+    {
+      "id": "s080",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und nach einem Schaden?",
+      "pause_after_ms": 600,
+      "translation": "And after a claim?"
+    },
+    {
+      "id": "s081",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Nach einem Schaden haben Sie ein Sonderkündigungsrecht.",
+      "pause_after_ms": 900,
+      "translation": "After a claim you have a special right of termination."
+    },
+    {
+      "id": "s082",
+      "type": "echo",
+      "speaker": "berater",
+      "text": "Nach einem Schaden haben Sie ein Sonderkündigungsrecht.",
+      "pause_after_ms": 1400,
+      "translation": "After a claim you have a special right of termination.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s083",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welches Recht hat man nach einem Schaden?",
+      "pause_after_ms": 400,
+      "translation": "Which right does one have after a claim?",
+      "answers": [
+        "ein Sonderkündigungsrecht",
+        "Sonderkündigungsrecht"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s084",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich möchte beide Verträge gern schriftlich haben.",
+      "pause_after_ms": 800,
+      "translation": "I would like both contracts in writing."
+    },
+    {
+      "id": "s085",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Sie erhalten alles per E-Mail und zusätzlich per Post.",
+      "pause_after_ms": 900,
+      "translation": "You will receive everything by email and additionally by post."
+    },
+    {
+      "id": "s086",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann ich die Unterlagen vorher prüfen?",
+      "pause_after_ms": 700,
+      "translation": "Can I check the documents beforehand?"
+    },
+    {
+      "id": "s087",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Natürlich. Sie haben vierzehn Tage Widerrufsrecht.",
+      "pause_after_ms": 900,
+      "translation": "Of course. You have a fourteen-day right of withdrawal."
+    },
+    {
+      "id": "s088",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das gibt mir Zeit, alles in Ruhe zu lesen.",
+      "pause_after_ms": 800,
+      "translation": "That gives me time to read everything calmly."
+    },
+    {
+      "id": "s089",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Genau dafür ist das Widerrufsrecht da.",
+      "pause_after_ms": 800,
+      "translation": "That is exactly what the right of withdrawal is for."
+    },
+    {
+      "id": "s090",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann unterschreibe ich heute noch nichts.",
+      "pause_after_ms": 700,
+      "translation": "Then I won't sign anything today."
+    },
+    {
+      "id": "s091",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Sehr vernünftig. Prüfen Sie in Ruhe, und rufen Sie bei Fragen an.",
+      "pause_after_ms": 900,
+      "translation": "Very sensible. Check at your leisure, and call if you have questions."
+    },
+    {
+      "id": "s092",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Eine letzte Frage: Wer zahlt bei einem Wasserschaden?",
+      "pause_after_ms": 800,
+      "translation": "One last question: who pays for water damage?"
+    },
+    {
+      "id": "s093",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Die Hausratversicherung zahlt für Ihre Sachen, die Gebäudeversicherung für das Haus.",
+      "pause_after_ms": 1000,
+      "translation": "Household insurance pays for your belongings, building insurance for the house."
+    },
+    {
+      "id": "s094",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist ein wichtiger Unterschied.",
+      "pause_after_ms": 700,
+      "translation": "That is an important difference."
+    },
+    {
+      "id": "s095",
+      "type": "line",
+      "speaker": "berater",
+      "text": "Ja, viele verwechseln das.",
+      "pause_after_ms": 600,
+      "translation": "Yes, many confuse that."
+    },
+    {
+      "id": "s096",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Versicherung, die ich empfehle, kostet zwölf Euro.",
+      "pause_after_ms": 1400,
+      "translation": "Repeat: The insurance that I recommend costs twelve euros.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s097",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Das ist zulässig, sofern die Kaution in Raten gezahlt wird.",
+      "pause_after_ms": 1600,
+      "translation": "Repeat: That is permissible provided the deposit is paid in instalments.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s098",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Schäden müssen innerhalb von sieben Tagen gemeldet werden.",
+      "pause_after_ms": 1400,
+      "translation": "Repeat: Damage must be reported within seven days.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s099",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Nach einem Schaden haben Sie ein Sonderkündigungsrecht.",
+      "pause_after_ms": 1400,
+      "translation": "Repeat: After a claim you have a special right of termination.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s100",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The insurance covers damage that you cause to others.",
+      "pause_after_ms": 400,
+      "translation": "Say: The insurance covers damage that you cause to others.",
+      "answers": [
+        "Die Versicherung deckt Schäden, die Sie anderen zufügen"
+      ],
+      "answer_pause_ms": 4000
+    },
+    {
+      "id": "s101",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The contract may be terminated with three months' notice.",
+      "pause_after_ms": 400,
+      "translation": "Say: The contract may be terminated with three months' notice.",
+      "answers": [
+        "Der Vertrag kann mit drei Monaten Frist gekündigt werden"
+      ],
+      "answer_pause_ms": 4000
+    },
+    {
+      "id": "s102",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna hat jetzt einen klaren Überblick über Versicherungen und Vertragsbedingungen.",
+      "pause_after_ms": 800,
+      "translation": "Anna now has a clear overview of insurance and contract terms."
+    },
+    {
+      "id": "s103",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie Angebote vergleichen, Bedingungen verstehen und Vertragsfragen stellen.",
+      "pause_after_ms": 900,
+      "translation": "Well done. Now you can compare offers, understand conditions and ask contract questions."
+    },
+    {
+      "id": "s104",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Versicherungen vergleichen, Schäden melden, Vertragsklauseln prüfen und Bedingungen mit sofern formulieren. Bis zum nächsten Mal!",
+      "pause_after_ms": 1000,
+      "translation": "Today we learned: comparing insurance, reporting claims, checking contract clauses and formulating conditions with provided that. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_versicherung",
+      "de": "die Versicherung",
+      "en": "insurance",
+      "pos": "noun",
+      "example_de": "eine Versicherung abschließen",
+      "example_en": "take out insurance"
+    },
+    {
+      "id": "g_hausrat",
+      "de": "die Hausratversicherung",
+      "en": "household contents insurance",
+      "pos": "noun",
+      "example_de": "eine Hausratversicherung empfehlen",
+      "example_en": "recommend household contents insurance"
+    },
+    {
+      "id": "g_haftpflicht",
+      "de": "die Haftpflicht",
+      "en": "liability insurance",
+      "pos": "noun",
+      "example_de": "die Privathaftpflicht",
+      "example_en": "private liability insurance"
+    },
+    {
+      "id": "g_vertrag",
+      "de": "der Vertrag",
+      "en": "contract",
+      "pos": "noun",
+      "example_de": "einen Vertrag unterschreiben",
+      "example_en": "sign a contract"
+    },
+    {
+      "id": "g_mietvertrag",
+      "de": "der Mietvertrag",
+      "en": "tenancy agreement",
+      "pos": "noun",
+      "example_de": "Fragen zum Mietvertrag",
+      "example_en": "questions about the tenancy agreement"
+    },
+    {
+      "id": "g_kaution",
+      "de": "die Kaution",
+      "en": "deposit",
+      "pos": "noun",
+      "example_de": "eine Kaution von drei Monatsmieten",
+      "example_en": "a deposit of three months' rent"
+    },
+    {
+      "id": "g_selbstbeteiligung",
+      "de": "die Selbstbeteiligung",
+      "en": "deductible",
+      "pos": "noun",
+      "example_de": "eine Selbstbeteiligung von dreihundert Euro",
+      "example_en": "a deductible of three hundred euros"
+    },
+    {
+      "id": "g_schaden",
+      "de": "der Schaden",
+      "en": "damage",
+      "pos": "noun",
+      "example_de": "einen Schaden melden",
+      "example_en": "report damage"
+    },
+    {
+      "id": "g_deckung",
+      "de": "die Deckung",
+      "en": "cover",
+      "pos": "noun",
+      "example_de": "Schäden in der Deckung",
+      "example_en": "damage within cover"
+    },
+    {
+      "id": "g_klausel",
+      "de": "die Klausel",
+      "en": "clause",
+      "pos": "noun",
+      "example_de": "eine unwirksame Klausel",
+      "example_en": "an invalid clause"
+    },
+    {
+      "id": "g_kuendigungsfrist",
+      "de": "die Kündigungsfrist",
+      "en": "notice period",
+      "pos": "noun",
+      "example_de": "eine Kündigungsfrist von drei Monaten",
+      "example_en": "a notice period of three months"
+    },
+    {
+      "id": "g_nebenkosten",
+      "de": "die Nebenkosten",
+      "en": "ancillary costs",
+      "pos": "noun",
+      "example_de": "auf die Nebenkosten achten",
+      "example_en": "pay attention to the ancillary costs"
+    },
+    {
+      "id": "g_zustimmung",
+      "de": "die Zustimmung",
+      "en": "consent",
+      "pos": "noun",
+      "example_de": "die Zustimmung des Vermieters",
+      "example_en": "the landlord's consent"
+    },
+    {
+      "id": "g_vermieter",
+      "de": "der Vermieter",
+      "en": "landlord",
+      "pos": "noun",
+      "example_de": "der Vermieter verlangt eine Kaution",
+      "example_en": "the landlord requires a deposit"
+    },
+    {
+      "id": "g_zulaessig",
+      "de": "zulässig",
+      "en": "permissible",
+      "pos": "adjective",
+      "example_de": "Das ist zulässig.",
+      "example_en": "That is permissible."
+    },
+    {
+      "id": "g_sofern",
+      "de": "sofern",
+      "en": "provided that",
+      "pos": "conjunction",
+      "example_de": "sofern nichts anderes vereinbart wurde",
+      "example_en": "unless something else was agreed"
+    },
+    {
+      "id": "g_widerrufsrecht",
+      "de": "das Widerrufsrecht",
+      "en": "right of withdrawal",
+      "pos": "noun",
+      "example_de": "vierzehn Tage Widerrufsrecht",
+      "example_en": "a fourteen-day right of withdrawal"
+    },
+    {
+      "id": "g_sonderkuendigung",
+      "de": "das Sonderkündigungsrecht",
+      "en": "special right of termination",
+      "pos": "noun",
+      "example_de": "ein Sonderkündigungsrecht haben",
+      "example_en": "have a special right of termination"
+    },
+    {
+      "id": "g_elementar",
+      "de": "der Elementarschaden",
+      "en": "natural hazard damage",
+      "pos": "noun",
+      "example_de": "Schäden durch Elementarschäden",
+      "example_en": "damage from natural hazards"
+    },
+    {
+      "id": "g_wartezeit",
+      "de": "die Wartezeit",
+      "en": "waiting period",
+      "pos": "noun",
+      "example_de": "eine Wartezeit von zwei Wochen",
+      "example_en": "a waiting period of two weeks"
+    },
+    {
+      "id": "g_einbruch",
+      "de": "der Einbruch",
+      "en": "burglary",
+      "pos": "noun",
+      "example_de": "Schutz gegen Einbruch",
+      "example_en": "protection against burglary"
+    },
+    {
+      "id": "g_vereinbaren",
+      "de": "vereinbaren",
+      "en": "to agree",
+      "pos": "verb",
+      "example_de": "etwas anderes vereinbaren",
+      "example_en": "agree something else"
+    }
+  ]
+}

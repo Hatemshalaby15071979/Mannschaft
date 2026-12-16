@@ -1,0 +1,1615 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B2-04",
+  "level": "B2",
+  "title": {
+    "de": "Präsentation halten",
+    "en": "Giving a presentation"
+  },
+  "minutes": 20,
+  "scene": {
+    "setting_de": "Anna hält vor der Geschäftsführung eine Präsentation über die Einführung einer neuen Lernplattform. Tom stellt Rückfragen, und die Geschäftsführerin bewertet den Vorschlag.",
+    "setting_en": "Anna gives a presentation to the management about introducing a new learning platform. Tom asks follow-up questions, and the managing director evaluates the proposal.",
+    "register": "formal-professional",
+    "can_do_de": "Ich kann eine Präsentation klar gliedern, Zahlen erläutern, Argumente überzeugend darstellen, Rückfragen beantworten und einen Ausblick geben.",
+    "can_do_en": "I can structure a presentation clearly, explain figures, present arguments convincingly, answer follow-up questions and give an outlook.",
+    "situation_tags": [
+      "presentation",
+      "business",
+      "argumentation",
+      "questions"
+    ],
+    "grammar_focus": [
+      "passiv",
+      "nominalisierung",
+      "konnektoren",
+      "konjunktiv-zwei-fragen"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    },
+    {
+      "role": "chefin",
+      "voice": "de_older_f",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna steht im Konferenzraum vor der Geschäftsführung. Ihre Präsentation über die neue Lernplattform beginnt in wenigen Minuten.",
+      "translation": "Anna stands in the conference room in front of the management. Her presentation about the new learning platform starts in a few minutes.",
+      "pause_after_ms": 800,
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Guten Morgen, meine Damen und Herren. Vielen Dank, dass Sie sich Zeit nehmen.",
+      "translation": "Good morning, ladies and gentlemen. Thank you for taking the time.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_praesentation"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Mein Thema heute ist die Einführung einer neuen Lernplattform für unsere Weiterbildung.",
+      "translation": "My topic today is the introduction of a new learning platform for our professional development.",
+      "pause_after_ms": 800,
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Präsentation gliedere ich in drei Teile: Ausgangslage, Vorschlag und Ausblick.",
+      "translation": "I will structure the presentation into three parts: current situation, proposal and outlook.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_gliedern",
+        "g_ausblick"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sie dauert etwa zwanzig Minuten. Danach beantworte ich gern Ihre Rückfragen.",
+      "translation": "It lasts about twenty minutes. Afterwards I'll gladly answer your follow-up questions.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rueckfrage"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das Handout liegt für Sie bereit. Darin finden Sie die wichtigsten Zahlen.",
+      "translation": "The handout is ready for you. It contains the most important figures.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_handout"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Einstieg: Thema nennen, Ablauf ankündigen, Zeit nennen, Rückfragen anbieten. Das schafft Orientierung.",
+      "translation": "Introduction: name the topic, announce the structure, state the time, offer questions. That creates orientation.",
+      "pause_after_ms": 900,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s007"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Die Präsentation gliedere ich in drei Teile.",
+      "translation": "I will structure the presentation into three parts.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s008"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "In welche drei Teile gliedert Anna die Präsentation?",
+      "translation": "Into which three parts does Anna structure the presentation?",
+      "pause_after_ms": 400,
+      "answers": [
+        "Ausgangslage, Vorschlag und Ausblick",
+        "Ausgangslage, Vorschlag, Ausblick"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s009"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich beginne mit der Ausgangslage. Bisher lernen unsere Mitarbeiter mit veralteten Unterlagen.",
+      "translation": "I'll begin with the current situation. So far our employees learn with outdated materials.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_einstieg"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Grafik auf dieser Folie zeigt, wie viel Zeit für die Einarbeitung verloren geht.",
+      "translation": "The chart on this slide shows how much time is lost during onboarding.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_grafik",
+        "g_folie"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Im Durchschnitt sind es acht Stunden pro Monat und Person.",
+      "translation": "On average it is eight hours per month and person.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_statistik"
+      ],
+      "id": "s012"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Entschuldigung, darf ich an dieser Stelle nachfragen? Woher stammen die Zahlen?",
+      "translation": "Excuse me, may I ask a question at this point? Where do the figures come from?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_quelle"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gute Rückfrage. Die Zahlen stammen aus unserer Statistik des letzten Jahres. Die Quelle steht unten auf der Folie.",
+      "translation": "Good question. The figures come from our statistics from last year. The source is at the bottom of the slide.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_quelle",
+        "g_statistik",
+        "g_rueckfrage"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Vielen Dank. Und gilt das für alle Abteilungen?",
+      "translation": "Thank you. And does that apply to all departments?",
+      "pause_after_ms": 800,
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das gilt für die technischen Abteilungen. Im Vertrieb ist der Wert etwas niedriger.",
+      "translation": "That applies to the technical departments. In sales the figure is somewhat lower.",
+      "pause_after_ms": 900,
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Tabelle hier vergleicht die drei Abteilungen im Detail.",
+      "translation": "The table here compares the three departments in detail.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_tabelle"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Zahlen erläutern: Die Grafik zeigt … Im Durchschnitt … Die Quelle steht auf der Folie. Vergleiche mit: etwas niedriger, deutlich höher.",
+      "translation": "Explaining figures: the chart shows… On average… The source is on the slide. Compare with: somewhat lower, significantly higher.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s018"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie viel Zeit geht laut Grafik pro Monat verloren?",
+      "translation": "How much time is lost per month according to the chart?",
+      "pause_after_ms": 400,
+      "answers": [
+        "acht Stunden pro Monat und Person",
+        "8 Stunden"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kommen wir nun zum zweiten Teil, dem Vorschlag.",
+      "translation": "Now let's come to the second part, the proposal.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ueberleitung"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich möchte zwei Punkte hervorheben: die Inhalte und die Akzeptanz im Team.",
+      "translation": "I would like to emphasise two points: the content and acceptance in the team.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_hervorheben"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Erstens: Die Plattform bietet kurze Lerneinheiten für den Arbeitsalltag.",
+      "translation": "First: the platform offers short learning units for the working day.",
+      "pause_after_ms": 900,
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das Ziel ist nicht mehr Stoff, sondern regelmäßiges Lernen in kleinen Schritten.",
+      "translation": "The goal is not more material, but regular learning in small steps.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ziel"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Zweitens: Die Einführung wird durch kurze Schulungen begleitet.",
+      "translation": "Second: the introduction is accompanied by short training sessions.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_massnahme"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wurden die Mitarbeiter bereits gefragt, was sie brauchen?",
+      "translation": "Have the employees already been asked what they need?",
+      "pause_after_ms": 800,
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, eine Umfrage wurde im Frühjahr durchgeführt. Die Ergebnisse waren sehr aufschlussreich.",
+      "translation": "Yes, a survey was conducted in spring. The results were very informative.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_argument"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Zielgruppe sind vor allem neue Mitarbeiter und Teams mit wechselnden Aufgaben.",
+      "translation": "The target audience is above all new employees and teams with changing tasks.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_zielgruppe"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die größte Herausforderung ist die geringe Zeit der Teams im Alltag.",
+      "translation": "The biggest challenge is the teams' limited time in everyday work.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_herausforderung"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Deshalb schlagen wir eine Lösung vor: Lernen während der Arbeitszeit, maximal fünfzehn Minuten pro Tag.",
+      "translation": "That's why we propose a solution: learning during working hours, a maximum of fifteen minutes per day.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_loesung"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wäre es möglich, die Einführung zunächst in einer Abteilung zu testen?",
+      "translation": "Would it be possible to test the introduction in one department first?",
+      "pause_after_ms": 900,
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das wäre selbstverständlich möglich. Ein Probelauf von drei Monaten wäre sinnvoll.",
+      "translation": "That would of course be possible. A three-month trial would be sensible.",
+      "pause_after_ms": 900,
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "chefin",
+      "text": "Wie hoch sind die Kosten für diesen Probelauf?",
+      "translation": "How high are the costs for this trial?",
+      "pause_after_ms": 800,
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Kosten liegen bei etwa sechstausend Euro für die Pilotphase.",
+      "translation": "The costs are about six thousand euros for the pilot phase.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ressource"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das Risiko ist kalkulierbar, weil die Lizenz monatlich kündbar ist.",
+      "translation": "The risk is calculable because the licence can be cancelled monthly.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_risiko"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Der Nutzen überwiegt die Kosten deutlich: Wir sparen langfristig Einarbeitungszeit.",
+      "translation": "The benefit clearly outweighs the costs: in the long run we save onboarding time.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_nutzen"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Argumente aufbauen: Erstens … Zweitens … Deshalb schlagen wir vor … Der Nutzen überwiegt die Kosten. So wird ein Vorschlag nachvollziehbar.",
+      "translation": "Building arguments: first… second… therefore we propose… The benefit outweighs the costs. That makes a proposal comprehensible.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s036"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Der Nutzen überwiegt die Kosten deutlich.",
+      "translation": "The benefit clearly outweighs the costs.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s037"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist die größte Herausforderung bei der Einführung?",
+      "translation": "What is the biggest challenge in the introduction?",
+      "pause_after_ms": 400,
+      "answers": [
+        "die geringe Zeit der Teams",
+        "Zeitmangel"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s038"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie hoch sind die Kosten für die Pilotphase?",
+      "translation": "How high are the costs for the pilot phase?",
+      "pause_after_ms": 400,
+      "answers": [
+        "etwa sechstausend Euro",
+        "6000 Euro"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Der Zeitplan sieht vor, im Oktober zu starten und im Januar zu bewerten.",
+      "translation": "The schedule provides for starting in October and evaluating in January.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_zeitplan"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Prognose zeigt, dass sich die Investition nach zwei Jahren rechnet.",
+      "translation": "The forecast shows that the investment pays off after two years.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_prognose"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Maßnahmen werden regelmäßig überprüft.",
+      "translation": "The measures are reviewed regularly.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_massnahme"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Damit komme ich zur Zusammenfassung.",
+      "translation": "That brings me to the summary.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_zusammenfassung"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Drei Punkte sind mir wichtig: erstens die klaren Inhalte, zweitens die kurzen Einheiten, drittens die Begleitung durch Schulungen.",
+      "translation": "Three points matter to me: first the clear content, second the short units, third the support through training.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_these"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Anna nennt die drei wichtigsten Punkte und hält kurz inne.",
+      "translation": "Anna names the three most important points and pauses briefly.",
+      "pause_after_ms": 700,
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Meine Empfehlung lautet: Starten wir im Herbst mit einem Piloten in einer Abteilung.",
+      "translation": "My recommendation is: let's start in autumn with a pilot in one department.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_empfehlung"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Anna blickt in die Runde und spricht ihre Empfehlung aus.",
+      "translation": "Anna looks around the room and states her recommendation.",
+      "pause_after_ms": 700,
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Zum Schluss ein Ausblick: Wenn der Pilot erfolgreich ist, können wir die Plattform im nächsten Jahr auf alle Teams ausweiten.",
+      "translation": "Finally an outlook: if the pilot is successful, we can roll out the platform to all teams next year.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ausblick"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Vielen Dank für Ihre Aufmerksamkeit. Ich freue mich auf Ihre Fragen.",
+      "translation": "Thank you for your attention. I look forward to your questions.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_aufmerksamkeit"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Die Maßnahmen werden regelmäßig überprüft.",
+      "translation": "The measures are reviewed regularly.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s050"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Passiv in Präsentationen: Die Umfrage wurde durchgeführt. Die Maßnahmen werden überprüft. Das rückt die Sache in den Vordergrund.",
+      "translation": "Passive in presentations: the survey was conducted. The measures are reviewed. That puts the matter in the foreground.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s051"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was empfiehlt Anna zum Schluss?",
+      "translation": "What does Anna recommend at the end?",
+      "pause_after_ms": 400,
+      "answers": [
+        "einen Piloten in einer Abteilung im Herbst",
+        "einen Probelauf"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Vielen Dank für den klaren Überblick. Ich hätte noch eine Rückfrage zum Datenschutz.",
+      "translation": "Thank you for the clear overview. I would have one more question about data protection.",
+      "pause_after_ms": 900,
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Bitte. Welche Frage haben Sie zum Datenschutz?",
+      "translation": "Please. What is your question about data protection?",
+      "pause_after_ms": 700,
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wo werden die Lernfortschritte gespeichert? Sind sie für Vorgesetzte sichtbar?",
+      "translation": "Where is the learning progress stored? Is it visible to managers?",
+      "pause_after_ms": 900,
+      "id": "s055"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Daten werden auf europäischen Servern gespeichert. Vorgesetzte sehen nur zusammengefasste Ergebnisse, keine Einzeldaten.",
+      "translation": "The data is stored on European servers. Managers only see aggregated results, not individual data.",
+      "pause_after_ms": 1100,
+      "id": "s056"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Könnten Sie das schriftlich ergänzen?",
+      "translation": "Could you add that in writing?",
+      "pause_after_ms": 700,
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Selbstverständlich. Ich ergänze eine Folie zum Datenschutz und schicke sie Ihnen zu.",
+      "translation": "Of course. I'll add a slide on data protection and send it to you.",
+      "pause_after_ms": 900,
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "chefin",
+      "text": "Wie wollen Sie den Erfolg messen?",
+      "translation": "How do you want to measure success?",
+      "pause_after_ms": 700,
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wir messen drei Werte: die Nutzung, den Lernfortschritt und die Zufriedenheit der Teams.",
+      "translation": "We measure three values: usage, learning progress and team satisfaction.",
+      "pause_after_ms": 900,
+      "id": "s060"
+    },
+    {
+      "type": "line",
+      "speaker": "chefin",
+      "text": "Und wer ist für die Umsetzung verantwortlich?",
+      "translation": "And who is responsible for implementation?",
+      "pause_after_ms": 700,
+      "id": "s061"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Projektleitung liegt bei mir. Die Schulungen übernimmt das Trainerteam.",
+      "translation": "I am leading the project. The training team takes over the training sessions.",
+      "pause_after_ms": 900,
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "chefin",
+      "text": "Das klingt gut durchdacht. Eine Frage noch: Was passiert, wenn der Pilot nicht funktioniert?",
+      "translation": "That sounds well thought out. One more question: what happens if the pilot doesn't work?",
+      "pause_after_ms": 900,
+      "id": "s063"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann brechen wir nach drei Monaten ab und prüfen Alternativen. Der Verlust bleibt überschaubar.",
+      "translation": "Then we stop after three months and examine alternatives. The loss remains manageable.",
+      "pause_after_ms": 1000,
+      "id": "s064"
+    },
+    {
+      "type": "line",
+      "speaker": "chefin",
+      "text": "Danke. Ich finde den Vorschlag überzeugend. Wir entscheiden nächste Woche.",
+      "translation": "Thanks. I find the proposal convincing. We'll decide next week.",
+      "pause_after_ms": 900,
+      "id": "s065"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Rückfragen beantworten: Gute Frage. / Danke für die Rückfrage. / Das ist eine berechtigte Frage. / Selbstverständlich. / Ich ergänze das gern.",
+      "translation": "Answering follow-up questions: Good question. / Thank you for the question. / That is a justified question. / Of course. / I'll gladly add that.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s066"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Konjunktiv II für höfliche Fragen: Wäre es möglich, dass …? Könnten Sie …? Ich hätte noch eine Frage.",
+      "translation": "Subjunctive II for polite questions: Would it be possible that…? Could you…? I would have one more question.",
+      "pause_after_ms": 900,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s067"
+    },
+    {
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Wäre es möglich, die Einführung zunächst zu testen?",
+      "translation": "Would it be possible to test the introduction first?",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s068"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Präsentation gliedere ich in drei Teile.",
+      "translation": "Repeat: I will structure the presentation into three parts.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s069"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Grafik zeigt die Entwicklung der letzten Jahre.",
+      "translation": "Repeat: The chart shows the development of recent years.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s070"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Der Nutzen überwiegt die Kosten deutlich.",
+      "translation": "Repeat: The benefit clearly outweighs the costs.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s071"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wäre es möglich, die Einführung zunächst zu testen?",
+      "translation": "Repeat: Would it be possible to test the introduction first?",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s072"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: First I would like to emphasise two points.",
+      "translation": "Say: First I would like to emphasise two points.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Zunächst möchte ich zwei Punkte hervorheben"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s073"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie höflich: Could you explain the chart briefly?",
+      "translation": "Say politely: Could you explain the chart briefly?",
+      "pause_after_ms": 400,
+      "answers": [
+        "Könnten Sie die Grafik kurz erläutern"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s074"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei Teile einer Präsentation.",
+      "translation": "Name three parts of a presentation.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Einstieg, Hauptteil und Schluss",
+        "Einleitung, Hauptteil, Schluss"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s075"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie lautet der Schlusssatz einer Präsentation?",
+      "translation": "What is a typical closing sentence of a presentation?",
+      "pause_after_ms": 400,
+      "answers": [
+        "Vielen Dank für Ihre Aufmerksamkeit. Ich freue mich auf Ihre Fragen.",
+        "Vielen Dank für Ihre Aufmerksamkeit"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s076"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Anna hat die Präsentation erfolgreich gehalten und alle Rückfragen souverän beantwortet.",
+      "translation": "Anna has successfully given the presentation and confidently answered all follow-up questions.",
+      "pause_after_ms": 700,
+      "id": "s077"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Präsentation",
+      "translation": "the presentation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_praesentation"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Vortrag",
+      "translation": "the talk",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vortrag"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gliederung",
+      "translation": "the structure",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_gliederung"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Folie",
+      "translation": "the slide",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_folie"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Einstieg",
+      "translation": "the introduction",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_einstieg"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Hauptteil",
+      "translation": "the main part",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hauptteil"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Schluss",
+      "translation": "the conclusion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_schluss"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Handout",
+      "translation": "the handout",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_handout"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die These",
+      "translation": "the thesis",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_these"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Argument",
+      "translation": "the argument",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_argument"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Ziel",
+      "translation": "the goal",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ziel"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Zielgruppe",
+      "translation": "the target audience",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zielgruppe"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Zeitrahmen",
+      "translation": "the time frame",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zeitrahmen"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Überleitung",
+      "translation": "the transition",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ueberleitung"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Zusammenfassung",
+      "translation": "the summary",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zusammenfassung"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Rückfrage",
+      "translation": "the follow-up question",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rueckfrage"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Diskussion",
+      "translation": "the discussion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_diskussion"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Quelle",
+      "translation": "the source",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_quelle"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Grafik",
+      "translation": "the chart",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_grafik"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Tabelle",
+      "translation": "the table",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_tabelle"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Statistik",
+      "translation": "the statistics",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_statistik"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Prognose",
+      "translation": "the forecast",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_prognose"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Maßnahme",
+      "translation": "the measure",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_massnahme"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Empfehlung",
+      "translation": "the recommendation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_empfehlung"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Ausblick",
+      "translation": "the outlook",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ausblick"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Nutzen",
+      "translation": "the benefit",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_nutzen"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Herausforderung",
+      "translation": "the challenge",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_herausforderung"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Lösung",
+      "translation": "the solution",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_loesung"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Zeitplan",
+      "translation": "the schedule",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zeitplan"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Ressource",
+      "translation": "the resource",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ressource"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Risiko",
+      "translation": "the risk",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_risiko"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "überzeugen",
+      "translation": "to convince",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ueberzeugen"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "erläutern",
+      "translation": "to explain",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_erlaeutern"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "darstellen",
+      "translation": "to present",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_darstellen"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "hervorheben",
+      "translation": "to emphasise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hervorheben"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "zusammenfassen",
+      "translation": "to summarise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zusammenfassen"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "gliedern",
+      "translation": "to structure",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_gliedern"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Blickkontakt",
+      "translation": "eye contact",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_blickkontakt"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Körpersprache",
+      "translation": "body language",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_koerpersprache"
+      ],
+      "id": "s116"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Aufmerksamkeit",
+      "translation": "attention",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_aufmerksamkeit"
+      ],
+      "id": "s117"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie eine Präsentation strukturieren, Argumente überzeugend darstellen und Rückfragen sicher beantworten.",
+      "translation": "Well done. Now you can structure a presentation, present arguments convincingly and answer follow-up questions confidently.",
+      "pause_after_ms": 900,
+      "id": "s118"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: eine Präsentation gliedern, Grafiken und Zahlen erläutern, Argumente aufbauen, das Passiv nutzen, höflich nachfragen und Rückfragen beantworten. Bis zum nächsten Mal!",
+      "translation": "Today we learned: structuring a presentation, explaining charts and figures, building arguments, using the passive, asking politely and answering follow-up questions. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s119"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_praesentation",
+      "de": "die Präsentation",
+      "en": "the presentation",
+      "pos": "noun",
+      "example_de": "Die Präsentation dauert zwanzig Minuten.",
+      "example_en": "The presentation lasts twenty minutes."
+    },
+    {
+      "id": "g_vortrag",
+      "de": "der Vortrag",
+      "en": "the talk",
+      "pos": "noun",
+      "example_de": "Der Vortrag hat drei Teile.",
+      "example_en": "The talk has three parts."
+    },
+    {
+      "id": "g_gliederung",
+      "de": "die Gliederung",
+      "en": "the structure",
+      "pos": "noun",
+      "example_de": "Die Gliederung steht auf der ersten Folie.",
+      "example_en": "The structure is on the first slide."
+    },
+    {
+      "id": "g_folie",
+      "de": "die Folie",
+      "en": "the slide",
+      "pos": "noun",
+      "example_de": "Diese Folie zeigt die Grafik.",
+      "example_en": "This slide shows the chart."
+    },
+    {
+      "id": "g_einstieg",
+      "de": "der Einstieg",
+      "en": "the introduction",
+      "pos": "noun",
+      "example_de": "Der Einstieg gelingt mit einer Frage.",
+      "example_en": "The introduction works with a question."
+    },
+    {
+      "id": "g_hauptteil",
+      "de": "der Hauptteil",
+      "en": "the main part",
+      "pos": "noun",
+      "example_de": "Im Hauptteil nenne ich drei Argumente.",
+      "example_en": "In the main part I name three arguments."
+    },
+    {
+      "id": "g_schluss",
+      "de": "der Schluss",
+      "en": "the conclusion",
+      "pos": "noun",
+      "example_de": "Am Schluss fasse ich zusammen.",
+      "example_en": "At the end I summarise."
+    },
+    {
+      "id": "g_handout",
+      "de": "das Handout",
+      "en": "the handout",
+      "pos": "noun",
+      "example_de": "Ich verteile am Anfang das Handout.",
+      "example_en": "I hand out the handout at the start."
+    },
+    {
+      "id": "g_these",
+      "de": "die These",
+      "en": "the thesis",
+      "pos": "noun",
+      "example_de": "Meine These ist klar formuliert.",
+      "example_en": "My thesis is clearly formulated."
+    },
+    {
+      "id": "g_argument",
+      "de": "das Argument",
+      "en": "the argument",
+      "pos": "noun",
+      "example_de": "Das stärkste Argument kommt zuerst.",
+      "example_en": "The strongest argument comes first."
+    },
+    {
+      "id": "g_ziel",
+      "de": "das Ziel",
+      "en": "the goal",
+      "pos": "noun",
+      "example_de": "Das Ziel der Präsentation ist ein Beschluss.",
+      "example_en": "The goal of the presentation is a decision."
+    },
+    {
+      "id": "g_zielgruppe",
+      "de": "die Zielgruppe",
+      "en": "the target audience",
+      "pos": "noun",
+      "example_de": "Die Zielgruppe sind die Entscheider.",
+      "example_en": "The target audience are the decision-makers."
+    },
+    {
+      "id": "g_zeitrahmen",
+      "de": "der Zeitrahmen",
+      "en": "the time frame",
+      "pos": "noun",
+      "example_de": "Der Zeitrahmen beträgt zwanzig Minuten.",
+      "example_en": "The time frame is twenty minutes."
+    },
+    {
+      "id": "g_ueberleitung",
+      "de": "die Überleitung",
+      "en": "the transition",
+      "pos": "noun",
+      "example_de": "Die Überleitung führt zum zweiten Punkt.",
+      "example_en": "The transition leads to the second point."
+    },
+    {
+      "id": "g_zusammenfassung",
+      "de": "die Zusammenfassung",
+      "en": "the summary",
+      "pos": "noun",
+      "example_de": "Die Zusammenfassung steht auf der letzten Folie.",
+      "example_en": "The summary is on the last slide."
+    },
+    {
+      "id": "g_rueckfrage",
+      "de": "die Rückfrage",
+      "en": "the follow-up question",
+      "pos": "noun",
+      "example_de": "Danke für die Rückfrage.",
+      "example_en": "Thank you for the follow-up question."
+    },
+    {
+      "id": "g_diskussion",
+      "de": "die Diskussion",
+      "en": "the discussion",
+      "pos": "noun",
+      "example_de": "Nach dem Vortrag beginnt die Diskussion.",
+      "example_en": "After the talk the discussion begins."
+    },
+    {
+      "id": "g_quelle",
+      "de": "die Quelle",
+      "en": "the source",
+      "pos": "noun",
+      "example_de": "Die Quelle steht unter der Grafik.",
+      "example_en": "The source is below the chart."
+    },
+    {
+      "id": "g_grafik",
+      "de": "die Grafik",
+      "en": "the chart",
+      "pos": "noun",
+      "example_de": "Die Grafik zeigt den Anstieg.",
+      "example_en": "The chart shows the increase."
+    },
+    {
+      "id": "g_tabelle",
+      "de": "die Tabelle",
+      "en": "the table",
+      "pos": "noun",
+      "example_de": "Die Tabelle vergleicht die Kosten.",
+      "example_en": "The table compares the costs."
+    },
+    {
+      "id": "g_statistik",
+      "de": "die Statistik",
+      "en": "the statistics",
+      "pos": "noun",
+      "example_de": "Die Statistik ist aktuell.",
+      "example_en": "The statistics are current."
+    },
+    {
+      "id": "g_prognose",
+      "de": "die Prognose",
+      "en": "the forecast",
+      "pos": "noun",
+      "example_de": "Die Prognose reicht bis 2028.",
+      "example_en": "The forecast goes up to 2028."
+    },
+    {
+      "id": "g_massnahme",
+      "de": "die Maßnahme",
+      "en": "the measure",
+      "pos": "noun",
+      "example_de": "Wir empfehlen drei Maßnahmen.",
+      "example_en": "We recommend three measures."
+    },
+    {
+      "id": "g_empfehlung",
+      "de": "die Empfehlung",
+      "en": "the recommendation",
+      "pos": "noun",
+      "example_de": "Meine Empfehlung lautet: starten wir im Herbst.",
+      "example_en": "My recommendation is: let's start in autumn."
+    },
+    {
+      "id": "g_ausblick",
+      "de": "der Ausblick",
+      "en": "the outlook",
+      "pos": "noun",
+      "example_de": "Zum Schluss gebe ich einen Ausblick.",
+      "example_en": "At the end I give an outlook."
+    },
+    {
+      "id": "g_nutzen",
+      "de": "der Nutzen",
+      "en": "the benefit",
+      "pos": "noun",
+      "example_de": "Der Nutzen überwiegt die Kosten.",
+      "example_en": "The benefit outweighs the costs."
+    },
+    {
+      "id": "g_herausforderung",
+      "de": "die Herausforderung",
+      "en": "the challenge",
+      "pos": "noun",
+      "example_de": "Die größte Herausforderung ist die Zeit.",
+      "example_en": "The biggest challenge is time."
+    },
+    {
+      "id": "g_loesung",
+      "de": "die Lösung",
+      "en": "the solution",
+      "pos": "noun",
+      "example_de": "Wir schlagen eine Lösung vor.",
+      "example_en": "We propose a solution."
+    },
+    {
+      "id": "g_zeitplan",
+      "de": "der Zeitplan",
+      "en": "the schedule",
+      "pos": "noun",
+      "example_de": "Der Zeitplan ist realistisch.",
+      "example_en": "The schedule is realistic."
+    },
+    {
+      "id": "g_ressource",
+      "de": "die Ressource",
+      "en": "the resource",
+      "pos": "noun",
+      "example_de": "Wir brauchen zwei zusätzliche Ressourcen.",
+      "example_en": "We need two additional resources."
+    },
+    {
+      "id": "g_risiko",
+      "de": "das Risiko",
+      "en": "the risk",
+      "pos": "noun",
+      "example_de": "Das Risiko ist kalkulierbar.",
+      "example_en": "The risk is calculable."
+    },
+    {
+      "id": "g_ueberzeugen",
+      "de": "überzeugen",
+      "en": "to convince",
+      "pos": "verb",
+      "example_de": "Die Zahlen überzeugen das Publikum.",
+      "example_en": "The numbers convince the audience."
+    },
+    {
+      "id": "g_erlaeutern",
+      "de": "erläutern",
+      "en": "to explain",
+      "pos": "verb",
+      "example_de": "Ich erläutere die Grafik kurz.",
+      "example_en": "I briefly explain the chart."
+    },
+    {
+      "id": "g_darstellen",
+      "de": "darstellen",
+      "en": "to present",
+      "pos": "verb",
+      "example_de": "Die Folie stellt den Ablauf dar.",
+      "example_en": "The slide presents the process."
+    },
+    {
+      "id": "g_hervorheben",
+      "de": "hervorheben",
+      "en": "to emphasise",
+      "pos": "verb",
+      "example_de": "Ich möchte zwei Punkte hervorheben.",
+      "example_en": "I would like to emphasise two points."
+    },
+    {
+      "id": "g_zusammenfassen",
+      "de": "zusammenfassen",
+      "en": "to summarise",
+      "pos": "verb",
+      "example_de": "Ich fasse die Ergebnisse zusammen.",
+      "example_en": "I summarise the results."
+    },
+    {
+      "id": "g_gliedern",
+      "de": "gliedern",
+      "en": "to structure",
+      "pos": "verb",
+      "example_de": "Ich gliedere den Vortrag in drei Teile.",
+      "example_en": "I structure the talk into three parts."
+    },
+    {
+      "id": "g_blickkontakt",
+      "de": "der Blickkontakt",
+      "en": "eye contact",
+      "pos": "noun",
+      "example_de": "Blickkontakt ist wichtig für die Wirkung.",
+      "example_en": "Eye contact is important for the impact."
+    },
+    {
+      "id": "g_koerpersprache",
+      "de": "die Körpersprache",
+      "en": "body language",
+      "pos": "noun",
+      "example_de": "Die Körpersprache wirkt ruhig.",
+      "example_en": "The body language comes across as calm."
+    },
+    {
+      "id": "g_aufmerksamkeit",
+      "de": "die Aufmerksamkeit",
+      "en": "attention",
+      "pos": "noun",
+      "example_de": "Die Frage weckt Aufmerksamkeit.",
+      "example_en": "The question attracts attention."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1200,
+    "version": 1
+  }
+}

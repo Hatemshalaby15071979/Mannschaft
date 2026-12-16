@@ -1,0 +1,1570 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B2-12",
+  "level": "B2",
+  "title": {
+    "de": "Argumentation und Wiederholung",
+    "en": "Argumentation and review"
+  },
+  "minutes": 20,
+  "scene": {
+    "setting_de": "In der Firma von Anna und Tom findet eine Teamdebatte statt: Soll die Belegschaft die Vier-Tage-Woche testen? Anna vertritt die Pro-Seite, Tom die Contra-Seite, Frau Klein moderiert. Danach wiederholen die drei die wichtigsten Themen aus B2.",
+    "setting_en": "A team debate takes place at Anna and Tom's company: should the staff trial a four-day week? Anna argues the pro side, Tom the contra side, Ms Klein moderates. Afterwards the three review the most important B2 topics.",
+    "register": "discussion",
+    "can_do_de": "Ich kann Thesen mit Argumenten und Beispielen begründen, Gegenargumente entkräften, Vor- und Nachteile abwägen und ein Fazit ziehen.",
+    "can_do_en": "I can justify theses with arguments and examples, rebut counterarguments, weigh up advantages and disadvantages and draw a conclusion.",
+    "situation_tags": [
+      "argumentation",
+      "debate",
+      "workplace",
+      "review"
+    ],
+    "grammar_focus": [
+      "konnektoren",
+      "konjunktiv-zwei",
+      "passiv",
+      "vergleiche"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    },
+    {
+      "role": "klein",
+      "voice": "de_older_f",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Im Konferenzraum der Firma diskutiert das Team über die Vier-Tage-Woche. Anna hat die Pro-Seite vorbereitet, Tom die Contra-Seite. Frau Klein moderiert die Debatte.",
+      "translation": "In the company's conference room the team is discussing the four-day week. Anna has prepared the pro side, Tom the contra side. Ms Klein moderates the debate.",
+      "pause_after_ms": 800,
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Willkommen zur Teamdebatte. Die These lautet: Unsere Firma sollte die Vier-Tage-Woche bei gleichem Gehalt testen. Anna beginnt.",
+      "translation": "Welcome to the team debate. The thesis is: our company should trial a four-day week with the same salary. Anna starts.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_arg_these"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Vielen Dank. Meine These lautet: Mehr Erholung macht uns produktiver. Ich habe drei Argumente dafür.",
+      "translation": "Thank you very much. My thesis is: more recovery makes us more productive. I have three arguments for this.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_arg_these",
+        "g_arg_argument",
+        "g_arg_produktiv"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Erstens: Eine aktuelle Studie belegt, dass Teams mit vier Arbeitstagen konzentrierter arbeiten. Die Quelle ist eine Untersuchung aus Island.",
+      "translation": "Firstly: a recent study proves that teams with four working days work in a more focused way. The source is a study from Iceland.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_arg_studie",
+        "g_arg_quelle",
+        "g_arg_beweis"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Zweitens: Die Vereinbarkeit von Beruf und Familie wird besser. Eltern haben mehr Zeit für ihre Kinder.",
+      "translation": "Secondly: the compatibility of work and family improves. Parents have more time for their children.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_arg_vereinbarkeit",
+        "g_arg_vorteil"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Drittens: Kürzere Meetings machen uns effizienter. Wir verlieren weniger Zeit mit langen Sitzungen.",
+      "translation": "Thirdly: shorter meetings make us more efficient. We waste less time on long meetings.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_arg_effizient"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Eine Argumentation aufbauen: These nennen – Argumente ordnen (erstens, zweitens, drittens) – Beispiele und Belege geben – Fazit ziehen.",
+      "translation": "Building an argumentation: state the thesis – order arguments (firstly, secondly, thirdly) – give examples and evidence – draw a conclusion.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Danke, Anna. Tom, wie lautet Ihre Position?",
+      "translation": "Thank you, Anna. Tom, what is your position?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_standpunkt"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich habe einen Einwand gegen die These. Mein Gegenargument: Für Kunden sind wir dann einen Tag nicht erreichbar.",
+      "translation": "I have an objection to the thesis. My counterargument: for customers we would be unavailable one day.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_arg_einwand",
+        "g_arg_these",
+        "g_arg_gegenargument"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Außerdem ist die Studie aus Island nicht ohne Weiteres auf unsere Branche übertragbar. Die Statistik zeigt zudem, dass viele Firmen das Modell wieder abgeschafft haben.",
+      "translation": "Besides, the Icelandic study cannot simply be transferred to our sector. The statistics also show that many companies have abolished the model again.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_arg_studie",
+        "g_arg_statistik",
+        "g_arg_einwand"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Kurzfristig steigt der Druck: Wir müssten dieselbe Arbeit in vier Tagen schaffen. Das ist ein Risiko für unsere Qualität.",
+      "translation": "In the short term the pressure rises: we would have to do the same work in four days. That is a risk to our quality.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_arg_kurzfristig",
+        "g_arg_risiko",
+        "g_arg_nachteil"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist ein stichhaltiger Einwand. Aber die Studie zeigt, dass die Qualität nach einer Übergangsphase nicht gesunken ist.",
+      "translation": "That is a sound objection. But the study shows that quality did not fall after a transition phase.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_arg_stichhaltig",
+        "g_arg_einwand",
+        "g_arg_studie"
+      ],
+      "id": "s012"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und zum Kundenkontakt: Wir könnten die Teams so aufteilen, dass montags und freitags weiterhin jemand erreichbar ist.",
+      "translation": "And on customer contact: we could divide the teams so that someone is still reachable on Mondays and Fridays.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_arg_gegenargument"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das klingt in der Theorie gut. Aber die Statistik ist eben nicht übertrieben: Viele Firmen unterschätzen den Koordinationsaufwand.",
+      "translation": "That sounds good in theory. But the statistics are not exaggerated: many companies underestimate the coordination effort.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_arg_statistik",
+        "g_arg_uebertrieben"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Lassen Sie uns sachlich bleiben und die Argumente ordnen. Anna, was ist Ihr stärkstes Argument?",
+      "translation": "Let's stay objective and order the arguments. Anna, what is your strongest argument?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_arg_sachlich",
+        "g_arg_argument"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Mein stärkstes Argument ist die Produktivität. Sie ist langfristig entscheidend, nicht der kurzfristige Aufwand.",
+      "translation": "My strongest argument is productivity. It is decisive in the long term, not the short-term effort.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_arg_argument",
+        "g_arg_produktiv",
+        "g_arg_langfristig"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Pro-Argumente nennt Anna?",
+      "translation": "Which three pro arguments does Anna name?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_arg_argument"
+      ],
+      "answers": [
+        "Produktivität durch Erholung, bessere Vereinbarkeit von Beruf und Familie, kürzere Meetings machen effizienter"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s017"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Mehr Erholung macht uns produktiver.",
+      "translation": "More recovery makes us more productive.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich finde, Anna überzeugt mich teilweise. Aber ich bin noch nicht überzeugt, dass wir gleich viel Gehalt für weniger Tage zahlen sollten.",
+      "translation": "I find Anna convinces me partially. But I am not yet convinced that we should pay the same salary for fewer days.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_arg_ueberzeugen"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist ein fairer Punkt. Das Gehalt bleibt gleich, weil die Arbeitsleistung gleich bleibt – die Studie belegt, dass die Ausgabe nicht sinkt.",
+      "translation": "That is a fair point. The salary stays the same because the output stays the same – the study proves that the output does not fall.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_arg_beweis",
+        "g_arg_studie"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Bitte vermeiden Sie persönliche Angriffe. Wir bewerten nur Argumente. Tom, welcher Einwand ist Ihnen bis jetzt am wichtigsten?",
+      "translation": "Please avoid personal attacks. We only evaluate arguments. Tom, which objection is most important to you so far?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_arg_persoenlich",
+        "g_arg_einwand"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Der Koordinationsaufwand. Er ist das größte Risiko. Aber ich verstehe Annas Punkt zur Produktivität.",
+      "translation": "The coordination effort. It is the biggest risk. But I understand Anna's point about productivity.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_arg_risiko",
+        "g_arg_einwand"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Deshalb schlage ich kein endgültiges Modell vor, sondern einen Test: sechs Monate, ein Team, mit klaren Zahlen.",
+      "translation": "That is why I propose not a final model but a trial: six months, one team, with clear figures.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_arg_chance"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Das klingt nach einem Kompromiss. Ein kurzfristiger Versuch, der die langfristige Entscheidung vorbereitet.",
+      "translation": "That sounds like a compromise. A short-term trial that prepares the long-term decision.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_arg_kompromiss",
+        "g_arg_kurzfristig",
+        "g_arg_langfristig",
+        "g_arg_entscheidung"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Einen Test würde ich unterstützen, wenn wir die Folgen genau messen: Krankheitstage, Kundenreaktionen und Überstunden.",
+      "translation": "I would support a trial if we measure the consequences precisely: sick days, customer reactions and overtime.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_arg_folge"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Gut. Lassen Sie uns die Argumente abwägen. Vorteile: Produktivität, Erholung, Vereinbarkeit. Nachteile: Erreichbarkeit, Koordination, kurzfristiger Druck.",
+      "translation": "Good. Let's weigh up the arguments. Advantages: productivity, recovery, compatibility. Disadvantages: availability, coordination, short-term pressure.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_arg_abwaegen",
+        "g_arg_vorteil",
+        "g_arg_nachteil"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Argumentieren mit Struktur: These – Argument – Beispiel/Beleg – Gegenargument – Entgegnung – Fazit. Formulierungen: Erstens …, zweitens …; Ein Einwand ist …; Dagegen spricht …; Deshalb schlage ich vor …",
+      "translation": "Arguing with structure: thesis – argument – example/evidence – counterargument – rebuttal – conclusion. Phrases: Firstly…, secondly…; One objection is…; Against that…; Therefore I suggest…",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s027"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie möchte Anna die These testen?",
+      "translation": "How does Anna want to test the thesis?",
+      "pause_after_ms": 400,
+      "answers": [
+        "mit einem Test: sechs Monate, ein Team, mit klaren Zahlen"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Gibt es eine Mehrheit für einen sechsmonatigen Test? Wir stimmen ab.",
+      "translation": "Is there a majority for a six-month trial? We will vote.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_mehrheit",
+        "g_arg_abstimmung"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich stimme dafür. Ein Test ist eine Chance, nicht ein Risiko.",
+      "translation": "I vote in favour. A trial is an opportunity, not a risk.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_arg_chance",
+        "g_arg_abstimmung"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich enthalte mich. Ich sehe noch zu viele offene Fragen.",
+      "translation": "I abstain. I still see too many open questions.",
+      "pause_after_ms": 700,
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Das Ergebnis: Sechs von acht sind dafür, zwei enthalten sich. Der Test wird beschlossen.",
+      "translation": "The result: six out of eight are in favour, two abstain. The trial is approved.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_abstimmung",
+        "g_arg_mehrheit",
+        "g_arg_entscheidung"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Die Minderheit wird ernst genommen. Tom, Sie leiten die Auswertung der Zahlen.",
+      "translation": "The minority is taken seriously. Tom, you will lead the evaluation of the figures.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_minderheit"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Einverstanden. Dann haben wir am Ende ein gemeinsames Fazit auf Datenbasis.",
+      "translation": "Agreed. Then in the end we will have a joint conclusion based on data.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_fazit",
+        "g_arg_konsens"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist ein Konsens, mit dem alle leben können. Danke, Tom, für die faire Diskussion.",
+      "translation": "That is a consensus everyone can live with. Thanks, Tom, for the fair discussion.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_konsens",
+        "g_arg_meinung"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Ich sehe noch zu viele offene Fragen.",
+      "translation": "I still see too many open questions.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s036"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie lautet das Abstimmungsergebnis?",
+      "translation": "What is the result of the vote?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_arg_abstimmung"
+      ],
+      "answers": [
+        "sechs von acht dafür, zwei enthalten sich"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s037"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Nach der Debatte setzen sich Anna, Tom und Frau Klein zusammen. Sie wiederholen die wichtigsten Themen und Redemittel aus dem B2-Niveau.",
+      "translation": "After the debate Anna, Tom and Ms Klein sit together. They review the most important topics and phrases from the B2 level.",
+      "pause_after_ms": 800,
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Bevor wir Schluss machen: Was haben Sie in diesem Niveau gelernt? Anna?",
+      "translation": "Before we finish: what have you learned at this level? Anna?",
+      "pause_after_ms": 800,
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich kann präsentieren, Beschwerden bearbeiten, mich bewerben und eine Studie beschreiben. Außerdem habe ich über Datenschutz und Kultur gesprochen.",
+      "translation": "I can give presentations, handle complaints, apply for jobs and describe a study. I have also talked about data protection and culture.",
+      "pause_after_ms": 1100,
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und ich kann Berichte und Protokolle schreiben sowie in einer Mediation vermitteln. Das Passiv und der Konjunktiv II waren dabei sehr nützlich.",
+      "translation": "And I can write reports and minutes and mediate in a conflict. The passive and the subjunctive II were very useful here.",
+      "pause_after_ms": 1100,
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Nennen Sie ein Beispiel für das Passiv aus dem Büroalltag.",
+      "translation": "Give an example of the passive from everyday office life.",
+      "pause_after_ms": 700,
+      "id": "s042"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Reklamation wird weitergeleitet. Die Daten werden verschlüsselt. Das Protokoll wird unterschrieben.",
+      "translation": "The complaint is forwarded. The data are encrypted. The minutes are signed.",
+      "pause_after_ms": 900,
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Sehr gut. Und ein Beispiel für den Konjunktiv II?",
+      "translation": "Very good. And an example of the subjunctive II?",
+      "pause_after_ms": 700,
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Könnten Sie mir sagen, in welcher Spanne sich das Gehalt bewegt? Wäre ein Preisnachlass akzeptabel?",
+      "translation": "Could you tell me what range the salary is in? Would a price reduction be acceptable?",
+      "pause_after_ms": 900,
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Perfekt. Höfliche Fragen klingen mit dem Konjunktiv II deutlich professioneller.",
+      "translation": "Perfect. Polite questions sound much more professional with the subjunctive II.",
+      "pause_after_ms": 800,
+      "id": "s046"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "B2-Wiederholung: Präsentation, Kundenbeschwerde, Bewerbung, Wissenschaft, Datenschutz, Kultur, Mediation, Bericht und Argumentation. Grammatik: Passiv, Konjunktiv II, Konnektoren, indirekte Fragen.",
+      "translation": "B2 review: presentation, customer complaint, application, science, data protection, culture, mediation, report and argumentation. Grammar: passive, subjunctive II, connectors, indirect questions.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s047"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei Grammatikthemen aus B2.",
+      "translation": "Name three grammar topics from B2.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Passiv, Konjunktiv II, Konnektoren, indirekte Fragen, Vergleiche"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Zum Schluss eine kleine Übung: Formulieren Sie ein Gegenargument höflich.",
+      "translation": "Finally a small exercise: formulate a counterargument politely.",
+      "pause_after_ms": 800,
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich verstehe Ihren Punkt, aber ich sehe das Risiko, dass die Qualität sinkt.",
+      "translation": "I understand your point, but I see the risk that quality will fall.",
+      "pause_after_ms": 900,
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist ein guter Einwand. Dürfte ich ergänzen, dass wir die Qualität messen können?",
+      "translation": "That is a good objection. Might I add that we can measure the quality?",
+      "pause_after_ms": 900,
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Ausgezeichnet. So bleibt eine Diskussion sachlich und respektvoll.",
+      "translation": "Excellent. That keeps a discussion objective and respectful.",
+      "pause_after_ms": 800,
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Vielen Dank für die Moderation, Frau Klein. Die Debatte hat mir geholfen, meine Meinung klarer zu begründen.",
+      "translation": "Thank you for moderating, Ms Klein. The debate helped me justify my opinion more clearly.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_arg_meinung",
+        "g_arg_begruendung"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Mir auch. Ich habe meine Position geändert, ohne mein Gesicht zu verlieren.",
+      "translation": "Me too. I changed my position without losing face.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_standpunkt"
+      ],
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Genau das ist das Ziel einer guten Argumentation. Dann machen wir Schluss für heute.",
+      "translation": "That is exactly the goal of good argumentation. Then let's finish for today.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_argument"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Anna und Tom haben nicht nur die Debatte gemeistert, sondern auch ihr B2-Wissen wiederholt. Damit ist das B2-Niveau abgeschlossen.",
+      "translation": "Anna and Tom have not only mastered the debate but also reviewed their B2 knowledge. That completes the B2 level.",
+      "pause_after_ms": 900,
+      "id": "s056"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist das Ziel einer guten Argumentation laut Frau Klein?",
+      "translation": "What is the goal of good argumentation according to Ms Klein?",
+      "pause_after_ms": 400,
+      "answers": [
+        "sachlich und respektvoll diskutieren und die eigene Meinung klarer begründen"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s057"
+    },
+    {
+      "type": "echo",
+      "speaker": "klein",
+      "text": "Das ist ein stichhaltiges Argument.",
+      "translation": "That is a sound argument.",
+      "pause_after_ms": 1000,
+      "repeat": 3,
+      "speed": 0.8,
+      "id": "s058"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Meine These lautet, dass mehr Erholung uns produktiver macht.",
+      "translation": "Repeat: My thesis is that more recovery makes us more productive.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s059"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Könnten Sie das bitte mit einem Beispiel belegen?",
+      "translation": "Repeat: Could you please support that with an example?",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s060"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wir müssen Vor- und Nachteile sorgfältig abwägen.",
+      "translation": "Repeat: We must weigh up advantages and disadvantages carefully.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s061"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Am Ende fanden wir einen Kompromiss und einen Konsens.",
+      "translation": "Repeat: In the end we found a compromise and a consensus.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s062"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Das Protokoll wird unterschrieben und die Reklamation wird weitergeleitet.",
+      "translation": "Repeat: The minutes are signed and the complaint is forwarded.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s063"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Could you tell me what range the salary is in?",
+      "translation": "Say: Could you tell me what range the salary is in?",
+      "pause_after_ms": 400,
+      "answers": [
+        "Könnten Sie mir sagen, in welcher Spanne sich das Gehalt bewegt"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s064"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: I understand your point, but I see a risk.",
+      "translation": "Say: I understand your point, but I see a risk.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Ich verstehe Ihren Punkt, aber ich sehe ein Risiko"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s065"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The majority voted for a six-month trial.",
+      "translation": "Say: The majority voted for a six-month trial.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Mehrheit stimmte für einen sechsmonatigen Test"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s066"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The results prove a strong correlation, but no cause.",
+      "translation": "Say: The results prove a strong correlation, but no cause.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Ergebnisse belegen einen starken Zusammenhang, aber keine Ursache"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s067"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "B2 ist geschafft: Anna und Tom können nun präsentieren, verhandeln, berichten, moderieren und argumentieren. Weiter geht es mit C1.",
+      "translation": "B2 is complete: Anna and Tom can now present, negotiate, report, moderate and argue. Next comes C1.",
+      "pause_after_ms": 900,
+      "id": "s068"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Argument",
+      "translation": "the argument",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_argument"
+      ],
+      "id": "s069"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die These",
+      "translation": "the thesis",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_these"
+      ],
+      "id": "s070"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Antithese",
+      "translation": "the antithesis",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_antithese"
+      ],
+      "id": "s071"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Begründung",
+      "translation": "the justification",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_begruendung"
+      ],
+      "id": "s072"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Behauptung",
+      "translation": "the claim",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_behauptung"
+      ],
+      "id": "s073"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Gegenargument",
+      "translation": "the counterargument",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_gegenargument"
+      ],
+      "id": "s074"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Einwand",
+      "translation": "the objection",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_einwand"
+      ],
+      "id": "s075"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Beispiel",
+      "translation": "the example",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_beispiel"
+      ],
+      "id": "s076"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Statistik",
+      "translation": "the statistic",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_statistik"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Studie",
+      "translation": "the study",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_studie"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Quelle",
+      "translation": "the source",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_quelle"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Beweis",
+      "translation": "the proof",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_beweis"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Schlussfolgerung",
+      "translation": "the conclusion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_schlussfolgerung"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "abwägen",
+      "translation": "to weigh up",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_abwaegen"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "überzeugen",
+      "translation": "to convince",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_ueberzeugen"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "überzeugend",
+      "translation": "convincing",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_ueberzeugend"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "stichhaltig",
+      "translation": "sound",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_stichhaltig"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "übertrieben",
+      "translation": "exaggerated",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_uebertrieben"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "sachlich",
+      "translation": "objective",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_sachlich"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "persönlich",
+      "translation": "personal",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_persoenlich"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Meinung",
+      "translation": "the opinion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_meinung"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Standpunkt",
+      "translation": "the point of view",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_standpunkt"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Kompromiss",
+      "translation": "the compromise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_kompromiss"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Konsens",
+      "translation": "the consensus",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_konsens"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Mehrheit",
+      "translation": "the majority",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_mehrheit"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Minderheit",
+      "translation": "the minority",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_minderheit"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Abstimmung",
+      "translation": "the vote",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_abstimmung"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Entscheidung",
+      "translation": "the decision",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_entscheidung"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Folge",
+      "translation": "the consequence",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_folge"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Vorteil",
+      "translation": "the advantage",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_vorteil"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Nachteil",
+      "translation": "the disadvantage",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_nachteil"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Risiko",
+      "translation": "the risk",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_risiko"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Chance",
+      "translation": "the opportunity",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_chance"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "langfristig",
+      "translation": "long-term",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_langfristig"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "kurzfristig",
+      "translation": "short-term",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_kurzfristig"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "produktiv",
+      "translation": "productive",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_produktiv"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "effizient",
+      "translation": "efficient",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_effizient"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "flexibel",
+      "translation": "flexible",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_flexibel"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Vereinbarkeit",
+      "translation": "the compatibility",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_vereinbarkeit"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Fazit",
+      "translation": "the conclusion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arg_fazit"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie Thesen mit Argumenten begründen, Gegenargumente entkräften, abwägen und ein Fazit ziehen.",
+      "translation": "Well done. Now you can justify theses with arguments, rebut counterarguments, weigh things up and draw a conclusion.",
+      "pause_after_ms": 900,
+      "id": "s109"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: eine These mit drei Argumenten und Belegen begründen, Einwände sachlich entkräften, Vor- und Nachteile abwägen, einen Kompromiss finden und das B2-Wissen wiederholen. Bis zum nächsten Mal!",
+      "translation": "Today we learned: justifying a thesis with three arguments and evidence, rebutting objections objectively, weighing advantages and disadvantages, finding a compromise and reviewing B2 knowledge. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s110"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_arg_argument",
+      "de": "das Argument",
+      "en": "the argument",
+      "pos": "noun",
+      "example_de": "Ihr Argument ist überzeugend.",
+      "example_en": "Your argument is convincing."
+    },
+    {
+      "id": "g_arg_these",
+      "de": "die These",
+      "en": "the thesis",
+      "pos": "noun",
+      "example_de": "Meine These lautet: Weniger Arbeit kann produktiver machen.",
+      "example_en": "My thesis is: less work can make us more productive."
+    },
+    {
+      "id": "g_arg_antithese",
+      "de": "die Antithese",
+      "en": "the antithesis",
+      "pos": "noun",
+      "example_de": "Die Antithese stellt die Gegenposition dar.",
+      "example_en": "The antithesis presents the opposing position."
+    },
+    {
+      "id": "g_arg_begruendung",
+      "de": "die Begründung",
+      "en": "the justification",
+      "pos": "noun",
+      "example_de": "Bitte nennen Sie eine Begründung für Ihre These.",
+      "example_en": "Please give a justification for your thesis."
+    },
+    {
+      "id": "g_arg_behauptung",
+      "de": "die Behauptung",
+      "en": "the claim",
+      "pos": "noun",
+      "example_de": "Diese Behauptung braucht Belege.",
+      "example_en": "This claim needs evidence."
+    },
+    {
+      "id": "g_arg_gegenargument",
+      "de": "das Gegenargument",
+      "en": "the counterargument",
+      "pos": "noun",
+      "example_de": "Das Gegenargument ist stark.",
+      "example_en": "The counterargument is strong."
+    },
+    {
+      "id": "g_arg_einwand",
+      "de": "der Einwand",
+      "en": "the objection",
+      "pos": "noun",
+      "example_de": "Ich habe einen Einwand gegen den Vorschlag.",
+      "example_en": "I have an objection to the proposal."
+    },
+    {
+      "id": "g_arg_beispiel",
+      "de": "das Beispiel",
+      "en": "the example",
+      "pos": "noun",
+      "example_de": "Können Sie ein konkretes Beispiel nennen?",
+      "example_en": "Can you give a concrete example?"
+    },
+    {
+      "id": "g_arg_statistik",
+      "de": "die Statistik",
+      "en": "the statistic",
+      "pos": "noun",
+      "example_de": "Die Statistik zeigt einen klaren Trend.",
+      "example_en": "The statistic shows a clear trend."
+    },
+    {
+      "id": "g_arg_studie",
+      "de": "die Studie",
+      "en": "the study",
+      "pos": "noun",
+      "example_de": "Eine aktuelle Studie belegt den Effekt.",
+      "example_en": "A recent study proves the effect."
+    },
+    {
+      "id": "g_arg_quelle",
+      "de": "die Quelle",
+      "en": "the source",
+      "pos": "noun",
+      "example_de": "Die Quelle der Zahlen ist das Statistikamt.",
+      "example_en": "The source of the figures is the statistics office."
+    },
+    {
+      "id": "g_arg_beweis",
+      "de": "der Beweis",
+      "en": "the proof",
+      "pos": "noun",
+      "example_de": "Dafür fehlt noch der Beweis.",
+      "example_en": "There is no proof of that yet."
+    },
+    {
+      "id": "g_arg_schlussfolgerung",
+      "de": "die Schlussfolgerung",
+      "en": "the conclusion",
+      "pos": "noun",
+      "example_de": "Ihre Schlussfolgerung ist logisch.",
+      "example_en": "Your conclusion is logical."
+    },
+    {
+      "id": "g_arg_abwaegen",
+      "de": "abwägen",
+      "en": "to weigh up",
+      "pos": "verb",
+      "example_de": "Wir müssen Vor- und Nachteile abwägen.",
+      "example_en": "We have to weigh up advantages and disadvantages."
+    },
+    {
+      "id": "g_arg_ueberzeugen",
+      "de": "überzeugen",
+      "en": "to convince",
+      "pos": "verb",
+      "example_de": "Das Argument konnte mich überzeugen.",
+      "example_en": "The argument was able to convince me."
+    },
+    {
+      "id": "g_arg_ueberzeugend",
+      "de": "überzeugend",
+      "en": "convincing",
+      "pos": "adjective",
+      "example_de": "Ihre Begründung war sehr überzeugend.",
+      "example_en": "Your justification was very convincing."
+    },
+    {
+      "id": "g_arg_stichhaltig",
+      "de": "stichhaltig",
+      "en": "sound",
+      "pos": "adjective",
+      "example_de": "Das ist ein stichhaltiges Argument.",
+      "example_en": "That is a sound argument."
+    },
+    {
+      "id": "g_arg_uebertrieben",
+      "de": "übertrieben",
+      "en": "exaggerated",
+      "pos": "adjective",
+      "example_de": "Die Darstellung wirkt übertrieben.",
+      "example_en": "The portrayal seems exaggerated."
+    },
+    {
+      "id": "g_arg_sachlich",
+      "de": "sachlich",
+      "en": "objective",
+      "pos": "adjective",
+      "example_de": "Bleiben wir in der Diskussion sachlich.",
+      "example_en": "Let's stay objective in the discussion."
+    },
+    {
+      "id": "g_arg_persoenlich",
+      "de": "persönlich",
+      "en": "personal",
+      "pos": "adjective",
+      "example_de": "Bitte werden Sie nicht persönlich.",
+      "example_en": "Please don't get personal."
+    },
+    {
+      "id": "g_arg_meinung",
+      "de": "die Meinung",
+      "en": "the opinion",
+      "pos": "noun",
+      "example_de": "Meine Meinung ist begründet.",
+      "example_en": "My opinion is justified."
+    },
+    {
+      "id": "g_arg_standpunkt",
+      "de": "der Standpunkt",
+      "en": "the point of view",
+      "pos": "noun",
+      "example_de": "Wir vertreten unterschiedliche Standpunkte.",
+      "example_en": "We represent different points of view."
+    },
+    {
+      "id": "g_arg_kompromiss",
+      "de": "der Kompromiss",
+      "en": "the compromise",
+      "pos": "noun",
+      "example_de": "Ein Kompromiss ist besser als ein Streit.",
+      "example_en": "A compromise is better than a quarrel."
+    },
+    {
+      "id": "g_arg_konsens",
+      "de": "der Konsens",
+      "en": "the consensus",
+      "pos": "noun",
+      "example_de": "Am Ende fanden wir einen Konsens.",
+      "example_en": "In the end we found a consensus."
+    },
+    {
+      "id": "g_arg_mehrheit",
+      "de": "die Mehrheit",
+      "en": "the majority",
+      "pos": "noun",
+      "example_de": "Die Mehrheit stimmte für den Vorschlag.",
+      "example_en": "The majority voted for the proposal."
+    },
+    {
+      "id": "g_arg_minderheit",
+      "de": "die Minderheit",
+      "en": "the minority",
+      "pos": "noun",
+      "example_de": "Die Minderheit lehnte ab.",
+      "example_en": "The minority rejected it."
+    },
+    {
+      "id": "g_arg_abstimmung",
+      "de": "die Abstimmung",
+      "en": "the vote",
+      "pos": "noun",
+      "example_de": "Die Abstimmung war geheim.",
+      "example_en": "The vote was secret."
+    },
+    {
+      "id": "g_arg_entscheidung",
+      "de": "die Entscheidung",
+      "en": "the decision",
+      "pos": "noun",
+      "example_de": "Die Entscheidung fällt nächste Woche.",
+      "example_en": "The decision will be made next week."
+    },
+    {
+      "id": "g_arg_folge",
+      "de": "die Folge",
+      "en": "the consequence",
+      "pos": "noun",
+      "example_de": "Welche Folgen hätte das für das Team?",
+      "example_en": "What consequences would that have for the team?"
+    },
+    {
+      "id": "g_arg_vorteil",
+      "de": "der Vorteil",
+      "en": "the advantage",
+      "pos": "noun",
+      "example_de": "Ein Vorteil ist die bessere Erholung.",
+      "example_en": "One advantage is better recovery."
+    },
+    {
+      "id": "g_arg_nachteil",
+      "de": "der Nachteil",
+      "en": "the disadvantage",
+      "pos": "noun",
+      "example_de": "Der Nachteil sind längere Arbeitstage.",
+      "example_en": "The disadvantage is longer working days."
+    },
+    {
+      "id": "g_arg_risiko",
+      "de": "das Risiko",
+      "en": "the risk",
+      "pos": "noun",
+      "example_de": "Das Risiko müssen wir begrenzen.",
+      "example_en": "We must limit the risk."
+    },
+    {
+      "id": "g_arg_chance",
+      "de": "die Chance",
+      "en": "the opportunity",
+      "pos": "noun",
+      "example_de": "Die Vier-Tage-Woche ist eine Chance.",
+      "example_en": "The four-day week is an opportunity."
+    },
+    {
+      "id": "g_arg_langfristig",
+      "de": "langfristig",
+      "en": "long-term",
+      "pos": "adjective",
+      "example_de": "Langfristig sinkt die Belastung.",
+      "example_en": "In the long term the burden decreases."
+    },
+    {
+      "id": "g_arg_kurzfristig",
+      "de": "kurzfristig",
+      "en": "short-term",
+      "pos": "adjective",
+      "example_de": "Kurzfristig steigt der Aufwand.",
+      "example_en": "In the short term the effort increases."
+    },
+    {
+      "id": "g_arg_produktiv",
+      "de": "produktiv",
+      "en": "productive",
+      "pos": "adjective",
+      "example_de": "Das Team arbeitet konzentrierter und produktiver.",
+      "example_en": "The team works in a more focused and productive way."
+    },
+    {
+      "id": "g_arg_effizient",
+      "de": "effizient",
+      "en": "efficient",
+      "pos": "adjective",
+      "example_de": "Kürzere Meetings sind effizienter.",
+      "example_en": "Shorter meetings are more efficient."
+    },
+    {
+      "id": "g_arg_flexibel",
+      "de": "flexibel",
+      "en": "flexible",
+      "pos": "adjective",
+      "example_de": "Die Arbeitszeiten sind flexibel.",
+      "example_en": "The working hours are flexible."
+    },
+    {
+      "id": "g_arg_vereinbarkeit",
+      "de": "die Vereinbarkeit",
+      "en": "the compatibility",
+      "pos": "noun",
+      "example_de": "Die Vereinbarkeit von Beruf und Familie wird besser.",
+      "example_en": "The compatibility of work and family improves."
+    },
+    {
+      "id": "g_arg_fazit",
+      "de": "das Fazit",
+      "en": "the conclusion",
+      "pos": "noun",
+      "example_de": "Das Fazit meiner Argumentation: Wir brauchen einen Test.",
+      "example_en": "The conclusion of my argument: we need a trial."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1200,
+    "version": 1
+  }
+}

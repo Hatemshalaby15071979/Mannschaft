@@ -1,0 +1,1099 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A1-05",
+  "level": "A1",
+  "title": {
+    "de": "Einkaufen im Supermarkt",
+    "en": "Shopping at the supermarket"
+  },
+  "minutes": 12,
+  "scene": {
+    "setting_de": "Anna kauft im Supermarkt ein. Sie sucht Produkte, fragt nach dem Preis und bezahlt an der Kasse.",
+    "setting_en": "Anna shops at the supermarket. She looks for products, asks about the price, and pays at the checkout.",
+    "register": "informal",
+    "can_do_de": "Ich kann Lebensmittel nennen, nach Preisen fragen, Mengen angeben und an der Kasse bezahlen.",
+    "can_do_en": "I can name foods, ask about prices, state quantities, and pay at the checkout.",
+    "situation_tags": [
+      "shopping",
+      "food",
+      "prices",
+      "supermarket"
+    ],
+    "grammar_focus": [
+      "moechte",
+      "wieviel",
+      "zahlen",
+      "akkusativ-einfach",
+      "ja-nein-fragen"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "verkaeufer",
+      "voice": "de_older_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna ist im Supermarkt. Sie hat eine Liste und braucht Lebensmittel für die Woche.",
+      "pause_after_ms": 800,
+      "translation": "Anna is at the supermarket. She has a list and needs food for the week."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "anna",
+      "text": "So, ich brauche Brot, Milch, Eier und Äpfel.",
+      "pause_after_ms": 800,
+      "translation": "Okay, I need bread, milk, eggs, and apples.",
+      "gloss": [
+        "g_brauche",
+        "g_brot",
+        "g_milch",
+        "g_eier"
+      ]
+    },
+    {
+      "id": "s003",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich brauche Brot, Milch und Eier.",
+      "pause_after_ms": 1200,
+      "translation": "I need bread, milk, and eggs.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s004",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was braucht Anna? Nennen Sie zwei Dinge.",
+      "pause_after_ms": 400,
+      "translation": "What does Anna need? Name two things.",
+      "answers": [
+        "Brot",
+        "Milch",
+        "Eier",
+        "Äpfel"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s005",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Ich brauche bedeutet I need. Lebensmittel sind food. Eine Liste hilft beim Einkaufen.",
+      "pause_after_ms": 700,
+      "translation": "Ich brauche means I need. Lebensmittel means food. A list helps when shopping.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s006",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Entschuldigung, wo finde ich das Brot?",
+      "pause_after_ms": 700,
+      "translation": "Excuse me, where can I find the bread?",
+      "gloss": [
+        "g_entschuldigung",
+        "g_wo_finde_ich"
+      ]
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "verkaeufer",
+      "text": "Das Brot ist dort hinten, links neben dem Käse.",
+      "pause_after_ms": 800,
+      "translation": "The bread is back there, left next to the cheese.",
+      "gloss": [
+        "g_dort_hinten",
+        "g_links",
+        "g_neben",
+        "g_kaese"
+      ]
+    },
+    {
+      "id": "s008",
+      "type": "echo",
+      "speaker": "verkaeufer",
+      "text": "Dort hinten, links neben dem Käse.",
+      "pause_after_ms": 1200,
+      "translation": "Back there, left next to the cheese.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s009",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wo ist das Brot?",
+      "pause_after_ms": 400,
+      "translation": "Where is the bread?",
+      "answers": [
+        "hinten",
+        "links neben dem Käse",
+        "neben dem Käse"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke. Ich möchte ein Brot, bitte.",
+      "pause_after_ms": 700,
+      "translation": "Thanks. I would like a bread, please.",
+      "gloss": [
+        "g_moechte",
+        "g_ein_brot"
+      ]
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "verkaeufer",
+      "text": "Gern. Noch etwas?",
+      "pause_after_ms": 500,
+      "translation": "Sure. Anything else?",
+      "gloss": [
+        "g_noch_etwas"
+      ]
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ich hätte gern sechs Eier und einen Liter Milch.",
+      "pause_after_ms": 800,
+      "translation": "Yes, I would like six eggs and one liter of milk.",
+      "gloss": [
+        "g_sechs",
+        "g_liter",
+        "g_haette_gern"
+      ]
+    },
+    {
+      "id": "s013",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Sechs Eier und einen Liter Milch, bitte.",
+      "pause_after_ms": 1200,
+      "translation": "Six eggs and one liter of milk, please.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s014",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Mengen: ein Liter Milch, ein Kilo Äpfel, ein Stück Käse, eine Packung Butter.",
+      "pause_after_ms": 800,
+      "translation": "Quantities: one liter of milk, one kilo of apples, a piece of cheese, a pack of butter.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "verkaeufer",
+      "text": "Die Milch steht im Kühlregal. Die Eier sind dort.",
+      "pause_after_ms": 800,
+      "translation": "The milk is in the refrigerated shelf. The eggs are there.",
+      "gloss": [
+        "g_kuehlregal",
+        "g_stehen"
+      ]
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke. Und wie viel kostet ein Kilo Äpfel?",
+      "pause_after_ms": 800,
+      "translation": "Thanks. And how much does one kilo of apples cost?",
+      "gloss": [
+        "g_wie_viel",
+        "g_kostet",
+        "g_kilo",
+        "g_aepfel"
+      ]
+    },
+    {
+      "id": "s017",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Wie viel kostet ein Kilo Äpfel?",
+      "pause_after_ms": 1200,
+      "translation": "How much does one kilo of apples cost?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "verkaeufer",
+      "text": "Ein Kilo Äpfel kostet zwei Euro neunundneunzig.",
+      "pause_after_ms": 800,
+      "translation": "One kilo of apples costs two euros ninety-nine.",
+      "gloss": [
+        "g_euro",
+        "g_neunundneunzig"
+      ]
+    },
+    {
+      "id": "s019",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie viel kostet ein Kilo Äpfel?",
+      "pause_after_ms": 400,
+      "translation": "How much does one kilo of apples cost?",
+      "answers": [
+        "2,99 Euro",
+        "zwei Euro neunundneunzig",
+        "2 Euro 99"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s020",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Preise: zwei Euro neunundneunzig. Man schreibt 2,99 €. Nach dem Komma kommen die Cent.",
+      "pause_after_ms": 800,
+      "translation": "Prices: two euros ninety-nine. You write 2.99 €. After the comma come the cents.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s021",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist okay. Ich nehme ein Kilo.",
+      "pause_after_ms": 600,
+      "translation": "That's okay. I'll take one kilo.",
+      "gloss": [
+        "g_nehme",
+        "g_das_ist_okay"
+      ]
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich brauche auch noch Wasser und Butter.",
+      "pause_after_ms": 700,
+      "translation": "I also need water and butter.",
+      "gloss": [
+        "g_auch_noch",
+        "g_wasser",
+        "g_butter"
+      ]
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "verkaeufer",
+      "text": "Das Wasser ist im Gang drei. Die Butter ist im Kühlregal.",
+      "pause_after_ms": 800,
+      "translation": "The water is in aisle three. The butter is in the refrigerated shelf.",
+      "gloss": [
+        "g_gang",
+        "g_drei"
+      ]
+    },
+    {
+      "id": "s024",
+      "type": "echo",
+      "speaker": "verkaeufer",
+      "text": "Das Wasser ist im Gang drei.",
+      "pause_after_ms": 1200,
+      "translation": "The water is in aisle three.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s025",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "In welchem Gang ist das Wasser?",
+      "pause_after_ms": 400,
+      "translation": "In which aisle is the water?",
+      "answers": [
+        "Gang drei",
+        "drei",
+        "3"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Haben Sie auch Reis?",
+      "pause_after_ms": 600,
+      "translation": "Do you also have rice?",
+      "gloss": [
+        "g_reis",
+        "g_haben_sie"
+      ]
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "verkaeufer",
+      "text": "Ja, der Reis ist im Gang zwei, ganz unten.",
+      "pause_after_ms": 800,
+      "translation": "Yes, the rice is in aisle two, at the very bottom.",
+      "gloss": [
+        "g_ganz_unten"
+      ]
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Super, danke. Das ist alles.",
+      "pause_after_ms": 600,
+      "translation": "Great, thanks. That's everything.",
+      "gloss": [
+        "g_das_ist_alles"
+      ]
+    },
+    {
+      "id": "s029",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna geht zur Kasse. Die Kassiererin scannt die Produkte.",
+      "pause_after_ms": 700,
+      "translation": "Anna goes to the checkout. The cashier scans the products."
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "verkaeufer",
+      "text": "Das macht zusammen vierzehn Euro fünfzig, bitte.",
+      "pause_after_ms": 800,
+      "translation": "That comes to fourteen euros fifty in total, please.",
+      "gloss": [
+        "g_zusammen",
+        "g_vierzehn",
+        "g_fuenfzig"
+      ]
+    },
+    {
+      "id": "s031",
+      "type": "echo",
+      "speaker": "verkaeufer",
+      "text": "Das macht zusammen vierzehn Euro fünfzig.",
+      "pause_after_ms": 1200,
+      "translation": "That comes to fourteen euros fifty in total.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s032",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie viel bezahlt Anna?",
+      "pause_after_ms": 400,
+      "translation": "How much does Anna pay?",
+      "answers": [
+        "14,50 Euro",
+        "vierzehn Euro fünfzig",
+        "14 Euro 50"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann ich mit Karte zahlen?",
+      "pause_after_ms": 600,
+      "translation": "Can I pay by card?",
+      "gloss": [
+        "g_karte",
+        "g_zahlen_verb"
+      ]
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "verkaeufer",
+      "text": "Ja, natürlich. Bitte stecken Sie die Karte ein.",
+      "pause_after_ms": 700,
+      "translation": "Yes, of course. Please insert the card.",
+      "gloss": [
+        "g_natuerlich",
+        "g_stecken_sie_ein"
+      ]
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Funktioniert kontaktlos?",
+      "pause_after_ms": 500,
+      "translation": "Does contactless work?",
+      "gloss": [
+        "g_kontaktlos"
+      ]
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "verkaeufer",
+      "text": "Ja, halten Sie die Karte bitte kurz ans Gerät.",
+      "pause_after_ms": 700,
+      "translation": "Yes, please hold the card briefly to the device.",
+      "gloss": [
+        "g_halten_sie",
+        "g_geraet"
+      ]
+    },
+    {
+      "id": "s037",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Okay. Fertig.",
+      "pause_after_ms": 400,
+      "translation": "Okay. Done."
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "verkaeufer",
+      "text": "Danke schön. Hier ist der Bon. Einen schönen Tag!",
+      "pause_after_ms": 700,
+      "translation": "Thank you. Here is the receipt. Have a nice day!",
+      "gloss": [
+        "g_bon",
+        "g_schoenen_tag"
+      ]
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke, gleichfalls!",
+      "pause_after_ms": 500,
+      "translation": "Thanks, likewise!",
+      "gloss": [
+        "g_gleichfalls"
+      ]
+    },
+    {
+      "id": "s040",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "An der Kasse: Kann ich mit Karte zahlen? Oder: Ich zahle bar. Bar bedeutet cash.",
+      "pause_after_ms": 700,
+      "translation": "At the checkout: Can I pay by card? Or: I pay cash. Bar means cash.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s041",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich brauche Brot, Milch und Eier.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I need bread, milk, and eggs.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s042",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wie viel kostet ein Kilo Äpfel?",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: How much does one kilo of apples cost?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s043",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Kann ich mit Karte zahlen?",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: Can I pay by card?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s044",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Das macht zusammen vierzehn Euro fünfzig.",
+      "pause_after_ms": 1400,
+      "translation": "Repeat: That comes to fourteen euros fifty in total.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s045",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie fragen Sie nach dem Preis?",
+      "pause_after_ms": 400,
+      "translation": "How do you ask about the price?",
+      "answers": [
+        "Wie viel kostet",
+        "Wie viel kostet das",
+        "Was kostet"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s046",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Can I pay by card?",
+      "pause_after_ms": 400,
+      "translation": "Say: Can I pay by card?",
+      "answers": [
+        "Kann ich mit Karte zahlen",
+        "Kann ich mit Karte bezahlen"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s047",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna hat alles gekauft. Sie geht mit zwei Taschen nach Hause.",
+      "pause_after_ms": 700,
+      "translation": "Anna bought everything. She goes home with two bags."
+    },
+    {
+      "id": "s048",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie im Supermarkt einkaufen und bezahlen.",
+      "pause_after_ms": 800,
+      "translation": "Well done. Now you can shop at the supermarket and pay."
+    },
+    {
+      "id": "s049",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Entschuldigung, haben Sie auch Tomaten?",
+      "translation": "Excuse me, do you also have tomatoes?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_tomaten"
+      ]
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "verkaeufer",
+      "text": "Ja, die Tomaten sind dort vorne, neben den Kartoffeln.",
+      "translation": "Yes, the tomatoes are over there at the front, next to the potatoes.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vorne",
+        "g_kartoffeln"
+      ]
+    },
+    {
+      "id": "s051",
+      "type": "echo",
+      "speaker": "verkaeufer",
+      "text": "Dort vorne, neben den Kartoffeln.",
+      "translation": "Over there at the front, next to the potatoes.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s052",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wo sind die Tomaten?",
+      "translation": "Where are the tomatoes?",
+      "answers": [
+        "vorne",
+        "neben den Kartoffeln",
+        "dort vorne"
+      ],
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400
+    },
+    {
+      "id": "s053",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich nehme vier Tomaten und ein Kilo Kartoffeln.",
+      "translation": "I'll take four tomatoes and one kilo of potatoes.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_vier"
+      ]
+    },
+    {
+      "id": "s054",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich nehme vier Tomaten.",
+      "translation": "Repeat: I'll take four tomatoes.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s055",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Gemüse: die Tomaten, die Kartoffeln, die Zwiebeln. Obst: die Äpfel, die Bananen.",
+      "translation": "Vegetables: tomatoes, potatoes, onions. Fruit: apples, bananas.",
+      "pause_after_ms": 800,
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s056",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Lebensmittel nennen, nach Preisen fragen, Mengen sagen und mit Karte oder bar zahlen. Bis zum nächsten Mal!",
+      "pause_after_ms": 900,
+      "translation": "Today we learned: naming foods, asking about prices, stating quantities, and paying by card or cash. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_brauche",
+      "de": "brauchen",
+      "en": "to need",
+      "example_de": "Ich brauche Brot.",
+      "example_en": "I need bread.",
+      "pos": "verb"
+    },
+    {
+      "id": "g_brot",
+      "de": "das Brot",
+      "en": "bread",
+      "example_de": "Ich brauche Brot.",
+      "example_en": "I need bread.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_milch",
+      "de": "die Milch",
+      "en": "milk",
+      "example_de": "einen Liter Milch",
+      "example_en": "one liter of milk",
+      "pos": "noun"
+    },
+    {
+      "id": "g_eier",
+      "de": "die Eier (Pl.)",
+      "en": "eggs",
+      "example_de": "sechs Eier",
+      "example_en": "six eggs",
+      "pos": "noun"
+    },
+    {
+      "id": "g_entschuldigung",
+      "de": "Entschuldigung",
+      "en": "excuse me",
+      "example_de": "Entschuldigung, wo finde ich das Brot?",
+      "example_en": "Excuse me, where can I find the bread?",
+      "pos": "other"
+    },
+    {
+      "id": "g_wo_finde_ich",
+      "de": "Wo finde ich ...?",
+      "en": "Where can I find ...?",
+      "example_de": "Wo finde ich das Brot?",
+      "example_en": "Where can I find the bread?",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_dort_hinten",
+      "de": "dort hinten",
+      "en": "back there",
+      "example_de": "Das Brot ist dort hinten.",
+      "example_en": "The bread is back there.",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_links",
+      "de": "links",
+      "en": "left",
+      "example_de": "links neben dem Käse",
+      "example_en": "left next to the cheese",
+      "pos": "adverb"
+    },
+    {
+      "id": "g_neben",
+      "de": "neben",
+      "en": "next to",
+      "example_de": "links neben dem Käse",
+      "example_en": "left next to the cheese",
+      "pos": "preposition"
+    },
+    {
+      "id": "g_kaese",
+      "de": "der Käse",
+      "en": "cheese",
+      "example_de": "links neben dem Käse",
+      "example_en": "left next to the cheese",
+      "pos": "noun"
+    },
+    {
+      "id": "g_moechte",
+      "de": "möchten",
+      "en": "would like to",
+      "example_de": "Ich möchte ein Brot, bitte.",
+      "example_en": "I would like a bread, please.",
+      "pos": "other"
+    },
+    {
+      "id": "g_ein_brot",
+      "de": "ein Brot",
+      "en": "a loaf of bread",
+      "example_de": "Ich möchte ein Brot, bitte.",
+      "example_en": "I would like a bread, please.",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_noch_etwas",
+      "de": "Noch etwas?",
+      "en": "Anything else?",
+      "example_de": "Noch etwas?",
+      "example_en": "Anything else?",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_sechs",
+      "de": "sechs",
+      "en": "six",
+      "example_de": "sechs Eier",
+      "example_en": "six eggs",
+      "pos": "other"
+    },
+    {
+      "id": "g_liter",
+      "de": "der Liter",
+      "en": "liter",
+      "example_de": "einen Liter Milch",
+      "example_en": "one liter of milk",
+      "pos": "noun"
+    },
+    {
+      "id": "g_haette_gern",
+      "de": "ich hätte gern ...",
+      "en": "I would like ...",
+      "example_de": "Ich hätte gern sechs Eier.",
+      "example_en": "I would like six eggs.",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_kuehlregal",
+      "de": "das Kühlregal",
+      "en": "refrigerated shelf",
+      "example_de": "Die Milch steht im Kühlregal.",
+      "example_en": "The milk is in the refrigerated shelf.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_stehen",
+      "de": "stehen",
+      "en": "to stand / to be located",
+      "example_de": "Die Milch steht im Kühlregal.",
+      "example_en": "The milk is in the refrigerated shelf.",
+      "pos": "verb"
+    },
+    {
+      "id": "g_wie_viel",
+      "de": "Wie viel ...?",
+      "en": "How much ...?",
+      "example_de": "Wie viel kostet ein Kilo Äpfel?",
+      "example_en": "How much does one kilo of apples cost?",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_kostet",
+      "de": "kosten",
+      "en": "to cost",
+      "example_de": "Wie viel kostet ein Kilo Äpfel?",
+      "example_en": "How much does one kilo of apples cost?",
+      "pos": "verb"
+    },
+    {
+      "id": "g_kilo",
+      "de": "das Kilo",
+      "en": "kilo",
+      "example_de": "ein Kilo Äpfel",
+      "example_en": "one kilo of apples",
+      "pos": "noun"
+    },
+    {
+      "id": "g_aepfel",
+      "de": "die Äpfel (Pl.)",
+      "en": "apples",
+      "example_de": "ein Kilo Äpfel",
+      "example_en": "one kilo of apples",
+      "pos": "noun"
+    },
+    {
+      "id": "g_euro",
+      "de": "der Euro",
+      "en": "euro",
+      "example_de": "zwei Euro neunundneunzig",
+      "example_en": "two euros ninety-nine",
+      "pos": "noun"
+    },
+    {
+      "id": "g_neunundneunzig",
+      "de": "neunundneunzig",
+      "en": "ninety-nine",
+      "example_de": "zwei Euro neunundneunzig",
+      "example_en": "two euros ninety-nine",
+      "pos": "other"
+    },
+    {
+      "id": "g_nehme",
+      "de": "nehmen",
+      "en": "to take",
+      "example_de": "Ich nehme ein Kilo.",
+      "example_en": "I'll take one kilo.",
+      "pos": "verb"
+    },
+    {
+      "id": "g_das_ist_okay",
+      "de": "Das ist okay.",
+      "en": "That's okay.",
+      "example_de": "Das ist okay.",
+      "example_en": "That's okay.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_auch_noch",
+      "de": "auch noch",
+      "en": "also / as well",
+      "example_de": "Ich brauche auch noch Wasser.",
+      "example_en": "I also need water.",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_wasser",
+      "de": "das Wasser",
+      "en": "water",
+      "example_de": "Ich brauche auch noch Wasser.",
+      "example_en": "I also need water.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_butter",
+      "de": "die Butter",
+      "en": "butter",
+      "example_de": "Ich brauche auch noch Butter.",
+      "example_en": "I also need butter.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_gang",
+      "de": "der Gang",
+      "en": "aisle",
+      "example_de": "Das Wasser ist im Gang drei.",
+      "example_en": "The water is in aisle three.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_drei",
+      "de": "drei",
+      "en": "three",
+      "example_de": "im Gang drei",
+      "example_en": "in aisle three",
+      "pos": "other"
+    },
+    {
+      "id": "g_reis",
+      "de": "der Reis",
+      "en": "rice",
+      "example_de": "Haben Sie auch Reis?",
+      "example_en": "Do you also have rice?",
+      "pos": "noun"
+    },
+    {
+      "id": "g_haben_sie",
+      "de": "Haben Sie ...?",
+      "en": "Do you have ...?",
+      "example_de": "Haben Sie auch Reis?",
+      "example_en": "Do you also have rice?",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_ganz_unten",
+      "de": "ganz unten",
+      "en": "at the very bottom",
+      "example_de": "im Gang zwei, ganz unten",
+      "example_en": "in aisle two, at the very bottom",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_das_ist_alles",
+      "de": "Das ist alles.",
+      "en": "That's everything.",
+      "example_de": "Super, danke. Das ist alles.",
+      "example_en": "Great, thanks. That's everything.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_zusammen",
+      "de": "zusammen",
+      "en": "together / in total",
+      "example_de": "Das macht zusammen vierzehn Euro fünfzig.",
+      "example_en": "That comes to fourteen euros fifty in total.",
+      "pos": "other"
+    },
+    {
+      "id": "g_vierzehn",
+      "de": "vierzehn",
+      "en": "fourteen",
+      "example_de": "vierzehn Euro fünfzig",
+      "example_en": "fourteen euros fifty",
+      "pos": "other"
+    },
+    {
+      "id": "g_fuenfzig",
+      "de": "fünfzig",
+      "en": "fifty",
+      "example_de": "vierzehn Euro fünfzig",
+      "example_en": "fourteen euros fifty",
+      "pos": "other"
+    },
+    {
+      "id": "g_karte",
+      "de": "die Karte",
+      "en": "card",
+      "example_de": "Kann ich mit Karte zahlen?",
+      "example_en": "Can I pay by card?",
+      "pos": "noun"
+    },
+    {
+      "id": "g_zahlen_verb",
+      "de": "zahlen",
+      "en": "to pay",
+      "example_de": "Kann ich mit Karte zahlen?",
+      "example_en": "Can I pay by card?",
+      "pos": "verb"
+    },
+    {
+      "id": "g_natuerlich",
+      "de": "natürlich",
+      "en": "of course",
+      "example_de": "Ja, natürlich.",
+      "example_en": "Yes, of course.",
+      "pos": "adjective"
+    },
+    {
+      "id": "g_stecken_sie_ein",
+      "de": "einstecken",
+      "en": "to insert",
+      "example_de": "Bitte stecken Sie die Karte ein.",
+      "example_en": "Please insert the card.",
+      "pos": "verb"
+    },
+    {
+      "id": "g_kontaktlos",
+      "de": "kontaktlos",
+      "en": "contactless",
+      "example_de": "Funktioniert kontaktlos?",
+      "example_en": "Does contactless work?",
+      "pos": "adjective"
+    },
+    {
+      "id": "g_halten_sie",
+      "de": "halten",
+      "en": "to hold",
+      "example_de": "Halten Sie die Karte bitte kurz ans Gerät.",
+      "example_en": "Please hold the card briefly to the device.",
+      "pos": "verb"
+    },
+    {
+      "id": "g_geraet",
+      "de": "das Gerät",
+      "en": "device/terminal",
+      "example_de": "ans Gerät",
+      "example_en": "to the device",
+      "pos": "noun"
+    },
+    {
+      "id": "g_bon",
+      "de": "der Bon",
+      "en": "receipt",
+      "example_de": "Hier ist der Bon.",
+      "example_en": "Here is the receipt.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_schoenen_tag",
+      "de": "Einen schönen Tag!",
+      "en": "Have a nice day!",
+      "example_de": "Einen schönen Tag!",
+      "example_en": "Have a nice day!",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_gleichfalls",
+      "de": "gleichfalls",
+      "en": "likewise",
+      "example_de": "Danke, gleichfalls!",
+      "example_en": "Thanks, likewise!",
+      "pos": "adjective"
+    },
+    {
+      "id": "g_tomaten",
+      "de": "die Tomaten (Pl.)",
+      "en": "tomatoes",
+      "example_de": "Haben Sie auch Tomaten?",
+      "example_en": "Do you also have tomatoes?",
+      "pos": "noun"
+    },
+    {
+      "id": "g_vorne",
+      "de": "vorne",
+      "en": "at the front",
+      "example_de": "dort vorne",
+      "example_en": "over there at the front",
+      "pos": "adverb"
+    },
+    {
+      "id": "g_kartoffeln",
+      "de": "die Kartoffeln (Pl.)",
+      "en": "potatoes",
+      "example_de": "neben den Kartoffeln",
+      "example_en": "next to the potatoes",
+      "pos": "noun"
+    },
+    {
+      "id": "g_vier",
+      "de": "vier",
+      "en": "four",
+      "example_de": "Ich nehme vier Tomaten.",
+      "example_en": "I'll take four tomatoes.",
+      "pos": "other"
+    }
+  ]
+}

@@ -1,0 +1,1119 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B1-08",
+  "level": "B1",
+  "title": {
+    "de": "Umzug organisieren",
+    "en": "Organizing a move"
+  },
+  "minutes": 18,
+  "scene": {
+    "setting_de": "Anna plant ihren Umzug in die neue Wohnung. Sie bespricht mit Tom Möbeltransport, Umzugsfirma, Anmeldung und die wichtigsten Fristen.",
+    "setting_en": "Anna is planning her move to the new flat. She discusses furniture transport, a moving company, registration and the most important deadlines with Tom.",
+    "register": "neutral",
+    "can_do_de": "Ich kann einen Umzug planen, Aufgaben verteilen, Termine abstimmen und über Abläufe mit nachdem, bevor und während sprechen.",
+    "can_do_en": "I can plan a move, assign tasks, coordinate appointments and talk about sequences using after, before and during.",
+    "situation_tags": [
+      "moving",
+      "planning",
+      "appointments",
+      "housing"
+    ],
+    "grammar_focus": [
+      "werden-futur",
+      "nachdem-bevor-waehrend",
+      "vergleiche",
+      "imperativ-hoeoflich"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna zieht in zwei Wochen um. Sie sitzt mit Tom am Küchentisch und plant den Umzug.",
+      "pause_after_ms": 800,
+      "translation": "Anna is moving in two weeks. She sits with Tom at the kitchen table planning the move."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Bis zum Umzug ist noch viel zu tun. Kannst du mir helfen?",
+      "pause_after_ms": 800,
+      "translation": "There is still a lot to do before the move. Can you help me?"
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Klar. Wann ist der genaue Termin?",
+      "pause_after_ms": 700,
+      "translation": "Sure. When is the exact date?"
+    },
+    {
+      "id": "s004",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Der Umzug findet am Samstag, dem fünfzehnten statt.",
+      "pause_after_ms": 800,
+      "translation": "The move takes place on Saturday, the fifteenth."
+    },
+    {
+      "id": "s005",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Hast du schon eine Umzugsfirma oder einen Transporter?",
+      "pause_after_ms": 800,
+      "translation": "Do you already have a moving company or a van?"
+    },
+    {
+      "id": "s006",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe einen Transporter für das Wochenende reserviert.",
+      "pause_after_ms": 800,
+      "translation": "I have reserved a van for the weekend."
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wie groß ist der Transporter?",
+      "pause_after_ms": 600,
+      "translation": "How big is the van?"
+    },
+    {
+      "id": "s008",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Er hat zwölf Kubikmeter. Das sollte reichen.",
+      "pause_after_ms": 800,
+      "translation": "It has twelve cubic metres. That should be enough."
+    },
+    {
+      "id": "s009",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich habe einen Transporter reserviert.",
+      "pause_after_ms": 1200,
+      "translation": "I have reserved a van.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s010",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was hat Anna für das Wochenende reserviert?",
+      "pause_after_ms": 400,
+      "translation": "What has Anna reserved for the weekend?",
+      "answers": [
+        "einen Transporter",
+        "Transporter"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wer hilft beim Tragen?",
+      "pause_after_ms": 700,
+      "translation": "Who will help with carrying?"
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Meine Schwester und zwei Freunde kommen am Samstag.",
+      "pause_after_ms": 800,
+      "translation": "My sister and two friends are coming on Saturday."
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Dann sind wir insgesamt fünf Personen.",
+      "pause_after_ms": 700,
+      "translation": "Then we are five people in total."
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Genau. Und wir fangen früh an, damit es nicht zu heiß wird.",
+      "pause_after_ms": 900,
+      "translation": "Exactly. And we'll start early so it doesn't get too hot."
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wann soll ich da sein?",
+      "pause_after_ms": 600,
+      "translation": "When should I be there?"
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Am besten um acht Uhr.",
+      "pause_after_ms": 600,
+      "translation": "Best at eight o'clock."
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich bringe einen Werkzeugkasten mit.",
+      "pause_after_ms": 600,
+      "translation": "I'll bring a toolbox."
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Super. Die Möbel müssen vorher auseinandergeschraubt werden.",
+      "pause_after_ms": 900,
+      "translation": "Great. The furniture has to be unscrewed beforehand."
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Also werden wir zuerst das Bett und den Schrank zerlegen.",
+      "pause_after_ms": 900,
+      "translation": "So we will first take apart the bed and the wardrobe."
+    },
+    {
+      "id": "s020",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Abläufe: vorher – zuerst – danach – nachdem – bevor – während. Nachdem wir geladen haben, fahren wir los.",
+      "pause_after_ms": 1000,
+      "translation": "Sequences: beforehand – first – afterwards – after – before – during. After we have loaded, we set off.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s021",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Bevor wir losfahren, müssen alle Kartons geladen werden.",
+      "pause_after_ms": 800,
+      "translation": "Before we set off, all boxes must be loaded."
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und die Möbel werden mit Decken geschützt.",
+      "pause_after_ms": 800,
+      "translation": "And the furniture is protected with blankets."
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nachdem wir alles geladen haben, fahren wir zur neuen Wohnung.",
+      "pause_after_ms": 900,
+      "translation": "After we have loaded everything, we drive to the new flat."
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wie lange dauert die Fahrt ungefähr?",
+      "pause_after_ms": 700,
+      "translation": "How long does the drive take approximately?"
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Etwa zwanzig Minuten. Während der Fahrt halte ich die Kartons fest.",
+      "pause_after_ms": 900,
+      "translation": "About twenty minutes. During the drive I'll hold the boxes steady."
+    },
+    {
+      "id": "s026",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Nachdem wir alles geladen haben, fahren wir los.",
+      "pause_after_ms": 1400,
+      "translation": "After we have loaded everything, we drive off.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s027",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was passiert nachdem alles geladen ist?",
+      "pause_after_ms": 400,
+      "translation": "What happens after everything is loaded?",
+      "answers": [
+        "sie fahren zur neuen Wohnung",
+        "sie fahren los"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Hast du schon Kartons besorgt?",
+      "pause_after_ms": 700,
+      "translation": "Do you already have boxes?"
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ich habe dreißig Kartons beim Supermarkt bekommen.",
+      "pause_after_ms": 800,
+      "translation": "Yes, I got thirty boxes at the supermarket."
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und wie willst du sie beschriften?",
+      "pause_after_ms": 700,
+      "translation": "And how do you want to label them?"
+    },
+    {
+      "id": "s031",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Jeder Karton wird mit dem Zimmer und dem Inhalt beschriftet.",
+      "pause_after_ms": 900,
+      "translation": "Each box is labelled with the room and the contents."
+    },
+    {
+      "id": "s032",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist sehr praktisch. Besonders für die Küche.",
+      "pause_after_ms": 800,
+      "translation": "That is very practical. Especially for the kitchen."
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Küchensachen packe ich zuletzt ein, weil ich sie am längsten brauche.",
+      "pause_after_ms": 1000,
+      "translation": "I'll pack the kitchen things last because I need them the longest."
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und die empfindlichen Gläser?",
+      "pause_after_ms": 600,
+      "translation": "And the fragile glasses?"
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die wickle ich in Zeitungspapier und lege sie obenauf.",
+      "pause_after_ms": 800,
+      "translation": "I'll wrap them in newspaper and place them on top."
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Soll ich die Zerbrechlichen markieren?",
+      "pause_after_ms": 700,
+      "translation": "Should I mark the fragile ones?"
+    },
+    {
+      "id": "s037",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, bitte. Mit einem roten Aufkleber.",
+      "pause_after_ms": 700,
+      "translation": "Yes, please. With a red sticker."
+    },
+    {
+      "id": "s038",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie werden die Kartons beschriftet?",
+      "pause_after_ms": 400,
+      "translation": "How are the boxes labelled?",
+      "answers": [
+        "mit dem Zimmer und dem Inhalt",
+        "Zimmer und Inhalt"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was ist mit dem Strom und dem Internet?",
+      "pause_after_ms": 700,
+      "translation": "What about electricity and the internet?"
+    },
+    {
+      "id": "s040",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich werde den Strom am Montag anmelden.",
+      "pause_after_ms": 800,
+      "translation": "I will register the electricity on Monday."
+    },
+    {
+      "id": "s041",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und den Internetanschluss?",
+      "pause_after_ms": 600,
+      "translation": "And the internet connection?"
+    },
+    {
+      "id": "s042",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Den beantrage ich diese Woche online.",
+      "pause_after_ms": 700,
+      "translation": "I'll apply for it online this week."
+    },
+    {
+      "id": "s043",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Die Firma wird einen Techniker schicken.",
+      "pause_after_ms": 800,
+      "translation": "The company will send a technician."
+    },
+    {
+      "id": "s044",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Der Termin ist am Mittwoch zwischen zehn und zwölf.",
+      "pause_after_ms": 900,
+      "translation": "The appointment is on Wednesday between ten and twelve."
+    },
+    {
+      "id": "s045",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gut, dass du daran gedacht hast.",
+      "pause_after_ms": 700,
+      "translation": "Good that you remembered that."
+    },
+    {
+      "id": "s046",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Außerdem muss ich mich beim Bürgeramt ummelden.",
+      "pause_after_ms": 900,
+      "translation": "In addition I have to register my new address at the citizens' office."
+    },
+    {
+      "id": "s047",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Hast du den Termin schon?",
+      "pause_after_ms": 600,
+      "translation": "Do you already have the appointment?"
+    },
+    {
+      "id": "s048",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ich habe ihn für nächste Woche Dienstag gebucht.",
+      "pause_after_ms": 800,
+      "translation": "Yes, I have booked it for next Tuesday."
+    },
+    {
+      "id": "s049",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Denk an die Bestätigung des Vermieters.",
+      "pause_after_ms": 700,
+      "translation": "Remember the landlord's confirmation."
+    },
+    {
+      "id": "s050",
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Denk an die Bestätigung des Vermieters.",
+      "pause_after_ms": 1200,
+      "translation": "Remember the landlord's confirmation.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s051",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was muss Anna beim Bürgeramt tun?",
+      "pause_after_ms": 400,
+      "translation": "What does Anna have to do at the citizens' office?",
+      "answers": [
+        "sich ummelden",
+        "Ummeldung"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s052",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wird die Post auch umgeleitet?",
+      "pause_after_ms": 700,
+      "translation": "Will the mail also be forwarded?"
+    },
+    {
+      "id": "s053",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ich werde einen Nachsendeauftrag stellen.",
+      "pause_after_ms": 800,
+      "translation": "Yes, I will set up a mail forwarding order."
+    },
+    {
+      "id": "s054",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wie lange gilt so ein Auftrag?",
+      "pause_after_ms": 700,
+      "translation": "How long does such an order apply?"
+    },
+    {
+      "id": "s055",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sechs Monate. Danach wird die Post normal zugestellt.",
+      "pause_after_ms": 900,
+      "translation": "Six months. After that the mail is delivered normally."
+    },
+    {
+      "id": "s056",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und die alte Wohnung?",
+      "pause_after_ms": 600,
+      "translation": "And the old flat?"
+    },
+    {
+      "id": "s057",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die muss bis Ende des Monats gestrichen und übergeben werden.",
+      "pause_after_ms": 900,
+      "translation": "It has to be painted and handed over by the end of the month."
+    },
+    {
+      "id": "s058",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Hast du schon Farbe gekauft?",
+      "pause_after_ms": 700,
+      "translation": "Have you already bought paint?"
+    },
+    {
+      "id": "s059",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ich habe zwei Eimer weiße Farbe und Pinsel gekauft.",
+      "pause_after_ms": 800,
+      "translation": "Yes, I bought two buckets of white paint and brushes."
+    },
+    {
+      "id": "s060",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Dann malen wir am Donnerstagabend.",
+      "pause_after_ms": 800,
+      "translation": "Then we'll paint on Thursday evening."
+    },
+    {
+      "id": "s061",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gute Idee. Vorher räume ich die Möbel aus dem Wohnzimmer.",
+      "pause_after_ms": 900,
+      "translation": "Good idea. Before that I'll clear the furniture out of the living room."
+    },
+    {
+      "id": "s062",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und wer streicht die Decke?",
+      "pause_after_ms": 600,
+      "translation": "And who paints the ceiling?"
+    },
+    {
+      "id": "s063",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das übernehme ich. Die Decke ist nicht sehr hoch.",
+      "pause_after_ms": 800,
+      "translation": "I'll take that on. The ceiling isn't very high."
+    },
+    {
+      "id": "s064",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Pass auf, dass die Farbe nicht auf den Boden tropft.",
+      "pause_after_ms": 800,
+      "translation": "Make sure the paint doesn't drip on the floor."
+    },
+    {
+      "id": "s065",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich lege Folie aus. Das schützt den Boden.",
+      "pause_after_ms": 800,
+      "translation": "I'll put down plastic sheeting. That protects the floor."
+    },
+    {
+      "id": "s066",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was muss Anna mit der alten Wohnung tun?",
+      "pause_after_ms": 400,
+      "translation": "What does Anna have to do with the old flat?",
+      "answers": [
+        "streichen und übergeben",
+        "streichen"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s067",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wann kommt die Umzugsfirma für die schweren Möbel?",
+      "pause_after_ms": 800,
+      "translation": "When does the moving company come for the heavy furniture?"
+    },
+    {
+      "id": "s068",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die kommt nicht. Wir machen alles selbst mit dem Transporter.",
+      "pause_after_ms": 900,
+      "translation": "It isn't coming. We'll do everything ourselves with the van."
+    },
+    {
+      "id": "s069",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Auch das Klavier?",
+      "pause_after_ms": 500,
+      "translation": "The piano too?"
+    },
+    {
+      "id": "s070",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nein, das Klavier verkaufe ich vorher. Es ist zu schwer.",
+      "pause_after_ms": 800,
+      "translation": "No, I'll sell the piano beforehand. It's too heavy."
+    },
+    {
+      "id": "s071",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist vernünftig. Wer wird es abholen?",
+      "pause_after_ms": 700,
+      "translation": "That is sensible. Who will pick it up?"
+    },
+    {
+      "id": "s072",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ein Nachbar wird es am Freitag abholen.",
+      "pause_after_ms": 700,
+      "translation": "A neighbour will pick it up on Friday."
+    },
+    {
+      "id": "s073",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und was ist mit dem alten Sofa?",
+      "pause_after_ms": 600,
+      "translation": "And what about the old sofa?"
+    },
+    {
+      "id": "s074",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das kommt auf den Sperrmüll. Ich muss es vorher anmelden.",
+      "pause_after_ms": 900,
+      "translation": "That goes to bulky waste. I have to register it beforehand."
+    },
+    {
+      "id": "s075",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wie macht man das?",
+      "pause_after_ms": 500,
+      "translation": "How do you do that?"
+    },
+    {
+      "id": "s076",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Man meldet den Sperrmüll online an und bekommt einen Termin.",
+      "pause_after_ms": 900,
+      "translation": "You register bulky waste online and get an appointment."
+    },
+    {
+      "id": "s077",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Man meldet den Sperrmüll online an.",
+      "pause_after_ms": 1200,
+      "translation": "You register bulky waste online.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s078",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und die Nachbarn in der neuen Wohnung?",
+      "pause_after_ms": 700,
+      "translation": "And the neighbours in the new flat?"
+    },
+    {
+      "id": "s079",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich werde mich am ersten Tag vorstellen und um Rücksicht bitten.",
+      "pause_after_ms": 1000,
+      "translation": "I will introduce myself on the first day and ask for consideration."
+    },
+    {
+      "id": "s080",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist höflich. Vielleicht ist jemand beim Tragen behilflich.",
+      "pause_after_ms": 800,
+      "translation": "That is polite. Maybe someone will help with carrying."
+    },
+    {
+      "id": "s081",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das wäre toll. Ich werde vorher klingeln.",
+      "pause_after_ms": 800,
+      "translation": "That would be great. I'll ring the bell beforehand."
+    },
+    {
+      "id": "s082",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Hast du auch an die Versicherung gedacht?",
+      "pause_after_ms": 700,
+      "translation": "Did you also think of the insurance?"
+    },
+    {
+      "id": "s083",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, die Hausratversicherung gilt ab dem Einzugstag.",
+      "pause_after_ms": 800,
+      "translation": "Yes, household insurance applies from the day of moving in."
+    },
+    {
+      "id": "s084",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und der Mietvertrag der alten Wohnung?",
+      "pause_after_ms": 700,
+      "translation": "And the tenancy agreement for the old flat?"
+    },
+    {
+      "id": "s085",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Der endet Ende des Monats. Ich habe fristgerecht gekündigt.",
+      "pause_after_ms": 800,
+      "translation": "It ends at the end of the month. I cancelled it on time."
+    },
+    {
+      "id": "s086",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wann endet der alte Mietvertrag?",
+      "pause_after_ms": 400,
+      "translation": "When does the old tenancy agreement end?",
+      "answers": [
+        "Ende des Monats",
+        "am Monatsende"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s087",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was wird als Erstes in der neuen Wohnung gemacht?",
+      "pause_after_ms": 700,
+      "translation": "What will be done first in the new flat?"
+    },
+    {
+      "id": "s088",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Zuerst werden die Kartons in die richtigen Zimmer gebracht.",
+      "pause_after_ms": 800,
+      "translation": "First the boxes will be brought into the right rooms."
+    },
+    {
+      "id": "s089",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Danach werden die Möbel aufgebaut.",
+      "pause_after_ms": 800,
+      "translation": "After that the furniture will be assembled."
+    },
+    {
+      "id": "s090",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und am Abend werden wir gemeinsam Pizza bestellen.",
+      "pause_after_ms": 800,
+      "translation": "And in the evening we will order pizza together."
+    },
+    {
+      "id": "s091",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Darauf freue ich mich. Und während wir essen, machen wir die Liste für den nächsten Tag.",
+      "pause_after_ms": 1000,
+      "translation": "I'm looking forward to that. And while we eat, we'll make the list for the next day."
+    },
+    {
+      "id": "s092",
+      "type": "line",
+      "speaker": "anna",
+      "text": "So wird der Umzug bestimmt kein Chaos.",
+      "pause_after_ms": 800,
+      "translation": "That way the move definitely won't be chaos."
+    },
+    {
+      "id": "s093",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich werde am Samstag um acht Uhr da sein.",
+      "pause_after_ms": 800,
+      "translation": "I will be there on Saturday at eight o'clock."
+    },
+    {
+      "id": "s094",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke, Tom. Ich werde alles vorbereiten.",
+      "pause_after_ms": 800,
+      "translation": "Thanks, Tom. I will prepare everything."
+    },
+    {
+      "id": "s095",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Nachdem wir alles geladen haben, fahren wir los.",
+      "pause_after_ms": 1600,
+      "translation": "Repeat: After we have loaded everything, we drive off.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s096",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Bevor wir losfahren, müssen alle Kartons geladen werden.",
+      "pause_after_ms": 1600,
+      "translation": "Repeat: Before we set off, all boxes must be loaded.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s097",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Der Internetanschluss wird am Montag beantragt.",
+      "pause_after_ms": 1600,
+      "translation": "Repeat: The internet connection will be applied for on Monday.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s098",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich werde einen Nachsendeauftrag stellen.",
+      "pause_after_ms": 1400,
+      "translation": "Repeat: I will set up a mail forwarding order.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s099",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: After we have painted, we hand over the old flat.",
+      "pause_after_ms": 400,
+      "translation": "Say: After we have painted, we hand over the old flat.",
+      "answers": [
+        "Nachdem wir gestrichen haben, übergeben wir die alte Wohnung"
+      ],
+      "answer_pause_ms": 4500
+    },
+    {
+      "id": "s100",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The furniture will be protected with blankets.",
+      "pause_after_ms": 400,
+      "translation": "Say: The furniture will be protected with blankets.",
+      "answers": [
+        "Die Möbel werden mit Decken geschützt"
+      ],
+      "answer_pause_ms": 4000
+    },
+    {
+      "id": "s101",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Aufgaben hat Tom am Umzugstag?",
+      "pause_after_ms": 400,
+      "translation": "Which tasks does Tom have on moving day?",
+      "answers": [
+        "Werkzeug mitbringen und beim Zerlegen helfen",
+        "beim Tragen helfen"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s102",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Der Umzugsplan steht. Anna weiß genau, was wann passiert, und Tom hilft mit.",
+      "pause_after_ms": 800,
+      "translation": "The moving plan is ready. Anna knows exactly what happens when, and Tom helps."
+    },
+    {
+      "id": "s103",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie einen Umzug organisieren, Abläufe beschreiben und Termine abstimmen.",
+      "pause_after_ms": 900,
+      "translation": "Well done. Now you can organise a move, describe sequences and coordinate appointments."
+    },
+    {
+      "id": "s104",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: einen Umzug planen, Kartons beschriften, Verträge und Versicherungen umstellen und mit nachdem, bevor und während über Abläufe sprechen. Bis zum nächsten Mal!",
+      "pause_after_ms": 1000,
+      "translation": "Today we learned: planning a move, labelling boxes, changing contracts and insurance, and talking about sequences with after, before and during. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_umzug",
+      "de": "der Umzug",
+      "en": "move",
+      "pos": "noun",
+      "example_de": "den Umzug planen",
+      "example_en": "plan the move"
+    },
+    {
+      "id": "g_transporter",
+      "de": "der Transporter",
+      "en": "van",
+      "pos": "noun",
+      "example_de": "einen Transporter reservieren",
+      "example_en": "reserve a van"
+    },
+    {
+      "id": "g_umzugsfirma",
+      "de": "die Umzugsfirma",
+      "en": "moving company",
+      "pos": "noun",
+      "example_de": "eine Umzugsfirma beauftragen",
+      "example_en": "hire a moving company"
+    },
+    {
+      "id": "g_karton",
+      "de": "der Karton",
+      "en": "box",
+      "pos": "noun",
+      "example_de": "Kartons beschriften",
+      "example_en": "label boxes"
+    },
+    {
+      "id": "g_beschriften",
+      "de": "beschriften",
+      "en": "to label",
+      "pos": "verb",
+      "example_de": "einen Karton beschriften",
+      "example_en": "label a box"
+    },
+    {
+      "id": "g_zerlegen",
+      "de": "zerlegen",
+      "en": "to take apart",
+      "pos": "verb",
+      "example_de": "das Bett zerlegen",
+      "example_en": "take apart the bed"
+    },
+    {
+      "id": "g_aufbauen",
+      "de": "aufbauen",
+      "en": "to assemble",
+      "pos": "verb",
+      "example_de": "die Möbel aufbauen",
+      "example_en": "assemble the furniture"
+    },
+    {
+      "id": "g_decke",
+      "de": "die Decke",
+      "en": "blanket / ceiling",
+      "pos": "noun",
+      "example_de": "die Möbel mit Decken schützen",
+      "example_en": "protect the furniture with blankets"
+    },
+    {
+      "id": "g_ummelden",
+      "de": "ummelden",
+      "en": "to re-register",
+      "pos": "verb",
+      "example_de": "sich beim Bürgeramt ummelden",
+      "example_en": "re-register at the citizens' office"
+    },
+    {
+      "id": "g_nachsende",
+      "de": "der Nachsendeauftrag",
+      "en": "mail forwarding order",
+      "pos": "noun",
+      "example_de": "einen Nachsendeauftrag stellen",
+      "example_en": "set up a mail forwarding order"
+    },
+    {
+      "id": "g_streichen",
+      "de": "streichen",
+      "en": "to paint",
+      "pos": "verb",
+      "example_de": "die Wohnung streichen",
+      "example_en": "paint the flat"
+    },
+    {
+      "id": "g_folie",
+      "de": "die Folie",
+      "en": "plastic sheeting",
+      "pos": "noun",
+      "example_de": "Folie auslegen",
+      "example_en": "put down plastic sheeting"
+    },
+    {
+      "id": "g_sperrmuell",
+      "de": "der Sperrmüll",
+      "en": "bulky waste",
+      "pos": "noun",
+      "example_de": "den Sperrmüll anmelden",
+      "example_en": "register bulky waste"
+    },
+    {
+      "id": "g_empfindlich",
+      "de": "empfindlich",
+      "en": "fragile / sensitive",
+      "pos": "adjective",
+      "example_de": "empfindliche Gläser",
+      "example_en": "fragile glasses"
+    },
+    {
+      "id": "g_aufkleber",
+      "de": "der Aufkleber",
+      "en": "sticker",
+      "pos": "noun",
+      "example_de": "ein roter Aufkleber",
+      "example_en": "a red sticker"
+    },
+    {
+      "id": "g_techniker",
+      "de": "der Techniker",
+      "en": "technician",
+      "pos": "noun",
+      "example_de": "einen Techniker schicken",
+      "example_en": "send a technician"
+    },
+    {
+      "id": "g_anschluss",
+      "de": "der Anschluss",
+      "en": "connection",
+      "pos": "noun",
+      "example_de": "den Internetanschluss beantragen",
+      "example_en": "apply for the internet connection"
+    },
+    {
+      "id": "g_beantragen",
+      "de": "beantragen",
+      "en": "to apply for",
+      "pos": "verb",
+      "example_de": "den Anschluss beantragen",
+      "example_en": "apply for the connection"
+    },
+    {
+      "id": "g_abholen",
+      "de": "abholen",
+      "en": "to pick up",
+      "pos": "verb",
+      "example_de": "das Klavier abholen",
+      "example_en": "pick up the piano"
+    },
+    {
+      "id": "g_abstimmen",
+      "de": "abstimmen",
+      "en": "to coordinate",
+      "pos": "verb",
+      "example_de": "Termine abstimmen",
+      "example_en": "coordinate appointments"
+    },
+    {
+      "id": "g_nachdem",
+      "de": "nachdem",
+      "en": "after",
+      "pos": "conjunction",
+      "example_de": "nachdem wir geladen haben",
+      "example_en": "after we have loaded"
+    },
+    {
+      "id": "g_waehrend",
+      "de": "während",
+      "en": "during / while",
+      "pos": "conjunction",
+      "example_de": "während der Fahrt",
+      "example_en": "during the drive"
+    }
+  ]
+}

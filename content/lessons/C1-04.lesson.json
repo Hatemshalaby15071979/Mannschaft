@@ -1,0 +1,2373 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C1-04",
+  "level": "C1",
+  "title": {
+    "de": "Führung und Verantwortung",
+    "en": "Leadership and responsibility"
+  },
+  "minutes": 20,
+  "scene": {
+    "setting_de": "Anna ist seit einer Woche Teamleiterin Content bei Nordlicht Media. Ihr Mentor Herr Brandt, Abteilungsleiter, begleitet sie in den ersten Monaten. Im Team arbeitet Dennis, der ihre Beförderung skeptisch sieht und selbst gern Teamleiter geworden wäre. Frau Klein aus der Personalabteilung führt ein Gespräch über Rechenschaft.",
+    "setting_en": "Anna has been team lead for content at Nordlicht Media for a week. Her mentor Mr Brandt, a department head, accompanies her in her first months. In the team works Dennis, who is sceptical about her promotion and would have liked to become team lead himself. Ms Klein from HR has a conversation about accountability.",
+    "register": "professional-reflective",
+    "can_do_de": "Ich kann Führungsrollen und Verantwortung beschreiben, eine schwierige Rückmeldung sachlich formulieren, Aufgaben delegieren und einen Fehler offen eingestehen.",
+    "can_do_en": "I can describe leadership roles and responsibility, formulate difficult feedback objectively, delegate tasks and openly admit a mistake.",
+    "situation_tags": [
+      "leadership",
+      "management",
+      "feedback",
+      "workplace"
+    ],
+    "grammar_focus": [
+      "nominalisierung",
+      "konjunktiv-zwei",
+      "passiv",
+      "konnektoren"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "brandt",
+      "voice": "de_older_m",
+      "lang": "de"
+    },
+    {
+      "role": "dennis",
+      "voice": "de_young_m",
+      "lang": "de"
+    },
+    {
+      "role": "klein",
+      "voice": "de_older_f",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Montagmorgen bei Nordlicht Media. Anna ist seit einer Woche Teamleiterin Content. Sie sitzt mit ihrem Mentor, Herrn Brandt, im Besprechungsraum. Er hat eine Tasse Kaffee vor sich und lächelt ihr ermutigend zu.",
+      "translation": "Monday morning at Nordlicht Media. Anna has been team lead for content for a week. She is sitting with her mentor, Mr Brandt, in the meeting room. He has a cup of coffee in front of him and gives her an encouraging smile.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_fuehrung",
+        "g_lead_verantwortung"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Frau Berger, eine Woche als Teamleiterin – wie fühlen Sie sich nach den ersten Tagen?",
+      "translation": "Ms Berger, one week as team lead – how do you feel after the first days?",
+      "pause_after_ms": 800,
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ehrlich gesagt bin ich erschöpft. Alle fragen mich etwas, und ich habe das Gefühl, ich müsste selbst alles entscheiden.",
+      "translation": "To be honest I am exhausted. Everyone asks me something, and I feel as if I had to decide everything myself.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_entscheiden"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Das ist der häufigste Fehler neuer Führungskräfte. Sie werden zum Flaschenhals, weil sie nicht delegieren.",
+      "translation": "That is the most common mistake of new leaders. They become the bottleneck because they don't delegate.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_delegieren"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich hatte Angst, dass die Kollegen denken, ich schiebe die Arbeit ab.",
+      "translation": "I was afraid that my colleagues would think I was pushing the work off onto them.",
+      "pause_after_ms": 800,
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Delegation ist das Gegenteil von Abschieben. Sie vertrauen dem Team etwas zu und geben ihm Verantwortung.",
+      "translation": "Delegation is the opposite of offloading. You trust the team with something and give it responsibility.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_delegation",
+        "g_lead_vertrauen_v",
+        "g_lead_verantwortung"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und wer entscheidet am Ende? Ich kann ja nicht alles abwägen und trotzdem selbst entscheiden.",
+      "translation": "And who decides in the end? I can't weigh everything up and still decide everything myself.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_entscheiden",
+        "g_lead_abwaegen"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Sie entscheiden bei den großen Fragen, weil Sie die Verantwortung tragen. Die kleinen Fragen dürfen andere entscheiden.",
+      "translation": "You decide the big questions because you bear the responsibility. Others may decide the small questions.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lead_entscheiden",
+        "g_lead_verantwortung",
+        "g_lead_zustaendigkeit"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Also klare Zuständigkeiten statt Rückfragen bei jedem Detail.",
+      "translation": "So clear areas of responsibility instead of questions about every detail.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_zustaendigkeit"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Genau. Und denken Sie daran: Eine Führungskraft hat eine Vorbildfunktion. Ihr Team beobachtet, wie Sie mit Zeit, Fehlern und Kritik umgehen.",
+      "translation": "Exactly. And remember: a leader has a role model function. Your team watches how you handle time, mistakes and criticism.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lead_fuehrung",
+        "g_lead_vorbildfunktion",
+        "g_lead_kritik"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Führung heißt: Ziele setzen, Aufgaben delegieren, Zuständigkeiten klären, zuhören und Verantwortung übernehmen. Formulierungen: Ich vertraue Ihnen … zu. Ich übertrage Ihnen die Zuständigkeit für …",
+      "translation": "Leadership means: setting goals, delegating tasks, clarifying areas of responsibility, listening and taking responsibility. Phrases: I trust you with… I transfer the responsibility for… to you.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_lead_delegieren",
+        "g_lead_ziel",
+        "g_lead_zuhoeren"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welchen Fehler machen laut Herrn Brandt viele neue Führungskräfte?",
+      "translation": "Which mistake do many new leaders make according to Mr Brandt?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_lead_delegieren"
+      ],
+      "answers": [
+        "sie delegieren nicht und werden zum Flaschenhals",
+        "dass sie nicht delegieren"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s012"
+    },
+    {
+      "type": "echo",
+      "speaker": "brandt",
+      "text": "Delegation ist das Gegenteil von Abschieben.",
+      "translation": "Delegation is the opposite of offloading.",
+      "pause_after_ms": 1300,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann möchte ich anfangen, Aufgaben abzugeben. Woran erkenne ich, was ich delegieren kann?",
+      "translation": "Then I would like to start handing over tasks. How do I recognise what I can delegate?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_delegieren"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Fragen Sie drei Dinge: Kann es jemand anderes genauso gut? Lernt die Person dabei etwas? Und muss ich es wirklich selbst tun?",
+      "translation": "Ask three things: can someone else do it just as well? Will the person learn something from it? And do I really have to do it myself?",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lead_delegieren"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das hilft mir. Ich habe tatsächlich viele Routineaufgaben, die ich ohne Grund selbst erledige.",
+      "translation": "That helps me. I actually have many routine tasks that I do myself for no reason.",
+      "pause_after_ms": 800,
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Und was ist mit den Menschen? Führung ist nicht nur Organisation, sondern auch Entwicklung.",
+      "translation": "And what about people? Leadership is not only organisation but also development.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_fuehrung",
+        "g_lead_entwicklung"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sie meinen, ich soll die Stärken und Schwächen der Einzelnen kennen?",
+      "translation": "You mean I should know the strengths and weaknesses of each person?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_staerke",
+        "g_lead_schwaeche"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Ja. Fördern und fördern – doppelt: Sie müssen die Menschen fördern, aber auch Leistung fordern.",
+      "translation": "Yes. Support and demand – both: you have to support people but also demand performance.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_foerdern",
+        "g_lead_fordern"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das klingt wie ein Balanceakt. Zu viel Druck nimmt die Motivation, zu wenig Dienst nach Vorschrift.",
+      "translation": "That sounds like a balancing act. Too much pressure takes away motivation, too little results in going by the book.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_motivation"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Sehr gut beobachtet. Motivation entsteht durch Anerkennung, klare Ziele und das Gefühl, etwas beizutragen.",
+      "translation": "Very well observed. Motivation arises through recognition, clear goals and the feeling of contributing something.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_motivation",
+        "g_lead_ziel"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Fragen soll Anna stellen, bevor sie eine Aufgabe delegiert?",
+      "translation": "Which three questions should Anna ask before delegating a task?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_lead_delegation"
+      ],
+      "answers": [
+        "Kann es jemand anderes genauso gut? Lernt die Person etwas? Muss ich es wirklich selbst tun?"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie spreche ich mit Dennis? Er ist offensichtlich enttäuscht, dass er die Stelle nicht bekommen hat.",
+      "translation": "How do I talk to Dennis? He is obviously disappointed that he didn't get the position.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_konflikt"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Sprechen Sie es direkt und sachlich an. Vermeiden Sie Gerüchte und Vermutungen. Und hören Sie zuerst zu.",
+      "translation": "Address it directly and objectively. Avoid rumours and assumptions. And listen first.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_sachlich",
+        "g_lead_zuhoeren"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Also kein „Ich glaube, Sie sind sauer“, sondern eine offene Frage?",
+      "translation": "So not “I think you are angry”, but an open question?",
+      "pause_after_ms": 800,
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Genau. Fragen Sie, wie es ihm mit der neuen Situation geht. Und dann schweigen Sie.",
+      "translation": "Exactly. Ask how he feels about the new situation. And then keep quiet.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_zuhoeren"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Schwierige Gespräche: Kontakt herstellen, konkretes Verhalten ansprechen, zuhören, Ursachen klären, Vereinbarungen treffen, Termin zur Nachverfolgung.",
+      "translation": "Difficult conversations: make contact, address concrete behaviour, listen, clarify causes, make agreements, set a follow-up date.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s027"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Am Nachmittag bittet Anna Dennis in einen kleinen Besprechungsraum. Er setzt sich ihr gegenüber und verschränkt die Arme. Die Stimmung ist angespannt.",
+      "translation": "In the afternoon Anna asks Dennis into a small meeting room. He sits down opposite her and folds his arms. The atmosphere is tense.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_konflikt"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dennis, danke, dass Sie Zeit haben. Mir ist aufgefallen, dass Sie in den Meetings seit letzter Woche sehr zurückhaltend sind.",
+      "translation": "Dennis, thanks for your time. I noticed that you have been very reserved in the meetings since last week.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_sachlich"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "dennis",
+      "text": "Vielleicht liegt es daran, dass ich nicht gefragt wurde. Ich bin seit sechs Jahren im Team.",
+      "translation": "Maybe it's because I wasn't asked. I have been on the team for six years.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_vertrauen"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich verstehe die Enttäuschung. Können Sie mir beschreiben, wie es Ihnen mit der Entscheidung geht?",
+      "translation": "I understand the disappointment. Can you describe to me how you feel about the decision?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_entscheidung"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "dennis",
+      "text": "Ehrlich? Ich finde es ungerecht. Ich habe mehr Erfahrung als Sie. Und jetzt soll ich Ihnen berichten?",
+      "translation": "Honestly? I think it's unfair. I have more experience than you. And now I am supposed to report to you?",
+      "pause_after_ms": 900,
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist eine ehrliche Antwort, und die weiß ich zu schätzen. Sie haben recht: Sie haben mehr Erfahrung in diesem Haus als ich.",
+      "translation": "That is an honest answer, and I appreciate it. You are right: you have more experience in this house than I do.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lead_sachlich"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "dennis",
+      "text": "Dann verstehe ich nicht, warum ich übergangen wurde.",
+      "translation": "Then I don't understand why I was passed over.",
+      "pause_after_ms": 800,
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Entscheidung fiel nicht leicht. Die Leitung hat sich für mich entschieden, und ich weiß, dass sie weh tut. Ich will sie nicht schönreden.",
+      "translation": "The decision was not easy. Management chose me, and I know it hurts. I don't want to sugar-coat it.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lead_entscheidung"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "dennis",
+      "text": "Was erwarten Sie jetzt von mir? Dass ich lächele und alles gut finde?",
+      "translation": "What do you expect from me now? That I smile and find everything fine?",
+      "pause_after_ms": 800,
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nein. Ich erwarte, dass wir sachlich zusammenarbeiten. Aber ich möchte auch wissen, was Sie brauchen, um sich einzubringen.",
+      "translation": "No. I expect us to work together objectively. But I also want to know what you need to contribute your part.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lead_sachlich"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "dennis",
+      "text": "Ich möchte Verantwortung für ein eigenes Thema. Nicht nur Zuarbeit.",
+      "translation": "I want responsibility for a topic of my own. Not just support work.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_verantwortung"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist ein gutes Ziel. Ich übertrage Ihnen die Zuständigkeit für die neue Social-Media-Kampagne. Sie entscheiden über den Zeitplan, ich bin für die Zwischenziele Ihre Ansprechpartnerin.",
+      "translation": "That is a good goal. I transfer responsibility for the new social media campaign to you. You decide on the schedule, and I am your contact for the interim goals.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_lead_ziel",
+        "g_lead_zustaendigkeit",
+        "g_lead_entscheiden"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "dennis",
+      "text": "Wirklich? Sie geben mir die Verantwortung für die ganze Kampagne?",
+      "translation": "Really? You are giving me responsibility for the whole campaign?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_verantwortung"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja. Ich vertraue Ihnen das zu. Wir vereinbaren heute die Ziele und in zwei Wochen prüfen wir den Stand.",
+      "translation": "Yes. I trust you with it. We will agree on the goals today and review progress in two weeks.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lead_vertrauen_v",
+        "g_lead_vereinbaren",
+        "g_lead_ziel"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "dennis",
+      "text": "Dann mache ich das. Aber ich sage Ihnen vorher: Ich werde nicht alles so machen wie Sie.",
+      "translation": "Then I'll do it. But I am telling you beforehand: I won't do everything the way you do it.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_entscheiden"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das sollen Sie auch nicht. Sie haben den Freiraum, Ihren Weg zu wählen.",
+      "translation": "You shouldn't. You have the freedom to choose your way.",
+      "pause_after_ms": 800,
+      "id": "s043"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Zuständigkeit überträgt Anna an Dennis?",
+      "translation": "Which area of responsibility does Anna transfer to Dennis?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_lead_zustaendigkeit"
+      ],
+      "answers": [
+        "die neue Social-Media-Kampagne"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s044"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Feedback-Regeln: konkret statt allgemein, beschreibend statt bewertend, zeitnah, Ich-Botschaften, Wunsch statt Vorwurf, immer mit Blick nach vorn.",
+      "translation": "Feedback rules: concrete instead of general, descriptive instead of judging, timely, I-messages, wish instead of accusation, always looking ahead.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_lead_feedback",
+        "g_lead_konkret"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich vertraue Ihnen das zu. Wir vereinbaren heute die Ziele.",
+      "translation": "I trust you with it. We agree on the goals today.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s046"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Zwei Wochen später. Dennis hat die erste Phase der Kampagne fast fertig, aber einen Termin für die Freigabe verpasst. Anna ruft ihn zu sich.",
+      "translation": "Two weeks later. Dennis has almost finished the first phase of the campaign but missed a deadline for approval. Anna calls him to her office.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_ziel"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dennis, der Freigabetermin am Freitag wurde nicht eingehalten. Die Kundenkampagne soll am Montag starten.",
+      "translation": "Dennis, the approval deadline on Friday was not kept. The customer campaign is supposed to start on Monday.",
+      "pause_after_ms": 900,
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "dennis",
+      "text": "Die Grafiken kamen erst am Freitagabend. Ich konnte nichts dafür.",
+      "translation": "The graphics only arrived on Friday evening. It wasn't my fault.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_schuld"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich verstehe. Trotzdem fehlte mir die Information. Ich habe erst am Montag davon erfahren.",
+      "translation": "I understand. Nevertheless I was missing the information. I only heard about it on Monday.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_feedback"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "dennis",
+      "text": "Ich wollte Sie nicht am Wochenende stören.",
+      "translation": "I didn't want to disturb you at the weekend.",
+      "pause_after_ms": 700,
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist nett gemeint. Aber bei einer Frist brauche ich eine kurze Nachricht, auch am Freitagabend.",
+      "translation": "That is kindly meant. But with a deadline I need a short message, even on Friday evening.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_zustaendigkeit"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "dennis",
+      "text": "Also war es falsch, dass ich Sie nicht angerufen habe?",
+      "translation": "So it was wrong that I didn't call you?",
+      "pause_after_ms": 700,
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nicht falsch, aber unpraktisch. Ich kritisiere nicht Sie als Person, sondern die fehlende Information. Konkret: Wenn eine Frist gefährdet ist, melden Sie sich sofort.",
+      "translation": "Not wrong, but impractical. I am not criticising you as a person but the missing information. Concretely: if a deadline is at risk, let me know immediately.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_lead_kritisieren",
+        "g_lead_konkret"
+      ],
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "dennis",
+      "text": "Verstanden. Das kann ich besser machen.",
+      "translation": "Understood. I can do that better.",
+      "pause_after_ms": 700,
+      "id": "s055"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was brauchen Sie von mir, damit das nicht wieder passiert?",
+      "translation": "What do you need from me so that this doesn't happen again?",
+      "pause_after_ms": 800,
+      "id": "s056"
+    },
+    {
+      "type": "line",
+      "speaker": "dennis",
+      "text": "Vielleicht eine Erinnerung am Donnerstag. Und klarere Zwischenziele.",
+      "translation": "Perhaps a reminder on Thursday. And clearer interim goals.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_ziel"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Einverstanden. Wir vereinbaren: Donnerstag Erinnerung, Sie melden bis Freitag zwölf Uhr den Stand. Und wir planen die Grafikproduktion künftig eine Woche früher.",
+      "translation": "Agreed. We agree: a reminder on Thursday, you report the status by Friday twelve o'clock. And in future we plan graphic production a week earlier.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_lead_vereinbaren",
+        "g_lead_zielvereinbarung"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "dennis",
+      "text": "Das finde ich fair. Und was passiert mit dem Fehler?",
+      "translation": "I find that fair. And what happens about the mistake?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_fehler"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wir haben ihn besprochen, wir haben gelernt, und er ist kein Drama. Aber Verantwortung bedeutet, dass wir daraus eine bessere Regel machen.",
+      "translation": "We discussed it, we learned from it, and it is not a drama. But responsibility means we turn it into a better rule.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lead_verantwortung",
+        "g_lead_fehler"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche zwei Vereinbarungen trifft Anna mit Dennis?",
+      "translation": "Which two agreements does Anna make with Dennis?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_lead_vereinbaren"
+      ],
+      "answers": [
+        "Erinnerung am Donnerstag und Standmeldung bis Freitag zwölf Uhr; Grafikproduktion eine Woche früher planen"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s061"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Noch etwas, Dennis: Ich hätte Ihnen das mit der Frist deutlicher sagen sollen. Das war mein Fehler.",
+      "translation": "One more thing, Dennis: I should have told you more clearly about the deadline. That was my mistake.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_eingestehen",
+        "g_lead_fehler"
+      ],
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "dennis",
+      "text": "Sie geben einen Fehler zu? Das wundert mich.",
+      "translation": "You admit a mistake? That surprises me.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_lead_eingestehen"
+      ],
+      "id": "s063"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Eine Führungskraft muss nicht unfehlbar sein. Aber sie muss ehrlich sein. Wenn ich Fehler zugebe, trauen sich andre mehr zu.",
+      "translation": "A leader doesn't have to be infallible. But she has to be honest. When I admit mistakes, others dare to do more.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lead_fuehrung",
+        "g_lead_eingestehen",
+        "g_lead_fehler"
+      ],
+      "id": "s064"
+    },
+    {
+      "type": "line",
+      "speaker": "dennis",
+      "text": "Das verändert meinen Blick auf die Rolle. Ich dachte, Führung heißt, immer alles zu wissen.",
+      "translation": "That changes my view of the role. I thought leadership meant always knowing everything.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_fuehrung",
+        "g_lead_verantwortung"
+      ],
+      "id": "s065"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das dachte ich auch. Aber die Vorbildfunktion ist wichtiger als Perfektion.",
+      "translation": "I thought so too. But the role model function is more important than perfection.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_vorbildfunktion"
+      ],
+      "id": "s066"
+    },
+    {
+      "type": "line",
+      "speaker": "dennis",
+      "text": "Danke, dass Sie offen gesprochen haben. Ich bin gespannt auf das nächste Feedback.",
+      "translation": "Thank you for speaking openly. I am curious about the next feedback.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_feedback"
+      ],
+      "id": "s067"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das kommt in zwei Wochen. Bis dahin: Donnerstag, kurze Erinnerung von mir.",
+      "translation": "That comes in two weeks. Until then: Thursday, a short reminder from me.",
+      "pause_after_ms": 800,
+      "id": "s068"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum gibt Anna ihren eigenen Fehler vor Dennis zu?",
+      "translation": "Why does Anna admit her own mistake in front of Dennis?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_lead_eingestehen"
+      ],
+      "answers": [
+        "weil Ehrlichkeit Vertrauen schafft und andere ermutigt, Fehler zuzugeben",
+        "weil sie eine Vorbildfunktion hat"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s069"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Schwieriges Feedback formulieren: „Ich habe beobachtet, dass …“ – „Das hat folgende Auswirkung …“ – „Was brauchen Sie von mir?“ – „Was vereinbaren wir?“ – „Bis wann?“",
+      "translation": "Formulating difficult feedback: “I observed that…” – “That has the following effect…” – “What do you need from me?” – “What do we agree on?” – “By when?”",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_lead_feedback"
+      ],
+      "id": "s070"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich kritisiere nicht Sie als Person, sondern die fehlende Information.",
+      "translation": "I am not criticising you as a person but the missing information.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s071"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Am Freitag sitzt Anna mit Frau Klein aus der Personalabteilung zusammen. Frau Klein leitet Anna durch das jährliche Gespräch über Rechenschaft und Zielvereinbarungen.",
+      "translation": "On Friday Anna sits with Ms Klein from HR. Ms Klein walks Anna through the annual conversation about accountability and target agreements.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_rechenschaft",
+        "g_lead_zielvereinbarung"
+      ],
+      "id": "s072"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Frau Berger, als Teamleiterin legen Sie künftig gegenüber der Geschäftsführung Rechenschaft ab. Sind Sie sich darüber klar?",
+      "translation": "Ms Berger, as team lead you will in future give an account to management. Are you clear about that?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_rechenschaft"
+      ],
+      "id": "s073"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja. Ich verantworte die Ergebnisse des Teams. Auch wenn ich nicht alles selbst gemacht habe.",
+      "translation": "Yes. I answer for the team's results. Even if I did not do everything myself.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_verantworten",
+        "g_lead_verantwortung"
+      ],
+      "id": "s074"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Gut. Wir haben eine Zielvereinbarung für das kommende Jahr vorbereitet. Drei Ziele für Ihr Team.",
+      "translation": "Good. We have prepared a target agreement for the coming year. Three goals for your team.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_zielvereinbarung",
+        "g_lead_ziel"
+      ],
+      "id": "s075"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Darf ich fragen, wie die Ziele gemessen werden? Ich möchte Transparenz für das Team.",
+      "translation": "May I ask how the goals are measured? I want transparency for the team.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_transparenz"
+      ],
+      "id": "s076"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Das ist eine gute Frage. Erstens: Kundenbindung. Zweitens: Lieferzeit der Kampagnen. Drittens: Entwicklung der Mitarbeitenden.",
+      "translation": "That is a good question. First: customer retention. Second: delivery time of campaigns. Third: development of employees.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_entwicklung",
+        "g_lead_zielvereinbarung"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Beim dritten Ziel würde ich gern die individuellen Stärken stärker berücksichtigen.",
+      "translation": "On the third goal I would like to take more account of individual strengths.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_staerke"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Einverstanden. Wir können ein Entwicklungsbudget von 1.500 Euro pro Person einplanen. Aber die Erreichung muss überprüfbar sein.",
+      "translation": "Agreed. We can allocate a development budget of 1,500 euros per person. But achievement has to be verifiable.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_entwicklung"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das sehe ich ein. Entwicklung heißt ja nicht nur Kurse, sondern auch neue Aufgaben und Verantwortung.",
+      "translation": "I see that. Development doesn't mean only courses but also new tasks and responsibility.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_entwicklung",
+        "g_lead_verantwortung"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Praxisnah. Wie wollen Sie das Teamklima erfassen?",
+      "translation": "Practical. How would you like to record the team climate?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_teamklima"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Mit einer anonymen Umfrage im Herbst und mit kurzen Einzelgesprächen.",
+      "translation": "With an anonymous survey in autumn and with short individual conversations.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_teamklima"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Gut. Und was tun Sie, wenn ein Ziel nicht erreicht wird?",
+      "translation": "Good. And what will you do if a goal is not achieved?",
+      "pause_after_ms": 800,
+      "id": "s083"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich würde fragen, woran es lag, und ehrlich berichten. Ich will keine Zahlen schönreden, sondern verstehen, was wir ändern müssen.",
+      "translation": "I would ask what the reason was and report honestly. I don't want to sugar-coat figures but understand what we need to change.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lead_rechenschaft",
+        "g_lead_verantwortung"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Sehr gut. Rechenschaft heißt nicht Schuldzuweisung. Es heißt, den Stand begründet und mit einer Konsequenz darzustellen.",
+      "translation": "Very good. Accountability does not mean assigning blame. It means presenting the status with reasons and a consequence.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lead_rechenschaft",
+        "g_lead_schuld"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und wenn der Fehler bei mir liegt?",
+      "translation": "And if the mistake is mine?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_lead_fehler"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Dann stehen Sie dazu. Das schafft Vertrauen und ein gesundes Teamklima.",
+      "translation": "Then stand by it. That creates trust and a healthy team climate.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_vertrauen",
+        "g_lead_teamklima"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Ziele stehen in der Zielvereinbarung?",
+      "translation": "Which three goals are in the target agreement?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_lead_zielvereinbarung"
+      ],
+      "answers": [
+        "Kundenbindung, Lieferzeit der Kampagnen, Entwicklung der Mitarbeitenden"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s088"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Noch ein Punkt: Sie erhalten ein Coaching für Führung, drei Termine im ersten Halbjahr.",
+      "translation": "One more point: you will receive leadership coaching, three sessions in the first half of the year.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_fuehrung"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das nehme ich gern an. Ich habe gerade das Gefühl, dass ich noch viel lernen muss.",
+      "translation": "I'll gladly accept that. I currently feel that I still have a lot to learn.",
+      "pause_after_ms": 800,
+      "id": "s090"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Das ist normal. Die erste Zeit als Führungskraft ist eine Herausforderung. Wichtig ist, dass Sie sich selbst nicht verlieren.",
+      "translation": "That is normal. The first period as a leader is a challenge. What matters is that you don't lose yourself.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_herausforderung"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was meinen Sie damit?",
+      "translation": "What do you mean by that?",
+      "pause_after_ms": 600,
+      "id": "s092"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Nehmen Sie sich Zeit zum Nachdenken. Fragen Sie: Bin ich noch der Mensch, der ich sein wollte? Und behandele ich andere so, wie ich behandelt werden möchte?",
+      "translation": "Take time to reflect. Ask: am I still the person I wanted to be? And do I treat others as I would like to be treated?",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lead_vorbild"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das schreibe ich mir auf. Danke für das Gespräch, Frau Klein.",
+      "translation": "I'll write that down. Thank you for the conversation, Ms Klein.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_lead_vorbild"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "echo",
+      "speaker": "klein",
+      "text": "Rechenschaft heißt nicht Schuldzuweisung.",
+      "translation": "Accountability does not mean assigning blame.",
+      "pause_after_ms": 1300,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s095"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Drei Wochen später: Die Kampagne ist gestartet, aber die Zahlen bleiben hinter den Erwartungen zurück. Anna muss entscheiden, wie sie mit dem Rückschlag umgeht.",
+      "translation": "Three weeks later: the campaign has launched, but the figures remain behind expectations. Anna has to decide how to handle the setback.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_entscheidung",
+        "g_lead_fuehrung"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Herr Brandt, ich muss Ihnen etwas sagen: Die Kampagne erreicht unsere Ziele nicht. Die Klickrate liegt bei 1,2 Prozent statt 3 Prozent.",
+      "translation": "Mr Brandt, I have to tell you something: the campaign is not reaching our goals. The click rate is 1.2 percent instead of 3 percent.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lead_ziel"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Danke, dass Sie es mir sofort sagen. Was ist Ihre Einschätzung?",
+      "translation": "Thank you for telling me straight away. What is your assessment?",
+      "pause_after_ms": 800,
+      "id": "s098"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Zwei Gründe: Wir haben zu spät mit dem Test begonnen, und die Zielgruppe war zu breit definiert. Der Fehler liegt bei mir, nicht bei Dennis.",
+      "translation": "Two reasons: we started the test too late, and the target group was defined too broadly. The mistake lies with me, not with Dennis.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lead_fehler",
+        "g_lead_schuld",
+        "g_lead_verantwortung"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Das ist eine klare Analyse. Was schlagen Sie vor?",
+      "translation": "That is a clear analysis. What do you suggest?",
+      "pause_after_ms": 800,
+      "id": "s100"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wir stoppen die breite Ausspielung, testen mit zwei engen Zielgruppen und verschieben den Start um eine Woche. Ich informiere die Geschäftsführung heute noch.",
+      "translation": "We stop the broad rollout, test with two narrow target groups and postpone the launch by a week. I will inform management today still.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_lead_entscheidung"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Sie übernehmen die Verantwortung und kommen mit einer Lösung. So macht man das.",
+      "translation": "You take responsibility and come with a solution. That is how it is done.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_verantwortung",
+        "g_lead_loesung"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe aber Angst vor dem Gespräch mit der Geschäftsführung.",
+      "translation": "But I am afraid of the conversation with management.",
+      "pause_after_ms": 700,
+      "id": "s103"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Angst ist in Ordnung. Entscheidend ist, dass Sie sachlich bleiben, die Fakten nennen und sagen, was Sie geändert haben.",
+      "translation": "Fear is fine. What matters is that you stay objective, name the facts and say what you have changed.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_sachlich"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Also kein Ausweichen und keine Schuldzuweisung an die Agentur.",
+      "translation": "So no evading and no assigning blame to the agency.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_schuld"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Richtig. Transparenz wirkt stärker als Beschönigung. Und Ihr Team wird sehen, wie Sie mit Fehlern umgehen.",
+      "translation": "Right. Transparency is more powerful than glossing over. And your team will see how you deal with mistakes.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_transparenz",
+        "g_lead_fehler"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann rufe ich die Geschäftsführung jetzt an.",
+      "translation": "Then I will call management now.",
+      "pause_after_ms": 700,
+      "id": "s107"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche zwei Gründe nennt Anna für das schlechte Ergebnis der Kampagne?",
+      "translation": "Which two reasons does Anna name for the poor result of the campaign?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_lead_fehler"
+      ],
+      "answers": [
+        "zu später Testbeginn und zu breit definierte Zielgruppe"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s108"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe den Anruf gemacht. Die Geschäftsführung war nicht begeistert, aber sie hat den Plan akzeptiert.",
+      "translation": "I made the call. Management was not enthusiastic, but it accepted the plan.",
+      "pause_after_ms": 900,
+      "id": "s109"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Und wie geht es Ihnen jetzt?",
+      "translation": "And how do you feel now?",
+      "pause_after_ms": 600,
+      "id": "s110"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Erleichtert. Es war unangenehm, aber ich habe das Gefühl, dass ich das Richtige getan habe.",
+      "translation": "Relieved. It was unpleasant, but I have the feeling I did the right thing.",
+      "pause_after_ms": 800,
+      "id": "s111"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Was haben Sie daraus gelernt?",
+      "translation": "What have you learned from it?",
+      "pause_after_ms": 700,
+      "id": "s112"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dass Verantwortung nicht heißt, perfekt zu sein. Sondern für die Folgen einzustehen und besser zu werden.",
+      "translation": "That responsibility does not mean being perfect. But standing up for the consequences and getting better.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_verantwortung"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Das ist eine reife Antwort. Und Ihre Vorbildfunktion wirkt: Dennis hat mir erzählt, dass Sie offen zu Ihrem Fehler stehen.",
+      "translation": "That is a mature answer. And your role model function works: Dennis told me that you openly stand by your mistake.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_vorbildfunktion",
+        "g_lead_eingestehen",
+        "g_lead_fehler"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Er hat die Analyse mitgeschrieben und unterstützt den neuen Test.",
+      "translation": "He took notes on the analysis and supports the new test.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_lead_vertrauen"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Sehen Sie. Vertrauen entsteht nicht durch Erfolg, sondern durch Ehrlichkeit in schwierigen Momenten.",
+      "translation": "You see. Trust doesn't arise from success but from honesty in difficult moments.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_vertrauen"
+      ],
+      "id": "s116"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann ist das Team jetzt enger zusammengewachsen als vor dem Fehler.",
+      "translation": "Then the team has now grown closer together than before the mistake.",
+      "pause_after_ms": 800,
+      "id": "s117"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Ja. Das Teamklima wird davon profitieren. Und Sie haben gelernt, dass Führung eine tägliche Praxis ist.",
+      "translation": "Yes. The team climate will benefit from it. And you have learned that leadership is daily practice.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_teamklima",
+        "g_lead_fuehrung"
+      ],
+      "id": "s118"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich möchte noch etwas lernen: Wie ich Lob und Kritik im Gleichgewicht halte.",
+      "translation": "I want to learn one more thing: how to keep praise and criticism in balance.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_kritik"
+      ],
+      "id": "s119"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Loben Sie öffentlich und konkret. Kritisieren Sie unter vier Augen und ebenfalls konkret. Und nie eine Person, immer eine Sache.",
+      "translation": "Praise publicly and concretely. Criticise in private and likewise concretely. And never a person, always a thing.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lead_kritik",
+        "g_lead_kritisieren",
+        "g_lead_konkret"
+      ],
+      "id": "s120"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und wie oft?",
+      "translation": "And how often?",
+      "pause_after_ms": 600,
+      "id": "s121"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Regelmäßig. Führung ohne Rückmeldung ist wie ein Navi ohne Stimme.",
+      "translation": "Regularly. Leadership without feedback is like a satnav without a voice.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_feedback",
+        "g_lead_fuehrung"
+      ],
+      "id": "s122"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Den Satz merke ich mir. Ich plane feste Einzelgespräche einmal im Monat.",
+      "translation": "I'll remember that sentence. I will plan fixed one-to-one meetings once a month.",
+      "pause_after_ms": 800,
+      "id": "s123"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Gut. Und die Zielvereinbarungen überprüfen Sie jedes Quartal. So behalten Sie die Entwicklung im Blick.",
+      "translation": "Good. And you review the target agreements every quarter. That keeps you aware of the development.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lead_zielvereinbarung",
+        "g_lead_entwicklung"
+      ],
+      "id": "s124"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das mache ich. Danke, Herr Brandt, für Ihre Geduld und Ihre Zeit.",
+      "translation": "I'll do that. Thank you, Mr Brandt, for your patience and your time.",
+      "pause_after_ms": 800,
+      "id": "s125"
+    },
+    {
+      "type": "line",
+      "speaker": "brandt",
+      "text": "Sie machen sich gut. Die erste Zeit ist die schwerste. Aber Sie reflektieren, Sie sorgen für Transparenz und Sie tragen Verantwortung.",
+      "translation": "You are doing well. The first period is the hardest. But you reflect, you ensure transparency and you bear responsibility.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lead_transparenz",
+        "g_lead_verantwortung"
+      ],
+      "id": "s126"
+    },
+    {
+      "type": "echo",
+      "speaker": "brandt",
+      "text": "Vertrauen entsteht nicht durch Erfolg, sondern durch Ehrlichkeit in schwierigen Momenten.",
+      "translation": "Trust doesn't arise from success but from honesty in difficult moments.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s127"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was sagt Herr Brandt über Lob und Kritik?",
+      "translation": "What does Mr Brandt say about praise and criticism?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_lead_kritik"
+      ],
+      "answers": [
+        "öffentlich und konkret loben, unter vier Augen und konkret kritisieren, nie eine Person, immer eine Sache"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s128"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Führung: Verantwortung, Delegation, Zuständigkeit, Zielvereinbarung, Feedback, Kritik, Vertrauen, Vorbild, Teamklima, Motivation, Entwicklung.",
+      "translation": "Word field leadership: responsibility, delegation, area of responsibility, target agreement, feedback, criticism, trust, role model, team climate, motivation, development.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_lead_fuehrung"
+      ],
+      "id": "s129"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Anna hat in ihren ersten Wochen als Teamleiterin gelernt, was Führung wirklich bedeutet: nicht alles selbst zu tun, sondern andere zu stärken, zuzuhören, Fehler einzugestehen und Verantwortung zu übernehmen.",
+      "translation": "In her first weeks as team lead Anna has learned what leadership really means: not doing everything herself but strengthening others, listening, admitting mistakes and taking responsibility.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lead_fuehrung",
+        "g_lead_verantwortung"
+      ],
+      "id": "s130"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei Aufgaben einer Führungskraft.",
+      "translation": "Name three tasks of a leader.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_lead_fuehrung"
+      ],
+      "answers": [
+        "Ziele setzen, delegieren, zuhören, Feedback geben, Verantwortung übernehmen, Vorbild sein"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s131"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Als Teamleiterin trage ich die Verantwortung.",
+      "translation": "Repeat: As team leader I bear the responsibility.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s132"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Delegation ist das Gegenteil von Abschieben.",
+      "translation": "Repeat: Delegation is the opposite of offloading.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s133"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich kritisiere nicht Sie als Person, sondern die fehlende Information.",
+      "translation": "Repeat: I am not criticising you as a person but the missing information.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s134"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Rechenschaft heißt nicht Schuldzuweisung.",
+      "translation": "Repeat: Accountability does not mean assigning blame.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s135"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: I trust the team with this responsibility.",
+      "translation": "Say: I trust the team with this responsibility.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Ich vertraue dem Team diese Verantwortung zu"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s136"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: I have to admit that I made a mistake.",
+      "translation": "Say: I have to admit that I made a mistake.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Ich muss eingestehen, dass ich einen Fehler gemacht habe"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s137"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: We agree on concrete interim goals.",
+      "translation": "Say: We agree on concrete interim goals.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Wir vereinbaren konkrete Zwischenziele"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s138"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Praise publicly and criticize in private.",
+      "translation": "Say: Praise publicly and criticize in private.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Loben Sie öffentlich und kritisieren Sie unter vier Augen"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s139"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Führung",
+      "translation": "the leadership",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_fuehrung"
+      ],
+      "id": "s140"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "führen",
+      "translation": "to lead",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_fuehren"
+      ],
+      "id": "s141"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verantwortung",
+      "translation": "the responsibility",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_verantwortung"
+      ],
+      "id": "s142"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "verantworten",
+      "translation": "to answer for",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_verantworten"
+      ],
+      "id": "s143"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "verantwortungsvoll",
+      "translation": "responsible",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_verantwortungsvoll"
+      ],
+      "id": "s144"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Vorbild",
+      "translation": "the role model",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_vorbild"
+      ],
+      "id": "s145"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Vorbildfunktion",
+      "translation": "the leading by example",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_vorbildfunktion"
+      ],
+      "id": "s146"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "delegieren",
+      "translation": "to delegate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_delegieren"
+      ],
+      "id": "s147"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Delegation",
+      "translation": "the delegation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_delegation"
+      ],
+      "id": "s148"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Zuständigkeit",
+      "translation": "the area of responsibility",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_zustaendigkeit"
+      ],
+      "id": "s149"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Entscheidung",
+      "translation": "the decision",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_entscheidung"
+      ],
+      "id": "s150"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "entscheiden",
+      "translation": "to decide",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_entscheiden"
+      ],
+      "id": "s151"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "abwägen",
+      "translation": "to weigh up",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_abwaegen"
+      ],
+      "id": "s152"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Ziel",
+      "translation": "the goal",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_ziel"
+      ],
+      "id": "s153"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "vereinbaren",
+      "translation": "to agree on",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_vereinbaren"
+      ],
+      "id": "s154"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Feedback",
+      "translation": "the feedback",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_feedback"
+      ],
+      "id": "s155"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Kritik",
+      "translation": "the criticism",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_kritik"
+      ],
+      "id": "s156"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "kritisieren",
+      "translation": "to criticise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_kritisieren"
+      ],
+      "id": "s157"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "sachlich",
+      "translation": "objective",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_sachlich"
+      ],
+      "id": "s158"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "konkret",
+      "translation": "concrete",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_konkret"
+      ],
+      "id": "s159"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Vertrauen",
+      "translation": "the trust",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_vertrauen"
+      ],
+      "id": "s160"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "vertrauen",
+      "translation": "to trust",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_vertrauen_v"
+      ],
+      "id": "s161"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "zuhören",
+      "translation": "to listen",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_zuhoeren"
+      ],
+      "id": "s162"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "fördern",
+      "translation": "to support",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_foerdern"
+      ],
+      "id": "s163"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "fordern",
+      "translation": "to demand",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_fordern"
+      ],
+      "id": "s164"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "entwickeln",
+      "translation": "to develop",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_entwickeln"
+      ],
+      "id": "s165"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Entwicklung",
+      "translation": "the development",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_entwicklung"
+      ],
+      "id": "s166"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Stärke",
+      "translation": "the strength",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_staerke"
+      ],
+      "id": "s167"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Schwäche",
+      "translation": "the weakness",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_schwaeche"
+      ],
+      "id": "s168"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Herausforderung",
+      "translation": "the challenge",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_herausforderung"
+      ],
+      "id": "s169"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Konflikt",
+      "translation": "the conflict",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_konflikt"
+      ],
+      "id": "s170"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Lösung",
+      "translation": "the solution",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_loesung"
+      ],
+      "id": "s171"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "eingestehen",
+      "translation": "to admit",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_eingestehen"
+      ],
+      "id": "s172"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Fehler",
+      "translation": "the mistake",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_fehler"
+      ],
+      "id": "s173"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Schuld",
+      "translation": "the blame",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_schuld"
+      ],
+      "id": "s174"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Rechenschaft",
+      "translation": "the accountability",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_rechenschaft"
+      ],
+      "id": "s175"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Transparenz",
+      "translation": "the transparency",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_transparenz"
+      ],
+      "id": "s176"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Teamklima",
+      "translation": "the team climate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_teamklima"
+      ],
+      "id": "s177"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Zielvereinbarung",
+      "translation": "the target agreement",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_zielvereinbarung"
+      ],
+      "id": "s178"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Motivation",
+      "translation": "the motivation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lead_motivation"
+      ],
+      "id": "s179"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie Führungsrollen beschreiben, Verantwortung übernehmen, sachlich Feedback geben und Fehler offen eingestehen.",
+      "translation": "Well done. Now you can describe leadership roles, take responsibility, give objective feedback and openly admit mistakes.",
+      "pause_after_ms": 900,
+      "id": "s180"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Aufgaben zu delegieren, Zuständigkeiten zu klären, schwierige Rückmeldungen sachlich zu formulieren, Rechenschaft abzulegen und Vertrauen durch Ehrlichkeit aufzubauen. Bis zum nächsten Mal!",
+      "translation": "Today we learned: delegating tasks, clarifying areas of responsibility, formulating difficult feedback objectively, giving an account and building trust through honesty. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s181"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_lead_fuehrung",
+      "de": "die Führung",
+      "en": "the leadership",
+      "pos": "noun",
+      "example_de": "Gute Führung beginnt mit Zuhören.",
+      "example_en": "Good leadership begins with listening."
+    },
+    {
+      "id": "g_lead_fuehren",
+      "de": "führen",
+      "en": "to lead",
+      "pos": "verb",
+      "example_de": "Sie führt ein Team von acht Personen.",
+      "example_en": "She leads a team of eight people."
+    },
+    {
+      "id": "g_lead_verantwortung",
+      "de": "die Verantwortung",
+      "en": "the responsibility",
+      "pos": "noun",
+      "example_de": "Als Teamleiterin trage ich die Verantwortung.",
+      "example_en": "As team leader I bear the responsibility."
+    },
+    {
+      "id": "g_lead_verantworten",
+      "de": "verantworten",
+      "en": "to answer for",
+      "pos": "verb",
+      "example_de": "Ich verantworte diese Entscheidung gegenüber der Geschäftsführung.",
+      "example_en": "I answer for this decision to management."
+    },
+    {
+      "id": "g_lead_verantwortungsvoll",
+      "de": "verantwortungsvoll",
+      "en": "responsible",
+      "pos": "adjective",
+      "example_de": "Sie handelt sehr verantwortungsvoll.",
+      "example_en": "She acts very responsibly."
+    },
+    {
+      "id": "g_lead_vorbild",
+      "de": "das Vorbild",
+      "en": "the role model",
+      "pos": "noun",
+      "example_de": "Eine Führungskraft ist ein Vorbild.",
+      "example_en": "A leader is a role model."
+    },
+    {
+      "id": "g_lead_vorbildfunktion",
+      "de": "die Vorbildfunktion",
+      "en": "the leading by example",
+      "pos": "noun",
+      "example_de": "Die Vorbildfunktion ist Teil der Rolle.",
+      "example_en": "Leading by example is part of the role."
+    },
+    {
+      "id": "g_lead_delegieren",
+      "de": "delegieren",
+      "en": "to delegate",
+      "pos": "verb",
+      "example_de": "Gute Führungskräfte delegieren Aufgaben.",
+      "example_en": "Good leaders delegate tasks."
+    },
+    {
+      "id": "g_lead_delegation",
+      "de": "die Delegation",
+      "en": "the delegation",
+      "pos": "noun",
+      "example_de": "Die Delegation entlastet die Leitung.",
+      "example_en": "Delegation relieves the manager."
+    },
+    {
+      "id": "g_lead_zustaendigkeit",
+      "de": "die Zuständigkeit",
+      "en": "the area of responsibility",
+      "pos": "noun",
+      "example_de": "Die Zuständigkeiten sind klar geregelt.",
+      "example_en": "The areas of responsibility are clearly defined."
+    },
+    {
+      "id": "g_lead_entscheidung",
+      "de": "die Entscheidung",
+      "en": "the decision",
+      "pos": "noun",
+      "example_de": "Die Entscheidung fiel nach langen Gesprächen.",
+      "example_en": "The decision was made after long talks."
+    },
+    {
+      "id": "g_lead_entscheiden",
+      "de": "entscheiden",
+      "en": "to decide",
+      "pos": "verb",
+      "example_de": "Wir müssen heute entscheiden.",
+      "example_en": "We have to decide today."
+    },
+    {
+      "id": "g_lead_abwaegen",
+      "de": "abwägen",
+      "en": "to weigh up",
+      "pos": "verb",
+      "example_de": "Ich wäge die Risiken sorgfältig ab.",
+      "example_en": "I weigh up the risks carefully."
+    },
+    {
+      "id": "g_lead_ziel",
+      "de": "das Ziel",
+      "en": "the goal",
+      "pos": "noun",
+      "example_de": "Das Ziel ist eine pünktliche Lieferung.",
+      "example_en": "The goal is an on-time delivery."
+    },
+    {
+      "id": "g_lead_vereinbaren",
+      "de": "vereinbaren",
+      "en": "to agree on",
+      "pos": "verb",
+      "example_de": "Wir vereinbaren konkrete Zwischenziele.",
+      "example_en": "We agree on concrete interim goals."
+    },
+    {
+      "id": "g_lead_feedback",
+      "de": "das Feedback",
+      "en": "the feedback",
+      "pos": "noun",
+      "example_de": "Ich gebe Ihnen heute ein ausführliches Feedback.",
+      "example_en": "I will give you detailed feedback today."
+    },
+    {
+      "id": "g_lead_kritik",
+      "de": "die Kritik",
+      "en": "the criticism",
+      "pos": "noun",
+      "example_de": "Kritik sollte sachlich und konkret sein.",
+      "example_en": "Criticism should be objective and concrete."
+    },
+    {
+      "id": "g_lead_kritisieren",
+      "de": "kritisieren",
+      "en": "to criticise",
+      "pos": "verb",
+      "example_de": "Man darf Fehler kritisieren, ohne die Person anzugreifen.",
+      "example_en": "One may criticise mistakes without attacking the person."
+    },
+    {
+      "id": "g_lead_sachlich",
+      "de": "sachlich",
+      "en": "objective",
+      "pos": "adjective",
+      "example_de": "Bleiben Sie in der Rückmeldung sachlich.",
+      "example_en": "Stay objective in your feedback."
+    },
+    {
+      "id": "g_lead_konkret",
+      "de": "konkret",
+      "en": "concrete",
+      "pos": "adjective",
+      "example_de": "Nennen Sie ein konkretes Beispiel.",
+      "example_en": "Give a concrete example."
+    },
+    {
+      "id": "g_lead_vertrauen",
+      "de": "das Vertrauen",
+      "en": "the trust",
+      "pos": "noun",
+      "example_de": "Vertrauen muss man sich erarbeiten.",
+      "example_en": "Trust has to be earned."
+    },
+    {
+      "id": "g_lead_vertrauen_v",
+      "de": "vertrauen",
+      "en": "to trust",
+      "pos": "verb",
+      "example_de": "Ich vertraue meinem Team.",
+      "example_en": "I trust my team."
+    },
+    {
+      "id": "g_lead_zuhoeren",
+      "de": "zuhören",
+      "en": "to listen",
+      "pos": "verb",
+      "example_de": "Zuhören ist die halbe Führung.",
+      "example_en": "Listening is half of leadership."
+    },
+    {
+      "id": "g_lead_foerdern",
+      "de": "fördern",
+      "en": "to support",
+      "pos": "verb",
+      "example_de": "Wir fördern junge Kolleginnen und Kollegen.",
+      "example_en": "We support young colleagues."
+    },
+    {
+      "id": "g_lead_fordern",
+      "de": "fordern",
+      "en": "to demand",
+      "pos": "verb",
+      "example_de": "Gute Leistung darf man fordern.",
+      "example_en": "One may demand good performance."
+    },
+    {
+      "id": "g_lead_entwickeln",
+      "de": "entwickeln",
+      "en": "to develop",
+      "pos": "verb",
+      "example_de": "Wir entwickeln neue Arbeitsweisen.",
+      "example_en": "We are developing new ways of working."
+    },
+    {
+      "id": "g_lead_entwicklung",
+      "de": "die Entwicklung",
+      "en": "the development",
+      "pos": "noun",
+      "example_de": "Die Entwicklung des Teams ist positiv.",
+      "example_en": "The development of the team is positive."
+    },
+    {
+      "id": "g_lead_staerke",
+      "de": "die Stärke",
+      "en": "the strength",
+      "pos": "noun",
+      "example_de": "Jeder Mensch hat besondere Stärken.",
+      "example_en": "Every person has particular strengths."
+    },
+    {
+      "id": "g_lead_schwaeche",
+      "de": "die Schwäche",
+      "en": "the weakness",
+      "pos": "noun",
+      "example_de": "Eine Schwäche kann man gezielt verbessern.",
+      "example_en": "A weakness can be improved deliberately."
+    },
+    {
+      "id": "g_lead_herausforderung",
+      "de": "die Herausforderung",
+      "en": "the challenge",
+      "pos": "noun",
+      "example_de": "Die neue Rolle ist eine Herausforderung.",
+      "example_en": "The new role is a challenge."
+    },
+    {
+      "id": "g_lead_konflikt",
+      "de": "der Konflikt",
+      "en": "the conflict",
+      "pos": "noun",
+      "example_de": "Der Konflikt im Team muss offen angesprochen werden.",
+      "example_en": "The conflict in the team must be addressed openly."
+    },
+    {
+      "id": "g_lead_loesung",
+      "de": "die Lösung",
+      "en": "the solution",
+      "pos": "noun",
+      "example_de": "Gemeinsam finden wir eine Lösung.",
+      "example_en": "Together we will find a solution."
+    },
+    {
+      "id": "g_lead_eingestehen",
+      "de": "eingestehen",
+      "en": "to admit",
+      "pos": "verb",
+      "example_de": "Ich muss eingestehen, dass ich einen Fehler gemacht habe.",
+      "example_en": "I have to admit that I made a mistake."
+    },
+    {
+      "id": "g_lead_fehler",
+      "de": "der Fehler",
+      "en": "the mistake",
+      "pos": "noun",
+      "example_de": "Aus Fehlern lernt man am meisten.",
+      "example_en": "You learn most from mistakes."
+    },
+    {
+      "id": "g_lead_schuld",
+      "de": "die Schuld",
+      "en": "the blame",
+      "pos": "noun",
+      "example_de": "Nicht jeder Fehler liegt bei einer Person.",
+      "example_en": "Not every mistake is one person's blame."
+    },
+    {
+      "id": "g_lead_rechenschaft",
+      "de": "die Rechenschaft",
+      "en": "the accountability",
+      "pos": "noun",
+      "example_de": "Als Leiterin lege ich Rechenschaft ab.",
+      "example_en": "As leader I give an account."
+    },
+    {
+      "id": "g_lead_transparenz",
+      "de": "die Transparenz",
+      "en": "the transparency",
+      "pos": "noun",
+      "example_de": "Transparenz schafft Vertrauen.",
+      "example_en": "Transparency creates trust."
+    },
+    {
+      "id": "g_lead_teamklima",
+      "de": "das Teamklima",
+      "en": "the team climate",
+      "pos": "noun",
+      "example_de": "Ein gutes Teamklima steigert die Leistung.",
+      "example_en": "A good team climate increases performance."
+    },
+    {
+      "id": "g_lead_zielvereinbarung",
+      "de": "die Zielvereinbarung",
+      "en": "the target agreement",
+      "pos": "noun",
+      "example_de": "Die Zielvereinbarung gilt für ein Jahr.",
+      "example_en": "The target agreement is valid for one year."
+    },
+    {
+      "id": "g_lead_motivation",
+      "de": "die Motivation",
+      "en": "the motivation",
+      "pos": "noun",
+      "example_de": "Anerkennung stärkt die Motivation.",
+      "example_en": "Recognition strengthens motivation."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1200,
+    "version": 1
+  }
+}

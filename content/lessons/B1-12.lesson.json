@@ -1,0 +1,1048 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B1-12",
+  "level": "B1",
+  "title": {
+    "de": "Vergangenheit und Wiederholung",
+    "en": "Past tense and review"
+  },
+  "minutes": 20,
+  "scene": {
+    "setting_de": "Anna und Tom blicken auf ihr B1-Jahr zurück. Sie erzählen, was sie erlebt, gelernt und verändert haben, und wiederholen die wichtigsten Themen der Stufe.",
+    "setting_en": "Anna and Tom look back on their B1 year. They tell what they experienced, learned and changed, and review the most important topics of the level.",
+    "register": "neutral",
+    "can_do_de": "Ich kann über Vergangenes berichten, Erlebnisse mit Perfekt und Präteritum erzählen und die B1-Themen sicher wiederholen.",
+    "can_do_en": "I can report on the past, narrate experiences with perfect and simple past, and confidently review the B1 topics.",
+    "situation_tags": [
+      "review",
+      "past",
+      "b1",
+      "reflection"
+    ],
+    "grammar_focus": [
+      "perfekt",
+      "praeteritum",
+      "plusquamperfekt",
+      "wiederholung-b1"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Am Ende des B1-Jahres sitzen Anna und Tom zusammen und schauen zurück. Sie erinnern sich an die wichtigsten Erlebnisse und Themen.",
+      "pause_after_ms": 900,
+      "translation": "At the end of the B1 year Anna and Tom sit together and look back. They remember the most important experiences and topics."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ein Jahr ist schnell vergangen. Weißt du noch, womit wir angefangen haben?",
+      "pause_after_ms": 800,
+      "translation": "A year went by quickly. Do you remember how we started?"
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, mit einem Meeting im Büro. Damals habe ich kaum ein Wort verstanden.",
+      "pause_after_ms": 900,
+      "translation": "Yes, with a meeting at the office. Back then I barely understood a word."
+    },
+    {
+      "id": "s004",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich erinnere mich auch. Wir haben uns jeden Tag neue Wörter notiert.",
+      "pause_after_ms": 800,
+      "translation": "I remember too. We wrote down new words every day."
+    },
+    {
+      "id": "s005",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und wir haben jeden Abend eine Lektion gehört.",
+      "pause_after_ms": 700,
+      "translation": "And we listened to a lesson every evening."
+    },
+    {
+      "id": "s006",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was hat dir am meisten geholfen?",
+      "pause_after_ms": 600,
+      "translation": "What helped you the most?"
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dass ich Fehler machen durfte. Am Anfang hatte ich Angst zu sprechen.",
+      "pause_after_ms": 900,
+      "translation": "That I was allowed to make mistakes. At first I was afraid to speak."
+    },
+    {
+      "id": "s008",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ging mir genauso. Aber nach ein paar Wochen wurde es leichter.",
+      "pause_after_ms": 800,
+      "translation": "It was the same for me. But after a few weeks it became easier."
+    },
+    {
+      "id": "s009",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Am Anfang hatte ich Angst zu sprechen.",
+      "pause_after_ms": 1200,
+      "translation": "At first I was afraid to speak.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s010",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Womit haben Anna und Tom angefangen?",
+      "pause_after_ms": 400,
+      "translation": "How did Anna and Tom start?",
+      "answers": [
+        "mit einem Meeting im Büro",
+        "mit einem Meeting"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s011",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Vergangenheit: Perfekt mit haben/sein + Partizip II (ich habe gelernt, ich bin gefahren). Präteritum für Erzählungen und für sein, haben, Modalverben (ich war, ich hatte, ich konnte).",
+      "pause_after_ms": 1100,
+      "translation": "Past tense: perfect with haben/sein + past participle; simple past for narratives and for to be, to have, modal verbs.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Erinnerst du dich an unsere erste Diskussion über Homeoffice?",
+      "pause_after_ms": 700,
+      "translation": "Do you remember our first discussion about home office?"
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja, du warst dafür und ich hatte Bedenken wegen der Work-Life-Balance.",
+      "pause_after_ms": 800,
+      "translation": "Yes, you were in favour and I had concerns about work-life balance."
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und wir haben einen Kompromiss gefunden: zwei Tage im Büro.",
+      "pause_after_ms": 800,
+      "translation": "And we found a compromise: two days in the office."
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das hat gut funktioniert.",
+      "pause_after_ms": 600,
+      "translation": "That worked well."
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was ist dir aus dem Frühling in Erinnerung geblieben?",
+      "pause_after_ms": 700,
+      "translation": "What do you remember from the spring?"
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Die Beschwerde beim Kundenservice. Weißt du noch, wie aufgeregt ich war?",
+      "pause_after_ms": 800,
+      "translation": "The complaint to customer service. Do you remember how nervous I was?"
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Du hast am Telefon eine Reklamation eingereicht und eine Rückzahlung bekommen.",
+      "pause_after_ms": 800,
+      "translation": "You filed a complaint on the phone and got a refund."
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und ich habe gelernt, geduldig zu bleiben.",
+      "pause_after_ms": 700,
+      "translation": "And I learned to stay patient."
+    },
+    {
+      "id": "s020",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und ich habe meine erste Versicherung abgeschlossen.",
+      "pause_after_ms": 700,
+      "translation": "And I took out my first insurance."
+    },
+    {
+      "id": "s021",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Hast du die Hausratversicherung noch?",
+      "pause_after_ms": 600,
+      "translation": "Do you still have the household insurance?"
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, und ich habe sie sogar um Fahrraddiebstahl erweitert.",
+      "pause_after_ms": 800,
+      "translation": "Yes, and I even extended it to include bicycle theft."
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Sehr gut. Und dann war da noch die Sache mit dem Umzug.",
+      "pause_after_ms": 700,
+      "translation": "Very good. And then there was the business with the move."
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Oh ja, das war stressig. Wir haben die ganze Nacht Kartons gepackt.",
+      "pause_after_ms": 800,
+      "translation": "Oh yes, that was stressful. We packed boxes all night."
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Aber es hat sich gelohnt. Deine Wohnung ist jetzt richtig gemütlich.",
+      "pause_after_ms": 800,
+      "translation": "But it was worth it. Your flat is really cosy now."
+    },
+    {
+      "id": "s026",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Wir haben die ganze Nacht Kartons gepackt.",
+      "pause_after_ms": 1200,
+      "translation": "We packed boxes all night.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s027",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was hat Anna mit ihrer Hausratversicherung gemacht?",
+      "pause_after_ms": 400,
+      "translation": "What did Anna do with her household insurance?",
+      "answers": [
+        "sie hat sie um Fahrraddiebstahl erweitert",
+        "erweitert"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und der Elternabend in der Schule?",
+      "pause_after_ms": 700,
+      "translation": "And the parent evening at school?"
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Du warst so aufgeregt, dass du die erste Frage vergessen hast.",
+      "pause_after_ms": 800,
+      "translation": "You were so nervous that you forgot the first question."
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dabei war der Lehrer sehr freundlich. Er hat alles geduldig erklärt.",
+      "pause_after_ms": 800,
+      "translation": "But the teacher was very friendly. He explained everything patiently."
+    },
+    {
+      "id": "s031",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und du hast zugesagt, einen Kuchen für das Schulfest zu backen.",
+      "pause_after_ms": 800,
+      "translation": "And you agreed to bake a cake for the school festival."
+    },
+    {
+      "id": "s032",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Den habe ich letzte Woche gebacken. Er war lecker.",
+      "pause_after_ms": 700,
+      "translation": "I baked it last week. It was delicious."
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was hat dir am meisten Spaß gemacht?",
+      "pause_after_ms": 700,
+      "translation": "What did you enjoy the most?"
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Diskussionen mit dir. Und die Lektion über das Wetter.",
+      "pause_after_ms": 800,
+      "translation": "The discussions with you. And the lesson about the weather."
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Weil du damals im Regen ohne Schirm nach Hause gelaufen bist.",
+      "pause_after_ms": 800,
+      "translation": "Because you walked home in the rain without an umbrella back then."
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Genau. Danach habe ich immer einen Schirm in der Tasche.",
+      "pause_after_ms": 700,
+      "translation": "Exactly. Since then I always have an umbrella in my bag."
+    },
+    {
+      "id": "s037",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was machte Anna für das Schulfest?",
+      "pause_after_ms": 400,
+      "translation": "What did Anna make for the school festival?",
+      "answers": [
+        "einen Kuchen",
+        "Kuchen"
+      ],
+      "answer_pause_ms": 2000
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und der Konflikt im Team im Herbst?",
+      "pause_after_ms": 700,
+      "translation": "And the conflict in the team in autumn?"
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Den haben wir geklärt. Es war schwer, aber es hat das Team stärker gemacht.",
+      "pause_after_ms": 800,
+      "translation": "We sorted it out. It was hard, but it made the team stronger."
+    },
+    {
+      "id": "s040",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wir haben gelernt, Aufgaben schriftlich zu verteilen.",
+      "pause_after_ms": 700,
+      "translation": "We learned to assign tasks in writing."
+    },
+    {
+      "id": "s041",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und dass man einen Konflikt ansprechen soll, bevor er wächst.",
+      "pause_after_ms": 800,
+      "translation": "And that you should address a conflict before it grows."
+    },
+    {
+      "id": "s042",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das war eine wichtige Lektion.",
+      "pause_after_ms": 600,
+      "translation": "That was an important lesson."
+    },
+    {
+      "id": "s043",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Plusquamperfekt: Nachdem wir geladen hatten, sind wir losgefahren. Nachdem er gegangen war, wurde es still.",
+      "pause_after_ms": 1000,
+      "translation": "Past perfect: after we had loaded, we set off. After he had left, it became quiet.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s044",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nachdem wir so viel über Umwelt gesprochen hatten, habe ich mein Auto verkauft.",
+      "pause_after_ms": 1000,
+      "translation": "After we had talked so much about the environment, I sold my car."
+    },
+    {
+      "id": "s045",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wirklich? Das hast du nie erzählt.",
+      "pause_after_ms": 700,
+      "translation": "Really? You never told me that."
+    },
+    {
+      "id": "s046",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Doch, im letzten Sommer. Jetzt fahre ich mit dem Rad und der Bahn.",
+      "pause_after_ms": 800,
+      "translation": "Yes, last summer. Now I go by bike and train."
+    },
+    {
+      "id": "s047",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und ich habe meine alten Möbel verkauft und gebrauchte gekauft.",
+      "pause_after_ms": 800,
+      "translation": "And I sold my old furniture and bought used ones."
+    },
+    {
+      "id": "s048",
+      "type": "line",
+      "speaker": "anna",
+      "text": "So haben wir beide etwas verändert.",
+      "pause_after_ms": 700,
+      "translation": "So we both changed something."
+    },
+    {
+      "id": "s049",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was hat Anna im letzten Sommer gemacht?",
+      "pause_after_ms": 400,
+      "translation": "What did Anna do last summer?",
+      "answers": [
+        "sie hat ihr Auto verkauft",
+        "ihr Auto verkauft"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Welche Themen möchtest du noch wiederholen?",
+      "pause_after_ms": 700,
+      "translation": "Which topics would you like to review again?"
+    },
+    {
+      "id": "s051",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Nachrichten. Das Passiv und der Konjunktiv sind noch nicht ganz sicher.",
+      "pause_after_ms": 800,
+      "translation": "The news. The passive and the subjunctive are not quite secure yet."
+    },
+    {
+      "id": "s052",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Dann üben wir das. Er sagte, der Notfahrplan sei fertig.",
+      "pause_after_ms": 800,
+      "translation": "Then we'll practise that. He said the emergency timetable was ready."
+    },
+    {
+      "id": "s053",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Meldung wurde veröffentlicht. Die Tickets können erstattet werden.",
+      "pause_after_ms": 800,
+      "translation": "The report was published. The tickets can be refunded."
+    },
+    {
+      "id": "s054",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Sehr gut. Du machst das schon viel schneller als früher.",
+      "pause_after_ms": 800,
+      "translation": "Very good. You do that much faster than before."
+    },
+    {
+      "id": "s055",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und was möchtest du wiederholen?",
+      "pause_after_ms": 600,
+      "translation": "And what would you like to review?"
+    },
+    {
+      "id": "s056",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Die Verhandlungen und Bedingungen mit sofern. Und die indirekten Fragen.",
+      "pause_after_ms": 800,
+      "translation": "The negotiations and conditions with provided that. And the indirect questions."
+    },
+    {
+      "id": "s057",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Könntest du mir erklären, warum die Verhandlungen gescheitert sind?",
+      "pause_after_ms": 800,
+      "translation": "Could you explain to me why the negotiations failed?"
+    },
+    {
+      "id": "s058",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist zulässig, sofern die Kaution in Raten gezahlt wird.",
+      "pause_after_ms": 800,
+      "translation": "That is permissible provided the deposit is paid in instalments."
+    },
+    {
+      "id": "s059",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Perfekt. Du klingst fast wie ein Berater.",
+      "pause_after_ms": 700,
+      "translation": "Perfect. You sound almost like an adviser."
+    },
+    {
+      "id": "s060",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was nimmst du aus dem Jahr mit?",
+      "pause_after_ms": 600,
+      "translation": "What do you take from the year?"
+    },
+    {
+      "id": "s061",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dass ich mutiger geworden bin. Ich spreche jetzt einfach, auch wenn ich Fehler mache.",
+      "pause_after_ms": 900,
+      "translation": "That I have become braver. I just speak now, even if I make mistakes."
+    },
+    {
+      "id": "s062",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und dass man mit Geduld viel erreichen kann.",
+      "pause_after_ms": 800,
+      "translation": "And that you can achieve a lot with patience."
+    },
+    {
+      "id": "s063",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und dass Fehler nicht schlimm sind, wenn man aus ihnen lernt.",
+      "pause_after_ms": 800,
+      "translation": "And that mistakes are not bad if you learn from them."
+    },
+    {
+      "id": "s064",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das sollten wir uns für die nächste Stufe merken.",
+      "pause_after_ms": 700,
+      "translation": "We should remember that for the next level."
+    },
+    {
+      "id": "s065",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Fehler sind nicht schlimm, wenn man aus ihnen lernt.",
+      "pause_after_ms": 1400,
+      "translation": "Mistakes are not bad if you learn from them.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s066",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was wirst du in B2 zuerst angehen?",
+      "pause_after_ms": 700,
+      "translation": "What will you tackle first in B2?"
+    },
+    {
+      "id": "s067",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Präsentationen und Verhandlungen. Und ich möchte meine Aussprache verbessern.",
+      "pause_after_ms": 800,
+      "translation": "Presentations and negotiations. And I want to improve my pronunciation."
+    },
+    {
+      "id": "s068",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich möchte längere Texte schreiben und noch schneller verstehen.",
+      "pause_after_ms": 800,
+      "translation": "I want to write longer texts and understand even faster."
+    },
+    {
+      "id": "s069",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Dann haben wir beide klare Ziele.",
+      "pause_after_ms": 700,
+      "translation": "Then we both have clear goals."
+    },
+    {
+      "id": "s070",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wollen wir einen Plan machen?",
+      "pause_after_ms": 600,
+      "translation": "Shall we make a plan?"
+    },
+    {
+      "id": "s071",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja, jeden Tag zwanzig Minuten und zweimal pro Woche ein Gespräch.",
+      "pause_after_ms": 900,
+      "translation": "Yes, twenty minutes every day and a conversation twice a week."
+    },
+    {
+      "id": "s072",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Einverstanden. Und wir feiern heute Abend das Bestehen von B1.",
+      "pause_after_ms": 700,
+      "translation": "Agreed. And tonight we celebrate passing B1."
+    },
+    {
+      "id": "s073",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das klingt nach einem guten Abschluss.",
+      "pause_after_ms": 700,
+      "translation": "That sounds like a good ending."
+    },
+    {
+      "id": "s074",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke, Tom. Ohne dich wäre das viel schwerer gewesen.",
+      "pause_after_ms": 800,
+      "translation": "Thanks, Tom. Without you it would have been much harder."
+    },
+    {
+      "id": "s075",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gern. Auf die nächste Stufe!",
+      "pause_after_ms": 700,
+      "translation": "You're welcome. To the next level!"
+    },
+    {
+      "id": "s076",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Auf B2!",
+      "pause_after_ms": 500,
+      "translation": "To B2!"
+    },
+    {
+      "id": "s077",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Am Anfang hatte ich Angst zu sprechen.",
+      "pause_after_ms": 1400,
+      "translation": "Repeat: At first I was afraid to speak.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s078",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wir haben die ganze Nacht Kartons gepackt.",
+      "pause_after_ms": 1400,
+      "translation": "Repeat: We packed boxes all night.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s079",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Nachdem wir geladen hatten, sind wir losgefahren.",
+      "pause_after_ms": 1600,
+      "translation": "Repeat: After we had loaded, we set off.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s080",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Meldung wurde veröffentlicht.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: The report was published.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s081",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Erzählen Sie im Perfekt: I filed a complaint and got a refund.",
+      "pause_after_ms": 400,
+      "translation": "Say in the perfect tense: I filed a complaint and got a refund.",
+      "answers": [
+        "Ich habe eine Reklamation eingereicht und eine Rückzahlung bekommen"
+      ],
+      "answer_pause_ms": 4500
+    },
+    {
+      "id": "s082",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Erzählen Sie im Präteritum: I was nervous, but I could speak.",
+      "pause_after_ms": 400,
+      "translation": "Say in the simple past: I was nervous, but I could speak.",
+      "answers": [
+        "Ich war aufgeregt, aber ich konnte sprechen"
+      ],
+      "answer_pause_ms": 4000
+    },
+    {
+      "id": "s083",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Ergänzen Sie: Nachdem wir gesprochen ___, war alles klar.",
+      "pause_after_ms": 400,
+      "translation": "Complete: After we had spoken, everything was clear.",
+      "answers": [
+        "hatten"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s084",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei B1-Themen, die wir wiederholt haben.",
+      "pause_after_ms": 400,
+      "translation": "Name three B1 topics we reviewed.",
+      "answers": [
+        "Homeoffice, Reklamation, Versicherung, Umzug, Elternabend, Konflikt, Umwelt",
+        "Reklamation, Umzug, Umwelt"
+      ],
+      "answer_pause_ms": 4000
+    },
+    {
+      "id": "s085",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist das Ziel für B2?",
+      "pause_after_ms": 400,
+      "translation": "What is the goal for B2?",
+      "answers": [
+        "jeden Tag zwanzig Minuten und zweimal pro Woche ein Gespräch",
+        "täglich zwanzig Minuten lernen"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s086",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Das B1-Jahr ist abgeschlossen. Anna und Tom sind bereit für die nächste Stufe.",
+      "pause_after_ms": 800,
+      "translation": "The B1 year is complete. Anna and Tom are ready for the next level."
+    },
+    {
+      "id": "s087",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Sie haben die Stufe B1 abgeschlossen und können über Vergangenes berichten und Ihre Meinung vertreten.",
+      "pause_after_ms": 900,
+      "translation": "Well done. You have completed level B1 and can report on the past and express your opinion."
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie hat sich dein Deutsch im letzten Jahr verändert?",
+      "translation": "How has your German changed in the last year?",
+      "pause_after_ms": 700,
+      "id": "s088"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich denke schneller auf Deutsch und übersetze nicht mehr jedes Wort.",
+      "translation": "I think faster in German and no longer translate every word.",
+      "pause_after_ms": 800,
+      "id": "s089"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Bei mir ist es ähnlich. Ich träume sogar manchmal auf Deutsch.",
+      "translation": "It's similar for me. Sometimes I even dream in German.",
+      "pause_after_ms": 800,
+      "id": "s090"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist ein gutes Zeichen.",
+      "translation": "That is a good sign.",
+      "pause_after_ms": 600,
+      "id": "s091"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was sagt Anna über ihre Träume?",
+      "translation": "What does Anna say about her dreams?",
+      "pause_after_ms": 400,
+      "answers": [
+        "sie träumt manchmal auf Deutsch",
+        "auf Deutsch"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s092"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wollen wir ein Foto machen, damit wir uns daran erinnern?",
+      "translation": "Shall we take a photo so that we remember it?",
+      "pause_after_ms": 700,
+      "id": "s093"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gute Idee. Das kommt in unser Lerntagebuch.",
+      "translation": "Good idea. That goes in our learning diary.",
+      "pause_after_ms": 800,
+      "id": "s094"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie das Plusquamperfekt von 'laden'.",
+      "translation": "Name the past perfect of 'to load'.",
+      "pause_after_ms": 400,
+      "answers": [
+        "hatten geladen",
+        "sie hatten geladen"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s095"
+    },
+    {
+      "id": "s096",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir wiederholt: Perfekt und Präteritum, Plusquamperfekt, Relativsätze, Passiv, Konjunktiv und indirekte Rede, sofern und die Themen Reklamation, Versicherung, Umzug, Schule, Konflikt und Umwelt. Bis zur nächsten Stufe!",
+      "pause_after_ms": 1100,
+      "translation": "Today we reviewed: perfect and simple past, past perfect, relative clauses, passive, subjunctive and reported speech, provided that, and the topics complaint, insurance, moving, school, conflict and environment. Until the next level!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_vergangenheit",
+      "de": "die Vergangenheit",
+      "en": "the past",
+      "pos": "noun",
+      "example_de": "über die Vergangenheit sprechen",
+      "example_en": "talk about the past"
+    },
+    {
+      "id": "g_perfekt",
+      "de": "das Perfekt",
+      "en": "perfect tense",
+      "pos": "noun",
+      "example_de": "im Perfekt erzählen",
+      "example_en": "narrate in the perfect tense"
+    },
+    {
+      "id": "g_praeteritum",
+      "de": "das Präteritum",
+      "en": "simple past",
+      "pos": "noun",
+      "example_de": "im Präteritum berichten",
+      "example_en": "report in the simple past"
+    },
+    {
+      "id": "g_partizip",
+      "de": "das Partizip",
+      "en": "participle",
+      "pos": "noun",
+      "example_de": "das Partizip zwei",
+      "example_en": "the past participle"
+    },
+    {
+      "id": "g_erinnern",
+      "de": "sich erinnern",
+      "en": "to remember",
+      "pos": "verb",
+      "example_de": "Ich erinnere mich an das Meeting.",
+      "example_en": "I remember the meeting."
+    },
+    {
+      "id": "g_erlebnis",
+      "de": "das Erlebnis",
+      "en": "experience",
+      "pos": "noun",
+      "example_de": "das wichtigste Erlebnis",
+      "example_en": "the most important experience"
+    },
+    {
+      "id": "g_rueckblick",
+      "de": "der Rückblick",
+      "en": "review / look back",
+      "pos": "noun",
+      "example_de": "ein Rückblick auf das Jahr",
+      "example_en": "a look back at the year"
+    },
+    {
+      "id": "g_wiederholen",
+      "de": "wiederholen",
+      "en": "to review / repeat",
+      "pos": "verb",
+      "example_de": "Themen wiederholen",
+      "example_en": "review topics"
+    },
+    {
+      "id": "g_wiederholung",
+      "de": "die Wiederholung",
+      "en": "review / repetition",
+      "pos": "noun",
+      "example_de": "die Wiederholung der Stufe",
+      "example_en": "the review of the level"
+    },
+    {
+      "id": "g_fortschritt",
+      "de": "der Fortschritt",
+      "en": "progress",
+      "pos": "noun",
+      "example_de": "große Fortschritte machen",
+      "example_en": "make great progress"
+    },
+    {
+      "id": "g_geduld",
+      "de": "die Geduld",
+      "en": "patience",
+      "pos": "noun",
+      "example_de": "mit Geduld viel erreichen",
+      "example_en": "achieve a lot with patience"
+    },
+    {
+      "id": "g_mutiger",
+      "de": "mutig",
+      "en": "brave",
+      "pos": "adjective",
+      "example_de": "mutiger geworden",
+      "example_en": "become braver"
+    },
+    {
+      "id": "g_ziel",
+      "de": "das Ziel",
+      "en": "goal",
+      "pos": "noun",
+      "example_de": "klare Ziele haben",
+      "example_en": "have clear goals"
+    },
+    {
+      "id": "g_abschluss",
+      "de": "der Abschluss",
+      "en": "completion / conclusion",
+      "pos": "noun",
+      "example_de": "ein guter Abschluss",
+      "example_en": "a good conclusion"
+    },
+    {
+      "id": "g_stufe",
+      "de": "die Stufe",
+      "en": "level",
+      "pos": "noun",
+      "example_de": "die nächste Stufe",
+      "example_en": "the next level"
+    },
+    {
+      "id": "g_bestehen",
+      "de": "bestehen",
+      "en": "to pass",
+      "pos": "verb",
+      "example_de": "die Prüfung bestehen",
+      "example_en": "pass the exam"
+    },
+    {
+      "id": "g_feiern",
+      "de": "feiern",
+      "en": "to celebrate",
+      "pos": "verb",
+      "example_de": "das Bestehen feiern",
+      "example_en": "celebrate passing"
+    },
+    {
+      "id": "g_aussprache",
+      "de": "die Aussprache",
+      "en": "pronunciation",
+      "pos": "noun",
+      "example_de": "die Aussprache verbessern",
+      "example_en": "improve pronunciation"
+    },
+    {
+      "id": "g_veraendern",
+      "de": "verändern",
+      "en": "to change",
+      "pos": "verb",
+      "example_de": "etwas verändern",
+      "example_en": "change something"
+    },
+    {
+      "id": "g_bereit",
+      "de": "bereit",
+      "en": "ready",
+      "pos": "adjective",
+      "example_de": "bereit für die nächste Stufe",
+      "example_en": "ready for the next level"
+    }
+  ]
+}

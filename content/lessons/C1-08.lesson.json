@@ -1,0 +1,1658 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C1-08",
+  "level": "C1",
+  "title": {
+    "de": "Interkulturelle Kommunikation",
+    "en": "Intercultural communication"
+  },
+  "minutes": 21,
+  "scene": {
+    "setting_de": "Ein interkulturelles Trainingsseminar in Frankfurt. Anna Berger, Projektleiterin bei Nordlicht Media, berichtet von einem Konflikt in ihrem internationalen Team. Kenji Ito, Berater aus Osaka, und Sofía Morales aus Madrid sind ihre Gesprächspartner. Dr. Keller, der Trainer, moderiert die Fallbesprechung.",
+    "setting_en": "An intercultural training seminar in Frankfurt. Anna Berger, project lead at Nordlicht Media, reports on a conflict in her international team. Kenji Ito, a consultant from Osaka, and Sofía Morales from Madrid are her conversation partners. Dr Keller, the trainer, moderates the case discussion.",
+    "register": "intercultural-reflective",
+    "can_do_de": "Ich kann kulturell bedingte Missverständnisse analysieren, direkte und indirekte Kommunikation unterscheiden, Vorurteile hinterfragen und einen Kompromiss vermitteln.",
+    "can_do_en": "I can analyse culturally conditioned misunderstandings, distinguish direct and indirect communication, question prejudices and mediate a compromise.",
+    "situation_tags": [
+      "intercultural",
+      "communication",
+      "conflict",
+      "training"
+    ],
+    "grammar_focus": [
+      "konjunktiv-zwei",
+      "konnektoren",
+      "nominalisierung",
+      "passiv"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "kenji",
+      "voice": "de_young_m",
+      "lang": "de"
+    },
+    {
+      "role": "sofia",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "keller",
+      "voice": "de_older_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Frankfurt, ein heller Seminarraum. Fünf Menschen sitzen im Halbkreis. Dr. Keller, der Trainer, hat drei Schilder aufgehängt: direkt, indirekt, kontextbezogen. Anna Berger beginnt zu erzählen.",
+      "translation": "Frankfurt, a bright seminar room. Five people sit in a semicircle. Dr Keller, the trainer, has hung up three signs: direct, indirect, context-dependent. Anna Berger begins to tell her story.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_kommunikation",
+        "g_ik_kontextbezogen"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "In unserem Projektcall sagte Kenji: „Wir werden es prüfen.“ Ich dachte, das heißt: vielleicht später. Zwei Wochen später war nichts passiert.",
+      "translation": "In our project call Kenji said: “We will look into it.” I thought that meant: maybe later. Two weeks later nothing had happened.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_ik_missverstaendnis"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "kenji",
+      "text": "Ich wollte nicht Nein sagen, weil wir noch keine endgültige Antwort hatten. In meiner Kultur wäre ein direktes Nein in dieser Situation unhöflich gewesen.",
+      "translation": "I did not want to say no because we did not yet have a final answer. In my culture a direct no would have been impolite in that situation.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ik_indirekt",
+        "g_ik_hoeflich",
+        "g_ik_kultur"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "sofia",
+      "text": "Und ich sagte in derselben Sitzung: „Das geht so nicht.“ Für mich war das ganz normal. Aber Kenji wirkte danach sehr zurückhaltend.",
+      "translation": "And I said in the same meeting: “That won't work like that.” For me that was completely normal. But afterwards Kenji seemed very reserved.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_ik_direkt",
+        "g_ik_zurueckhaltend"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "kenji",
+      "text": "Ehrlich gesagt empfand ich es als schroff. Vor allen Leuten widersprochen zu bekommen, war unangenehm. Ich wollte das Gesicht wahren.",
+      "translation": "Honestly, I found it harsh. Being contradicted in front of everyone was unpleasant. I wanted to save face.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_ik_gesichtswahrung",
+        "g_ik_konfrontation"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "sofia",
+      "text": "Aber ich wollte dich doch nicht angreifen! Ich wollte nur klarstellen, dass der Zeitplan nicht realistisch ist.",
+      "translation": "But I didn't want to attack you! I only wanted to clarify that the schedule isn't realistic.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ik_klarstellen"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "keller",
+      "text": "Stopp. Genau hier liegt ein klassisches Missverständnis. Nicht die Absicht ist verschieden, sondern die Form, in der sie ausgedrückt wird.",
+      "translation": "Stop. This is exactly where a classic misunderstanding lies. It is not the intention that differs but the form in which it is expressed.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ik_missverstaendnis"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und das Schlimmste ist: Ich habe Kenjis Antwort als Zustimmung gedeutet und im Protokoll festgehalten.",
+      "translation": "And the worst part is: I interpreted Kenji's answer as agreement and recorded it in the minutes.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ik_missdeuten"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "kenji",
+      "text": "Das ist mir gar nicht aufgefallen. Erst als Sie nach zwei Wochen nachgefragt haben, wurde mir klar, dass wir unterschiedlich verstanden hatten.",
+      "translation": "I didn't even notice that. Only when you asked after two weeks did I realise that we had understood each other differently.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_ik_nachfragen",
+        "g_ik_verstaendnis"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "line",
+      "speaker": "keller",
+      "text": "Das ist ein wichtiger Punkt. Ein Missverständnis entsteht selten aus Böswilligkeit, sondern aus unterschiedlichen Erwartungen an eine Botschaft.",
+      "translation": "That is an important point. A misunderstanding rarely arises from malice but from different expectations about a message.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ik_erwartung",
+        "g_ik_missverstaendnis"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Interkulturelle Kommunikation: Kontextbezug (viel Information steckt in Beziehungen und Situation) versus direkte Information (die Botschaft steckt überwiegend in den Worten). Beide Stile sind logisch, keiner ist „richtiger“.",
+      "translation": "Intercultural communication: context dependence (much information lies in relationships and situation) versus direct information (the message lies mainly in the words). Both styles are logical, neither is “more correct”.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_ik_kontext",
+        "g_ik_kontextbezogen",
+        "g_ik_indirekt"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie deutete Anna Kenjis Satz „Wir werden es prüfen“?",
+      "translation": "How did Anna interpret Kenji's sentence “We will look into it”?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ik_missverstaendnis"
+      ],
+      "answers": [
+        "als vielleicht später beziehungsweise als Zustimmung",
+        "dass sie es später prüfen und dann nichts passiert"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s012"
+    },
+    {
+      "type": "echo",
+      "speaker": "keller",
+      "text": "Nicht die Absicht ist verschieden, sondern die Form, in der sie ausgedrückt wird.",
+      "translation": "It is not the intention that differs but the form in which it is expressed.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s013"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Dr. Keller zeichnet ein einfaches Modell an die Tafel: Ein Eisberg. Über der Wasserfläche stehen die Worte, unter der Wasserfläche die Beziehungen. Dann wendet er sich an Sofía.",
+      "translation": "Dr Keller draws a simple model on the board: an iceberg. Above the waterline are the words, below the waterline the relationships. Then he turns to Sofía.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_ik_kulturstandard"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "keller",
+      "text": "Frau Morales, für Sie ist Klarheit ein Zeichen von Respekt. Was ist für Sie unverständlich an Kenjis Art?",
+      "translation": "Ms Morales, for you clarity is a sign of respect. What is incomprehensible to you about Kenji's way?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ik_direkt"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "sofia",
+      "text": "Ehrlich? Ich empfand das lange als ausweichend. Ich dachte: Wenn jemand nicht klar sagt, was er meint, hat er etwas zu verbergen.",
+      "translation": "Honestly? For a long time I perceived it as evasive. I thought: if someone doesn't clearly say what they mean, they have something to hide.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_ik_direkt",
+        "g_ik_stereotyp"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "kenji",
+      "text": "Dabei wollte ich die Beziehung schützen. Für mich steht Harmonie vor schneller Klärung. Ein offenes „Nein“ hätte die Beziehung belastet.",
+      "translation": "But I wanted to protect the relationship. For me harmony comes before quick clarification. An open “no” would have burdened the relationship.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_ik_harmonie",
+        "g_ik_beziehung"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "keller",
+      "text": "Sehen Sie? Beide haben dasselbe Ziel: die Zusammenarbeit erhalten. Der Unterschied liegt in der Strategie.",
+      "translation": "You see? Both have the same goal: preserving cooperation. The difference lies in the strategy.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ik_beziehung"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Also ist Höflichkeit nicht dasselbe wie Unsicherheit?",
+      "translation": "So politeness is not the same as uncertainty?",
+      "pause_after_ms": 750,
+      "gloss": [
+        "g_ik_hoeflichkeit"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "keller",
+      "text": "Genau. Höflichkeit ist eine Form von Rücksicht. Und Direktheit ist eine Form von Klarheit. Man muss nur wissen, wann welcher Stil angemessen ist.",
+      "translation": "Exactly. Politeness is a form of consideration. And directness is a form of clarity. You only have to know when which style is appropriate.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ik_hoeflichkeit",
+        "g_ik_offen"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "sofia",
+      "text": "Und was ist mit Emotionen? Ich spreche lebhaft, das ist bei uns normal. Kenji wirkt dann manchmal erschrocken.",
+      "translation": "And what about emotions? I speak vividly, that's normal for us. Kenji sometimes seems startled then.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ik_emotion"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "kenji",
+      "text": "In meiner Familie wird wenig laut diskutiert. Aber ich habe gelernt, dass lebhafte Rede nicht automatisch Streit bedeutet.",
+      "translation": "In my family there is little loud discussion. But I have learned that lively speech does not automatically mean conflict.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_ik_emotion",
+        "g_ik_konfrontation"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "keller",
+      "text": "Und genau das ist der entscheidende Schritt: das eigene Vorurteil über den anderen zu hinterfragen.",
+      "translation": "And that is precisely the decisive step: questioning one's own prejudice about the other.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ik_vorurteil"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich merke, dass ich auch ein Vorurteil hatte. Ich dachte, „Wir werden es prüfen“ sei eine höfliche Floskel für „später“ – aber für Kenji war es ein echter Zwischenstand.",
+      "translation": "I notice that I had a prejudice too. I thought “We will look into it” was a polite phrase for “later” – but for Kenji it was a genuine interim status.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ik_vorurteil",
+        "g_ik_hoeflichkeit"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "keller",
+      "text": "Sehr gut beobachtet. Stereotype sind bequem, aber sie verhindern, den einzelnen Menschen zu sehen.",
+      "translation": "Very well observed. Stereotypes are convenient, but they prevent seeing the individual person.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ik_stereotyp"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Statt Stereotypen nutzen Sie Kulturstandards als Hypothesen: nicht „alle Japaner sind indirekt“, sondern „in bestimmten Situationen wird indirekte Kommunikation häufiger erwartet“. Und fragen Sie immer nach.",
+      "translation": "Instead of stereotypes, use cultural standards as hypotheses: not “all Japanese people are indirect” but “in certain situations indirect communication is more often expected”. And always ask.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_ik_kulturstandard",
+        "g_ik_stereotyp",
+        "g_ik_norm"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bedeutet Höflichkeit laut Trainer, und was bedeutet Direktheit?",
+      "translation": "What does politeness mean according to the trainer, and what does directness mean?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ik_hoeflichkeit"
+      ],
+      "answers": [
+        "Höflichkeit ist eine Form von Rücksicht, Direktheit eine Form von Klarheit"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s027"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Für Kenji war es ein echter Zwischenstand.",
+      "translation": "For Kenji it was a genuine interim status.",
+      "pause_after_ms": 1300,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s028"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Dr. Keller bittet die Runde, den Vorfall noch einmal zu spielen, dieses Mal mit einer anderen Gesprächsführung. Kenji und Sofía tauschen die Rollen. Anna moderiert.",
+      "translation": "Dr Keller asks the group to replay the incident, this time with a different way of talking. Kenji and Sofía swap roles. Anna moderates.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_ik_perspektivwechsel"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "keller",
+      "text": "Frau Berger, Sie moderieren jetzt. Ihr Ziel ist ein gemeinsames Verständnis, kein schneller Beschluss.",
+      "translation": "Ms Berger, you moderate now. Your goal is a shared understanding, not a quick decision.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ik_verstaendnis"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kenji, ich habe Ihre Antwort als Zwischenstand verstanden. Wäre es für Sie in Ordnung, wenn wir eine Frist vereinbaren, bis wann wir die Prüfung abschließen?",
+      "translation": "Kenji, I understood your answer as an interim status. Would it be acceptable for you if we agreed a deadline by which we finish the review?",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ik_indirekt",
+        "g_ik_nachfragen"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "kenji",
+      "text": "Ja, das wäre gut. Ich hätte von Anfang an sagen sollen, dass wir drei Werktage brauchen. Das war mein Fehler.",
+      "translation": "Yes, that would be good. I should have said from the start that we need three working days. That was my mistake.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_ik_klarstellen"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und Sofía, wenn Sie einen Vorschlag ablehnen, könnten Sie dann zuerst das Ziel benennen und dann den Einwand?",
+      "translation": "And Sofía, when you reject a proposal, could you first name the goal and then the objection?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_ik_direkt"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "sofia",
+      "text": "Also: „Ich teile das Ziel, den Kunden pünktlich zu beliefern. Mein Einwand ist, dass die Ressourcen für diesen Zeitplan nicht reichen.“",
+      "translation": "So: “I share the goal of delivering to the customer on time. My objection is that the resources for this schedule are not sufficient.”",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ik_direkt",
+        "g_ik_verstaendnis"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "kenji",
+      "text": "Das klingt ganz anders. Ich höre jetzt zuerst das gemeinsame Ziel und dann die Kritik.",
+      "translation": "That sounds completely different. Now I hear the shared goal first and then the criticism.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ik_kommunikation"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "keller",
+      "text": "Sehr gut. Man nennt das „Kritik in der Sache, Respekt in der Form“. Und die Perspektive des anderen wird vorher anerkannt.",
+      "translation": "Very good. This is called “criticism in substance, respect in form”. And the other person's perspective is acknowledged beforehand.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_ik_perspektive",
+        "g_ik_empathie"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "sofia",
+      "text": "Und ich sollte nicht überrascht sein, wenn eine direkte Nachfrage erst nach zehn Sekunden kommt. Schweigen kann Nachdenken sein.",
+      "translation": "And I should not be surprised if a direct answer only comes after ten seconds. Silence can be thinking.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ik_missdeuten",
+        "g_ik_zurueckhaltend"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "kenji",
+      "text": "In Osaka wäre eine sofortige Antwort manchmal sogar verdächtig. Wir sagen: Wer lange überlegt, meint es ernst.",
+      "translation": "In Osaka an immediate answer would sometimes even be suspicious. We say: whoever thinks for a long time means it seriously.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_ik_harmonie",
+        "g_ik_geduld"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe also mit meinem Schweigen im Call etwas falsch gemacht?",
+      "translation": "So did I do something wrong with my silence in the call?",
+      "pause_after_ms": 800,
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "keller",
+      "text": "Nein. Sie haben die Lücke anders gefüllt als Kenji. Sie dachten, die Inhalte fehlen. Kenji dachte, die Zeit zum Überlegen fehlt noch.",
+      "translation": "No. You filled the gap differently from Kenji. You thought the content was missing. Kenji thought the time for thinking was still missing.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_ik_erwartung",
+        "g_ik_kontext"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Werkzeuge der Verständigung: offene Fragen („Wie meinen Sie das genau?“) – Nachfragen („Verstehe ich richtig, dass …?“) – Perspektivwechsel („An Ihrer Stelle würde ich …“) – eigene Annahmen sichtbar machen – auf nonverbale Signale achten.",
+      "translation": "Tools for mutual understanding: open questions (“How exactly do you mean that?”) – asking again (“Do I understand correctly that …?”) – change of perspective (“In your place I would …”) – making one's own assumptions visible – paying attention to non-verbal signals.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_ik_nachfragen",
+        "g_ik_perspektivwechsel",
+        "g_ik_offen"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche zwei Regeln schlägt Anna für das Team vor?",
+      "translation": "Which two rules does Anna propose for the team?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ik_klarstellen"
+      ],
+      "answers": [
+        "Frist für die Prüfung vereinbaren; Kritik in der Sache, Respekt in der Form"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s042"
+    },
+    {
+      "type": "echo",
+      "speaker": "keller",
+      "text": "Kritik in der Sache, Respekt in der Form.",
+      "translation": "Criticism in substance, respect in form.",
+      "pause_after_ms": 1300,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s043"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Zum Abschluss diskutiert die Runde, wie man mit unvermeidlichen Fehlern umgeht. Anna fragt, ob Anpassung an fremde Stile nicht die eigene Identität gefährde.",
+      "translation": "At the end the group discusses how to deal with unavoidable mistakes. Anna asks whether adapting to foreign styles does not endanger one's own identity.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_ik_anpassung"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "sofia",
+      "text": "Ich will nicht immer „international“ reden. Ich will nur verstehen, wie meine Direktheit beim anderen ankommt.",
+      "translation": "I don't want to always talk “internationally”. I only want to understand how my directness comes across to the other person.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ik_direkt"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "keller",
+      "text": "Genau darum geht es. Interkulturelle Kompetenz heißt nicht, einen fremden Stil zu imitieren. Sie heißt, bewusst zu wählen.",
+      "translation": "That is exactly what it is about. Intercultural competence does not mean imitating a foreign style. It means choosing consciously.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_ik_interkulturell"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "kenji",
+      "text": "Und es heißt, Fehler zuzulassen. Auch ich habe nicht sofort gesagt, dass ich drei Werktage brauche.",
+      "translation": "And it means allowing mistakes. I too did not immediately say that I needed three working days.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ik_anpassung"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich schlage ein Ritual vor: Vor jedem Projektstart klären wir, wie wir mit Neuigkeiten, Kritik und Fristen umgehen.",
+      "translation": "I propose a ritual: before every project start we clarify how we handle news, criticism and deadlines.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_ik_ritual"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "sofia",
+      "text": "Ein gemeinsames Essen als Auftakt wäre auch nicht schlecht. Das gemeinsame Essen ist ein wunderbares Ritual.",
+      "translation": "A shared meal as a kick-off wouldn't be bad either. The shared meal is a wonderful ritual.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ik_ritual"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "kenji",
+      "text": "Einverstanden. Beziehung vor Aufgabe. Aber die Aufgabe vergessen wir nicht.",
+      "translation": "Agreed. Relationship before task. But we don't forget the task.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_ik_beziehung"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "keller",
+      "text": "Sehr gut. Frau Berger, was nehmen Sie aus dem Fall mit?",
+      "translation": "Very good. Ms Berger, what do you take from the case?",
+      "pause_after_ms": 800,
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dass ich nicht von meiner Bedeutung ausgehen darf, sondern nachfragen muss. Und dass Vertrauen durch Neugier und Geduld wächst, nicht durch schnelle Einigkeit.",
+      "translation": "That I must not start from my meaning but have to ask. And that trust grows through curiosity and patience, not through quick agreement.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ik_nachfragen",
+        "g_ik_vertrauen",
+        "g_ik_neugier",
+        "g_ik_geduld"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "kenji",
+      "text": "Und dass Offenheit keine Fragen als Schwäche versteht. Ihre Frage nach den drei Werktagen hat mir geholfen.",
+      "translation": "And that openness does not see questions as weakness. Your question about the three working days helped me.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_ik_offenheit"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "sofia",
+      "text": "Und dass ich meine Kritik mit einem Kompromiss verbinden kann. Dann bleibt die Beziehung stark.",
+      "translation": "And that I can connect my criticism with a compromise. Then the relationship stays strong.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ik_kompromiss",
+        "g_ik_beziehung"
+      ],
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "keller",
+      "text": "Sie haben verstanden, worum es geht. Interkulturelle Kommunikation ist kein Regelwerk, sondern eine Haltung: neugierig beobachten, respektvoll fragen, bewusst handeln.",
+      "translation": "You have understood what it is about. Intercultural communication is not a set of rules but an attitude: observe curiously, ask respectfully, act consciously.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ik_interkulturell",
+        "g_ik_kommunikation"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bedeutet interkulturelle Kompetenz laut Dr. Keller?",
+      "translation": "What does intercultural competence mean according to Dr Keller?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ik_interkulturell"
+      ],
+      "answers": [
+        "einen fremden Stil nicht imitieren, sondern bewusst wählen; neugierig beobachten, respektvoll fragen, bewusst handeln"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s056"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche zwei Strategien verfolgen Kenji und Sofía, und was haben sie gemeinsam?",
+      "translation": "Which two strategies do Kenji and Sofía pursue, and what do they have in common?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ik_indirekt"
+      ],
+      "answers": [
+        "Kenji indirekt und beziehungsorientiert, Sofía direkt und klar; beide wollen die Zusammenarbeit erhalten"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s057"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Vertrauen wächst durch Neugier und Geduld, nicht durch schnelle Einigkeit.",
+      "translation": "Trust grows through curiosity and patience, not through quick agreement.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_ik_vertrauen"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Interkulturalität: Kultur, interkulturell, Kommunikation, Missverständnis, Verständnis, Stereotyp, Vorurteil, Kulturstandard, Kontext, indirekt, direkt, Gesichtswahrung, Harmonie, Konfrontation, Höflichkeit, zurückhaltend, offen, Emotion, Erwartung, Norm, Wert, Ritual, Perspektive, Perspektivwechsel, Empathie, Geduld, Neugier, Offenheit, Vertrauen, Beziehung.",
+      "translation": "Word field interculturality: culture, intercultural, communication, misunderstanding, understanding, stereotype, prejudice, cultural standard, context, indirect, direct, saving face, harmony, confrontation, politeness, reserved, open, emotion, expectation, norm, value, ritual, perspective, change of perspective, empathy, patience, curiosity, openness, trust, relationship.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_ik_interkulturell"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Anna hat gelernt, dass kulturelle Unterschiede keine Bedrohung sind, sondern eine Einladung zur Verständigung. Wer nachfragt, zuhört und die Perspektive wechselt, baut Brücken aus Vertrauen.",
+      "translation": "Anna has learned that cultural differences are not a threat but an invitation to understanding. Whoever asks, listens and changes perspective builds bridges of trust.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ik_verstaendnis",
+        "g_ik_perspektivwechsel",
+        "g_ik_vertrauen"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei Werkzeuge für interkulturelle Verständigung.",
+      "translation": "Name three tools for intercultural understanding.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ik_nachfragen"
+      ],
+      "answers": [
+        "offene Fragen, Nachfragen, Perspektivwechsel, eigene Annahmen sichtbar machen, auf nonverbale Signale achten"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s061"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Nicht die Absicht ist verschieden, sondern die Form.",
+      "translation": "Repeat: It is not the intention that differs but the form.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s062"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Verstehe ich richtig, dass Sie drei Werktage brauchen?",
+      "translation": "Repeat: Do I understand correctly that you need three working days?",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s063"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wir vereinbaren eine Frist für die Prüfung.",
+      "translation": "Repeat: We agree a deadline for the review.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s064"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Kritik in der Sache, Respekt in der Form.",
+      "translation": "Repeat: Criticism in substance, respect in form.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s065"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: I would like to clarify that briefly.",
+      "translation": "Say: I would like to clarify that briefly.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Ich möchte das kurz klarstellen"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s066"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: We should not misinterpret silence as disinterest.",
+      "translation": "Say: We should not misinterpret silence as disinterest.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Wir sollten Schweigen nicht als Desinteresse missdeuten"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s067"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: A good relationship is the basis of cooperation.",
+      "translation": "Say: A good relationship is the basis of cooperation.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Eine gute Beziehung ist die Basis der Zusammenarbeit"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s068"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Better to ask again than to misunderstand.",
+      "translation": "Say: Better to ask again than to misunderstand.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Besser einmal nachfragen als falsch verstehen"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s069"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Kultur",
+      "translation": "the culture",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_kultur"
+      ],
+      "id": "s070"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "interkulturell",
+      "translation": "intercultural",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_interkulturell"
+      ],
+      "id": "s071"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Kommunikation",
+      "translation": "the communication",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_kommunikation"
+      ],
+      "id": "s072"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Missverständnis",
+      "translation": "the misunderstanding",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_missverstaendnis"
+      ],
+      "id": "s073"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Verständnis",
+      "translation": "the understanding",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_verstaendnis"
+      ],
+      "id": "s074"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Stereotyp",
+      "translation": "the stereotype",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_stereotyp"
+      ],
+      "id": "s075"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Vorurteil",
+      "translation": "the prejudice",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_vorurteil"
+      ],
+      "id": "s076"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Kulturstandard",
+      "translation": "the cultural standard",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_kulturstandard"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Kontext",
+      "translation": "the context",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_kontext"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "kontextbezogen",
+      "translation": "context-dependent",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_kontextbezogen"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "indirekt",
+      "translation": "indirect",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_indirekt"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "direkt",
+      "translation": "direct",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_direkt"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gesichtswahrung",
+      "translation": "the saving of face",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_gesichtswahrung"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Harmonie",
+      "translation": "the harmony",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_harmonie"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Konfrontation",
+      "translation": "the confrontation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_konfrontation"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "höflich",
+      "translation": "polite",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_hoeflich"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Höflichkeit",
+      "translation": "the politeness",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_hoeflichkeit"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "zurückhaltend",
+      "translation": "reserved",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_zurueckhaltend"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "offen",
+      "translation": "open",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_offen"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Emotion",
+      "translation": "the emotion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_emotion"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Erwartung",
+      "translation": "the expectation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_erwartung"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Norm",
+      "translation": "the norm",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_norm"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Wert",
+      "translation": "the value",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_wert"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Ritual",
+      "translation": "the ritual",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_ritual"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Perspektive",
+      "translation": "the perspective",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_perspektive"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Perspektivwechsel",
+      "translation": "the change of perspective",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_perspektivwechsel"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Empathie",
+      "translation": "the empathy",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_empathie"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Geduld",
+      "translation": "the patience",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_geduld"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Neugier",
+      "translation": "the curiosity",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_neugier"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Offenheit",
+      "translation": "the openness",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_offenheit"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Vertrauen",
+      "translation": "the trust",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_vertrauen"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Beziehung",
+      "translation": "the relationship",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_beziehung"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "missdeuten",
+      "translation": "to misinterpret",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_missdeuten"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "erklären",
+      "translation": "to explain",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_erklaeren"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "nachfragen",
+      "translation": "to ask again",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_nachfragen"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "klarstellen",
+      "translation": "to clarify",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_klarstellen"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "vermitteln",
+      "translation": "to mediate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_vermitteln"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "verhandeln",
+      "translation": "to negotiate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_verhandeln"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Kompromiss",
+      "translation": "the compromise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_kompromiss"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Anpassung",
+      "translation": "the adaptation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ik_anpassung"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie kulturelle Missverständnisse analysieren, nachfragen und einen respektvollen Kompromiss vermitteln.",
+      "translation": "Well done. Now you can analyse cultural misunderstandings, ask again and mediate a respectful compromise.",
+      "pause_after_ms": 900,
+      "id": "s110"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: direkte und indirekte Kommunikation zu unterscheiden, Gesichtswahrung und Harmonie zu verstehen, Vorurteile zu hinterfragen und mit Perspektivwechsel, Nachfragen und klarer Form Kritik zu äußern. Bis zum nächsten Mal!",
+      "translation": "Today we learned: to distinguish direct and indirect communication, to understand saving face and harmony, to question prejudices and to express criticism with a change of perspective, questions and clear form. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s111"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_ik_kultur",
+      "de": "die Kultur",
+      "en": "the culture",
+      "pos": "noun",
+      "example_de": "Kultur prägt, wie wir miteinander sprechen.",
+      "example_en": "Culture shapes how we speak with one another."
+    },
+    {
+      "id": "g_ik_interkulturell",
+      "de": "interkulturell",
+      "en": "intercultural",
+      "pos": "adjective",
+      "example_de": "Interkulturelle Kompetenz kann man lernen.",
+      "example_en": "Intercultural competence can be learned."
+    },
+    {
+      "id": "g_ik_kommunikation",
+      "de": "die Kommunikation",
+      "en": "the communication",
+      "pos": "noun",
+      "example_de": "Kommunikation ist mehr als Sprache.",
+      "example_en": "Communication is more than language."
+    },
+    {
+      "id": "g_ik_missverstaendnis",
+      "de": "das Missverständnis",
+      "en": "the misunderstanding",
+      "pos": "noun",
+      "example_de": "Das Missverständnis ließ sich schnell klären.",
+      "example_en": "The misunderstanding could be cleared up quickly."
+    },
+    {
+      "id": "g_ik_verstaendnis",
+      "de": "das Verständnis",
+      "en": "the understanding",
+      "pos": "noun",
+      "example_de": "Gegenseitiges Verständnis braucht Zeit.",
+      "example_en": "Mutual understanding takes time."
+    },
+    {
+      "id": "g_ik_stereotyp",
+      "de": "das Stereotyp",
+      "en": "the stereotype",
+      "pos": "noun",
+      "example_de": "Stereotype sind bequem, aber falsch.",
+      "example_en": "Stereotypes are convenient but wrong."
+    },
+    {
+      "id": "g_ik_vorurteil",
+      "de": "das Vorurteil",
+      "en": "the prejudice",
+      "pos": "noun",
+      "example_de": "Ein Vorurteil verhindert echte Begegnung.",
+      "example_en": "A prejudice prevents real encounter."
+    },
+    {
+      "id": "g_ik_kulturstandard",
+      "de": "der Kulturstandard",
+      "en": "the cultural standard",
+      "pos": "noun",
+      "example_de": "Ein Kulturstandard beschreibt typische Erwartungen.",
+      "example_en": "A cultural standard describes typical expectations."
+    },
+    {
+      "id": "g_ik_kontext",
+      "de": "der Kontext",
+      "en": "the context",
+      "pos": "noun",
+      "example_de": "Die Botschaft hängt vom Kontext ab.",
+      "example_en": "The message depends on the context."
+    },
+    {
+      "id": "g_ik_kontextbezogen",
+      "de": "kontextbezogen",
+      "en": "context-dependent",
+      "pos": "adjective",
+      "example_de": "In manchen Kulturen wird kontextbezogen kommuniziert.",
+      "example_en": "In some cultures people communicate in a context-dependent way."
+    },
+    {
+      "id": "g_ik_indirekt",
+      "de": "indirekt",
+      "en": "indirect",
+      "pos": "adjective",
+      "example_de": "Eine indirekte Bitte kann freundlicher wirken.",
+      "example_en": "An indirect request can seem friendlier."
+    },
+    {
+      "id": "g_ik_direkt",
+      "de": "direkt",
+      "en": "direct",
+      "pos": "adjective",
+      "example_de": "Direkte Kritik wird nicht überall geschätzt.",
+      "example_en": "Direct criticism is not appreciated everywhere."
+    },
+    {
+      "id": "g_ik_gesichtswahrung",
+      "de": "die Gesichtswahrung",
+      "en": "the saving of face",
+      "pos": "noun",
+      "example_de": "Gesichtswahrung ist in vielen Kulturen zentral.",
+      "example_en": "Saving face is central in many cultures."
+    },
+    {
+      "id": "g_ik_harmonie",
+      "de": "die Harmonie",
+      "en": "the harmony",
+      "pos": "noun",
+      "example_de": "Harmonie hat Vorrang vor schneller Klärung.",
+      "example_en": "Harmony takes priority over quick clarification."
+    },
+    {
+      "id": "g_ik_konfrontation",
+      "de": "die Konfrontation",
+      "en": "the confrontation",
+      "pos": "noun",
+      "example_de": "Manche Menschen vermeiden Konfrontationen.",
+      "example_en": "Some people avoid confrontations."
+    },
+    {
+      "id": "g_ik_hoeflich",
+      "de": "höflich",
+      "en": "polite",
+      "pos": "adjective",
+      "example_de": "Er bleibt auch in Krisen höflich.",
+      "example_en": "He remains polite even in crises."
+    },
+    {
+      "id": "g_ik_hoeflichkeit",
+      "de": "die Höflichkeit",
+      "en": "the politeness",
+      "pos": "noun",
+      "example_de": "Höflichkeit kann als Distanz verstanden werden.",
+      "example_en": "Politeness can be understood as distance."
+    },
+    {
+      "id": "g_ik_zurueckhaltend",
+      "de": "zurückhaltend",
+      "en": "reserved",
+      "pos": "adjective",
+      "example_de": "Sie reagierte zurückhaltend auf den Vorschlag.",
+      "example_en": "She reacted in a reserved way to the proposal."
+    },
+    {
+      "id": "g_ik_offen",
+      "de": "offen",
+      "en": "open",
+      "pos": "adjective",
+      "example_de": "Offene Fragen helfen, Missverständnisse zu klären.",
+      "example_en": "Open questions help to clear up misunderstandings."
+    },
+    {
+      "id": "g_ik_emotion",
+      "de": "die Emotion",
+      "en": "the emotion",
+      "pos": "noun",
+      "example_de": "Emotionen gehören zur Kommunikation.",
+      "example_en": "Emotions are part of communication."
+    },
+    {
+      "id": "g_ik_erwartung",
+      "de": "die Erwartung",
+      "en": "the expectation",
+      "pos": "noun",
+      "example_de": "Die Erwartungen an eine Antwort sind verschieden.",
+      "example_en": "The expectations of an answer are different."
+    },
+    {
+      "id": "g_ik_norm",
+      "de": "die Norm",
+      "en": "the norm",
+      "pos": "noun",
+      "example_de": "Nicht jede Norm ist überall selbstverständlich.",
+      "example_en": "Not every norm is self-evident everywhere."
+    },
+    {
+      "id": "g_ik_wert",
+      "de": "der Wert",
+      "en": "the value",
+      "pos": "noun",
+      "example_de": "Vertrauen ist ein hoher Wert.",
+      "example_en": "Trust is a high value."
+    },
+    {
+      "id": "g_ik_ritual",
+      "de": "das Ritual",
+      "en": "the ritual",
+      "pos": "noun",
+      "example_de": "Das gemeinsame Essen ist ein wichtiges Ritual.",
+      "example_en": "The shared meal is an important ritual."
+    },
+    {
+      "id": "g_ik_perspektive",
+      "de": "die Perspektive",
+      "en": "the perspective",
+      "pos": "noun",
+      "example_de": "Man sieht den Konflikt aus einer anderen Perspektive.",
+      "example_en": "One sees the conflict from another perspective."
+    },
+    {
+      "id": "g_ik_perspektivwechsel",
+      "de": "der Perspektivwechsel",
+      "en": "the change of perspective",
+      "pos": "noun",
+      "example_de": "Ein Perspektivwechsel öffnet neue Lösungen.",
+      "example_en": "A change of perspective opens new solutions."
+    },
+    {
+      "id": "g_ik_empathie",
+      "de": "die Empathie",
+      "en": "the empathy",
+      "pos": "noun",
+      "example_de": "Empathie bedeutet, den anderen zu verstehen versuchen.",
+      "example_en": "Empathy means trying to understand the other."
+    },
+    {
+      "id": "g_ik_geduld",
+      "de": "die Geduld",
+      "en": "the patience",
+      "pos": "noun",
+      "example_de": "Für gelingende Kommunikation braucht man Geduld.",
+      "example_en": "Successful communication requires patience."
+    },
+    {
+      "id": "g_ik_neugier",
+      "de": "die Neugier",
+      "en": "the curiosity",
+      "pos": "noun",
+      "example_de": "Neugier ist die beste Haltung in neuen Kulturen.",
+      "example_en": "Curiosity is the best attitude in new cultures."
+    },
+    {
+      "id": "g_ik_offenheit",
+      "de": "die Offenheit",
+      "en": "the openness",
+      "pos": "noun",
+      "example_de": "Offenheit schafft Vertrauen.",
+      "example_en": "Openness creates trust."
+    },
+    {
+      "id": "g_ik_vertrauen",
+      "de": "das Vertrauen",
+      "en": "the trust",
+      "pos": "noun",
+      "example_de": "Vertrauen wächst durch verlässliche Beziehungen.",
+      "example_en": "Trust grows through reliable relationships."
+    },
+    {
+      "id": "g_ik_beziehung",
+      "de": "die Beziehung",
+      "en": "the relationship",
+      "pos": "noun",
+      "example_de": "Eine gute Beziehung ist die Basis der Zusammenarbeit.",
+      "example_en": "A good relationship is the basis of cooperation."
+    },
+    {
+      "id": "g_ik_missdeuten",
+      "de": "missdeuten",
+      "en": "to misinterpret",
+      "pos": "verb",
+      "example_de": "Man sollte Schweigen nicht als Desinteresse missdeuten.",
+      "example_en": "One should not misinterpret silence as disinterest."
+    },
+    {
+      "id": "g_ik_erklaeren",
+      "de": "erklären",
+      "en": "to explain",
+      "pos": "verb",
+      "example_de": "Sie erklärte ihren Standpunkt in ruhender Form.",
+      "example_en": "She explained her position calmly."
+    },
+    {
+      "id": "g_ik_nachfragen",
+      "de": "nachfragen",
+      "en": "to ask again",
+      "pos": "verb",
+      "example_de": "Besser einmal nachfragen als falsch verstehen.",
+      "example_en": "Better to ask again than to misunderstand."
+    },
+    {
+      "id": "g_ik_klarstellen",
+      "de": "klarstellen",
+      "en": "to clarify",
+      "pos": "verb",
+      "example_de": "Lassen Sie mich das kurz klarstellen.",
+      "example_en": "Let me clarify that briefly."
+    },
+    {
+      "id": "g_ik_vermitteln",
+      "de": "vermitteln",
+      "en": "to mediate",
+      "pos": "verb",
+      "example_de": "Der Trainer vermittelt zwischen den beiden Positionen.",
+      "example_en": "The trainer mediates between the two positions."
+    },
+    {
+      "id": "g_ik_verhandeln",
+      "de": "verhandeln",
+      "en": "to negotiate",
+      "pos": "verb",
+      "example_de": "In internationalen Projekten wird oft über Erwartungen verhandelt.",
+      "example_en": "In international projects expectations are often negotiated."
+    },
+    {
+      "id": "g_ik_kompromiss",
+      "de": "der Kompromiss",
+      "en": "the compromise",
+      "pos": "noun",
+      "example_de": "Der Kompromiss war für beide Seiten tragbar.",
+      "example_en": "The compromise was acceptable to both sides."
+    },
+    {
+      "id": "g_ik_anpassung",
+      "de": "die Anpassung",
+      "en": "the adaptation",
+      "pos": "noun",
+      "example_de": "Anpassung heißt nicht Aufgabe der eigenen Identität.",
+      "example_en": "Adaptation does not mean giving up one's own identity."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1260,
+    "version": 1
+  }
+}

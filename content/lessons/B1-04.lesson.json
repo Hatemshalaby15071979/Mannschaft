@@ -1,0 +1,1024 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B1-04",
+  "level": "B1",
+  "title": {
+    "de": "Beschwerde und Reklamation",
+    "en": "Complaint and return"
+  },
+  "minutes": 16,
+  "scene": {
+    "setting_de": "Anna hat ein defektes Laptop gekauft und möchte es reklamieren. Sie telefoniert mit dem Kundenservice und verhandelt die Lösung.",
+    "setting_en": "Anna has bought a defective laptop and wants to file a complaint. She calls customer service and negotiates the solution.",
+    "register": "formal",
+    "can_do_de": "Ich kann eine Beschwerde höflich formulieren, mein Anliegen begründen, eine Lösung vorschlagen und bei einem Angebot nachfragen.",
+    "can_do_en": "I can formulate a complaint politely, justify my request, propose a solution, and ask about an offer.",
+    "situation_tags": [
+      "complaint",
+      "return",
+      "customer-service",
+      "negotiation"
+    ],
+    "grammar_focus": [
+      "gehobene-sprache",
+      "modalverben-müssen",
+      "konditional-sätze",
+      "gehörte-angaben"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "agent",
+      "voice": "de_older_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna hat vor drei Wochen ein neues Laptop gekauft. Es funktioniert nicht einwandfrei.",
+      "pause_after_ms": 800,
+      "translation": "Anna bought a new laptop three weeks ago. It doesn't work perfectly."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich möchte eine Reklamation einreichen. Das Laptop hat ein Problem.",
+      "pause_after_ms": 900,
+      "translation": "I would like to file a complaint. The laptop has a problem."
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Gut, dass Sie anrufen. Was ist genau das Problem?",
+      "pause_after_ms": 700,
+      "translation": "Good that you're calling. What exactly is the problem?"
+    },
+    {
+      "id": "s004",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Der Bildschirm flackert stark und die Tastatur reagiert manchmal nicht.",
+      "pause_after_ms": 900,
+      "translation": "The screen flickers strongly and the keyboard sometimes doesn't respond."
+    },
+    {
+      "id": "s005",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Der Bildschirm flackert stark.",
+      "pause_after_ms": 1200,
+      "translation": "The screen flickers strongly.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s006",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche zwei Defekte hat das Laptop?",
+      "pause_after_ms": 400,
+      "translation": "Which two defects does the laptop have?",
+      "answers": [
+        "flackernder Bildschirm und unzuverlässige Tastatur",
+        "Bildschirm flackert",
+        "Tastatur reagiert nicht"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Sehr unangenehm. Können Sie mir das Modell nennen?",
+      "pause_after_ms": 700,
+      "translation": "Very unpleasant. Can you tell me the model?"
+    },
+    {
+      "id": "s008",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Es ist das Modell X540. Ich habe es am zwölften gekauft.",
+      "pause_after_ms": 900,
+      "translation": "It's the X540 model. I bought it on the twelfth."
+    },
+    {
+      "id": "s009",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Moment, ich prüfe die Kaufbelege.",
+      "pause_after_ms": 700,
+      "translation": "One moment, I'm checking the purchase documents."
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Ihr Kauf ist innerhalb der Gewährleistungsfrist.",
+      "pause_after_ms": 800,
+      "translation": "Your purchase is within the warranty period."
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gut. Wie läuft die Reklamation jetzt ab?",
+      "pause_after_ms": 700,
+      "translation": "Good. How does the complaint process work now?"
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Sie senden uns das Gerät zu. Wir prüfen es kostenlos.",
+      "pause_after_ms": 800,
+      "translation": "You send us the device. We check it for free."
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Muss ich das Gerät selbst vorbeibringen?",
+      "pause_after_ms": 700,
+      "translation": "Do I have to bring the device in myself?"
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Nein, Sie können einen Versandlabel aus dem Portal drucken.",
+      "pause_after_ms": 800,
+      "translation": "No, you can print a shipping label from the portal."
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Verstehe. Was passiert, wenn das Gerät repariert werden kann?",
+      "pause_after_ms": 800,
+      "translation": "I see. What happens if the device can be repaired?"
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Dann reparieren wir es innerhalb von fünf Werktagen.",
+      "pause_after_ms": 900,
+      "translation": "Then we repair it within five working days."
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und wenn es nicht repariert werden kann?",
+      "pause_after_ms": 600,
+      "translation": "And what if it can't be repaired?"
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Dann haben Sie Anspruch auf ein neues Gerät oder eine Geldrückzahlung.",
+      "pause_after_ms": 900,
+      "translation": "Then you have the right to a new device or a refund."
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich bevorzuge eine Geldrückzahlung, denn ich benötige das Gerät für die Arbeit.",
+      "pause_after_ms": 900,
+      "translation": "I prefer a refund, since I need the device for work."
+    },
+    {
+      "id": "s020",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich bevorzuge eine Geldrückzahlung.",
+      "pause_after_ms": 1200,
+      "translation": "I prefer a refund.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s021",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Lösung bevorzugt Anna?",
+      "pause_after_ms": 400,
+      "translation": "Which solution does Anna prefer?",
+      "answers": [
+        "Geldrückzahlung",
+        "Rückzahlung"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Gut. Die Rückzahlung erfolgt auf Ihr Bankkonto.",
+      "pause_after_ms": 800,
+      "translation": "Good. The refund is made to your bank account."
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie lange dauert die Rückzahlung ungefähr?",
+      "pause_after_ms": 700,
+      "translation": "How long does the refund take approximately?"
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "agent",
+      "text": "In der Regel fünf bis sieben Werktage.",
+      "pause_after_ms": 800,
+      "translation": "As a rule five to seven working days."
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist etwas lang, aber in Ordnung.",
+      "pause_after_ms": 600,
+      "translation": "That's a bit long, but okay."
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Muss ich währenddessen eine Gebühr zahlen?",
+      "pause_after_ms": 700,
+      "translation": "Do I have to pay a fee in the meantime?"
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Nein, während der Reklamation entstehen keine Gebühren.",
+      "pause_after_ms": 800,
+      "translation": "No, during the complaint no fees are incurred."
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sehr gut. Was passiert mit meiner Garantie?",
+      "pause_after_ms": 700,
+      "translation": "Very good. What happens to my warranty?"
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Ihre Originalgarantie bleibt bestehen. Das reparierte Gerät hat zusätzlich zwölf Monate Garantie.",
+      "pause_after_ms": 1000,
+      "translation": "Your original warranty remains. The repaired device has an additional twelve-month warranty."
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist eine gute Garantie.",
+      "pause_after_ms": 500,
+      "translation": "That's a good warranty."
+    },
+    {
+      "id": "s031",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann ich das Gerät vorher selbst prüfen?",
+      "pause_after_ms": 700,
+      "translation": "Can I check the device myself first?"
+    },
+    {
+      "id": "s032",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Ja, Sie können einen Funktionstest im Portal ausführen.",
+      "pause_after_ms": 800,
+      "translation": "Yes, you can run a function test in the portal."
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gut, ich mache den Test und dokumentiere das Ergebnis.",
+      "pause_after_ms": 800,
+      "translation": "Good, I'll do the test and document the result."
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Perfekt. Das Ergebnis hilft uns bei der Diagnose.",
+      "pause_after_ms": 800,
+      "translation": "Perfect. The result helps us with the diagnosis."
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie dokumentiere ich das Problem am besten?",
+      "pause_after_ms": 700,
+      "translation": "How do I best document the problem?"
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Sie können ein kurzes Video aufnehmen oder den Fehlerbericht ausdrucken.",
+      "pause_after_ms": 900,
+      "translation": "You can record a short video or print the error report."
+    },
+    {
+      "id": "s037",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich nehme ein kurzes Video auf und lade es hoch.",
+      "pause_after_ms": 800,
+      "translation": "I'll record a short video and upload it."
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Sehr gut. Das beschleunigt den Vorgang.",
+      "pause_after_ms": 800,
+      "translation": "Very good. That speeds up the process."
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was brauche ich für den Versand?",
+      "pause_after_ms": 600,
+      "translation": "What do I need for the shipping?"
+    },
+    {
+      "id": "s040",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Den Versandbeleg, das Ladegerät und den Originalpackungskarton.",
+      "pause_after_ms": 900,
+      "translation": "The shipping document, the charger, and the original packaging box."
+    },
+    {
+      "id": "s041",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe die Originalpackung nicht mehr.",
+      "pause_after_ms": 700,
+      "translation": "I no longer have the original packaging."
+    },
+    {
+      "id": "s042",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Das ist kein Problem. Sie können es in einem anderen festen Karton senden.",
+      "pause_after_ms": 900,
+      "translation": "That's not a problem. You can send it in another sturdy box."
+    },
+    {
+      "id": "s043",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Muss ich eine Versicherung abschließen?",
+      "pause_after_ms": 700,
+      "translation": "Do I have to take out insurance?"
+    },
+    {
+      "id": "s044",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Wir empfehlen eine Versichertesendung, aber sie ist nicht erforderlich.",
+      "pause_after_ms": 900,
+      "translation": "We recommend a registered shipment, but it is not mandatory."
+    },
+    {
+      "id": "s045",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann sende ich es versichert, für den Fall dass etwas passiert.",
+      "pause_after_ms": 900,
+      "translation": "Then I'll send it registered, in case something happens."
+    },
+    {
+      "id": "s046",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Das ist eine vernünftige Entscheidung.",
+      "pause_after_ms": 600,
+      "translation": "That is a sensible decision."
+    },
+    {
+      "id": "s047",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Erhalte ich eine Sendungsbestätigung?",
+      "pause_after_ms": 600,
+      "translation": "Will I receive a shipment confirmation?"
+    },
+    {
+      "id": "s048",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Ja, wir bestätigen den Erhalt per E-Mail innerhalb von zwei Tagen.",
+      "pause_after_ms": 900,
+      "translation": "Yes, we confirm receipt by email within two days."
+    },
+    {
+      "id": "s049",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und wann erfahre ich das Endergebnis?",
+      "pause_after_ms": 600,
+      "translation": "And when will I learn the final result?"
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Nach der Reparatur bekommen Sie eine E-Mail mit dem Ergebnis.",
+      "pause_after_ms": 800,
+      "translation": "After the repair you will receive an email with the result."
+    },
+    {
+      "id": "s051",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gut. Was mache ich, wenn das Ergebnis nicht zufriedenstellend ist?",
+      "pause_after_ms": 900,
+      "translation": "Good. What do I do if the result is not satisfactory?"
+    },
+    {
+      "id": "s052",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Dann rufen Sie uns an und wir klären den nächsten Schritt.",
+      "pause_after_ms": 800,
+      "translation": "Then call us and we clarify the next step."
+    },
+    {
+      "id": "s053",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich hoffe, das Problem lässt sich schnell lösen.",
+      "pause_after_ms": 800,
+      "translation": "I hope the problem can be solved quickly."
+    },
+    {
+      "id": "s054",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Wir tun unser Bestes, um das schnell zu erledigen.",
+      "pause_after_ms": 800,
+      "translation": "We do our best to get it done quickly."
+    },
+    {
+      "id": "s055",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann ich in der Zeit ein Leiherät annehmen?",
+      "pause_after_ms": 900,
+      "translation": "Can I accept a loan device in the meantime?"
+    },
+    {
+      "id": "s056",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Ja, Sie können einen Leiherät für die Reparaturzeit anfordern.",
+      "pause_after_ms": 900,
+      "translation": "Yes, you can request a loan device for the repair period."
+    },
+    {
+      "id": "s057",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das wäre sehr hilfreich, da ich das Gerät für die Arbeit brauche.",
+      "pause_after_ms": 1000,
+      "translation": "That would be very helpful, since I need the device for work."
+    },
+    {
+      "id": "s058",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Sehr gut. Ich schalte die Leiherät-Option für Sie ein.",
+      "pause_after_ms": 900,
+      "translation": "Very good. I'll switch on the loan-device option for you."
+    },
+    {
+      "id": "s059",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke. Wie lange steht mir das Leiherät zur Verfügung?",
+      "pause_after_ms": 900,
+      "translation": "Thanks. How long is the loan device available to me?"
+    },
+    {
+      "id": "s060",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Bis die Reparatur abgeschlossen ist, im Normalfall zwei Wochen.",
+      "pause_after_ms": 900,
+      "translation": "Until the repair is completed, normally two weeks."
+    },
+    {
+      "id": "s061",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das passt zu meinem Zeitplan.",
+      "pause_after_ms": 600,
+      "translation": "That fits my schedule."
+    },
+    {
+      "id": "s062",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was ist mit dem Akku?",
+      "pause_after_ms": 500,
+      "translation": "What about the battery?"
+    },
+    {
+      "id": "s063",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Der Akku ist in Ordnung. Das Problem liegt am Bildschirm.",
+      "pause_after_ms": 800,
+      "translation": "The battery is fine. The problem is with the screen."
+    },
+    {
+      "id": "s064",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gut, dass der Akku noch funktioniert.",
+      "pause_after_ms": 700,
+      "translation": "Good that the battery still works."
+    },
+    {
+      "id": "s065",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann ich die Garantie später verlängern?",
+      "pause_after_ms": 700,
+      "translation": "Can I extend the warranty later?"
+    },
+    {
+      "id": "s066",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Ja, Sie können eine erweiterte Versicherung abschließen.",
+      "pause_after_ms": 800,
+      "translation": "Yes, you can take out an extended insurance."
+    },
+    {
+      "id": "s067",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was kostet die erweiterte Versicherung?",
+      "pause_after_ms": 700,
+      "translation": "How much does the extended insurance cost?"
+    },
+    {
+      "id": "s068",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Für ein weiteres Jahr kostet sie 40 Euro.",
+      "pause_after_ms": 800,
+      "translation": "For one more year it costs 40 euros."
+    },
+    {
+      "id": "s069",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist ein fairer Preis.",
+      "pause_after_ms": 500,
+      "translation": "That's a fair price."
+    },
+    {
+      "id": "s070",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich denke mir das noch überlegen.",
+      "pause_after_ms": 600,
+      "translation": "I'll think about it some more."
+    },
+    {
+      "id": "s071",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Natürlich. Sie haben Zeit bis zum Ende der Standardgarantie.",
+      "pause_after_ms": 900,
+      "translation": "Of course. You have time until the end of the standard warranty."
+    },
+    {
+      "id": "s072",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Perfekt. Was ist der nächste Schritt für mich?",
+      "pause_after_ms": 700,
+      "translation": "Perfect. What's the next step for me?"
+    },
+    {
+      "id": "s073",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Drucken Sie den Beleg aus, senden Sie das Gerät und laden Sie das Video hoch.",
+      "pause_after_ms": 900,
+      "translation": "Print the document, send the device, and upload the video."
+    },
+    {
+      "id": "s074",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Verstehe. Ich mache das heute Nachmittag.",
+      "pause_after_ms": 700,
+      "translation": "I see. I'll do that this afternoon."
+    },
+    {
+      "id": "s075",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Sehr gut. Der Prozess ist für Sie dokumentiert.",
+      "pause_after_ms": 800,
+      "translation": "Very good. The process is documented for you."
+    },
+    {
+      "id": "s076",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke für die klare Erklärung.",
+      "pause_after_ms": 600,
+      "translation": "Thanks for the clear explanation."
+    },
+    {
+      "id": "s077",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Gern. Bei Fragen können Sie uns jederzeit erreichen.",
+      "pause_after_ms": 800,
+      "translation": "You're welcome. For questions you can reach us at any time."
+    },
+    {
+      "id": "s078",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Abschließend: Ich bin zufrieden mit dem Ablauf.",
+      "pause_after_ms": 800,
+      "translation": "In summary: I'm satisfied with the process."
+    },
+    {
+      "id": "s079",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Das freut mich. Sie haben alles richtig verstanden.",
+      "pause_after_ms": 900,
+      "translation": "That's good to hear. You've understood everything correctly."
+    },
+    {
+      "id": "s080",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Behörden- und Service-Sprache: Reklamation einreichen, Gewährleistungsfrist, Anspruch haben, Rückzahlung, Leiherät, Versichertesendung.",
+      "pause_after_ms": 800,
+      "translation": "Official and service language: file a complaint, warranty period, have a right, refund, loan device, registered shipment.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s081",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich möchte eine Reklamation einreichen.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I would like to file a complaint.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s082",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Das Gerät muss innerhalb der Gewährleistungsfrist geprüft werden.",
+      "pause_after_ms": 1400,
+      "translation": "Repeat: The device must be checked within the warranty period.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s083",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich möchte eine Geldrückzahlung vorziehen.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I prefer a refund.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s084",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Sie können einen Leiherät anfordern.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: You can request a loan device.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s085",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was hat Anna innerhalb der Frist für einen Anspruch?",
+      "pause_after_ms": 400,
+      "translation": "What does Anna have a right to within the period?",
+      "answers": [
+        "ein neues Gerät oder eine Rückzahlung",
+        "neues Gerät",
+        "Rückzahlung"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s086",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie lange dauert die Geldrückzahlung?",
+      "pause_after_ms": 400,
+      "translation": "How long does the refund take?",
+      "answers": [
+        "fünf bis sieben Werktage",
+        "5-7 Tage"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s087",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie höflich: I prefer a refund over a repair.",
+      "pause_after_ms": 400,
+      "translation": "Say politely: I prefer a refund over a repair.",
+      "answers": [
+        "Ich bevorzuge eine Rückzahlung",
+        "Ich wünsche mir lieber eine Rückzahlung"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s088",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna hat den Prozess jetzt verstanden. Sie kann die Reklamation selbst durchführen.",
+      "pause_after_ms": 800,
+      "translation": "Anna now understands the process. She can carry out the complaint herself."
+    },
+    {
+      "id": "s089",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie eine Beschwerde formulieren, begründen und eine Lösung verhandeln.",
+      "pause_after_ms": 900,
+      "translation": "Well done. Now you can formulate a complaint, justify it, and negotiate a solution."
+    },
+    {
+      "id": "s090",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann ich die Reklamation auch online durchführen?",
+      "translation": "Can I also carry out the complaint online?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_online"
+      ]
+    },
+    {
+      "id": "s091",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Ja, das Portal ist rund um die Uhr erreichbar.",
+      "translation": "Yes, the portal is available around the clock.",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "s092",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann nutze ich das Portal für die Sendung.",
+      "translation": "Then I'll use the portal for the shipment.",
+      "pause_after_ms": 700
+    },
+    {
+      "id": "s093",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich nutze das Portal für die Sendung.",
+      "translation": "I'll use the portal for the shipment.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s094",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was passiert mit meinen gespeicherten Dateien?",
+      "translation": "What happens to my stored files?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_datei"
+      ]
+    },
+    {
+      "id": "s095",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Sie sollten Ihre Daten vorher sichern.",
+      "translation": "You should back up your data beforehand.",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "s096",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich sichere meine Daten in der Cloud.",
+      "translation": "I'll back up my data in the cloud.",
+      "pause_after_ms": 700
+    },
+    {
+      "id": "s097",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was sollte Anna vor dem Versand tun?",
+      "translation": "What should Anna do before the shipment?",
+      "pause_after_ms": 400,
+      "answers": [
+        "Daten sichern",
+        "ihre Daten sichern"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s098",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: eine Reklamation einreichen, den Ablauf verstehen, Ansprüche kennen und einen Leiherät anfordern. Bis zum nächsten Mal!",
+      "pause_after_ms": 900,
+      "translation": "Today we learned: filing a complaint, understanding the process, knowing your rights, and requesting a loan device. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_reklamation",
+      "de": "die Reklamation",
+      "en": "complaint (formal)",
+      "pos": "noun",
+      "example_de": "eine Reklamation einreichen",
+      "example_en": "file a complaint"
+    },
+    {
+      "id": "g_gewahrleistungsfrist",
+      "de": "die Gewährleistungsfrist",
+      "en": "warranty period",
+      "pos": "noun",
+      "example_de": "innerhalb der Gewährleistungsfrist",
+      "example_en": "within the warranty period"
+    },
+    {
+      "id": "g_anspruch",
+      "de": "der Anspruch",
+      "en": "right/claim",
+      "pos": "noun",
+      "example_de": "Anspruch auf ein neues Gerät",
+      "example_en": "right to a new device"
+    },
+    {
+      "id": "g_ruckzahlung",
+      "de": "die Rückzahlung",
+      "en": "refund",
+      "pos": "noun",
+      "example_de": "eine Geldrückzahlung",
+      "example_en": "a refund"
+    },
+    {
+      "id": "g_reparieren",
+      "de": "reparieren",
+      "en": "to repair",
+      "pos": "verb",
+      "example_de": "das Gerät reparieren",
+      "example_en": "repair the device"
+    },
+    {
+      "id": "g_verseand",
+      "de": "der Versand",
+      "en": "shipping",
+      "pos": "noun",
+      "example_de": "den Versandbeleg",
+      "example_en": "the shipping document"
+    },
+    {
+      "id": "g_leiherat",
+      "de": "das Leihgerät",
+      "en": "loan device",
+      "pos": "noun",
+      "example_de": "ein Leihgerät anfordern",
+      "example_en": "request a loan device"
+    },
+    {
+      "id": "g_versicherungs",
+      "de": "Versichertesendung",
+      "en": "registered shipment",
+      "pos": "noun",
+      "example_de": "eine Versichertesendung",
+      "example_en": "a registered shipment"
+    },
+    {
+      "id": "g_diagnose",
+      "de": "die Diagnose",
+      "en": "diagnosis",
+      "pos": "noun",
+      "example_de": "bei der Diagnose helfen",
+      "example_en": "help with the diagnosis"
+    },
+    {
+      "id": "g_werktag",
+      "de": "der Werktag",
+      "en": "working day",
+      "pos": "noun",
+      "example_de": "fünf Werktage",
+      "example_en": "five working days"
+    },
+    {
+      "id": "g_gutachten",
+      "de": "das Gutachten",
+      "en": "expert report",
+      "pos": "noun",
+      "example_de": "ein Gutachten erstellen",
+      "example_en": "create an expert report"
+    },
+    {
+      "id": "g_funktionstest",
+      "de": "der Funktionstest",
+      "en": "function test",
+      "pos": "noun",
+      "example_de": "einen Funktionstest ausführen",
+      "example_en": "run a function test"
+    },
+    {
+      "id": "g_einsenden",
+      "de": "einsenden",
+      "en": "to submit",
+      "pos": "verb",
+      "example_de": "das Gerät einsenden",
+      "example_en": "submit the device"
+    },
+    {
+      "id": "g_verlaengern",
+      "de": "verlängern",
+      "en": "to extend",
+      "pos": "verb",
+      "example_de": "die Garantie verlängern",
+      "example_en": "extend the warranty"
+    },
+    {
+      "id": "g_besorgen",
+      "de": "beschaffen",
+      "en": "to obtain",
+      "pos": "verb",
+      "example_de": "einen Karton beschaffen",
+      "example_en": "obtain a box"
+    },
+    {
+      "id": "g_online",
+      "de": "online",
+      "en": "online",
+      "pos": "adverb",
+      "example_de": "die Reklamation online durchführen",
+      "example_en": "carry out the complaint online"
+    },
+    {
+      "id": "g_datei",
+      "de": "die Datei",
+      "en": "file",
+      "pos": "noun",
+      "example_de": "meine gespeicherten Dateien",
+      "example_en": "my stored files"
+    }
+  ]
+}

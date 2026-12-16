@@ -1,0 +1,1686 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B2-08",
+  "level": "B2",
+  "title": {
+    "de": "Technik und Datenschutz",
+    "en": "Technology and data privacy"
+  },
+  "minutes": 20,
+  "scene": {
+    "setting_de": "In Annas Büro wird eine neue App für die Zusammenarbeit eingeführt. Ihr Kollege Tom erklärt ihr die Sicherheitseinstellungen. Später kommt Herr Vogel, der externe Datenschutzbeauftragte, und schult das Team zum Umgang mit persönlichen Daten.",
+    "setting_en": "A new collaboration app is being introduced in Anna's office. Her colleague Tom explains the security settings to her. Later Mr Vogel, the external data protection officer, visits and trains the team on handling personal data.",
+    "register": "professional",
+    "can_do_de": "Ich kann über Technik und Datenschutz sprechen, Sicherheitseinstellungen erklären, Phishing erkennen und die Rechte betroffener Personen nennen.",
+    "can_do_en": "I can talk about technology and data privacy, explain security settings, recognise phishing and name the rights of data subjects.",
+    "situation_tags": [
+      "technology",
+      "data-privacy",
+      "security",
+      "office"
+    ],
+    "grammar_focus": [
+      "passiv",
+      "modalverben",
+      "konnektoren",
+      "indirekte-fragen"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    },
+    {
+      "role": "vogel",
+      "voice": "de_older_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna sitzt mit ihrem Kollegen Tom am Laptop. In der Firma wird heute eine neue App namens Nordlicht Connect eingeführt. Tom ist für die Technik zuständig.",
+      "translation": "Anna is sitting with her colleague Tom at the laptop. A new app called Nordlicht Connect is being introduced at the company today. Tom is responsible for the technology.",
+      "pause_after_ms": 800,
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Schau, das ist die neue App. Ab heute arbeiten wir alle damit.",
+      "translation": "Look, this is the new app. From today we all work with it.",
+      "pause_after_ms": 800,
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sieht übersichtlich aus. Aber wo liegen unsere Daten eigentlich?",
+      "translation": "Looks clear. But where are our data actually stored?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_cloud"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Die Daten liegen auf einem Server in Deutschland und werden in der Cloud gesichert.",
+      "translation": "The data are on a server in Germany and backed up in the cloud.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_server",
+        "g_cloud"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und wie sicher ist das? Ich mache mir Sorgen um die Privatsphäre unserer Kunden.",
+      "translation": "And how secure is that? I am worried about our customers' privacy.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sicher",
+        "g_privatsphaere"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Die Übertragung ist verschlüsselt. Die Verschlüsselung schützt auch die Backups.",
+      "translation": "The transmission is encrypted. The encryption also protects the backups.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_verschluesseln",
+        "g_verschluesselung",
+        "g_backup"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gut. Und was brauche ich für die Anmeldung?",
+      "translation": "Good. And what do I need for the login?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_anmeldung"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Du brauchst dein Konto, ein sicheres Passwort und die Zwei-Faktor-Authentifizierung.",
+      "translation": "You need your account, a secure password and two-factor authentication.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_konto",
+        "g_passwort",
+        "g_zwei_faktor",
+        "g_sicher"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was ist die Zwei-Faktor-Authentifizierung genau?",
+      "translation": "What exactly is two-factor authentication?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_zwei_faktor"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Nach dem Passwort fragt die App nach einem Code auf deinem Gerät. So reicht ein gestohlenes Passwort nicht aus.",
+      "translation": "After the password the app asks for a code on your device. So a stolen password is not enough.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_passwort",
+        "g_geraet"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Sicher anmelden: ein sicheres Passwort wählen, die Zwei-Faktor-Authentifizierung aktivieren und das Passwort niemals weitergeben. Formulierungen: Die Übertragung ist verschlüsselt. Die Daten werden gesichert.",
+      "translation": "Logging in securely: choose a secure password, activate two-factor authentication and never pass on the password. Phrases: The transmission is encrypted. The data are backed up.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s011"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche zwei Dinge braucht Anna zusätzlich zum Konto für die Anmeldung?",
+      "translation": "Which two things does Anna need in addition to the account for the login?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_anmeldung"
+      ],
+      "answers": [
+        "ein sicheres Passwort und die Zwei-Faktor-Authentifizierung"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s012"
+    },
+    {
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Die Übertragung ist verschlüsselt und die Backups werden gesichert.",
+      "translation": "The transmission is encrypted and the backups are secured.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wer darf auf welche Ordner zugreifen?",
+      "translation": "Who may access which folders?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_zugriff"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Jede Abteilung hat eigene Berechtigungen. Du siehst nur die Ordner deines Teams.",
+      "translation": "Each department has its own permissions. You only see your team's folders.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_berechtigung"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und wer bekommt eine Berechtigung für die Personaldaten?",
+      "translation": "And who gets permission for the personnel data?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_berechtigung"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Nur die Personalabteilung und die Geschäftsführung. Alle Zugriffe werden protokolliert.",
+      "translation": "Only the HR department and management. All access is logged.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zugriff"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Muss ich die Software regelmäßig aktualisieren?",
+      "translation": "Do I have to update the software regularly?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_software",
+        "g_aktualisierung"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja, jede Aktualisierung schließt Sicherheitslücken. Mach sie bitte sofort, wenn sie erscheint.",
+      "translation": "Yes, every update closes security gaps. Please do it immediately when it appears.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_aktualisierung",
+        "g_sicherheit"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum soll Anna die Software sofort aktualisieren?",
+      "translation": "Why should Anna update the software immediately?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_aktualisierung"
+      ],
+      "answers": [
+        "weil jede Aktualisierung Sicherheitslücken schließt"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und pass bei E-Mails auf. Gestern hat jemand im Vertrieb auf einen Phishing-Link geklickt.",
+      "translation": "And watch out with emails. Yesterday someone in sales clicked on a phishing link.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_phishing"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Oh nein. Was ist passiert?",
+      "translation": "Oh no. What happened?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_phishing"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Die Malware wurde zum Glück vom Virenschutz gestoppt. Es war kein Betrug, aber knapp.",
+      "translation": "Luckily the antivirus stopped the malware. There was no fraud, but it was close.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_malware",
+        "g_betrug"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Phishing erkennen: unbekannter Absender, Druck oder Drohung, seltsamer Link, Rechtschreibfehler. Im Zweifel nicht klicken und die IT informieren.",
+      "translation": "Recognising phishing: unknown sender, pressure or threat, strange link, spelling mistakes. When in doubt, don't click and inform IT.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke für den Tipp. Ich leite verdächtige Mails immer an die IT weiter.",
+      "translation": "Thanks for the tip. I always forward suspicious emails to IT.",
+      "pause_after_ms": 800,
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Sehr gut. Und speichere wichtige Dateien nur im freigegebenen Ordner, nicht auf dem Desktop.",
+      "translation": "Very good. And save important files only in the approved folder, not on the desktop.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_speichern"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Am Nachmittag kommt Herr Vogel, der externe Datenschutzbeauftragte. Er hält eine Schulung für das ganze Team.",
+      "translation": "In the afternoon Mr Vogel arrives, the external data protection officer. He holds a training session for the whole team.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_schulung",
+        "g_datenschutz"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "vogel",
+      "text": "Guten Tag. Heute geht es um Datenschutz und darum, was die DSGVO von uns verlangt.",
+      "translation": "Good day. Today it is about data protection and what the GDPR requires of us.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_datenschutz",
+        "g_dsgvo"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Herr Vogel, welche Daten sind eigentlich geschützt?",
+      "translation": "Mr Vogel, which data are actually protected?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_datenschutz"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "vogel",
+      "text": "Alle personenbezogenen Daten: Namen, Adressen, E-Mails, Kundennummern und auch Fotos.",
+      "translation": "All personal data: names, addresses, emails, customer numbers and also photos.",
+      "pause_after_ms": 900,
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "vogel",
+      "text": "Für die Verarbeitung brauchen wir eine Rechtsgrundlage, oft eine Einwilligung der Person.",
+      "translation": "For processing we need a legal basis, often the person's consent.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_verarbeitung",
+        "g_einwilligung"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was heißt das konkret für unsere Kunden?",
+      "translation": "What does that mean concretely for our customers?",
+      "pause_after_ms": 700,
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "vogel",
+      "text": "Wir erheben nur Daten, die wir wirklich brauchen. Wir speichern sie nicht länger als nötig. Und wir sind transparent.",
+      "translation": "We collect only data we really need. We do not store them longer than necessary. And we are transparent.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_erheben",
+        "g_speichern",
+        "g_transparenz"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Also keine Weitergabe an Dritte ohne Zustimmung?",
+      "translation": "So no passing on to third parties without consent?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_weitergabe",
+        "g_dritte"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "vogel",
+      "text": "Genau. Die Weitergabe an Dritte ist nur erlaubt, wenn eine Einwilligung vorliegt oder ein Gesetz es vorschreibt.",
+      "translation": "Exactly. Passing data on to third parties is only allowed if consent exists or a law requires it.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_weitergabe",
+        "g_dritte",
+        "g_einwilligung"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist laut Herrn Vogel bei der Verarbeitung von Daten wichtig?",
+      "translation": "What is important in data processing according to Mr Vogel?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_verarbeitung"
+      ],
+      "answers": [
+        "Einwilligung, nur nötige Daten erheben, nicht länger speichern als nötig, Transparenz"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s036"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Grundsätze der DSGVO: Erheben nur mit Rechtsgrundlage, Zweckbindung, Datenminimierung, Speicherbegrenzung, Transparenz, Sicherheit.",
+      "translation": "GDPR principles: collecting only with a legal basis, purpose limitation, data minimisation, storage limitation, transparency, security.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "vogel",
+      "text": "Welche Rechte haben betroffene Personen? Herr Tom, fällt Ihnen etwas ein?",
+      "translation": "Which rights do data subjects have? Mr Tom, does anything come to mind?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_recht"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Sie haben das Recht auf Auskunft, auf Berichtigung und auf Löschung.",
+      "translation": "They have the right to information, to correction and to deletion.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_recht",
+        "g_auskunft",
+        "g_loeschung"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "vogel",
+      "text": "Richtig. Dazu kommen das Recht auf Widerspruch und auf Datenübertragbarkeit.",
+      "translation": "Correct. In addition there is the right to object and to data portability.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_recht",
+        "g_widerspruch"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was passiert, wenn ein Kunde die Löschung verlangt?",
+      "translation": "What happens when a customer requests deletion?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_loeschung"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "vogel",
+      "text": "Wir prüfen, ob noch gesetzliche Pflichten bestehen, und löschen dann die Daten fristgerecht.",
+      "translation": "We check whether legal obligations still exist and then delete the data on time.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_loeschen"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und wie lange dauert es, bis der Kunde eine Antwort bekommt?",
+      "translation": "And how long does it take until the customer gets an answer?",
+      "pause_after_ms": 700,
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "vogel",
+      "text": "Eine Auskunft muss grundsätzlich innerhalb eines Monats erteilt werden.",
+      "translation": "Information must generally be provided within one month.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_auskunft"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei Rechte betroffener Personen.",
+      "translation": "Name three rights of data subjects.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_recht"
+      ],
+      "answers": [
+        "Auskunft, Berichtigung, Löschung, Widerspruch, Datenübertragbarkeit"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s045"
+    },
+    {
+      "type": "echo",
+      "speaker": "vogel",
+      "text": "Die Weitergabe an Dritte ist nur mit Einwilligung erlaubt.",
+      "translation": "Passing data on to third parties is only allowed with consent.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Herr Vogel, welche Folgen hat ein Verstoß gegen den Datenschutz?",
+      "translation": "Mr Vogel, what are the consequences of a data protection violation?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verstoss",
+        "g_datenschutz"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "vogel",
+      "text": "Ein Verstoß kann zu einem Bußgeld führen. Bei schweren Fällen sind hohe Summen möglich.",
+      "translation": "A violation can lead to a fine. In serious cases high sums are possible.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_verstoss",
+        "g_bussgeld"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und was ist, wenn ich einen Fehler mache?",
+      "translation": "And what happens if I make a mistake?",
+      "pause_after_ms": 700,
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "vogel",
+      "text": "Melden Sie ihn sofort der IT und mir. Schnelle Aufklärung verhindert großen Schaden.",
+      "translation": "Report it to IT and to me immediately. Quick clarification prevents major damage.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_aufklaerung"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Bei Datenpannen: sofort melden, Vorfall dokumentieren, Ursache klären, betroffene Personen informieren, wenn ein Risiko besteht.",
+      "translation": "In the event of data breaches: report immediately, document the incident, clarify the cause, inform affected persons if there is a risk.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gibt es eine interne Richtlinie, die wir lesen müssen?",
+      "translation": "Is there an internal guideline that we have to read?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_richtlinie"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "vogel",
+      "text": "Ja, die Richtlinie liegt im Intranet. Bitte bestätigen Sie bis Freitag, dass Sie sie gelesen haben.",
+      "translation": "Yes, the guideline is in the intranet. Please confirm by Friday that you have read it.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_richtlinie"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich kümmere mich um die Backups. Sie laufen jede Nacht und werden regelmäßig geprüft.",
+      "translation": "I take care of the backups. They run every night and are checked regularly.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_backup"
+      ],
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "vogel",
+      "text": "Sehr gut. Auch der Serverzugriff sollte nur für berechtigte Personen möglich sein.",
+      "translation": "Very good. Server access should also only be possible for authorised persons.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_server",
+        "g_zugriff"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist bereits so eingerichtet. Jeder Zugriff wird protokolliert.",
+      "translation": "That is already set up that way. Every access is logged.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zugriff"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "line",
+      "speaker": "vogel",
+      "text": "Dann sind wir gut aufgestellt. Bitte vergessen Sie die Schulung nicht: Datenschutz ist Aufgabe aller.",
+      "translation": "Then we are well positioned. Please don't forget the training: data protection is everyone's task.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_schulung",
+        "g_datenschutz"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe noch eine Frage: Dürfen wir Kundendaten privat auf das Handy laden?",
+      "translation": "I have one more question: may we load customer data privately onto the mobile phone?",
+      "pause_after_ms": 800,
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "vogel",
+      "text": "Nein, niemals. Private Geräte sind kein sicherer Speicherort für Kundendaten.",
+      "translation": "No, never. Private devices are not a secure storage location for customer data.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_sicher",
+        "g_geraet"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und wenn ich im Homeoffice arbeite?",
+      "translation": "And if I work from home?",
+      "pause_after_ms": 700,
+      "id": "s060"
+    },
+    {
+      "type": "line",
+      "speaker": "vogel",
+      "text": "Nur über die verschlüsselte Verbindung der Firma und niemals in der Öffentlichkeit.",
+      "translation": "Only via the company's encrypted connection and never in public.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verschluesseln"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was darf Anna nicht auf ihrem privaten Gerät speichern?",
+      "translation": "What must Anna not store on her private device?",
+      "pause_after_ms": 400,
+      "answers": [
+        "Kundendaten"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich schicke dir noch die Checkliste für sichere Passwörter.",
+      "translation": "I'll send you the checklist for secure passwords.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_passwort",
+        "g_sicher"
+      ],
+      "id": "s063"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke. Und ich schaue mir heute Abend die Richtlinie im Intranet an.",
+      "translation": "Thanks. And I'll look at the guideline in the intranet this evening.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_richtlinie"
+      ],
+      "id": "s064"
+    },
+    {
+      "type": "line",
+      "speaker": "vogel",
+      "text": "Perfekt. Denken Sie immer daran: erst prüfen, dann klicken.",
+      "translation": "Perfect. Always remember: check first, then click.",
+      "pause_after_ms": 800,
+      "id": "s065"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Erst prüfen, dann klicken.",
+      "translation": "Check first, then click.",
+      "pause_after_ms": 1000,
+      "repeat": 3,
+      "speed": 0.8,
+      "id": "s066"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Anna hat die wichtigsten Regeln verstanden: sichere Passwörter, verschlüsselte Verbindungen, regelmäßige Backups und der Schutz personenbezogener Daten.",
+      "translation": "Anna has understood the most important rules: secure passwords, encrypted connections, regular backups and the protection of personal data.",
+      "pause_after_ms": 900,
+      "id": "s067"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wen informiert das Team bei einem Datenverstoß?",
+      "translation": "Who does the team inform in the event of a data breach?",
+      "pause_after_ms": 400,
+      "answers": [
+        "die IT und Herrn Vogel",
+        "IT und Datenschutzbeauftragten"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s068"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Datenschutz: Einwilligung, Verarbeitung, erheben, speichern, löschen, Auskunft, Widerspruch, Weitergabe, Verstoß, Bußgeld, Schulung.",
+      "translation": "Word field data protection: consent, processing, collect, store, delete, information, objection, passing on, violation, fine, training.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s069"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Übertragung ist verschlüsselt und die Backups werden gesichert.",
+      "translation": "Repeat: The transmission is encrypted and the backups are secured.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s070"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wir erheben nur Daten, die wir wirklich brauchen.",
+      "translation": "Repeat: We collect only data that we really need.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s071"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Sie haben das Recht auf Auskunft und auf Löschung.",
+      "translation": "Repeat: You have the right to information and to deletion.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s072"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ein Verstoß gegen den Datenschutz kann zu einem Bußgeld führen.",
+      "translation": "Repeat: A violation of data protection can lead to a fine.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s073"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The data are stored on a server in Germany.",
+      "translation": "Say: The data are stored on a server in Germany.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Daten werden auf einem Server in Deutschland gespeichert"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s074"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Passing data on to third parties is forbidden.",
+      "translation": "Say: Passing data on to third parties is forbidden.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Weitergabe an Dritte ist verboten"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s075"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Please change your password regularly and use two-factor authentication.",
+      "translation": "Say: Please change your password regularly and use two-factor authentication.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Bitte ändern Sie Ihr Passwort regelmäßig und nutzen Sie die Zwei-Faktor-Authentifizierung"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s076"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Tom und Anna haben ihre Geräte gerüstet, und Herr Vogel hat das Team für Datenschutz und Sicherheit geschult.",
+      "translation": "Tom and Anna have equipped their devices, and Mr Vogel has trained the team in data protection and security.",
+      "pause_after_ms": 900,
+      "id": "s077"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Datenschutz",
+      "translation": "the data protection",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_datenschutz"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die DSGVO",
+      "translation": "the GDPR",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_dsgvo"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Einwilligung",
+      "translation": "the consent",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_einwilligung"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Privatsphäre",
+      "translation": "the privacy",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_privatsphaere"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Sicherheit",
+      "translation": "the security",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sicherheit"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "sicher",
+      "translation": "secure",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sicher"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Konto",
+      "translation": "the account",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_konto"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Passwort",
+      "translation": "the password",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_passwort"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Anmeldung",
+      "translation": "the login",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_anmeldung"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Zwei-Faktor-Authentifizierung",
+      "translation": "the two-factor authentication",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zwei_faktor"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "verschlüsseln",
+      "translation": "to encrypt",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verschluesseln"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verschlüsselung",
+      "translation": "the encryption",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verschluesselung"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Backup",
+      "translation": "the backup",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_backup"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Aktualisierung",
+      "translation": "the update",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_aktualisierung"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Software",
+      "translation": "the software",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_software"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Gerät",
+      "translation": "the device",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_geraet"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Server",
+      "translation": "the server",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_server"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Cloud",
+      "translation": "the cloud",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_cloud"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Phishing",
+      "translation": "the phishing",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phishing"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Betrug",
+      "translation": "the fraud",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_betrug"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Malware",
+      "translation": "the malware",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_malware"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Zugriff",
+      "translation": "the access",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zugriff"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Berechtigung",
+      "translation": "the permission",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_berechtigung"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verarbeitung",
+      "translation": "the processing",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verarbeitung"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "erheben",
+      "translation": "to collect",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_erheben"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "speichern",
+      "translation": "to store",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_speichern"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "löschen",
+      "translation": "to delete",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_loeschen"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Löschung",
+      "translation": "the deletion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_loeschung"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Weitergabe",
+      "translation": "the passing on",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_weitergabe"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "Dritte",
+      "translation": "third parties",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_dritte"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Transparenz",
+      "translation": "the transparency",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_transparenz"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Aufklärung",
+      "translation": "the information",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_aufklaerung"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Recht",
+      "translation": "the right",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_recht"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Auskunft",
+      "translation": "the information request",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_auskunft"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Widerspruch",
+      "translation": "the objection",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_widerspruch"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Verstoß",
+      "translation": "the violation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verstoss"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Bußgeld",
+      "translation": "the fine",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_bussgeld"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Richtlinie",
+      "translation": "the guideline",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_richtlinie"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Schulung",
+      "translation": "the training",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_schulung"
+      ],
+      "id": "s116"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "verantwortlich",
+      "translation": "responsible",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verantwortlich"
+      ],
+      "id": "s117"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie über Datenschutz sprechen, Sicherheitseinstellungen erklären und die Rechte betroffener Personen nennen.",
+      "translation": "Well done. Now you can talk about data protection, explain security settings and name the rights of data subjects.",
+      "pause_after_ms": 900,
+      "id": "s118"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: sichere Passwörter und Zwei-Faktor-Authentifizierung, Verschlüsselung und Backups, Phishing erkennen, personenbezogene Daten schützen und die Rechte auf Auskunft, Löschung und Widerspruch nennen. Bis zum nächsten Mal!",
+      "translation": "Today we learned: secure passwords and two-factor authentication, encryption and backups, recognising phishing, protecting personal data and naming the rights to information, deletion and objection. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s119"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_datenschutz",
+      "de": "der Datenschutz",
+      "en": "the data protection",
+      "pos": "noun",
+      "example_de": "Datenschutz ist in unserem Büro Pflicht.",
+      "example_en": "Data protection is mandatory in our office."
+    },
+    {
+      "id": "g_dsgvo",
+      "de": "die DSGVO",
+      "en": "the GDPR",
+      "pos": "noun",
+      "example_de": "Die DSGVO regelt den Umgang mit Daten.",
+      "example_en": "The GDPR governs how data is handled."
+    },
+    {
+      "id": "g_einwilligung",
+      "de": "die Einwilligung",
+      "en": "the consent",
+      "pos": "noun",
+      "example_de": "Für die Nutzung brauchen wir eine Einwilligung.",
+      "example_en": "We need consent for the use."
+    },
+    {
+      "id": "g_privatsphaere",
+      "de": "die Privatsphäre",
+      "en": "the privacy",
+      "pos": "noun",
+      "example_de": "Die Privatsphäre der Kunden wird geschützt.",
+      "example_en": "Customers' privacy is protected."
+    },
+    {
+      "id": "g_sicherheit",
+      "de": "die Sicherheit",
+      "en": "the security",
+      "pos": "noun",
+      "example_de": "Die Sicherheit der Daten hat Priorität.",
+      "example_en": "Data security has priority."
+    },
+    {
+      "id": "g_sicher",
+      "de": "sicher",
+      "en": "secure",
+      "pos": "adjective",
+      "example_de": "Bitte wählen Sie ein sicheres Passwort.",
+      "example_en": "Please choose a secure password."
+    },
+    {
+      "id": "g_konto",
+      "de": "das Konto",
+      "en": "the account",
+      "pos": "noun",
+      "example_de": "Mein Konto ist seit heute gesperrt.",
+      "example_en": "My account has been blocked since today."
+    },
+    {
+      "id": "g_passwort",
+      "de": "das Passwort",
+      "en": "the password",
+      "pos": "noun",
+      "example_de": "Ändern Sie Ihr Passwort regelmäßig.",
+      "example_en": "Change your password regularly."
+    },
+    {
+      "id": "g_anmeldung",
+      "de": "die Anmeldung",
+      "en": "the login",
+      "pos": "noun",
+      "example_de": "Die Anmeldung dauert nur wenige Sekunden.",
+      "example_en": "The login takes only a few seconds."
+    },
+    {
+      "id": "g_zwei_faktor",
+      "de": "die Zwei-Faktor-Authentifizierung",
+      "en": "the two-factor authentication",
+      "pos": "noun",
+      "example_de": "Die Zwei-Faktor-Authentifizierung erhöht die Sicherheit.",
+      "example_en": "Two-factor authentication increases security."
+    },
+    {
+      "id": "g_verschluesseln",
+      "de": "verschlüsseln",
+      "en": "to encrypt",
+      "pos": "verb",
+      "example_de": "Die Daten werden verschlüsselt übertragen.",
+      "example_en": "The data are transmitted encrypted."
+    },
+    {
+      "id": "g_verschluesselung",
+      "de": "die Verschlüsselung",
+      "en": "the encryption",
+      "pos": "noun",
+      "example_de": "Die Verschlüsselung schützt unsere E-Mails.",
+      "example_en": "Encryption protects our emails."
+    },
+    {
+      "id": "g_backup",
+      "de": "das Backup",
+      "en": "the backup",
+      "pos": "noun",
+      "example_de": "Das Backup wird jede Nacht erstellt.",
+      "example_en": "The backup is created every night."
+    },
+    {
+      "id": "g_aktualisierung",
+      "de": "die Aktualisierung",
+      "en": "the update",
+      "pos": "noun",
+      "example_de": "Die Aktualisierung dauert zehn Minuten.",
+      "example_en": "The update takes ten minutes."
+    },
+    {
+      "id": "g_software",
+      "de": "die Software",
+      "en": "the software",
+      "pos": "noun",
+      "example_de": "Die Software ist auf dem neuesten Stand.",
+      "example_en": "The software is up to date."
+    },
+    {
+      "id": "g_geraet",
+      "de": "das Gerät",
+      "en": "the device",
+      "pos": "noun",
+      "example_de": "Jedes Gerät braucht einen Virenschutz.",
+      "example_en": "Every device needs antivirus protection."
+    },
+    {
+      "id": "g_server",
+      "de": "der Server",
+      "en": "the server",
+      "pos": "noun",
+      "example_de": "Die Daten liegen auf einem Server in Deutschland.",
+      "example_en": "The data are on a server in Germany."
+    },
+    {
+      "id": "g_cloud",
+      "de": "die Cloud",
+      "en": "the cloud",
+      "pos": "noun",
+      "example_de": "Wir speichern die Dateien in der Cloud.",
+      "example_en": "We store the files in the cloud."
+    },
+    {
+      "id": "g_phishing",
+      "de": "das Phishing",
+      "en": "the phishing",
+      "pos": "noun",
+      "example_de": "Diese E-Mail ist ein klarer Fall von Phishing.",
+      "example_en": "This email is a clear case of phishing."
+    },
+    {
+      "id": "g_betrug",
+      "de": "der Betrug",
+      "en": "the fraud",
+      "pos": "noun",
+      "example_de": "Die Polizei warnt vor Betrug im Internet.",
+      "example_en": "The police warn about fraud on the internet."
+    },
+    {
+      "id": "g_malware",
+      "de": "die Malware",
+      "en": "the malware",
+      "pos": "noun",
+      "example_de": "Die Malware kann den Computer beschädigen.",
+      "example_en": "The malware can damage the computer."
+    },
+    {
+      "id": "g_zugriff",
+      "de": "der Zugriff",
+      "en": "the access",
+      "pos": "noun",
+      "example_de": "Nur das Team hat Zugriff auf den Ordner.",
+      "example_en": "Only the team has access to the folder."
+    },
+    {
+      "id": "g_berechtigung",
+      "de": "die Berechtigung",
+      "en": "the permission",
+      "pos": "noun",
+      "example_de": "Sie brauchen eine Berechtigung für das Programm.",
+      "example_en": "You need permission for the programme."
+    },
+    {
+      "id": "g_verarbeitung",
+      "de": "die Verarbeitung",
+      "en": "the processing",
+      "pos": "noun",
+      "example_de": "Die Verarbeitung der Daten ist dokumentiert.",
+      "example_en": "The processing of the data is documented."
+    },
+    {
+      "id": "g_erheben",
+      "de": "erheben",
+      "en": "to collect",
+      "pos": "verb",
+      "example_de": "Wir erheben nur die nötigen Daten.",
+      "example_en": "We collect only the necessary data."
+    },
+    {
+      "id": "g_speichern",
+      "de": "speichern",
+      "en": "to store",
+      "pos": "verb",
+      "example_de": "Die Firma speichert die Daten sechs Monate.",
+      "example_en": "The company stores the data for six months."
+    },
+    {
+      "id": "g_loeschen",
+      "de": "löschen",
+      "en": "to delete",
+      "pos": "verb",
+      "example_de": "Bitte löschen Sie die alten Dateien.",
+      "example_en": "Please delete the old files."
+    },
+    {
+      "id": "g_loeschung",
+      "de": "die Löschung",
+      "en": "the deletion",
+      "pos": "noun",
+      "example_de": "Sie können die Löschung Ihrer Daten verlangen.",
+      "example_en": "You can request the deletion of your data."
+    },
+    {
+      "id": "g_weitergabe",
+      "de": "die Weitergabe",
+      "en": "the passing on",
+      "pos": "noun",
+      "example_de": "Die Weitergabe an Dritte ist verboten.",
+      "example_en": "Passing it on to third parties is forbidden."
+    },
+    {
+      "id": "g_dritte",
+      "de": "Dritte",
+      "en": "third parties",
+      "pos": "noun",
+      "example_de": "Wir geben Daten nicht an Dritte weiter.",
+      "example_en": "We do not pass data on to third parties."
+    },
+    {
+      "id": "g_transparenz",
+      "de": "die Transparenz",
+      "en": "the transparency",
+      "pos": "noun",
+      "example_de": "Transparenz ist ein Grundsatz der DSGVO.",
+      "example_en": "Transparency is a principle of the GDPR."
+    },
+    {
+      "id": "g_aufklaerung",
+      "de": "die Aufklärung",
+      "en": "the information",
+      "pos": "noun",
+      "example_de": "Die Aufklärung der Kunden ist unsere Pflicht.",
+      "example_en": "Informing customers is our duty."
+    },
+    {
+      "id": "g_recht",
+      "de": "das Recht",
+      "en": "the right",
+      "pos": "noun",
+      "example_de": "Sie haben das Recht auf Auskunft.",
+      "example_en": "You have the right to information."
+    },
+    {
+      "id": "g_auskunft",
+      "de": "die Auskunft",
+      "en": "the information request",
+      "pos": "noun",
+      "example_de": "Die Auskunft wird innerhalb eines Monats erteilt.",
+      "example_en": "The information is provided within one month."
+    },
+    {
+      "id": "g_widerspruch",
+      "de": "der Widerspruch",
+      "en": "the objection",
+      "pos": "noun",
+      "example_de": "Ein Widerspruch ist jederzeit möglich.",
+      "example_en": "An objection is possible at any time."
+    },
+    {
+      "id": "g_verstoss",
+      "de": "der Verstoß",
+      "en": "the violation",
+      "pos": "noun",
+      "example_de": "Ein Verstoß kann teuer werden.",
+      "example_en": "A violation can be expensive."
+    },
+    {
+      "id": "g_bussgeld",
+      "de": "das Bußgeld",
+      "en": "the fine",
+      "pos": "noun",
+      "example_de": "Bei einem Verstoß droht ein Bußgeld.",
+      "example_en": "A violation can lead to a fine."
+    },
+    {
+      "id": "g_richtlinie",
+      "de": "die Richtlinie",
+      "en": "the guideline",
+      "pos": "noun",
+      "example_de": "Lesen Sie bitte unsere interne Richtlinie.",
+      "example_en": "Please read our internal guideline."
+    },
+    {
+      "id": "g_schulung",
+      "de": "die Schulung",
+      "en": "the training",
+      "pos": "noun",
+      "example_de": "Die Schulung zum Datenschutz dauert eine Stunde.",
+      "example_en": "The data protection training lasts one hour."
+    },
+    {
+      "id": "g_verantwortlich",
+      "de": "verantwortlich",
+      "en": "responsible",
+      "pos": "adjective",
+      "example_de": "Herr Vogel ist für den Datenschutz verantwortlich.",
+      "example_en": "Mr Vogel is responsible for data protection."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1200,
+    "version": 1
+  }
+}

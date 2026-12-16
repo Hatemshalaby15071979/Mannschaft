@@ -1,0 +1,1910 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B2-11",
+  "level": "B2",
+  "title": {
+    "de": "Bericht und Protokoll",
+    "en": "Report and minutes"
+  },
+  "minutes": 20,
+  "scene": {
+    "setting_de": "Anna und Tom haben am Freitag an einer Projektbesprechung teilgenommen. Am Montag sollen sie ein Protokoll und einen kurzen Bericht für die Geschäftsführung schreiben. Frau Klein prüft am Ende beide Dokumente.",
+    "setting_en": "Anna and Tom attended a project meeting on Friday. On Monday they have to write the minutes and a short report for management. Ms Klein checks both documents at the end.",
+    "register": "formal-professional",
+    "can_do_de": "Ich kann ein Protokoll und einen Bericht strukturieren, Fakten und Zahlen sachlich festhalten, Aufgaben mit Fristen verteilen und Empfehlungen begründen.",
+    "can_do_en": "I can structure minutes and a report, record facts and figures objectively, assign tasks with deadlines and justify recommendations.",
+    "situation_tags": [
+      "business-writing",
+      "report",
+      "minutes",
+      "office"
+    ],
+    "grammar_focus": [
+      "passiv",
+      "nominalisierung",
+      "konnektoren",
+      "indirekte-fragen"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    },
+    {
+      "role": "klein",
+      "voice": "de_older_f",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Montagmorgen im Büro. Anna und Tom sitzen am Laptop. Auf dem Tisch liegt ihre Notizen von der Projektbesprechung am Freitag.",
+      "translation": "Monday morning in the office. Anna and Tom are sitting at the laptop. Their notes from Friday's project meeting lie on the table.",
+      "pause_after_ms": 800,
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Frau Klein möchte bis Mittwoch ein Protokoll und einen Bericht über die Besprechung.",
+      "translation": "Ms Klein wants minutes and a report about the meeting by Wednesday.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_protokoll",
+        "g_ber_bericht"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was ist der Unterschied? Ein Protokoll und ein Bericht klingen für mich ähnlich.",
+      "translation": "What is the difference? Minutes and a report sound similar to me.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_protokoll",
+        "g_ber_bericht"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das Protokoll hält fest, was besprochen und beschlossen wurde. Der Bericht analysiert und gibt Empfehlungen.",
+      "translation": "The minutes record what was discussed and resolved. The report analyses and gives recommendations.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ber_protokoll",
+        "g_ber_bericht",
+        "g_ber_empfehlung"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Also: Protokoll = Fakten und Beschlüsse, Bericht = Bewertung und Vorschläge.",
+      "translation": "So: minutes = facts and resolutions, report = evaluation and suggestions.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_fakten",
+        "g_ber_beschluss"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Genau. Fangen wir mit dem Protokoll an. Oben stehen Datum, Ort, Teilnehmende und die Tagesordnung.",
+      "translation": "Exactly. Let's start with the minutes. At the top are the date, place, participants and the agenda.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_datum",
+        "g_ber_ort",
+        "g_ber_teilnehmer",
+        "g_ber_tagesordnung"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Die Besprechung war am Freitag, den 12. Juni, im Konferenzraum. Daran erinnere ich mich.",
+      "translation": "The meeting was on Friday, 12 June, in the conference room. I remember that.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_datum",
+        "g_ber_ort"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Teilnehmende waren Frau Klein, du, ich und zwei Kollegen aus der IT. Die Liste lege ich bei.",
+      "translation": "Participants were Ms Klein, you, me and two colleagues from IT. I will enclose the list.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_teilnehmer",
+        "g_ber_teilnehmerliste"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Kopf eines Protokolls: Titel, Datum, Ort, Teilnehmende, Verteiler, Tagesordnung. Jeder Punkt wird sachlich festgehalten.",
+      "translation": "Header of minutes: title, date, place, participants, distribution list, agenda. Each item is recorded objectively.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s009"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Angaben stehen am Anfang eines Protokolls?",
+      "translation": "Which details are at the beginning of the minutes?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ber_protokoll"
+      ],
+      "answers": [
+        "Datum, Ort, Teilnehmende und Tagesordnung"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s010"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Die Tagesordnung hatte vier Punkte: Projektstand, Verzögerung, neue App, nächste Schritte.",
+      "translation": "The agenda had four items: project status, delay, new app, next steps.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_tagesordnung",
+        "g_ber_status"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich gliedere das Protokoll in diese vier Abschnitte. Unter jedem Punkt notieren wir die wichtigsten Aussagen.",
+      "translation": "I will structure the minutes into these four sections. Under each item we note the most important statements.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_gliederung",
+        "g_ber_abschnitt",
+        "g_ber_notieren"
+      ],
+      "id": "s012"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Beim ersten Punkt ging es um den Status. Das Projekt ist im Zeitplan, nur die App hinkt hinterher.",
+      "translation": "The first item was about the status. The project is on schedule, only the app is lagging behind.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_status"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Richtig. Frau Klein fragte, wie viele Stunden die Einführung bisher gekostet hat. Die IT nannte 120 Stunden.",
+      "translation": "Right. Ms Klein asked how many hours the introduction has cost so far. IT named 120 hours.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_zahlen"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Sollen wir diese Zahl ins Protokoll schreiben?",
+      "translation": "Should we write this figure into the minutes?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_ber_protokoll"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja. Zahlen und Fakten gehören ins Protokoll, aber ohne Wertung. Wir schreiben sachlich: 120 Stunden.",
+      "translation": "Yes. Figures and facts belong in the minutes, but without judgement. We write objectively: 120 hours.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ber_zahlen",
+        "g_ber_fakten",
+        "g_ber_sachlich"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie viele Stunden kostete die Einführung laut IT?",
+      "translation": "How many hours did the introduction cost according to IT?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ber_zahlen"
+      ],
+      "answers": [
+        "120 Stunden"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s017"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Zahlen und Fakten gehören ins Protokoll, aber ohne Wertung.",
+      "translation": "Figures and facts belong in the minutes, but without judgement.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Beim zweiten Punkt ging es um die Verzögerung. Die Firma wartet seit zwei Wochen auf die Lieferung der Laptops.",
+      "translation": "The second item was about the delay. The company has been waiting for the delivery of the laptops for two weeks.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ber_frist"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und der Beschluss? Das haben wir kurz diskutiert.",
+      "translation": "And the resolution? We discussed that briefly.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_ber_beschluss"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das Team hat beschlossen, dass Frau Klein beim Lieferanten anruft und eine Frist setzt.",
+      "translation": "The team resolved that Ms Klein will call the supplier and set a deadline.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_beschliessen",
+        "g_ber_frist"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann halten wir fest: Beschluss – Frau Klein kontaktiert den Lieferanten bis Dienstag.",
+      "translation": "Then we record: resolution – Ms Klein contacts the supplier by Tuesday.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_festhalten",
+        "g_ber_beschluss"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und die Aufgabe für die IT? Sie soll prüfen, ob die Laptops alternativ geleast werden können.",
+      "translation": "And the task for IT? It should check whether the laptops could alternatively be leased.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_aufgabe"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gut. Aufgeschrieben: Aufgabe, verantwortlich, Frist. So weiß jeder, wer was bis wann macht.",
+      "translation": "Good. Written down: task, responsible person, deadline. That way everyone knows who does what by when.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ber_aufgabe",
+        "g_ber_verantwortlich",
+        "g_ber_frist"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Aufgaben formulieren: Wer macht was bis wann? Frau Klein kontaktiert den Lieferanten bis Dienstag. Die IT prüft die Leasing-Option bis Donnerstag.",
+      "translation": "Formulating tasks: Who does what by when? Ms Klein contacts the supplier by Tuesday. IT checks the leasing option by Thursday.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Der dritte Punkt war die neue App. Die Umfrage hat ergeben, dass 70 Prozent der Mitarbeitenden zufrieden sind.",
+      "translation": "The third item was the new app. The survey showed that 70 percent of employees are satisfied.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_ergebnis",
+        "g_ber_zahlen"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Quelle ist unsere interne Umfrage vom Mai. Die schreiben wir dazu, damit alles nachprüfbar ist.",
+      "translation": "The source is our internal survey from May. We'll add that so everything can be verified.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_quelle"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und die Tabelle mit den Ergebnissen pro Abteilung? Die kommt in den Anhang.",
+      "translation": "And the table with the results per department? That goes in the appendix.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_tabelle",
+        "g_ber_anhang"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Genau. Im Bericht zeigen wir außerdem ein Diagramm zur Entwicklung der Nutzung.",
+      "translation": "Exactly. In the report we will also show a chart on the development of usage.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_diagramm"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wo wird die Tabelle mit den Ergebnissen pro Abteilung abgelegt?",
+      "translation": "Where is the table with the results per department placed?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ber_anhang"
+      ],
+      "answers": [
+        "im Anhang"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Jetzt zum Bericht. Wie bauen wir ihn auf?",
+      "translation": "Now for the report. How do we structure it?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_ber_bericht"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Mit Einleitung, Hauptteil und Schluss. In der Einleitung nennen wir Anlass und Ziel.",
+      "translation": "With an introduction, main part and conclusion. In the introduction we state the occasion and goal.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_einleitung",
+        "g_ber_hauptteil",
+        "g_ber_schluss"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Im Hauptteil beschreiben wir die Fakten und bewerten die drei diskutierten Maßnahmen.",
+      "translation": "In the main part we describe the facts and evaluate the three measures discussed.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_hauptteil",
+        "g_ber_fakten",
+        "g_ber_bewerten",
+        "g_ber_massnahme"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und am Schluss fassen wir zusammen und geben eine Empfehlung an die Geschäftsführung.",
+      "translation": "And at the end we summarise and give a recommendation to management.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_schluss",
+        "g_ber_zusammenfassen",
+        "g_ber_empfehlung"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Soll der Bericht auch eine Entscheidung vorbereiten?",
+      "translation": "Should the report also prepare a decision?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_ber_entscheidung"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja. Die Geschäftsführung muss entscheiden, ob wir die App weiter ausbauen. Wir liefern die Grundlage.",
+      "translation": "Yes. Management has to decide whether we expand the app further. We provide the basis.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_entscheidung"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Welche Empfehlung schlägst du vor?",
+      "translation": "Which recommendation do you suggest?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_ber_empfehlung"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich empfehle, die App weiter auszubauen, aber erst nach einer zweiten Schulung. Das ist sachlich begründet.",
+      "translation": "I recommend expanding the app further, but only after a second training. That is objectively justified.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_empfehlung"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Klingt gut. Und die Gliederung? Nummerieren wir die Abschnitte?",
+      "translation": "Sounds good. And the structure? Do we number the sections?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_gliederung",
+        "g_ber_abschnitt"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, 1. Einleitung, 2. Ausgangslage, 3. Ergebnisse, 4. Empfehlung. So bleibt der Bericht übersichtlich.",
+      "translation": "Yes, 1. Introduction, 2. Starting situation, 3. Results, 4. Recommendation. That keeps the report clear.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_gliederung",
+        "g_ber_einleitung",
+        "g_ber_ergebnis",
+        "g_ber_empfehlung"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie lautet Annas Empfehlung?",
+      "translation": "What is Anna's recommendation?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ber_empfehlung"
+      ],
+      "answers": [
+        "die App weiter ausbauen, aber erst nach einer zweiten Schulung"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s041"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Aufbau eines Berichts: Einleitung (Anlass, Ziel) – Hauptteil (Fakten, Analyse) – Schluss (Zusammenfassung, Empfehlung). Anhang mit Tabellen und Abbildungen.",
+      "translation": "Structure of a report: introduction (occasion, goal) – main part (facts, analysis) – conclusion (summary, recommendation). Appendix with tables and figures.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s042"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich empfehle, die App weiter auszubauen, aber erst nach einer zweiten Schulung.",
+      "translation": "I recommend expanding the app further, but only after a second training.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wie formell soll der Bericht sein? Wir schreiben für die Geschäftsführung.",
+      "translation": "How formal should the report be? We are writing for management.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_formell"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Formell und sachlich. Keine Umgangssprache, keine Ich-Form, kurze klare Sätze.",
+      "translation": "Formal and objective. No colloquial language, no first-person form, short clear sentences.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_formell",
+        "g_ber_sachlich"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Also nicht „Ich finde die App super“, sondern „Die App wird von 70 Prozent positiv bewertet“.",
+      "translation": "So not “I think the app is great”, but “The app is rated positively by 70 percent”.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_sachlich",
+        "g_ber_zahlen"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Perfekt. Passiv und sachliche Formulierungen machen den Bericht professionell.",
+      "translation": "Perfect. Passive and objective phrasing make the report professional.",
+      "pause_after_ms": 800,
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und wie lang soll das Ganze sein?",
+      "translation": "And how long should the whole thing be?",
+      "pause_after_ms": 700,
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Der Bericht zwei Seiten plus Anhang, das Protokoll eine Seite. Die Zusammenfassung steht oben.",
+      "translation": "The report two pages plus appendix, the minutes one page. The summary is at the top.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_bericht",
+        "g_ber_zusammenfassung",
+        "g_ber_anhang",
+        "g_ber_protokoll"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wer bekommt beides? Nur Frau Klein oder auch die Geschäftsführung?",
+      "translation": "Who gets both? Only Ms Klein or management too?",
+      "pause_after_ms": 700,
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Frau Klein und die Geschäftsführung. Der Verteiler steht im Kopf. Der Bericht ist vertraulich.",
+      "translation": "Ms Klein and management. The distribution list is in the header. The report is confidential.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_verteiler",
+        "g_ber_vertraulich"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Alles klar. Ich schreibe den ersten Entwurf und schicke ihn dir zur Prüfung.",
+      "translation": "All right. I'll write the first draft and send it to you for review.",
+      "pause_after_ms": 800,
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gern. Dann überarbeiten wir den Text gemeinsam und schicken ihn am Mittwoch ab.",
+      "translation": "With pleasure. Then we'll revise the text together and send it off on Wednesday.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_ueberarbeiten"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "An wen geht der Bericht?",
+      "translation": "Who receives the report?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ber_verteiler"
+      ],
+      "answers": [
+        "an Frau Klein und die Geschäftsführung"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s054"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Am Mittwochmorgen sitzen Anna, Tom und Frau Klein zusammen. Sie lesen beide Dokumente und besprechen letzte Änderungen.",
+      "translation": "On Wednesday morning Anna, Tom and Ms Klein sit together. They read both documents and discuss final changes.",
+      "pause_after_ms": 800,
+      "id": "s055"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Guten Morgen. Ich habe das Protokoll und den Bericht gelesen. Die Gliederung gefällt mir sehr.",
+      "translation": "Good morning. I have read the minutes and the report. I like the structure very much.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_gliederung"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Im Protokoll ist ein Punkt noch unklar. Bei der Aufgabe der IT fehlt die Frist.",
+      "translation": "One point in the minutes is still unclear. The deadline is missing for the IT task.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_protokoll",
+        "g_ber_aufgabe",
+        "g_ber_frist"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Sie haben recht. Die IT soll die Leasing-Option bis Donnerstag prüfen.",
+      "translation": "You are right. IT should check the leasing option by Thursday.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_frist"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich trage das sofort nach. Die Frist ist Donnerstag, 17 Uhr.",
+      "translation": "I'll add that right away. The deadline is Thursday, 5 p.m.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_frist"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Danke. Im Bericht schlagen Sie eine zweite Schulung vor. Wie begründen Sie das?",
+      "translation": "Thank you. In the report you propose a second training. How do you justify that?",
+      "pause_after_ms": 800,
+      "id": "s060"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Umfrage zeigt, dass 40 Prozent der Mitarbeitenden die App nach zwei Wochen nicht mehr nutzen. Eine Schulung könnte das verbessern.",
+      "translation": "The survey shows that 40 percent of employees no longer use the app after two weeks. A training could improve that.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ber_ergebnis",
+        "g_ber_zahlen",
+        "g_ber_massnahme"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Sehr sachlich begründet. Bitte ergänzen Sie noch die Quelle und die Abbildung im Anhang.",
+      "translation": "Very well justified objectively. Please add the source and the figure in the appendix.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_quelle",
+        "g_ber_abbildung",
+        "g_ber_anhang"
+      ],
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Die Abbildung zeigen wir im Hauptteil, die Tabelle kommt in den Anhang.",
+      "translation": "We show the figure in the main part, the table goes in the appendix.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_abbildung",
+        "g_ber_hauptteil",
+        "g_ber_tabelle",
+        "g_ber_anhang"
+      ],
+      "id": "s063"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Gut. Noch eine Bitte: Schreiben Sie am Schluss drei Maßnahmen auf und bewerten Sie jede kurz.",
+      "translation": "Good. One more request: at the end list three measures and briefly evaluate each one.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_schluss",
+        "g_ber_massnahme",
+        "g_ber_bewerten"
+      ],
+      "id": "s064"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das machen wir. Sollen wir die Maßnahmen nummerieren?",
+      "translation": "We'll do that. Should we number the measures?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_ber_massnahme"
+      ],
+      "id": "s065"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Ja, bitte auflisten und mit einer Empfehlung abschließen.",
+      "translation": "Yes, please list them and finish with a recommendation.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_auflisten",
+        "g_ber_empfehlung"
+      ],
+      "id": "s066"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und die Fassung schicken wir Ihnen heute Nachmittag.",
+      "translation": "And we'll send you the version this afternoon.",
+      "pause_after_ms": 700,
+      "id": "s067"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Sehr gut. Das Protokoll wird im Intranet für alle sichtbar, der Bericht bleibt vertraulich.",
+      "translation": "Very good. The minutes will be visible to everyone on the intranet, the report remains confidential.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_protokoll",
+        "g_ber_bericht",
+        "g_ber_vertraulich"
+      ],
+      "id": "s068"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Änderungen verlangt Frau Klein?",
+      "translation": "Which changes does Ms Klein request?",
+      "pause_after_ms": 400,
+      "answers": [
+        "Frist für die IT-Aufgabe ergänzen, Quelle und Abbildung ergänzen, drei Maßnahmen auflisten und bewerten"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s069"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Formulierungen für Protokolle: Es wird festgehalten, dass … Beschluss: … Aufgabe: … verantwortlich: … Frist: …",
+      "translation": "Phrases for minutes: It is recorded that… Resolution: … Task: … Responsible: … Deadline: …",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s070"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich überarbeite den Schluss und nummeriere die Maßnahmen. Tom, ergänzt du die Quelle?",
+      "translation": "I'll revise the conclusion and number the measures. Tom, will you add the source?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_ueberarbeiten",
+        "g_ber_schluss",
+        "g_ber_massnahme",
+        "g_ber_quelle"
+      ],
+      "id": "s071"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Klar. Und die Tabelle bekommt die Nummer drei im Anhang.",
+      "translation": "Sure. And the table gets number three in the appendix.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_ber_tabelle",
+        "g_ber_anhang"
+      ],
+      "id": "s072"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Dann ist die Endfassung bis fünfzehn Uhr fertig. Ich prüfe sie vor der Verteilung.",
+      "translation": "Then the final version will be ready by three p.m. I will check it before distribution.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_verteiler"
+      ],
+      "id": "s073"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Perfekt. Vielen Dank für das Feedback, Frau Klein.",
+      "translation": "Perfect. Thank you very much for the feedback, Ms Klein.",
+      "pause_after_ms": 700,
+      "id": "s074"
+    },
+    {
+      "type": "echo",
+      "speaker": "klein",
+      "text": "Bitte auflisten und mit einer Empfehlung abschließen.",
+      "translation": "Please list them and finish with a recommendation.",
+      "pause_after_ms": 1300,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s075"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Bis wann ist die Endfassung fertig?",
+      "translation": "By when is the final version ready?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ber_frist"
+      ],
+      "answers": [
+        "bis 15 Uhr",
+        "um 15 Uhr"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s076"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "So, das Protokoll ist fertig. Soll ich es als PDF an den Verteiler schicken?",
+      "translation": "So, the minutes are finished. Should I send them as a PDF to the distribution list?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_protokoll",
+        "g_ber_verteiler"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, bitte. Und der Bericht geht nur an Frau Klein und die Geschäftsführung, vertraulich.",
+      "translation": "Yes, please. And the report goes only to Ms Klein and management, confidential.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_bericht",
+        "g_ber_vertraulich"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Erledigt. Ich habe beides in den Ordner „Projekte 2026“ gelegt.",
+      "translation": "Done. I have put both in the folder “Projects 2026”.",
+      "pause_after_ms": 700,
+      "id": "s079"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke. Dann können wir den Rest des Tages an den Maßnahmen arbeiten.",
+      "translation": "Thanks. Then we can work on the measures for the rest of the day.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_massnahme"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Einverstanden. Das Schreiben von Berichten ist gar nicht so schwer, wenn die Struktur steht.",
+      "translation": "Agreed. Writing reports isn't that hard once the structure is there.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_gliederung"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Stimmt. Fakten sammeln, sachlich formulieren, Empfehlung geben – fertig ist der Bericht.",
+      "translation": "True. Collect facts, write objectively, give a recommendation – and the report is done.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_fakten",
+        "g_ber_sachlich",
+        "g_ber_empfehlung",
+        "g_ber_bericht"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Anna und Tom haben das Protokoll und den Bericht erfolgreich abgeschlossen. Beide Dokumente sind strukturiert, sachlich und termingerecht.",
+      "translation": "Anna and Tom have successfully completed the minutes and the report. Both documents are structured, objective and on time.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ber_protokoll",
+        "g_ber_bericht"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei Bestandteile eines Berichts.",
+      "translation": "Name three components of a report.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ber_bericht"
+      ],
+      "answers": [
+        "Einleitung, Hauptteil, Schluss, Zusammenfassung, Empfehlung, Anhang"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s084"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Bericht: Einleitung, Hauptteil, Schluss, Zusammenfassung, Empfehlung, Tabelle, Diagramm, Anhang, Quelle, Frist.",
+      "translation": "Word field report: introduction, main part, conclusion, summary, recommendation, table, chart, appendix, source, deadline.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s085"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Das Protokoll hält fest, was besprochen und beschlossen wurde.",
+      "translation": "Repeat: The minutes record what was discussed and resolved.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s086"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die IT prüft die Leasing-Option bis Donnerstag.",
+      "translation": "Repeat: IT checks the leasing option by Thursday.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s087"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die App wird von 70 Prozent positiv bewertet.",
+      "translation": "Repeat: The app is rated positively by 70 percent.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s088"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich empfehle eine zweite Schulung vor dem weiteren Ausbau.",
+      "translation": "Repeat: I recommend a second training before further expansion.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s089"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The minutes are confidential and go only to the distribution list.",
+      "translation": "Say: The minutes are confidential and go only to the distribution list.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Das Protokoll ist vertraulich und geht nur an den Verteiler"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s090"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Please record the task with a responsible person and a deadline.",
+      "translation": "Say: Please record the task with a responsible person and a deadline.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Bitte halten Sie die Aufgabe mit Verantwortlichem und Frist fest"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s091"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: In the conclusion we summarise the results and give a recommendation.",
+      "translation": "Say: In the conclusion we summarise the results and give a recommendation.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Am Schluss fassen wir die Ergebnisse zusammen und geben eine Empfehlung"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s092"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Ein gutes Protokoll dokumentiert Beschlüsse und Aufgaben, ein guter Bericht analysiert Fakten und gibt Empfehlungen. Anna und Tom haben beides geliefert.",
+      "translation": "Good minutes document resolutions and tasks; a good report analyses facts and gives recommendations. Anna and Tom have delivered both.",
+      "pause_after_ms": 900,
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Bericht",
+      "translation": "the report",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_bericht"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Protokoll",
+      "translation": "the minutes",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_protokoll"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Tagesordnung",
+      "translation": "the agenda",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_tagesordnung"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Einleitung",
+      "translation": "the introduction",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_einleitung"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Hauptteil",
+      "translation": "the main part",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_hauptteil"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Schluss",
+      "translation": "the conclusion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_schluss"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Zusammenfassung",
+      "translation": "the summary",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_zusammenfassung"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Empfehlung",
+      "translation": "the recommendation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_empfehlung"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Entscheidung",
+      "translation": "the decision",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_entscheidung"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Beschluss",
+      "translation": "the resolution",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_beschluss"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Maßnahme",
+      "translation": "the measure",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_massnahme"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Aufgabe",
+      "translation": "the task",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_aufgabe"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "verantwortlich",
+      "translation": "responsible",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_verantwortlich"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Frist",
+      "translation": "the deadline",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_frist"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Status",
+      "translation": "the status",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_status"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Ergebnis",
+      "translation": "the result",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_ergebnis"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Quelle",
+      "translation": "the source",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_quelle"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Anhang",
+      "translation": "the appendix",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_anhang"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Tabelle",
+      "translation": "the table",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_tabelle"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Diagramm",
+      "translation": "the chart",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_diagramm"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Abbildung",
+      "translation": "the figure",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_abbildung"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Teilnehmenden",
+      "translation": "the participants",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_teilnehmer"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Teilnehmerliste",
+      "translation": "the list of participants",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_teilnehmerliste"
+      ],
+      "id": "s116"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Datum",
+      "translation": "the date",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_datum"
+      ],
+      "id": "s117"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Ort",
+      "translation": "the place",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_ort"
+      ],
+      "id": "s118"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Fakten",
+      "translation": "the facts",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_fakten"
+      ],
+      "id": "s119"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Zahlen",
+      "translation": "the figures",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_zahlen"
+      ],
+      "id": "s120"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "sachlich",
+      "translation": "objective",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_sachlich"
+      ],
+      "id": "s121"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "formell",
+      "translation": "formal",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_formell"
+      ],
+      "id": "s122"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gliederung",
+      "translation": "the structure",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_gliederung"
+      ],
+      "id": "s123"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Abschnitt",
+      "translation": "the section",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_abschnitt"
+      ],
+      "id": "s124"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "auflisten",
+      "translation": "to list",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_auflisten"
+      ],
+      "id": "s125"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "zusammenfassen",
+      "translation": "to summarise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_zusammenfassen"
+      ],
+      "id": "s126"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "bewerten",
+      "translation": "to evaluate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_bewerten"
+      ],
+      "id": "s127"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "festhalten",
+      "translation": "to record",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_festhalten"
+      ],
+      "id": "s128"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "notieren",
+      "translation": "to note",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_notieren"
+      ],
+      "id": "s129"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "beschließen",
+      "translation": "to resolve",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_beschliessen"
+      ],
+      "id": "s130"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Verteiler",
+      "translation": "the distribution list",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_verteiler"
+      ],
+      "id": "s131"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "vertraulich",
+      "translation": "confidential",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_vertraulich"
+      ],
+      "id": "s132"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "überarbeiten",
+      "translation": "to revise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ber_ueberarbeiten"
+      ],
+      "id": "s133"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie ein Protokoll und einen Bericht strukturieren, sachlich schreiben und Aufgaben mit Fristen verteilen.",
+      "translation": "Well done. Now you can structure minutes and a report, write objectively and assign tasks with deadlines.",
+      "pause_after_ms": 900,
+      "id": "s134"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: ein Protokoll mit Datum, Tagesordnung, Beschlüssen und Aufgaben schreiben, einen Bericht mit Einleitung, Hauptteil und Empfehlung aufbauen, Fakten von Wertungen trennen und formell formulieren. Bis zum nächsten Mal!",
+      "translation": "Today we learned: writing minutes with date, agenda, resolutions and tasks, structuring a report with introduction, main part and recommendation, separating facts from judgements and writing formally. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s135"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_ber_bericht",
+      "de": "der Bericht",
+      "en": "the report",
+      "pos": "noun",
+      "example_de": "Der Bericht fasst die Ergebnisse zusammen.",
+      "example_en": "The report summarises the results."
+    },
+    {
+      "id": "g_ber_protokoll",
+      "de": "das Protokoll",
+      "en": "the minutes",
+      "pos": "noun",
+      "example_de": "Das Protokoll hält die Beschlüsse fest.",
+      "example_en": "The minutes record the resolutions."
+    },
+    {
+      "id": "g_ber_tagesordnung",
+      "de": "die Tagesordnung",
+      "en": "the agenda",
+      "pos": "noun",
+      "example_de": "Die Tagesordnung hat vier Punkte.",
+      "example_en": "The agenda has four items."
+    },
+    {
+      "id": "g_ber_einleitung",
+      "de": "die Einleitung",
+      "en": "the introduction",
+      "pos": "noun",
+      "example_de": "In der Einleitung nennen wir das Ziel.",
+      "example_en": "In the introduction we state the goal."
+    },
+    {
+      "id": "g_ber_hauptteil",
+      "de": "der Hauptteil",
+      "en": "the main part",
+      "pos": "noun",
+      "example_de": "Im Hauptteil stehen die Fakten.",
+      "example_en": "The facts are in the main part."
+    },
+    {
+      "id": "g_ber_schluss",
+      "de": "der Schluss",
+      "en": "the conclusion",
+      "pos": "noun",
+      "example_de": "Am Schluss folgt eine Empfehlung.",
+      "example_en": "At the end comes a recommendation."
+    },
+    {
+      "id": "g_ber_zusammenfassung",
+      "de": "die Zusammenfassung",
+      "en": "the summary",
+      "pos": "noun",
+      "example_de": "Die Zusammenfassung ist eine halbe Seite lang.",
+      "example_en": "The summary is half a page long."
+    },
+    {
+      "id": "g_ber_empfehlung",
+      "de": "die Empfehlung",
+      "en": "the recommendation",
+      "pos": "noun",
+      "example_de": "Der Bericht endet mit einer klaren Empfehlung.",
+      "example_en": "The report ends with a clear recommendation."
+    },
+    {
+      "id": "g_ber_entscheidung",
+      "de": "die Entscheidung",
+      "en": "the decision",
+      "pos": "noun",
+      "example_de": "Die Entscheidung fällt im nächsten Meeting.",
+      "example_en": "The decision will be made at the next meeting."
+    },
+    {
+      "id": "g_ber_beschluss",
+      "de": "der Beschluss",
+      "en": "the resolution",
+      "pos": "noun",
+      "example_de": "Der Beschluss wurde einstimmig gefasst.",
+      "example_en": "The resolution was passed unanimously."
+    },
+    {
+      "id": "g_ber_massnahme",
+      "de": "die Maßnahme",
+      "en": "the measure",
+      "pos": "noun",
+      "example_de": "Diese Maßnahme senkt die Kosten.",
+      "example_en": "This measure reduces the costs."
+    },
+    {
+      "id": "g_ber_aufgabe",
+      "de": "die Aufgabe",
+      "en": "the task",
+      "pos": "noun",
+      "example_de": "Jede Aufgabe hat eine verantwortliche Person.",
+      "example_en": "Every task has a responsible person."
+    },
+    {
+      "id": "g_ber_verantwortlich",
+      "de": "verantwortlich",
+      "en": "responsible",
+      "pos": "adjective",
+      "example_de": "Wer ist für den Bericht verantwortlich?",
+      "example_en": "Who is responsible for the report?"
+    },
+    {
+      "id": "g_ber_frist",
+      "de": "die Frist",
+      "en": "the deadline",
+      "pos": "noun",
+      "example_de": "Die Frist endet am Freitag.",
+      "example_en": "The deadline ends on Friday."
+    },
+    {
+      "id": "g_ber_status",
+      "de": "der Status",
+      "en": "the status",
+      "pos": "noun",
+      "example_de": "Der Status des Projekts ist grün.",
+      "example_en": "The project status is green."
+    },
+    {
+      "id": "g_ber_ergebnis",
+      "de": "das Ergebnis",
+      "en": "the result",
+      "pos": "noun",
+      "example_de": "Das Ergebnis der Umfrage ist eindeutig.",
+      "example_en": "The survey result is clear."
+    },
+    {
+      "id": "g_ber_quelle",
+      "de": "die Quelle",
+      "en": "the source",
+      "pos": "noun",
+      "example_de": "Bitte geben Sie die Quelle an.",
+      "example_en": "Please state the source."
+    },
+    {
+      "id": "g_ber_anhang",
+      "de": "der Anhang",
+      "en": "the appendix",
+      "pos": "noun",
+      "example_de": "Die Tabelle steht im Anhang.",
+      "example_en": "The table is in the appendix."
+    },
+    {
+      "id": "g_ber_tabelle",
+      "de": "die Tabelle",
+      "en": "the table",
+      "pos": "noun",
+      "example_de": "Die Tabelle zeigt alle Kosten.",
+      "example_en": "The table shows all costs."
+    },
+    {
+      "id": "g_ber_diagramm",
+      "de": "das Diagramm",
+      "en": "the chart",
+      "pos": "noun",
+      "example_de": "Das Diagramm zeigt die Entwicklung.",
+      "example_en": "The chart shows the development."
+    },
+    {
+      "id": "g_ber_abbildung",
+      "de": "die Abbildung",
+      "en": "the figure",
+      "pos": "noun",
+      "example_de": "Abbildung zwei zeigt den Zeitplan.",
+      "example_en": "Figure two shows the schedule."
+    },
+    {
+      "id": "g_ber_teilnehmer",
+      "de": "die Teilnehmenden",
+      "en": "the participants",
+      "pos": "noun",
+      "example_de": "Die Teilnehmenden waren einverstanden.",
+      "example_en": "The participants agreed."
+    },
+    {
+      "id": "g_ber_teilnehmerliste",
+      "de": "die Teilnehmerliste",
+      "en": "the list of participants",
+      "pos": "noun",
+      "example_de": "Die Teilnehmerliste liegt bei.",
+      "example_en": "The list of participants is enclosed."
+    },
+    {
+      "id": "g_ber_datum",
+      "de": "das Datum",
+      "en": "the date",
+      "pos": "noun",
+      "example_de": "Bitte tragen Sie das Datum ein.",
+      "example_en": "Please enter the date."
+    },
+    {
+      "id": "g_ber_ort",
+      "de": "der Ort",
+      "en": "the place",
+      "pos": "noun",
+      "example_de": "Ort und Datum stehen oben.",
+      "example_en": "Place and date are at the top."
+    },
+    {
+      "id": "g_ber_fakten",
+      "de": "die Fakten",
+      "en": "the facts",
+      "pos": "noun",
+      "example_de": "Wir trennen Fakten von Meinungen.",
+      "example_en": "We separate facts from opinions."
+    },
+    {
+      "id": "g_ber_zahlen",
+      "de": "die Zahlen",
+      "en": "the figures",
+      "pos": "noun",
+      "example_de": "Die Zahlen stammen aus dem System.",
+      "example_en": "The figures come from the system."
+    },
+    {
+      "id": "g_ber_sachlich",
+      "de": "sachlich",
+      "en": "objective",
+      "pos": "adjective",
+      "example_de": "Schreiben Sie sachlich und klar.",
+      "example_en": "Write objectively and clearly."
+    },
+    {
+      "id": "g_ber_formell",
+      "de": "formell",
+      "en": "formal",
+      "pos": "adjective",
+      "example_de": "Der Stil des Berichts ist formell.",
+      "example_en": "The style of the report is formal."
+    },
+    {
+      "id": "g_ber_gliederung",
+      "de": "die Gliederung",
+      "en": "the structure",
+      "pos": "noun",
+      "example_de": "Die Gliederung hilft beim Lesen.",
+      "example_en": "The structure helps with reading."
+    },
+    {
+      "id": "g_ber_abschnitt",
+      "de": "der Abschnitt",
+      "en": "the section",
+      "pos": "noun",
+      "example_de": "Lesen Sie Abschnitt drei besonders genau.",
+      "example_en": "Read section three particularly carefully."
+    },
+    {
+      "id": "g_ber_auflisten",
+      "de": "auflisten",
+      "en": "to list",
+      "pos": "verb",
+      "example_de": "Wir listen alle Maßnahmen auf.",
+      "example_en": "We list all measures."
+    },
+    {
+      "id": "g_ber_zusammenfassen",
+      "de": "zusammenfassen",
+      "en": "to summarise",
+      "pos": "verb",
+      "example_de": "Fassen Sie das Ergebnis kurz zusammen.",
+      "example_en": "Summarise the result briefly."
+    },
+    {
+      "id": "g_ber_bewerten",
+      "de": "bewerten",
+      "en": "to evaluate",
+      "pos": "verb",
+      "example_de": "Der Bericht bewertet drei Angebote.",
+      "example_en": "The report evaluates three offers."
+    },
+    {
+      "id": "g_ber_festhalten",
+      "de": "festhalten",
+      "en": "to record",
+      "pos": "verb",
+      "example_de": "Im Protokoll halten wir die Beschlüsse fest.",
+      "example_en": "In the minutes we record the resolutions."
+    },
+    {
+      "id": "g_ber_notieren",
+      "de": "notieren",
+      "en": "to note",
+      "pos": "verb",
+      "example_de": "Notieren Sie alle Aufgaben mit Frist.",
+      "example_en": "Note all tasks with deadlines."
+    },
+    {
+      "id": "g_ber_beschliessen",
+      "de": "beschließen",
+      "en": "to resolve",
+      "pos": "verb",
+      "example_de": "Das Team beschließt eine neue Regel.",
+      "example_en": "The team resolves a new rule."
+    },
+    {
+      "id": "g_ber_verteiler",
+      "de": "der Verteiler",
+      "en": "the distribution list",
+      "pos": "noun",
+      "example_de": "Der Verteiler enthält alle Abteilungen.",
+      "example_en": "The distribution list contains all departments."
+    },
+    {
+      "id": "g_ber_vertraulich",
+      "de": "vertraulich",
+      "en": "confidential",
+      "pos": "adjective",
+      "example_de": "Dieser Bericht ist vertraulich.",
+      "example_en": "This report is confidential."
+    },
+    {
+      "id": "g_ber_ueberarbeiten",
+      "de": "überarbeiten",
+      "en": "to revise",
+      "pos": "verb",
+      "example_de": "Bitte überarbeiten Sie den Schluss.",
+      "example_en": "Please revise the conclusion."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1200,
+    "version": 1
+  }
+}

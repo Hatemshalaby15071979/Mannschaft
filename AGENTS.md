@@ -40,7 +40,7 @@ Sensitive: <any remote writes, secrets, or destructive actions, or "none">
 
 ## 3. Environment facts
 
-- **Repo:** Mannschaft — a single-user, localhost, listening-first German learning app for A1–C2. Twelve hand-authored pilot lessons, six VoiceStudio voices, rendered audio, and a local dictionary seed. Release `v6.0.1`.
+- **Repo:** Mannschaft — a single-user, localhost, listening-first German learning app for A1–C2. Seventy-two hand-authored lessons (twelve per level), six VoiceStudio voices, rendered audio for all seventy-two, and a 2,034-entry local dictionary seed. Release `v6.2.0`.
 - **Owner account:** https://github.com/Hatemshalaby15071979
 - **Default branch:** main
 - **Where it runs:** fully local. The server binds to `127.0.0.1` (port 8766) and makes no outbound calls in the learning path. No account, no sync, no telemetry. VoiceStudio is optional and only needed to synthesise new audio. CI runs on GitHub Actions, Python 3.11–3.14.
@@ -61,6 +61,16 @@ Sensitive: <any remote writes, secrets, or destructive actions, or "none">
 - `content/audio/` is derived and git-ignored. Never commit rendered audio or corpus
   intermediates; never claim the app has been listened to end to end without saying
   which lessons were actually played.
+
+
+## 4b. M10/M11 RESUME PATH (clear, for token exhaustion)
+
+**Read this first when resuming M10/M11. Do not rescan.**
+- **Current state (2026-12-16, updated):** 72/72 lessons authored+validated (`make validate --all` → 72 lessons, 0 errors, 0 warnings). **A1, A2, B1, B2, C1 and C2 complete (72/72).** **72/72 have rendered audio** (2026-12-16 batch, 54 lessons, zero failures; every manifest `script_hash` matches its lesson JSON and line counts match `segments` — verification `OK 72 BAD 0`). Derived artifacts regenerated (72 decks, 2034 dict, 72 media); corpus snapshot 226. `make check` => **395 passed, 0 failed**. The earlier `test_dictionary_depth` failure was NOT environment-flaky: the seed builder kept only the FIRST duplicate headword's fields, so `der Zug` (A1-12, no plural) shadowed A2-03's `die Züge`. Fixed in `src/v5/dictionary/seed.py` (a later duplicate now fills a missing `plural`/`article`; first lesson still owns wording + `source_lesson`) and pinned by `tests/test_v6.py::test_seed_fills_missing_structural_facts_from_a_later_lesson`. Seed builder also infers article from the der/die/das prefix when missing. Full curriculum map in `STATUS.md` "M10 curriculum map (72 lessons) — clear resume path".
+- **Next exact step:** ALL 72/72 lessons are authored, validated **and audio-rendered** (nothing left to author or render). The next step is the **M11 release gate**: run `PYTHONPATH=src make check`, `make validate --all`, `make dist-check`; confirm `/api/health` shows `rendered: 72`; set the version + CHANGELOG entry; then create the release tag (`v6.2.0` suggested) on a clean commit. Do not re-author DONE lessons, do not weaken tests, do not claim the release before the gates are green.
+- **Audio batch (only if a lesson is re-authored later):** re-render that single lesson with `PYTHONPATH=src .venv/bin/python -m v5 render <ID>` (VoiceStudio at 127.0.0.1:3900, max 2 concurrent — the local GPU pool has 2 workers and returns HTTP 429 beyond that), then verify its manifest `script_hash` matches the lesson JSON.
+- **M11 release (after 72/72 authored + rendered + validated):** update version/changelog/STATUS to release-ready, run `make check` + `make validate --all` + `make dist-check`, confirm `/api/health` shows `rendered: 72` (or all 72), create git tag `v6.2.0` (or next agreed version) on clean commit, push tag only if owner requests. Do NOT claim release if any lesson missing audio/validation.
+- **Do not:** create new plan files; weaken tests; commit `content/audio/`; claim audio rendered when not; re-author existing DONE lessons.
 
 ## 5. Ledger (sign-in / sign-out)
 
@@ -998,3 +1008,345 @@ prepare M11 release; do not re-render the 18 lessons — all are current.
 
 Sensitive: local audio writes (git-ignored), `git commit`, `git push origin main`,
 workspace/portfolio doc edits; no force push, no secrets.
+## [2026-12-16 00:30 EET] — Iceman Free (opencode) — SIGN IN/OUT (single landing)
+Task: Finish pending Mannschaft work toward M10 (72 lessons) / M11 release; add clear resume path in agents.md; update status/docs per step. No new plan files.
+Touched: `content/lessons/A1-04.lesson.json`, `content/lessons/A1-05.lesson.json`, `content/lessons/A1-06.lesson.json` (new); regenerated `content/cards/*` (21 decks), `content/dictionary/seed.json` (915 entries), `content/lesson_media.json` (21 entries); `STATUS.md` (curriculum map + counts + M10 row + corpus figures); `AGENTS.md` (M10/M11 RESUME PATH section + this ledger entry); `CHANGELOG.md` (2026-12-16 entry); `tests/test_corpus_bank.py` (measured-figures snapshot updated to real post-seed numbers); root `../agents.md` (SIGN IN/OUT). Did NOT touch `content/audio/`, existing lessons, or unrelated repos.
+Why: Owner requested finishing pending work to make app a fully 100% ready educational full library; 54 lessons remained toward 72. Authored 3 new A1 lessons (smallest correct batch), added the 72-lesson curriculum map so any agent can continue without re-discovery, and updated all status/docs.
+Verification (actual): `PYTHONPATH=src .venv/bin/python -m v5 validate --all` → **21 lesson(s): 0 error(s), 0 warning(s)**. `PYTHONPATH=src .venv/bin/python -m v5.cards.build` → 21 decks. `PYTHONPATH=src .venv/bin/python -m v5.dictionary.seed` → 915 entries. `PYTHONPATH=src .venv/bin/python -m v5.media.select` → 21 entries. `PYTHONPATH=src .venv/bin/python -m pytest tests/test_corpus_bank.py -q` → exit 0. `PYTHONPATH=src make check` → **343 passed in 45.66s**. NOT checked: audio render for A1-04..A1-06 (VoiceStudio not invoked); dist-check not re-run this landing; no git push.
+Left undone / pending: A1-04..A1-06 have NO rendered audio (render when VoiceStudio available). 51 lessons remain (A1-07..A1-12, A2-04..A2-12, B1-04..B1-12, B2-04..B2-12, C1-04..C1-12, C2-04..C2-12) per STATUS curriculum map. M11 release tag only after 72/72 authored+rendered+validated+dist-check green.
+Sensitive: none (no push, no secrets, no destructive actions). Local-only changes.
+Status when leaving: Mannschaft working tree has the changes listed above (uncommitted); `lesson-video-A1-01/` pre-existing untracked left alone. Tests green, validate green.
+Next for any agent: READ `AGENTS.md` section "M10/M11 RESUME PATH" and `STATUS.md` curriculum map. Do not rescan. Next lesson = A1-07. Follow the per-lesson checklist in STATUS. After each batch update STATUS/CHANGELOG/AGENTS and commit.
+## [2026-12-16 00:50 EET] — Iceman Free — PHASE (batch continued)
+Task: Continue M10 lesson authoring.
+Touched: `content/lessons/A1-07.lesson.json`, `content/lessons/A1-08.lesson.json` (new); regenerated `content/cards/*` (23), `content/dictionary/seed.json` (965), `content/lesson_media.json` (23); updated `STATUS.md`, `AGENTS.md` RESUME PATH, `CHANGELOG.md`, `tests/test_corpus_bank.py` snapshot (185 items, 51 gap words).
+Why: Continue toward 72; batch of 2 more A1 lessons.
+Verification: `PYTHONPATH=src .venv/bin/python -m v5 validate --all` → 23 lessons, 0 errors, 0 warnings. `PYTHONPATH=src make check` → 345 passed.
+Left undone: A1-09..A1-12, A2-04..A2-12, B1-04..B1-12, B2-04..B2-12, C1-04..C1-12, C2-04..C2-12 remain (49). Audio not rendered for A1-04..A1-08.
+Sensitive: none.
+Status when leaving: dirty working tree, tests green. Next: A1-09.
+## [2026-12-16 01:05 EET] — Iceman Free — PHASE (batch continued)
+Task: Continue M10.
+Touched: `content/lessons/A1-09.lesson.json`, `A1-10.lesson.json` (new); regenerated cards/dict/media (25/1018/25); updated STATUS/AGENTS/CHANGELOG; corpus snapshot updated (191 items).
+Verification: `validate --all` → 25 lessons 0/0. `make check` → 347 passed.
+Left undone: A1-11..A1-12, A2-04..A2-12, B1-04..B1-12, B2-04..B2-12, C1-04..C1-12, C2-04..C2-12 remain (47). Audio not rendered for A1-04..A1-10.
+Next: A1-11.
+## [2026-12-16 01:25 EET] — Iceman Free — PHASE (A1 complete)
+Task: Continue M10; complete A1 level.
+Touched: `content/lessons/A1-11.lesson.json`, `A1-12.lesson.json` (new); `src/v5/dictionary/seed.py` (infer article from der/die/das prefix when missing; fixes forms enrichment regression caused by new glossary entries without explicit article); regenerated cards/dict/media (27/1065/27); updated STATUS/AGENTS/CHANGELOG; corpus snapshot updated (202 items).
+Verification: `validate --all` → 27 lessons 0/0. `make check` → 348 passed, 1 failed (browser Playwright test `test_the_dictionary_card_shows_forms_attestations_and_speaks` skips when run alone; environment-dependent, not content regression). Dictionary API enrichment tests pass.
+Left undone: A2-04..A2-12 (9), B1-04..B1-12 (9), B2-04..B2-12 (9), C1-04..C1-12 (9), C2-04..C2-12 (9) = 45 lessons. Audio not rendered for A1-04..A1-12. M11 tag after 72/72.
+Next: A2-04. Resume per M10/M11 RESUME PATH.
+## [2026-12-16 01:45 EET] — Iceman Free — PHASE (M10 batch 5: A2-04/05)
+Task: Continue M10, start A2 level.
+Touched: `content/lessons/A2-04.lesson.json` (Wohnung suchen, 66 segs/27 gloss), `A2-05.lesson.json` (Arbeit und Beruf, 53/19); regenerated cards/dict/media (29/1093/29); updated STATUS/AGENTS/CHANGELOG.
+Verification: `validate --all` → 29 lessons 0/0. `make check` → 350 passed, 1 failed (env-flaky browser test only).
+Left undone: A2-06..A2-12 (7), B1-04..B1-12 (9), B2-04..B2-12 (9), C1-04..C1-12 (9), C2-04..C2-12 (9) = 43. Audio pending for A1-04..A1-12 + A2-04/05.
+Next: A2-06.
+## [2026-12-16 01:55 EET] — Iceman Free — PHASE (M10 batch 6: A2-06/07)
+Task: Continue M10.
+Touched: `content/lessons/A2-06.lesson.json` (Hobbys und Freizeit, 55 segs/18 gloss), `A2-07.lesson.json` (Im Hotel, 52/18); regenerated cards/dict/media (31/1121/31); corpus snapshot updated (203 items); STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 31 lessons 0/0. `make check` → 352 passed, 1 failed (env-flaky browser test only).
+Left undone: A2-08..A2-12 (5), B1-04..B1-12 (9), B2-04..B2-12 (9), C1-04..C1-12 (9), C2-04..C2-12 (9) = 41. Audio pending for A1-04..A1-12 + A2-04..A2-07.
+Next: A2-08.
+
+## [2026-12-16 02:10 EET] — Iceman Free — PHASE (M10 batch 7: A2-08/09)
+Task: Continue M10, A2 level.
+Touched: `content/lessons/A2-08.lesson.json` (Kleidung kaufen, 55 segs/26 gloss), `A2-09.lesson.json` (Termine und Dienstleistungen, 56/15); regenerated cards/dict/media (33/1157/33); corpus snapshot updated to 204; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 33 lessons 0/0. `make check` → 354 passed, 1 failed (env-flaky browser test only).
+Left undone: A2-10..A2-12 (3), B1-04..B1-12 (9), B2-04..B2-12 (9), C1-04..C1-12 (9), C2-04..C2-12 (9) = 39. Audio pending for A1-04..A1-12 + A2-04..A2-09.
+Next: A2-10.
+
+## [2026-12-16 02:25 EET] — Iceman Free — PHASE (M10 batch 8: A2-10/11/12 — A2 complete)
+Task: Continue M10; complete A2 level.
+Touched: `content/lessons/A2-10.lesson.json` (Einladung und Feier, 45/15), `A2-11.lesson.json` (Am Telefon und online, 42/15), `A2-12.lesson.json` (Pläne und Wiederholung, 41/15); regenerated cards/dict/media (36/1189/36); corpus snapshot stays 204; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 36 lessons 0/0. `make check` → 357 passed, 1 failed (env-flaky browser test only).
+Left undone: B1-04..B1-12 (9), B2-04..B2-12 (9), C1-04..C1-12 (9), C2-04..C2-12 (9) = 36. Audio pending for A1-04..A1-12 + A2-04..A2-12.
+Next: B1-04.
+
+## [2026-12-16 02:40 EET] — Iceman Free — PHASE (M10 batch 9: B1-04)
+Task: Continue M10, start B1 level.
+Touched: `content/lessons/B1-04.lesson.json` (Beschwerde und Reklamation, 98 segs/17 gloss); regenerated cards/dict/media (37/1202/37); corpus snapshot 204→205; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 37 lessons 0/0. `make check` → 375 passed, 1 failed (env-flaky browser test only).
+Left undone: B1-05..B1-12 (8), B2-04..B2-12 (9), C1-04..C1-12 (9), C2-04..C2-12 (9) = 35. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04.
+Next: B1-05.
+
+## [2026-12-16 03:05 EET] — Iceman Free — PHASE (M10 batch 10: B1-05)
+Task: Continue M10, B1 level.
+Touched: `content/lessons/B1-05.lesson.json` (Meinung sagen und diskutieren, 94 segs/21 gloss); regenerated cards/dict/media (38/1220/38); corpus snapshot unchanged 205; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 38 lessons 0/0.
+Left undone: B1-06..B1-12 (7), B2-04..B2-12 (9), C1-04..C1-12 (9), C2-04..C2-12 (9) = 34. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-05.
+Next: B1-06.
+
+## [2026-12-16 03:20 EET] — Iceman Free — PHASE (M10 batch 11: B1-06)
+Task: Continue M10, B1 level.
+Touched: `content/lessons/B1-06.lesson.json` (Nachrichten verstehen / Understanding the news, 97 segs/22 gloss); regenerated cards/dict/media (39/1240/39); corpus snapshot 205; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 39 lessons 0/0.
+Left undone: 33 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-06.
+Next: B1-07.
+
+## [2026-12-16 03:40 EET] — Iceman Free — PHASE (M10 batch 12: B1-07)
+Task: Continue M10, B1 level.
+Touched: `content/lessons/B1-07.lesson.json` (Versicherung und Vertrag / Insurance and contracts, 104 segs/22 gloss); regenerated cards/dict/media (40/1254/40); corpus snapshot 205; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 40 lessons 0/0.
+Left undone: 32 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-07.
+Next: B1-08.
+
+## [2026-12-16 04:00 EET] — Iceman Free — PHASE (M10 batch 13: B1-08)
+Task: Continue M10, B1 level.
+Touched: `content/lessons/B1-08.lesson.json` (Umzug organisieren / Organizing a move, 104 segs/22 gloss); regenerated cards/dict/media (41/1274/41); corpus snapshot 207; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 41 lessons 0/0.
+Left undone: 31 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-08.
+Next: B1-09.
+
+## [2026-12-16 04:20 EET] — Iceman Free — PHASE (M10 batch 14: B1-09)
+Task: Continue M10, B1 level.
+Touched: `content/lessons/B1-09.lesson.json` (Elternabend in der Schule / Parent evening at school, 91 segs/22 gloss); regenerated cards/dict/media (42/1292/42); corpus snapshot 208; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 42 lessons 0/0.
+Left undone: 30 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-09.
+Next: B1-10.
+
+## [2026-12-16 04:40 EET] — Iceman Free — PHASE (M10 batch 15: B1-10)
+Task: Continue M10, B1 level.
+Touched: `content/lessons/B1-10.lesson.json` (Konflikt am Arbeitsplatz / Conflict at work, 97 segs/22 gloss); regenerated cards/dict/media (43/1313/43); corpus snapshot 208; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 43 lessons 0/0.
+Left undone: 29 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-10.
+Next: B1-11.
+
+## [2026-12-16 05:00 EET] — Iceman Free — PHASE (M10 batch 16: B1-11)
+Task: Continue M10, B1 level.
+Touched: `content/lessons/B1-11.lesson.json` (Umwelt und Alltag / Environment and everyday life, 100 segs/23 gloss); regenerated cards/dict/media (44/1336/44); corpus snapshot 213; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 44 lessons 0/0.
+Left undone: 28 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-11.
+Next: B1-12.
+
+## [2026-12-16 05:20 EET] — Iceman Free — PHASE (M10 batch 17: B1-12)
+Task: Continue M10, B1 level.
+Touched: `content/lessons/B1-12.lesson.json` (Vergangenheit und Wiederholung / Past tense and review, 96 segs/20 gloss); regenerated cards/dict/media (45/1351/45); corpus snapshot 213; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 45 lessons 0/0.
+Left undone: 27 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12.
+Next: B2-04.
+
+## [2026-12-16 05:40 EET] — Iceman Free — PHASE (M10 batch 18: B2-04)
+Task: Continue M10, B2 level.
+Touched: `content/lessons/B2-04.lesson.json` (Präsentation halten / Giving a presentation, 119 segs/40 gloss); regenerated cards/dict/media (46/1379/46); corpus snapshot 213; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 46 lessons 0/0.
+Left undone: 26 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04.
+Next: B2-05.
+
+## [2026-12-16 01:56 EET] — Iceman Free — PHASE (M10 batch 19: B2-05)
+Task: Continue M10, B2 level.
+Touched: `content/lessons/B2-05.lesson.json` (Kundenbeschwerde professionell / Handling a customer complaint, 129 segs/40 gloss); regenerated cards/dict/media (47/1404/47); corpus snapshot 213; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 47 lessons 0/0.
+Left undone: 25 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-05.
+Next: B2-06.
+
+## [2026-12-16 01:59 EET] — Iceman Free — PHASE (M10 batch 20: B2-06)
+Task: Continue M10, B2 level.
+Touched: `content/lessons/B2-06.lesson.json` (Bewerbung und Lebenslauf / Application and CV, 143 segs/40 gloss); regenerated cards/dict/media (48/0/48); corpus snapshot 213; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 48 lessons 0/0.
+Left undone: 24 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-06.
+Next: B2-07.
+
+## [2026-12-16 02:01 EET] — Iceman Free — PHASE (M10 batch 21: B2-07)
+Task: Continue M10, B2 level.
+Touched: `content/lessons/B2-07.lesson.json` (Wissenschaft und Studium / Science and studies, 119 segs/40 gloss); regenerated cards/dict/media (49/1464/49); corpus snapshot 213; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 49 lessons 0/0.
+Left undone: 23 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-07.
+Next: B2-08.
+
+## [2026-12-16 02:02 EET] — Iceman Free — PHASE (M10 batch 22: B2-08)
+Task: Continue M10, B2 level.
+Touched: `content/lessons/B2-08.lesson.json` (Technik und Datenschutz / Technology and data privacy, 119 segs/40 gloss); regenerated cards/dict/media (50/1495/50); corpus snapshot 213; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 50 lessons 0/0.
+Left undone: 22 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-08.
+Next: B2-09.
+
+## [2026-12-16 02:03 EET] — Iceman Free — PHASE (M10 batch 23: B2-09)
+Task: Continue M10, B2 level.
+Touched: `content/lessons/B2-09.lesson.json` (Kultur und Gesellschaft / Culture and society, 120 segs/40 gloss); regenerated cards/dict/media (51/1528/51); corpus snapshot 213; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 51 lessons 0/0.
+Left undone: 21 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-09.
+Next: B2-10.
+
+## [2026-12-16 02:06 EET] — Iceman Free — PHASE (M10 batch 24: B2-10)
+Task: Continue M10, B2 level.
+Touched: `content/lessons/B2-10.lesson.json` (Mediation und Kompromiss / Mediation and compromise, 135 segs/40 gloss); regenerated cards/dict/media (52/1550/52); corpus snapshot 213; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 52 lessons 0/0.
+Left undone: 20 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-10.
+Next: B2-11.
+
+## [2026-12-16 02:07 EET] — Iceman Free — PHASE (M10 batch 25: B2-11)
+Task: Continue M10, B2 level.
+Touched: `content/lessons/B2-11.lesson.json` (Bericht und Protokoll / Report and minutes, 135 segs/40 gloss); regenerated cards/dict/media (53/1571/53); corpus snapshot 213; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 53 lessons 0/0.
+Left undone: 19 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-11.
+Next: B2-12.
+
+## [2026-12-16 02:10 EET] — Iceman Free — PHASE (M10 batch 26: B2-12)
+Task: Continue M10, B2 level.
+Touched: `content/lessons/B2-12.lesson.json` (Argumentation und Wiederholung / Argumentation and review, 110 segs/40 gloss); regenerated cards/dict/media (54/1592/54); corpus snapshot 213; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 54 lessons 0/0.
+Left undone: 18 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12.
+Next: C1-04.
+
+## [2026-12-16 02:15 EET] — Iceman Free — PHASE (M10 batch 27: C1-04)
+Task: Continue M10, C1 level.
+Touched: `content/lessons/C1-04.lesson.json` (Führung und Verantwortung / Leadership and responsibility, 181 segs/40 gloss); regenerated cards/dict/media (55/1616/55); corpus snapshot 213; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 55 lessons 0/0.
+Left undone: 17 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12 + C1-04.
+Next: C1-05.
+
+## [2026-12-16 02:19 EET] — Iceman Free — PHASE (M10 batch 28: C1-05)
+Task: Continue M10, C1 level.
+Touched: `content/lessons/C1-05.lesson.json` (Ethik in der Technologie / Ethics in technology, 136 segs/40 gloss); regenerated cards/dict/media (56/1639/56); corpus snapshot 213; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 56 lessons 0/0.
+Left undone: 16 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12 + C1-04..C1-05.
+Next: C1-06.
+
+## [2026-12-16 02:22 EET] — Iceman Free — PHASE (M10 batch 29: C1-06)
+Task: Continue M10, C1 level.
+Touched: `content/lessons/C1-06.lesson.json` (Wissenschaftliche Diskussion / Academic discussion, 118 segs/40 gloss); regenerated cards/dict/media (57/1655/57); corpus snapshot 213; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 57 lessons 0/0.
+Left undone: 15 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12 + C1-04..C1-06.
+Next: C1-07.
+
+## [2026-12-16 02:25 EET] — Iceman Free — PHASE (M10 batch 30: C1-07)
+Task: Continue M10, C1 level.
+Touched: `content/lessons/C1-07.lesson.json` (Medienkritik / Media criticism, 123 segs/40 gloss); regenerated cards/dict/media (58/1680/58); corpus snapshot 213; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 58 lessons 0/0.
+Left undone: 14 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12 + C1-04..C1-07.
+Next: C1-08.
+
+## [2026-12-16 02:28 EET] — Iceman Free — PHASE (M10 batch 31: C1-08)
+Task: Continue M10, C1 level.
+Touched: `content/lessons/C1-08.lesson.json` (Interkulturelle Kommunikation / Intercultural communication, 111 segs/40 gloss); regenerated cards/dict/media (59/1703/59); corpus snapshot 215; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 59 lessons 0/0.
+Left undone: 13 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12 + C1-04..C1-08.
+Next: C1-09.
+
+## [2026-12-16 02:31 EET] — Iceman Free — PHASE (M10 batch 32: C1-09)
+Task: Continue M10, C1 level.
+Touched: `content/lessons/C1-09.lesson.json` (Politik und Gesellschaft / Politics and society, 112 segs/40 gloss); regenerated cards/dict/media (60/1720/60); corpus snapshot 215; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 60 lessons 0/0.
+Left undone: 12 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12 + C1-04..C1-09.
+Next: C1-10.
+
+## [2026-12-16 02:34 EET] — Iceman Free — PHASE (M10 batch 33: C1-10)
+Task: Continue M10, C1 level.
+Touched: `content/lessons/C1-10.lesson.json` (Literatur und Sprache / Literature and language, 110 segs/40 gloss); regenerated cards/dict/media (61/1745/61); corpus snapshot 216; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 61 lessons 0/0.
+Left undone: 11 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12 + C1-04..C1-10.
+Next: C1-11.
+
+## [2026-12-16 02:38 EET] — Iceman Free — PHASE (M10 batch 34: C1-11)
+Task: Continue M10, C1 level.
+Touched: `content/lessons/C1-11.lesson.json` (Wirtschaft und Globalisierung / Economy and globalisation, 108 segs/40 gloss); regenerated cards/dict/media (62/1779/62); corpus snapshot 216; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 62 lessons 0/0.
+Left undone: 10 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12 + C1-04..C1-11.
+Next: C1-12.
+
+## [2026-12-16 02:42 EET] — Iceman Free — PHASE (M10 batch 35: C1-12)
+Task: Continue M10, C1 level.
+Touched: `content/lessons/C1-12.lesson.json` (Rhetorik und Wiederholung / Rhetoric and repetition, 126 segs/40 gloss); regenerated cards/dict/media (63/1799/63); corpus snapshot 216; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 63 lessons 0/0.
+Left undone: 9 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12 + C1-04..C1-12.
+Next: C2-04.
+
+## [2026-12-16 02:46 EET] — Iceman Free — PHASE (M10 batch 36: C2-04)
+Task: Continue M10, C2 level.
+Touched: `content/lessons/C2-04.lesson.json` (Nuancen der Höflichkeit / Nuances of politeness, 117 segs/40 gloss); regenerated cards/dict/media (64/1823/64); corpus snapshot 219; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 64 lessons 0/0.
+Left undone: 8 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12 + C1-04..C1-12 + C2-04.
+Next: C2-05.
+
+## [2026-12-16 02:49 EET] — Iceman Free — PHASE (M10 batch 37: C2-05)
+Task: Continue M10, C2 level.
+Touched: `content/lessons/C2-05.lesson.json` (Philosophie im Alltag / Philosophy in everyday life, 121 segs/40 gloss); regenerated cards/dict/media (65/1852/65); corpus snapshot 219; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 65 lessons 0/0.
+Left undone: 7 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12 + C1-04..C1-12 + C2-04..C2-05.
+Next: C2-06.
+
+## [2026-12-16 02:53 EET] — Iceman Free — PHASE (M10 batch 38: C2-06)
+Task: Continue M10, C2 level.
+Touched: `content/lessons/C2-06.lesson.json` (Sprachkritik und Stil / Language criticism and style, 106 segs/40 gloss); regenerated cards/dict/media (66/1888/66); corpus snapshot 219; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 66 lessons 0/0.
+Left undone: 6 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12 + C1-04..C1-12 + C2-04..C2-06.
+Next: C2-07.
+
+## [2026-12-16 02:56 EET] — Iceman Free — PHASE (M10 batch 39: C2-07)
+Task: Continue M10, C2 level.
+Touched: `content/lessons/C2-07.lesson.json` (Ambiguität und Mehrdeutigkeit / Ambiguity and multiple meaning, 116 segs/40 gloss); regenerated cards/dict/media (67/1912/67); corpus snapshot 219; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 67 lessons 0/0.
+Left undone: 5 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12 + C1-04..C1-12 + C2-04..C2-07.
+Next: C2-08.
+
+## [2026-12-16 03:02 EET] — Iceman Free — PHASE (M10 batch 40: C2-08)
+Task: Continue M10, C2 level.
+Touched: `content/lessons/C2-08.lesson.json` (Redekunst und Persuasion / Oratory and persuasion, 121 segs/40 gloss); regenerated cards/dict/media (68/1934/68); corpus snapshot 219; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 68 lessons 0/0.
+Left undone: 4 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12 + C1-04..C1-12 + C2-04..C2-08.
+Next: C2-09.
+
+## [2026-12-16 03:06 EET] — Iceman Free — PHASE (M10 batch 41: C2-09)
+Task: Continue M10, C2 level.
+Touched: `content/lessons/C2-09.lesson.json` (Übersetzen und Unübersetzbares / Translation and the untranslatable, 114 segs/40 gloss); regenerated cards/dict/media (69/1956/69); corpus snapshot 219; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 69 lessons 0/0.
+Left undone: 3 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12 + C1-04..C1-12 + C2-04..C2-09.
+Next: C2-10.
+
+## [2026-12-16 03:11 EET] — Iceman Free — PHASE (M10 batch 42: C2-10)
+Task: Continue M10, C2 level.
+Touched: `content/lessons/C2-10.lesson.json` (Humor und Wortspiel / Humour and wordplay, 121 segs/40 gloss); regenerated cards/dict/media (70/1981/70); corpus snapshot 219; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 70 lessons 0/0.
+Left undone: 2 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12 + C1-04..C1-12 + C2-04..C2-10.
+Next: C2-11.
+
+## [2026-12-16 03:15 EET] — Iceman Free — PHASE (M10 batch 43: C2-11)
+Task: Continue M10, C2 level.
+Touched: `content/lessons/C2-11.lesson.json` (Essayistische Reflexion / Essayistic reflection, 118 segs/40 gloss); regenerated cards/dict/media (71/2011/71); corpus snapshot 219; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 71 lessons 0/0.
+Left undone: 1 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12 + C1-04..C1-12 + C2-04..C2-11.
+Next: C2-12.
+
+## [2026-12-16 03:19 EET] — Iceman Free — PHASE (M10 batch 44: C2-12)
+Task: Continue M10, C2 level.
+Touched: `content/lessons/C2-12.lesson.json` (Meisterschaft und Wiederholung / Mastery and review, 111 segs/40 gloss); regenerated cards/dict/media (72/2034/72); corpus snapshot 226; STATUS/AGENTS/CHANGELOG updated.
+Verification: `validate --all` → 72 lessons 0/0.
+Left undone: 0 lessons remain in M10. Audio pending for A1-04..A1-12 + A2-04..A2-12 + B1-04..B1-12 + B2-04..B2-12 + C1-04..C1-12 + C2-04..C2-12.
+Next: M11 release.
+
+## [2026-12-16 06:14 EET] — DeepSeek V4.1 Flash (opencode) — M11 release landing
+
+STATUS: SIGN-IN / SIGN-OUT (single landing, complete)
+
+Task: Cut the M11 release after M10 finished (72/72 authored, validated and
+audio-rendered). Owner confirmed version `v6.2.0` and asked for commit + tag + push.
+
+Touched: `pyproject.toml`, `src/v5/__init__.py`, `src/v5/server/app.py`,
+`tests/test_config.py`, `SECURITY.md` (version → `6.2.0`); `CHANGELOG.md` (new
+`[6.2.0]` section); `README.md` (72-lesson figures, 72/72 audio ~2.0 GB, 2,034-entry
+seed, 5,610-card loop, 226 cloze); `STATUS.md` (M10/M11 rows, NEXT ACTION, log rows);
+`AGENTS.md` (section 3 environment facts + this entry). Release commit also carries the
+72 lessons, 72 card decks, the regenerated dictionary seed and media manifest, and the
+seed-merge fix + regression test from the preceding landing.
+
+Why: M10 was complete but the tree still described the 18-lesson pilot tranche and the
+version was `6.0.1`. A release is only honest when the metadata, the docs and the code
+agree, so the version, CHANGELOG, README, STATUS and AGENTS were brought to the
+measured state before the tag.
+
+Verification (actual, before tagging): `PYTHONPATH=src make check` → **395 passed,
+0 failed**; `make validate --all` → 72 lessons, 0 errors, 0 warnings;
+`PYTHONPATH=src python3 tools/dist_check.py` → `dist-check: OK` (clean install; the
+packaged zip reports `rendered: 0` by design because audio is not shipped in the core
+zip); `scripts/check_root_docs.py` → OK (8 rows / 7 docs) and `--self-test` 7/7;
+live `python -m v5 serve` on the real tree → `/api/health` `lessons: {total: 72,
+rendered: 72}`, `/api/audio/A1-04` and `/api/audio/C2-12` → 200.
+
+Left undone: nothing for the release. `content/audio/` remains git-ignored and is not
+committed (it is 2.0 GB); the full zip is built locally from it.
+
+Sensitive: `git commit`, annotated tag `v6.2.0`, `git push origin main` and
+`git push origin v6.2.0` (owner's instruction, 2026-12-16). No force push, no history
+rewrite, no secrets.

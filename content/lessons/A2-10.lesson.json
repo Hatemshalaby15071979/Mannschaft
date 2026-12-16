@@ -1,0 +1,555 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A2-10",
+  "level": "A2",
+  "title": {
+    "de": "Einladung und Feier",
+    "en": "Invitation and celebration"
+  },
+  "minutes": 14,
+  "scene": {
+    "setting_de": "Anna lädt Tom zu ihrer Wohnungsschlüsselparty ein. Sie planen Speiseplan, Getränke und Geschenke.",
+    "setting_en": "Anna invites Tom to her key-handover party. They plan the menu, drinks, and gifts.",
+    "register": "informal",
+    "can_do_de": "Ich kann eine Einladung formulieren, einen Termin vorschlagen, abnehmen, absagen und nach Details fragen.",
+    "can_do_en": "I can formulate an invitation, propose a date, accept, decline, and ask for details.",
+    "situation_tags": [
+      "invitation",
+      "party",
+      "planning",
+      "politeness"
+    ],
+    "grammar_focus": [
+      "einladung-höflich",
+      "temporalangaben",
+      "modalverben-dürfen-möchten",
+      "pläne"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna hat eine Überraschung für Tom. Sie möchte ihn zu einer Feier einladen.",
+      "pause_after_ms": 800,
+      "translation": "Anna has a surprise for Tom. She wants to invite him to a celebration."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Tom, hast du am Samstag Zeit?",
+      "pause_after_ms": 600,
+      "translation": "Tom, do you have time on Saturday?"
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gern. Um wie viel Uhr?",
+      "pause_after_ms": 500,
+      "translation": "Sure. At what time?"
+    },
+    {
+      "id": "s004",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Um 18 Uhr bei mir zu Hause.",
+      "pause_after_ms": 600,
+      "translation": "At 6 o'clock at my place."
+    },
+    {
+      "id": "s005",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Oh, eine Überraschung? Was ist los?",
+      "pause_after_ms": 600,
+      "translation": "Oh, a surprise? What's going on?"
+    },
+    {
+      "id": "s006",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe gerade einen neuen Schlüssel bekommen. Ich feiere meine neue Wohnung!",
+      "pause_after_ms": 800,
+      "translation": "I just got a new key. I'm celebrating my new apartment!"
+    },
+    {
+      "id": "s007",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich feiere meine neue Wohnung!",
+      "pause_after_ms": 1200,
+      "translation": "I'm celebrating my new apartment!",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s008",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Toll! Herzlichen Glückwunsch!",
+      "pause_after_ms": 500,
+      "translation": "Great! Congratulations!"
+    },
+    {
+      "id": "s009",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke! Möchtest du kommen?",
+      "pause_after_ms": 600,
+      "translation": "Thanks! Would you like to come?"
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Na klar, sehr gern!",
+      "pause_after_ms": 500,
+      "translation": "Of course, very gladly!"
+    },
+    {
+      "id": "s011",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was feiert Anna?",
+      "pause_after_ms": 400,
+      "translation": "What is Anna celebrating?",
+      "answers": [
+        "ihre neue Wohnung",
+        "neue Wohnung"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Soll ich eine Einladung schreiben?",
+      "pause_after_ms": 600,
+      "translation": "Should I write an invitation?"
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja, das wäre toll. Schick sie per E-Mail.",
+      "pause_after_ms": 700,
+      "translation": "Yes, that would be great. Send it by email."
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich schreibe: Lieber Tom, du bist herzlich zu meiner Party eingeladen.",
+      "pause_after_ms": 900,
+      "translation": "I'll write: Dear Tom, you are warmly invited to my party."
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Am Samstag, den zwölften, um sechs Uhr.",
+      "pause_after_ms": 700,
+      "translation": "On Saturday the twelfth, at six o'clock."
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Klingt gut. Kann ich Freunde mitbringen?",
+      "pause_after_ms": 600,
+      "translation": "Sounds good. Can I bring friends?"
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, aber sag mir vorher Bescheid.",
+      "pause_after_ms": 600,
+      "translation": "Yes, but let me know in advance."
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Kein Problem. Wer kommt sonst?",
+      "pause_after_ms": 600,
+      "translation": "No problem. Who else is coming?"
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Meine Eltern und ein paar Nachbarn.",
+      "pause_after_ms": 700,
+      "translation": "My parents and a few neighbors."
+    },
+    {
+      "id": "s020",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das klingt nett. Ist es ein Buffet?",
+      "pause_after_ms": 600,
+      "translation": "That sounds nice. Is it a buffet?"
+    },
+    {
+      "id": "s021",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, es gibt ein Buffett mit Kuchen und Sandwiches.",
+      "pause_after_ms": 800,
+      "translation": "Yes, there is a buffet with cake and sandwiches."
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und Getränke?",
+      "pause_after_ms": 400,
+      "translation": "And drinks?"
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, wir haben Softdrinks, Kaffee und Tee.",
+      "pause_after_ms": 800,
+      "translation": "Yes, we have soft drinks, coffee and tea."
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Darf ich etwas mitbringen?",
+      "pause_after_ms": 600,
+      "translation": "May I bring something?"
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Du kannst gerne einen Kuchen oder Blumen mitbringen.",
+      "pause_after_ms": 800,
+      "translation": "You can happily bring a cake or flowers."
+    },
+    {
+      "id": "s026",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "einen Kuchen oder Blumen mitbringen",
+      "pause_after_ms": 1200,
+      "translation": "bring a cake or flowers",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s027",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was kann Tom mitbringen? Nennen Sie zwei Möglichkeiten.",
+      "pause_after_ms": 400,
+      "translation": "What can Tom bring? Name two options.",
+      "answers": [
+        "einen Kuchen",
+        "Blumen"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gute Idee. Ich bringe einen Obstteller mit.",
+      "pause_after_ms": 700,
+      "translation": "Good idea. I'll bring a fruit platter."
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke, das wäre wunderbar!",
+      "pause_after_ms": 600,
+      "translation": "Thanks, that would be wonderful!"
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und die Geschenke?",
+      "pause_after_ms": 400,
+      "translation": "And the gifts?"
+    },
+    {
+      "id": "s031",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Keine großen Sachen. Ein kleiner Geschenk ist genug.",
+      "pause_after_ms": 800,
+      "translation": "No big things. A small gift is enough."
+    },
+    {
+      "id": "s032",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gibt es eine Dresscode?",
+      "pause_after_ms": 600,
+      "translation": "Is there a dress code?"
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nein, ganz normal kommen.",
+      "pause_after_ms": 600,
+      "translation": "No, just come normally."
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wie finde ich deine Wohnung?",
+      "pause_after_ms": 600,
+      "translation": "How do I find your apartment?"
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Adresse ist in der Rosestraße fünf.",
+      "pause_after_ms": 700,
+      "translation": "The address is at Rosestraße five."
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Kann ich mit der U-Bahn kommen?",
+      "pause_after_ms": 600,
+      "translation": "Can I come by subway?"
+    },
+    {
+      "id": "s037",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, die nächste Station ist zwei Minuten zu Fuß.",
+      "pause_after_ms": 800,
+      "translation": "Yes, the nearest station is two minutes on foot."
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Alles klar. Bis Samstag!",
+      "pause_after_ms": 500,
+      "translation": "All right. See you on Saturday!"
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Bis Samstag! Vergiss den Kuchen nicht!",
+      "pause_after_ms": 600,
+      "translation": "See you on Saturday! Don't forget the cake!"
+    },
+    {
+      "id": "s040",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Du bist herzlich zu meiner Party eingeladen.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: You are warmly invited to my party.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s041",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Kann ich Freunde mitbringen?",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: Can I bring friends?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s042",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich bringe einen Obstteller mit.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I'll bring a fruit platter.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s043",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie sagt man höflich: Would you like to come?",
+      "pause_after_ms": 400,
+      "translation": "How do you politely say: Would you like to come?",
+      "answers": [
+        "Möchtest du kommen?",
+        "Möchtest du kommen?"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s044",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie einladen, abnehmen und nach Details fragen.",
+      "pause_after_ms": 800,
+      "translation": "Well done. Now you can invite, accept, and ask about details."
+    },
+    {
+      "id": "s045",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: eine Einladung formulieren, einen Termin vorschlagen und Details klären. Bis zum nächsten Mal!",
+      "pause_after_ms": 900,
+      "translation": "Today we learned: formulating an invitation, proposing a date, and clarifying details. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_einladung",
+      "de": "die Einladung",
+      "en": "invitation",
+      "pos": "noun",
+      "example_de": "eine Einladung schreiben",
+      "example_en": "write an invitation"
+    },
+    {
+      "id": "g_feiern",
+      "de": "feiern",
+      "en": "to celebrate",
+      "pos": "verb",
+      "example_de": "Ich feiere meine neue Wohnung.",
+      "example_en": "I'm celebrating my new apartment."
+    },
+    {
+      "id": "g_wohnung",
+      "de": "die Wohnung",
+      "en": "apartment",
+      "pos": "noun",
+      "example_de": "meine neue Wohnung",
+      "example_en": "my new apartment"
+    },
+    {
+      "id": "g_gluickwunsch",
+      "de": "der Glückwunsch",
+      "en": "congratulation",
+      "pos": "noun",
+      "example_de": "Herzlichen Glückwunsch!",
+      "example_en": "Congratulations!"
+    },
+    {
+      "id": "g_buffet",
+      "de": "das Buffet",
+      "en": "buffet",
+      "pos": "noun",
+      "example_de": "es gibt ein Buffet",
+      "example_en": "there is a buffet"
+    },
+    {
+      "id": "g_kuchen",
+      "de": "der Kuchen",
+      "en": "cake",
+      "pos": "noun",
+      "example_de": "einen Kuchen mitbringen",
+      "example_en": "bring a cake"
+    },
+    {
+      "id": "g_sandwich",
+      "de": "das Sandwich",
+      "en": "sandwich",
+      "pos": "noun",
+      "example_de": "Kuchen und Sandwiches",
+      "example_en": "cake and sandwiches"
+    },
+    {
+      "id": "g_getranke",
+      "de": "die Getränke",
+      "en": "drinks",
+      "pos": "noun",
+      "example_de": "Und Getränke?",
+      "example_en": "And drinks?"
+    },
+    {
+      "id": "g_softdrinks",
+      "de": "Softdrinks",
+      "en": "soft drinks",
+      "pos": "noun",
+      "example_de": "wir haben Softdrinks",
+      "example_en": "we have soft drinks"
+    },
+    {
+      "id": "g_geschenk",
+      "de": "das Geschenk",
+      "en": "gift",
+      "pos": "noun",
+      "example_de": "ein kleines Geschenk",
+      "example_en": "a small gift"
+    },
+    {
+      "id": "g_blumen",
+      "de": "die Blumen (Pl.)",
+      "en": "flowers",
+      "pos": "noun",
+      "example_de": "Blumen mitbringen",
+      "example_en": "bring flowers"
+    },
+    {
+      "id": "g_obstteller",
+      "de": "der Obstteller",
+      "en": "fruit platter",
+      "pos": "noun",
+      "example_de": "einen Obstteller mitbringen",
+      "example_en": "bring a fruit platter"
+    },
+    {
+      "id": "g_dresscode",
+      "de": "der Dresscode",
+      "en": "dress code",
+      "pos": "noun",
+      "example_de": "Gibt es einen Dresscode?",
+      "example_en": "Is there a dress code?"
+    },
+    {
+      "id": "g_rosenstrasse",
+      "de": "Rosestraße",
+      "en": "Rosestraße (street name)",
+      "pos": "name",
+      "example_de": "in der Rosestraße fünf",
+      "example_en": "at Rosestraße five"
+    },
+    {
+      "id": "g_univers",
+      "de": "Überraschung",
+      "en": "surprise",
+      "pos": "noun",
+      "example_de": "eine Überraschung",
+      "example_en": "a surprise"
+    }
+  ]
+}

@@ -1,0 +1,1015 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B1-09",
+  "level": "B1",
+  "title": {
+    "de": "Elternabend in der Schule",
+    "en": "Parent evening at school"
+  },
+  "minutes": 18,
+  "scene": {
+    "setting_de": "Anna nimmt am Elternabend der Klasse ihres Sohnes teil. Der Klassenlehrer erklärt Regeln, die Klassenfahrt und die nächsten Termine. Anna stellt Fragen.",
+    "setting_en": "Anna attends the parent evening for her son's class. The class teacher explains the rules, the class trip and the upcoming dates. Anna asks questions.",
+    "register": "formal",
+    "can_do_de": "Ich kann auf einem Elternabend Fragen stellen, Regeln verstehen, um Auskunft bitten und über schulische Themen sprechen.",
+    "can_do_en": "I can ask questions at a parent evening, understand rules, ask for information and talk about school topics.",
+    "situation_tags": [
+      "school",
+      "parents",
+      "formal",
+      "questions"
+    ],
+    "grammar_focus": [
+      "fragen-hoeflich",
+      "modalverben-sollen-duerfen",
+      "indirekte-fragen",
+      "temporale-praepositionen"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "lehrer",
+      "voice": "de_older_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna sitzt im Klassenzimmer ihres Sohnes. Es ist der erste Elternabend in diesem Schuljahr.",
+      "pause_after_ms": 800,
+      "translation": "Anna sits in her son's classroom. It is the first parent evening of this school year."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Guten Abend, liebe Eltern. Ich freue mich, dass Sie so zahlreich gekommen sind.",
+      "pause_after_ms": 900,
+      "translation": "Good evening, dear parents. I'm glad so many of you have come."
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Entschuldigung, ich bin neu hier. Können Sie mir kurz erklären, wie der Abend abläuft?",
+      "pause_after_ms": 1000,
+      "translation": "Excuse me, I'm new here. Could you briefly explain how the evening will go?"
+    },
+    {
+      "id": "s004",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Natürlich. Zuerst spreche ich über die Klasse, dann über die Klassenfahrt und zum Schluss über Termine.",
+      "pause_after_ms": 1000,
+      "translation": "Of course. First I'll talk about the class, then about the class trip and finally about dates."
+    },
+    {
+      "id": "s005",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Vielen Dank. Ich habe noch eine Frage: Wie viele Kinder sind in der Klasse?",
+      "pause_after_ms": 900,
+      "translation": "Thank you very much. I still have a question: how many children are in the class?"
+    },
+    {
+      "id": "s006",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Es sind vierundzwanzig Kinder, zwölf Jungen und zwölf Mädchen.",
+      "pause_after_ms": 900,
+      "translation": "There are twenty-four children, twelve boys and twelve girls."
+    },
+    {
+      "id": "s007",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Wie viele Kinder sind in der Klasse?",
+      "pause_after_ms": 1200,
+      "translation": "How many children are in the class?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s008",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie viele Kinder sind in der Klasse?",
+      "pause_after_ms": 400,
+      "translation": "How many children are in the class?",
+      "answers": [
+        "vierundzwanzig",
+        "24"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s009",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "In diesem Halbjahr legen wir besonderen Wert auf das Lesen.",
+      "pause_after_ms": 800,
+      "translation": "This term we place special emphasis on reading."
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gibt es eine Leseempfehlung für zu Hause?",
+      "pause_after_ms": 700,
+      "translation": "Is there a reading recommendation for home?"
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Ja, ich gebe Ihnen eine Liste mit, die zwanzig Minuten Lesen pro Tag empfiehlt.",
+      "pause_after_ms": 1000,
+      "translation": "Yes, I'll give you a list that recommends twenty minutes of reading per day."
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sollen wir die Lektüre kontrollieren?",
+      "pause_after_ms": 700,
+      "translation": "Should we check the reading?"
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Sie dürfen, aber Sie müssen nicht. Wichtiger ist, dass Ihr Kind Freude am Lesen hat.",
+      "pause_after_ms": 1000,
+      "translation": "You may, but you don't have to. It's more important that your child enjoys reading."
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das sehe ich genauso.",
+      "pause_after_ms": 600,
+      "translation": "I see it the same way."
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Jetzt komme ich zu den Regeln in der Klasse.",
+      "pause_after_ms": 700,
+      "translation": "Now I come to the rules in the class."
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Handys dürfen während des Unterrichts nicht benutzt werden.",
+      "pause_after_ms": 800,
+      "translation": "Mobile phones may not be used during lessons."
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dürfen die Kinder ihr Handy in die Pause mitnehmen?",
+      "pause_after_ms": 800,
+      "translation": "Are the children allowed to take their phone into the break?"
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "In der Pause ja, aber auf dem Schulgelände bleibt das Handy in der Tasche.",
+      "pause_after_ms": 900,
+      "translation": "During the break yes, but on the school grounds the phone stays in the bag."
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was passiert, wenn ein Kind gegen die Regel verstößt?",
+      "pause_after_ms": 700,
+      "translation": "What happens if a child breaks the rule?"
+    },
+    {
+      "id": "s020",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Dann reden wir mit dem Kind und informieren die Eltern.",
+      "pause_after_ms": 800,
+      "translation": "Then we talk to the child and inform the parents."
+    },
+    {
+      "id": "s021",
+      "type": "echo",
+      "speaker": "lehrer",
+      "text": "Handys dürfen während des Unterrichts nicht benutzt werden.",
+      "pause_after_ms": 1400,
+      "translation": "Mobile phones may not be used during lessons.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s022",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wo bleibt das Handy auf dem Schulgelände?",
+      "pause_after_ms": 400,
+      "translation": "Where does the phone stay on the school grounds?",
+      "answers": [
+        "in der Tasche",
+        "in der Schultasche"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s023",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Höfliche Fragen: Könnten Sie mir erklären...? Darf ich fragen, ob...? Wäre es möglich, dass...? Ich hätte da noch eine Frage.",
+      "pause_after_ms": 1000,
+      "translation": "Polite questions: Could you explain to me...? May I ask whether...? Would it be possible that...? I have another question.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Darf ich fragen, wie die Hausaufgaben verteilt werden?",
+      "pause_after_ms": 800,
+      "translation": "May I ask how homework is distributed?"
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Die Hausaufgaben gibt es montags und donnerstags. Sie sollten etwa dreißig Minuten dauern.",
+      "pause_after_ms": 1000,
+      "translation": "Homework is given on Mondays and Thursdays. It should take about thirty minutes."
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und was ist, wenn ein Kind die Hausaufgaben nicht schafft?",
+      "pause_after_ms": 800,
+      "translation": "And what if a child can't complete the homework?"
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Dann schreiben die Eltern eine kurze Nachricht ins Heft.",
+      "pause_after_ms": 800,
+      "translation": "Then the parents write a short note in the notebook."
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wäre es möglich, dass wir eine Erinnerung per App bekommen?",
+      "pause_after_ms": 800,
+      "translation": "Would it be possible for us to get a reminder via app?"
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Ja, die Schule nutzt eine App für alle Mitteilungen.",
+      "pause_after_ms": 800,
+      "translation": "Yes, the school uses an app for all announcements."
+    },
+    {
+      "id": "s030",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "An welchen Tagen gibt es Hausaufgaben?",
+      "pause_after_ms": 400,
+      "translation": "On which days is there homework?",
+      "answers": [
+        "montags und donnerstags",
+        "Montag und Donnerstag"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s031",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wann findet die Klassenfahrt statt?",
+      "pause_after_ms": 700,
+      "translation": "When does the class trip take place?"
+    },
+    {
+      "id": "s032",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Die Klassenfahrt ist vom zwölften bis zum sechzehnten Juni.",
+      "pause_after_ms": 900,
+      "translation": "The class trip is from the twelfth to the sixteenth of June."
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wohin fahren die Kinder?",
+      "pause_after_ms": 600,
+      "translation": "Where are the children going?"
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Wir fahren an einen See in Bayern. Die Jugendherberge liegt direkt am Wasser.",
+      "pause_after_ms": 1000,
+      "translation": "We are going to a lake in Bavaria. The youth hostel is right by the water."
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie viel kostet die Fahrt ungefähr?",
+      "pause_after_ms": 700,
+      "translation": "How much does the trip cost approximately?"
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Der Beitrag beträgt etwa hundertachtzig Euro pro Kind.",
+      "pause_after_ms": 900,
+      "translation": "The contribution is about one hundred and eighty euros per child."
+    },
+    {
+      "id": "s037",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wann muss das Geld bezahlt werden?",
+      "pause_after_ms": 700,
+      "translation": "When does the money have to be paid?"
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Bis Ende April. Alle Eltern erhalten noch einen Brief.",
+      "pause_after_ms": 800,
+      "translation": "By the end of April. All parents will receive a letter."
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Könnten wir die Fahrt in Raten zahlen?",
+      "pause_after_ms": 700,
+      "translation": "Could we pay for the trip in instalments?"
+    },
+    {
+      "id": "s040",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Ja, das ist möglich. Bitte sprechen Sie mich dann persönlich an.",
+      "pause_after_ms": 900,
+      "translation": "Yes, that is possible. Please speak to me in person then."
+    },
+    {
+      "id": "s041",
+      "type": "echo",
+      "speaker": "lehrer",
+      "text": "Die Klassenfahrt ist vom zwölften bis zum sechzehnten Juni.",
+      "pause_after_ms": 1600,
+      "translation": "The class trip is from the twelfth to the sixteenth of June.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s042",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie viel kostet die Klassenfahrt pro Kind?",
+      "pause_after_ms": 400,
+      "translation": "How much does the class trip cost per child?",
+      "answers": [
+        "etwa hundertachtzig Euro",
+        "180 Euro"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s043",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Welche Unterlagen müssen wir für die Fahrt unterschreiben?",
+      "pause_after_ms": 800,
+      "translation": "Which documents do we have to sign for the trip?"
+    },
+    {
+      "id": "s044",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Die Einverständniserklärung und die Gesundheitsinformation.",
+      "pause_after_ms": 800,
+      "translation": "The consent form and the health information."
+    },
+    {
+      "id": "s045",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Muss das Attest beigelegt werden?",
+      "pause_after_ms": 700,
+      "translation": "Does the medical note have to be enclosed?"
+    },
+    {
+      "id": "s046",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Nur wenn Ihr Kind regelmäßig Medikamente nimmt.",
+      "pause_after_ms": 800,
+      "translation": "Only if your child takes medication regularly."
+    },
+    {
+      "id": "s047",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Mein Sohn braucht bei Allergien ein Notfallset.",
+      "pause_after_ms": 800,
+      "translation": "My son needs an emergency kit for allergies."
+    },
+    {
+      "id": "s048",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Danke für den Hinweis. Bitte teilen Sie mir das vorher schriftlich mit.",
+      "pause_after_ms": 900,
+      "translation": "Thank you for the note. Please inform me of this in writing beforehand."
+    },
+    {
+      "id": "s049",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Unterlagen müssen die Eltern unterschreiben?",
+      "pause_after_ms": 400,
+      "translation": "Which documents do the parents have to sign?",
+      "answers": [
+        "die Einverständniserklärung und die Gesundheitsinformation",
+        "Einverständniserklärung"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Nun zu den Noten und den Elterngesprächen.",
+      "pause_after_ms": 700,
+      "translation": "Now about grades and parent-teacher meetings."
+    },
+    {
+      "id": "s051",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wann finden die Elterngespräche statt?",
+      "pause_after_ms": 700,
+      "translation": "When do the parent-teacher meetings take place?"
+    },
+    {
+      "id": "s052",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Im November. Die Termine können Sie ab Oktober online buchen.",
+      "pause_after_ms": 900,
+      "translation": "In November. You can book the appointments online from October."
+    },
+    {
+      "id": "s053",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie lange dauert ein Gespräch?",
+      "pause_after_ms": 600,
+      "translation": "How long does a meeting take?"
+    },
+    {
+      "id": "s054",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Zwanzig Minuten. Bei Bedarf können wir einen zweiten Termin vereinbaren.",
+      "pause_after_ms": 900,
+      "translation": "Twenty minutes. If needed we can arrange a second appointment."
+    },
+    {
+      "id": "s055",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann man die Lehrkraft auch per E-Mail erreichen?",
+      "pause_after_ms": 700,
+      "translation": "Can one also reach the teacher by email?"
+    },
+    {
+      "id": "s056",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Ja, über das Sekretariat. Bitte nutzen Sie das Kontaktformular der Schule.",
+      "pause_after_ms": 900,
+      "translation": "Yes, via the school office. Please use the school's contact form."
+    },
+    {
+      "id": "s057",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie erfahren wir von Fehlstunden?",
+      "pause_after_ms": 700,
+      "translation": "How do we find out about absences?"
+    },
+    {
+      "id": "s058",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Am selben Tag über die App. Bei einer Krankheit brauchen wir eine Entschuldigung.",
+      "pause_after_ms": 900,
+      "translation": "On the same day via the app. For an illness we need a note."
+    },
+    {
+      "id": "s059",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Bis wann muss die Entschuldigung vorliegen?",
+      "pause_after_ms": 700,
+      "translation": "By when must the note be submitted?"
+    },
+    {
+      "id": "s060",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Spätestens am dritten Tag.",
+      "pause_after_ms": 700,
+      "translation": "At the latest on the third day."
+    },
+    {
+      "id": "s061",
+      "type": "echo",
+      "speaker": "lehrer",
+      "text": "Bei einer Krankheit brauchen wir eine Entschuldigung.",
+      "pause_after_ms": 1400,
+      "translation": "For an illness we need a note.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s062",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Bis wann muss die Entschuldigung vorliegen?",
+      "pause_after_ms": 400,
+      "translation": "By when must the note be submitted?",
+      "answers": [
+        "spätestens am dritten Tag",
+        "am dritten Tag"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s063",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gibt es in diesem Jahr ein Schulfest?",
+      "pause_after_ms": 700,
+      "translation": "Is there a school festival this year?"
+    },
+    {
+      "id": "s064",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Ja, im September. Die Klassen organisieren Spiele und einen Flohmarkt.",
+      "pause_after_ms": 900,
+      "translation": "Yes, in September. The classes organise games and a flea market."
+    },
+    {
+      "id": "s065",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Können sich die Eltern beteiligen?",
+      "pause_after_ms": 700,
+      "translation": "Can the parents participate?"
+    },
+    {
+      "id": "s066",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Sehr gern. Wir suchen noch Helfer für den Kuchenstand.",
+      "pause_after_ms": 800,
+      "translation": "With pleasure. We are still looking for helpers for the cake stall."
+    },
+    {
+      "id": "s067",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich würde einen Kuchen backen und eine Stunde am Stand helfen.",
+      "pause_after_ms": 900,
+      "translation": "I would bake a cake and help at the stall for an hour."
+    },
+    {
+      "id": "s068",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Das ist wunderbar. Ich schreibe Sie auf die Liste.",
+      "pause_after_ms": 800,
+      "translation": "That is wonderful. I'll put you on the list."
+    },
+    {
+      "id": "s069",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gibt es auch ein Projekt, bei dem Eltern ihre Berufe vorstellen?",
+      "pause_after_ms": 800,
+      "translation": "Is there also a project where parents present their professions?"
+    },
+    {
+      "id": "s070",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Ja, einen Berufetag im März. Sie könnten von Ihrer Arbeit erzählen.",
+      "pause_after_ms": 900,
+      "translation": "Yes, a careers day in March. You could talk about your work."
+    },
+    {
+      "id": "s071",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Damit wäre ich einverstanden. Ich arbeite in der Verwaltung.",
+      "pause_after_ms": 800,
+      "translation": "I would agree to that. I work in administration."
+    },
+    {
+      "id": "s072",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Sehr gut. Das interessiert die Kinder bestimmt.",
+      "pause_after_ms": 800,
+      "translation": "Very good. That will certainly interest the children."
+    },
+    {
+      "id": "s073",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was ist mir noch aufgefallen: Einige Kinder wirken müde.",
+      "pause_after_ms": 800,
+      "translation": "One more thing I noticed: some children seem tired."
+    },
+    {
+      "id": "s074",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Danke, dass Sie es ansprechen. Wir haben die Schlafenszeiten angesprochen.",
+      "pause_after_ms": 900,
+      "translation": "Thank you for bringing it up. We have addressed bedtime."
+    },
+    {
+      "id": "s075",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wäre es möglich, den Unterricht später zu beginnen?",
+      "pause_after_ms": 700,
+      "translation": "Would it be possible to start lessons later?"
+    },
+    {
+      "id": "s076",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Das entscheidet die Schulleitung. Ich gebe den Vorschlag weiter.",
+      "pause_after_ms": 800,
+      "translation": "The school management decides that. I'll pass the suggestion on."
+    },
+    {
+      "id": "s077",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Vielen Dank. Ich glaube, ich habe alles verstanden.",
+      "pause_after_ms": 800,
+      "translation": "Thank you very much. I think I have understood everything."
+    },
+    {
+      "id": "s078",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Gibt es sonst noch Fragen von Ihrer Seite?",
+      "pause_after_ms": 700,
+      "translation": "Are there any other questions on your side?"
+    },
+    {
+      "id": "s079",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nein, im Moment nicht. Vielen Dank für die Auskunft.",
+      "pause_after_ms": 800,
+      "translation": "No, not at the moment. Thank you for the information."
+    },
+    {
+      "id": "s080",
+      "type": "line",
+      "speaker": "lehrer",
+      "text": "Dann schließe ich den Abend. Die Folien erhalten Sie per E-Mail.",
+      "pause_after_ms": 800,
+      "translation": "Then I'll close the evening. You'll receive the slides by email."
+    },
+    {
+      "id": "s081",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist hilfreich. Dann kann ich alles in Ruhe lesen.",
+      "pause_after_ms": 800,
+      "translation": "That is helpful. Then I can read everything calmly."
+    },
+    {
+      "id": "s082",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Könnten Sie mir kurz erklären, wie der Abend abläuft?",
+      "pause_after_ms": 1600,
+      "translation": "Repeat: Could you briefly explain how the evening will go?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s083",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Dürfen die Kinder ihr Handy in die Pause mitnehmen?",
+      "pause_after_ms": 1600,
+      "translation": "Repeat: Are the children allowed to take their phone into the break?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s084",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wann muss das Geld bezahlt werden?",
+      "pause_after_ms": 1400,
+      "translation": "Repeat: When does the money have to be paid?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s085",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Bei einer Krankheit brauchen wir eine Entschuldigung.",
+      "pause_after_ms": 1400,
+      "translation": "Repeat: For an illness we need a note.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s086",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie höflich: Could you send me the slides by email?",
+      "pause_after_ms": 400,
+      "translation": "Say politely: Could you send me the slides by email?",
+      "answers": [
+        "Könnten Sie mir die Folien per E-Mail schicken"
+      ],
+      "answer_pause_ms": 4000
+    },
+    {
+      "id": "s087",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Parents may not use the phone during lessons.",
+      "pause_after_ms": 400,
+      "translation": "Say: The phone may not be used during lessons.",
+      "answers": [
+        "Das Handy darf während des Unterrichts nicht benutzt werden"
+      ],
+      "answer_pause_ms": 4500
+    },
+    {
+      "id": "s088",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bietet Anna an, um sich zu beteiligen?",
+      "pause_after_ms": 400,
+      "translation": "What does Anna offer to do to participate?",
+      "answers": [
+        "einen Kuchen backen und am Stand helfen",
+        "Kuchen backen"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s089",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Der Elternabend endet. Anna hat alle wichtigen Informationen und weiß, wie sie das Sekretariat erreicht.",
+      "pause_after_ms": 800,
+      "translation": "The parent evening ends. Anna has all the important information and knows how to reach the school office."
+    },
+    {
+      "id": "s090",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie höflich Fragen stellen, Regeln verstehen und über Schulthemen sprechen.",
+      "pause_after_ms": 900,
+      "translation": "Well done. Now you can ask questions politely, understand rules and talk about school topics."
+    },
+    {
+      "id": "s091",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: höfliche Fragen auf einem Elternabend, Regeln mit dürfen und müssen, die Klassenfahrt und die nächsten Termine. Bis zum nächsten Mal!",
+      "pause_after_ms": 1000,
+      "translation": "Today we learned: polite questions at a parent evening, rules with may and must, the class trip and the upcoming dates. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_elternabend",
+      "de": "der Elternabend",
+      "en": "parent evening",
+      "pos": "noun",
+      "example_de": "am Elternabend teilnehmen",
+      "example_en": "attend the parent evening"
+    },
+    {
+      "id": "g_klassenlehrer",
+      "de": "der Klassenlehrer",
+      "en": "class teacher",
+      "pos": "noun",
+      "example_de": "Der Klassenlehrer erklärt die Regeln.",
+      "example_en": "The class teacher explains the rules."
+    },
+    {
+      "id": "g_klassenfahrt",
+      "de": "die Klassenfahrt",
+      "en": "class trip",
+      "pos": "noun",
+      "example_de": "die Klassenfahrt findet im Juni statt",
+      "example_en": "the class trip takes place in June"
+    },
+    {
+      "id": "g_hausaufgabe",
+      "de": "die Hausaufgabe",
+      "en": "homework",
+      "pos": "noun",
+      "example_de": "die Hausaufgaben verteilen",
+      "example_en": "hand out homework"
+    },
+    {
+      "id": "g_regel",
+      "de": "die Regel",
+      "en": "rule",
+      "pos": "noun",
+      "example_de": "gegen die Regel verstoßen",
+      "example_en": "break the rule"
+    },
+    {
+      "id": "g_verstoss",
+      "de": "der Verstoß",
+      "en": "violation",
+      "pos": "noun",
+      "example_de": "ein Verstoß gegen die Regel",
+      "example_en": "a violation of the rule"
+    },
+    {
+      "id": "g_handy",
+      "de": "das Handy",
+      "en": "mobile phone",
+      "pos": "noun",
+      "example_de": "das Handy in der Pause",
+      "example_en": "the phone during the break"
+    },
+    {
+      "id": "g_unterricht",
+      "de": "der Unterricht",
+      "en": "lessons",
+      "pos": "noun",
+      "example_de": "während des Unterrichts",
+      "example_en": "during lessons"
+    },
+    {
+      "id": "g_schulgelaende",
+      "de": "das Schulgelände",
+      "en": "school grounds",
+      "pos": "noun",
+      "example_de": "auf dem Schulgelände",
+      "example_en": "on the school grounds"
+    },
+    {
+      "id": "g_einverstaendnis",
+      "de": "die Einverständniserklärung",
+      "en": "consent form",
+      "pos": "noun",
+      "example_de": "die Einverständniserklärung unterschreiben",
+      "example_en": "sign the consent form"
+    },
+    {
+      "id": "g_entschuldigung",
+      "de": "die Entschuldigung",
+      "en": "excuse / note",
+      "pos": "noun",
+      "example_de": "eine Entschuldigung vorlegen",
+      "example_en": "submit a note"
+    },
+    {
+      "id": "g_sekretariat",
+      "de": "das Sekretariat",
+      "en": "school office",
+      "pos": "noun",
+      "example_de": "über das Sekretariat erreichen",
+      "example_en": "reach via the school office"
+    },
+    {
+      "id": "g_mitteilung",
+      "de": "die Mitteilung",
+      "en": "announcement",
+      "pos": "noun",
+      "example_de": "eine Mitteilung per App",
+      "example_en": "an announcement via app"
+    },
+    {
+      "id": "g_halbjahr",
+      "de": "das Halbjahr",
+      "en": "half-year / term",
+      "pos": "noun",
+      "example_de": "in diesem Halbjahr",
+      "example_en": "this term"
+    },
+    {
+      "id": "g_beteiligen",
+      "de": "sich beteiligen",
+      "en": "to participate",
+      "pos": "verb",
+      "example_de": "sich am Schulfest beteiligen",
+      "example_en": "participate in the school festival"
+    },
+    {
+      "id": "g_auskunft",
+      "de": "die Auskunft",
+      "en": "information",
+      "pos": "noun",
+      "example_de": "Danke für die Auskunft.",
+      "example_en": "Thank you for the information."
+    },
+    {
+      "id": "g_folie",
+      "de": "die Folie",
+      "en": "slide",
+      "pos": "noun",
+      "example_de": "die Folien per E-Mail erhalten",
+      "example_en": "receive the slides by email"
+    },
+    {
+      "id": "g_hinweis",
+      "de": "der Hinweis",
+      "en": "note / hint",
+      "pos": "noun",
+      "example_de": "Danke für den Hinweis.",
+      "example_en": "Thank you for the note."
+    },
+    {
+      "id": "g_allergie",
+      "de": "die Allergie",
+      "en": "allergy",
+      "pos": "noun",
+      "example_de": "bei Allergien ein Notfallset",
+      "example_en": "an emergency kit for allergies"
+    },
+    {
+      "id": "g_medikament",
+      "de": "das Medikament",
+      "en": "medication",
+      "pos": "noun",
+      "example_de": "regelmäßig Medikamente nehmen",
+      "example_en": "take medication regularly"
+    },
+    {
+      "id": "g_vereinbaren",
+      "de": "vereinbaren",
+      "en": "to arrange",
+      "pos": "verb",
+      "example_de": "einen Termin vereinbaren",
+      "example_en": "arrange an appointment"
+    },
+    {
+      "id": "g_frist",
+      "de": "die Frist",
+      "en": "deadline",
+      "pos": "noun",
+      "example_de": "eine Frist einhalten",
+      "example_en": "meet a deadline"
+    }
+  ]
+}

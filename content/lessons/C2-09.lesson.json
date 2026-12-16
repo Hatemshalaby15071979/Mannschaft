@@ -1,0 +1,1730 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C2-09",
+  "level": "C2",
+  "title": {
+    "de": "Übersetzen und Unübersetzbares",
+    "en": "Translation and the untranslatable"
+  },
+  "minutes": 22,
+  "scene": {
+    "setting_de": "Mainz, ein Hörsaal der Johannes Gutenberg-Universität während eines Symposiums zum Übersetzen. Dr. Miriam Albrecht moderiert die Podiumsdiskussion „Was sich nicht übersetzen lässt“. Zu Gast sind Luca Ferri, Literaturübersetzer aus dem Italienischen, Sophie Brandt, technische Übersetzerin und Terminologin, und Deniz Yılmaz, Dolmetscher und Studierender. Auf der Leinwand steht ein italienisches Sprichwort: „Traduttore, traditore“ – Übersetzer, Verräter.“",
+    "setting_en": "Mainz, a lecture hall at Johannes Gutenberg University during a translation symposium. Dr Miriam Albrecht moderates the panel discussion “What cannot be translated”. The guests are Luca Ferri, literary translator from Italian, Sophie Brandt, technical translator and terminologist, and Deniz Yılmaz, interpreter and student. On the screen is an Italian proverb: “Traduttore, traditore” – translator, traitor.”",
+    "register": "academic-reflective",
+    "can_do_de": "Ich kann über Unübersetzbarkeit und Äquivalenz diskutieren, wörtliche und sinngemäße Übersetzungen vergleichen, Wortspiele und Kulturbezüge erklären, den Spielraum zwischen Treue und Freiheit beschreiben und Fachtexte sowie Literatur mit passenden Strategien übertragen.",
+    "can_do_en": "I can discuss untranslatability and equivalence, compare literal and sense-based translations, explain puns and cultural references, describe the scope between fidelity and freedom and render technical texts and literature with suitable strategies.",
+    "situation_tags": [
+      "translation",
+      "literature",
+      "linguistics",
+      "intercultural"
+    ],
+    "grammar_focus": [
+      "konnektoren",
+      "nominalisierung",
+      "passiv",
+      "konjunktiv-zwei"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "moderator",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "luca",
+      "voice": "de_older_m",
+      "lang": "de"
+    },
+    {
+      "role": "sophie",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "deniz",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Mainz, ein voller Hörsaal mit Blick auf den Rhein. Auf der Leinwand leuchtet das italienische Sprichwort „Traduttore, traditore“. Dr. Miriam Albrecht sitzt mit drei Gästen auf dem Podium. Das Publikum ist gespannt.",
+      "translation": "Mainz, a full lecture hall overlooking the Rhine. On the screen the Italian proverb “Traduttore, traditore” glows. Dr Miriam Albrecht sits on the podium with three guests. The audience is curious.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_uebers_uebersetzung",
+        "g_uebers_uebersetzen"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Herzlich willkommen. „Übersetzer, Verräter“ – ein hartes Urteil. Unser Thema heute: Was lässt sich übersetzen, was nicht, und was geht dabei verloren?",
+      "translation": "Welcome. “Translator, traitor” – a harsh judgement. Our topic today: what can be translated, what cannot, and what gets lost in the process?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_uebers_uebersetzen",
+        "g_uebers_verlust"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "luca",
+      "text": "Ich beginne mit einem Geständnis: Ich verrate jeden Text. Aber ich verrate ihn an eine neue Sprache, damit er dort weiterlebt. Übersetzen ist für mich keine Untreue, sondern ein Weitergeben.",
+      "translation": "I begin with a confession: I betray every text. But I betray it to a new language so that it lives on there. For me translating is not disloyalty but a passing on.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_uebers_uebersetzen",
+        "g_uebers_treue"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "sophie",
+      "text": "In der Technik klingt das dramatischer, als es ist. Ein Ventil bleibt ein Ventil. Aber die Terminologie muss einheitlich sein, sonst findet die Werkstatt das Ersatzteil nicht.",
+      "translation": "In engineering it sounds more dramatic than it is. A valve remains a valve. But the terminology must be consistent, otherwise the workshop cannot find the spare part.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_uebers_terminologie"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "deniz",
+      "text": "Und beim Dolmetschen gibt es keine zweite Chance. Ich spreche in Echtzeit. Ein Wortspiel, eine Anspielung – vorbei, bevor ich einen Fußnoten-Apparat öffnen könnte.",
+      "translation": "And with interpreting there is no second chance. I speak in real time. A pun, an allusion – gone before I could open an apparatus of footnotes.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_uebers_dolmetschen",
+        "g_uebers_wortspiel",
+        "g_uebers_anspielung",
+        "g_uebers_fussnote"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Dann klären wir zuerst den Begriff. Ist „unübersetzbar“ nicht oft nur ein bequemer Ausdruck für „schwer zu übersetzen“?",
+      "translation": "Then let us clarify the term first. Is “untranslatable” not often just a convenient expression for “difficult to translate”?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_uebers_unuebersetzbar",
+        "g_uebers_unuebersetzbarkeit"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "luca",
+      "text": "Genau. Es gibt Wörter, die eine ganze Kultur in sich tragen: „Feierabend“, „Gemütlichkeit“, „Schadenfreude“. Aber unübersetzbar heißt nicht, dass man sie nicht erklären kann.",
+      "translation": "Exactly. There are words that carry a whole culture within them: “Feierabend”, “Gemütlichkeit”, “Schadenfreude”. But untranslatable does not mean one cannot explain them.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_uebers_unuebersetzbar",
+        "g_uebers_kulturspezifik"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "sophie",
+      "text": "Und manchmal werden solche Wörter übernommen. „Kindergarten“ oder „Angst“ hat das Englische einfach importiert. Das ist die bequemste Lösung: eine Lehnübersetzung oder ein Lehnwort.",
+      "translation": "And sometimes such words are simply adopted. English imported “Kindergarten” or “Angst”. That is the easiest solution: a loan translation or a loanword.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_uebers_lehnuebersetzung"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "deniz",
+      "text": "Aber Vorsicht: Eine Lehnübersetzung kann auch schiefgehen. „Wolkenkratzer“ funktioniert, weil das Bild im Deutschen sofort verständlich ist. „Handschuh“ als Übersetzung für „glove“ wäre eher eine Nachdichtung.",
+      "translation": "But caution: a loan translation can also go wrong. “Wolkenkratzer” works because the image is immediately clear in German. “Handschuh” as a translation for “glove” would be more of a creative adaptation.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_uebers_lehnuebersetzung",
+        "g_uebers_nachdichtung"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Unübersetzbarkeit ist relativ. Drei Strategien: 1. Erklären (Fußnote, Anmerkung, Umschreibung). 2. Übernehmen (Lehnübersetzung, Lehnwort, Neologismus). 3. Äquivalent suchen (ein anderes Bild mit ähnlicher Wirkung). Entscheidend ist der Kontext und die Textsorte.",
+      "translation": "Untranslatability is relative. Three strategies: 1. explain (footnote, note, paraphrase). 2. adopt (loan translation, loanword, neologism). 3. seek an equivalent (a different image with a similar effect). Context and text type are decisive.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_uebers_unuebersetzbarkeit",
+        "g_uebers_fussnote",
+        "g_uebers_lehnuebersetzung",
+        "g_uebers_neologismus",
+        "g_uebers_aequivalent"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Strategien für schwer übersetzbare Wörter nennt die Runde?",
+      "translation": "Which three strategies for hard-to-translate words does the panel name?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_uebers_unuebersetzbarkeit"
+      ],
+      "answers": [
+        "Erklären (Fußnote/Umschreibung), Übernehmen (Lehnübersetzung/Lehnwort/Neologismus), ein Äquivalent mit ähnlicher Wirkung suchen"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s011"
+    },
+    {
+      "type": "echo",
+      "speaker": "luca",
+      "text": "Übersetzen ist keine Untreue, sondern ein Weitergeben.",
+      "translation": "Translating is not disloyalty but a passing on.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_uebers_uebersetzen",
+        "g_uebers_treue"
+      ],
+      "id": "s012"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Die Moderatorin zeigt drei Beispiele auf der Leinwand: eine Redewendung, ein Wortspiel und einen Fachbegriff. Sophie soll die technische Fassung erklären, Luca die literarische, Deniz die gedolmetschte.",
+      "translation": "The moderator shows three examples on the screen: an idiom, a pun and a technical term. Sophie is to explain the technical version, Luca the literary one, Deniz the interpreted one.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_uebers_redensart",
+        "g_uebers_wortspiel"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Beispiel eins: „Er tritt ins Fettnäpfchen.“ Wie übersetzen Sie das ins Englische, Luca?",
+      "translation": "Example one: “Er tritt ins Fettnäpfchen” – he puts his foot in it. How would you translate that into English, Luca?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_uebers_redensart"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "luca",
+      "text": "Wörtlich wäre es „he steps into the dripping pan“ – Unsinn. Sinngemäß heißt es „he puts his foot in it“ oder „to put one's foot in one's mouth“. Das Bild wechselt, der Sinn bleibt.",
+      "translation": "Literally it would be “he steps into the dripping pan” – nonsense. Sense-based it is “he puts his foot in it” or “to put one's foot in one's mouth”. The image changes, the sense stays.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_uebers_woertlich",
+        "g_uebers_sinngemaess",
+        "g_uebers_sinn",
+        "g_uebers_redensart"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "sophie",
+      "text": "In meiner Welt wäre das ein Albtraum. Wenn ein Medikament „Blutverdünner“ heißt, darf ich nicht „dünnes Blut“ daraus machen. Worttreue kann Leben retten.",
+      "translation": "In my world that would be a nightmare. If a medicine is called “blood thinner”, I must not turn it into “thin blood”. Literal fidelity can save lives.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_uebers_worttreue",
+        "g_uebers_treue"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Also ist wörtlich nicht immer falsch und frei nicht immer besser?",
+      "translation": "So literal is not always wrong and free is not always better?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_woertlich"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "sophie",
+      "text": "Genau. Bei Sicherheitshinweisen, Rechtstexten und medizinischen Anweisungen gilt: so wörtlich wie nötig, so frei wie möglich – und die Terminologie bleibt konsistent.",
+      "translation": "Exactly. With safety instructions, legal texts and medical directions the rule is: as literal as necessary, as free as possible – and the terminology remains consistent.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_uebers_woertlich",
+        "g_uebers_terminologie",
+        "g_uebers_spielraum"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "deniz",
+      "text": "Beispiel zwei, das Wortspiel. Im Italienischen gibt es „pesca“, das heißt sowohl „Pfirsich“ als auch „Fischerei“. Der Witz funktioniert nur mit dieser Doppelbedeutung.",
+      "translation": "Example two, the pun. In Italian “pesca” means both “peach” and “fishing”. The joke only works with this double meaning.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_uebers_wortspiel"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "luca",
+      "text": "Dann suche ich ein deutsches Wortspiel mit demselben Effekt – auch wenn der Witz ein anderer ist. Oder ich schreibe eine kleine Anmerkung. Manchmal erfinde ich ein neues Wort, einen Neologismus.",
+      "translation": "Then I look for a German pun with the same effect – even if the joke is a different one. Or I write a short note. Sometimes I invent a new word, a neologism.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_uebers_wortspiel",
+        "g_uebers_anmerkung",
+        "g_uebers_neologismus"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "deniz",
+      "text": "Und beim Dolmetschen? Ich würde im selben Moment eine Erklärung einschieben: „Sie spielen mit dem Wort für Pfirsich und Fischerei.“ Das Publikum lacht dann etwas später.",
+      "translation": "And when interpreting? I would insert an explanation at the same moment: “They are playing on the word for peach and fishing.” Then the audience laughs a little later.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_uebers_dolmetschen"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Beispiel drei: „Der Motor läuft rund.“ Wie machen Sie daraus einen technischen Satz, Sophie?",
+      "translation": "Example three: “Der Motor läuft rund.” How do you make a technical sentence out of that, Sophie?",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_uebers_terminologie"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "sophie",
+      "text": "Ich übersetze nicht das Bild, sondern die technische Aussage: „The engine runs smoothly.“ Die Metapher „rund“ wird zum Fachausdruck „smoothly“.",
+      "translation": "I do not translate the image but the technical statement: “The engine runs smoothly.” The metaphor “rund” becomes the technical term “smoothly”.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_uebers_metapher",
+        "g_uebers_terminologie"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "luca",
+      "text": "Und in einem Roman würde ich genau die Metapher retten. „Der Motor schnurrte wie eine Katze.“ Da geht es nicht um die Mechanik, sondern um den Klang und die Stimme des Erzählers.",
+      "translation": "And in a novel I would rescue precisely the metaphor. “The engine purred like a cat.” There it is not about mechanics but about the sound and the voice of the narrator.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_uebers_metapher",
+        "g_uebers_klang",
+        "g_uebers_stimme"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "deniz",
+      "text": "Der Kontext entscheidet also, was „Treue“ bedeutet. Dieselbe Wortfolge kann in einer Betriebsanleitung etwas anderes verlangen als in einem Gedicht.",
+      "translation": "So context decides what “fidelity” means. The same sequence of words can demand something different in an operating manual than in a poem.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_uebers_kontext",
+        "g_uebers_treue"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wörtlich oder sinngemäß? Fachtexte: Bedeutung und Terminologie exakt, Metaphern werden zu Fachausdrücken. Literatur: Klang, Bild und Stimme erhalten, Metaphern oft neu erfinden. Dolmetschen: Echtzeit, erklärende Zusätze möglich. Immer entscheidet der Kontext über den Spielraum.",
+      "translation": "Literal or sense-based? Technical texts: meaning and terminology exact, metaphors become technical terms. Literature: preserve sound, image and voice, often reinvent metaphors. Interpreting: real time, explanatory additions possible. Context always decides the latitude.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_uebers_woertlich",
+        "g_uebers_sinngemaess",
+        "g_uebers_kontext",
+        "g_uebers_spielraum",
+        "g_uebers_metapher"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum kann eine wörtliche Übersetzung in der Medizin Leben retten, in der Literatur aber schaden?",
+      "translation": "Why can a literal translation save lives in medicine but harm literature?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_uebers_woertlich"
+      ],
+      "answers": [
+        "In der Medizin muss die Bedeutung exakt und die Terminologie konsistent bleiben; in der Literatur zerstört Worttreue Klang, Bild und Stimme des Textes"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s027"
+    },
+    {
+      "type": "echo",
+      "speaker": "luca",
+      "text": "Der Kontext entscheidet, was Treue bedeutet.",
+      "translation": "Context decides what fidelity means.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_uebers_kontext",
+        "g_uebers_treue"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Sophie legt eine Broschüre auf den Tisch, die für den deutschen Markt lokalisiert wurde. Auf dem Cover prangt ein rotes Datum im amerikanischen Format. Deniz schmunzelt. Die Moderatorin bittet um Erklärung.",
+      "translation": "Sophie puts a brochure on the table that was localised for the German market. On the cover a red date glares in the American format. Deniz smiles. The moderator asks for an explanation.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_uebers_lokalisierung"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "sophie",
+      "text": "Das ist ein typischer Fehler bei der Lokalisierung. „03/04/2025“ heißt in den USA der 4. März, in Deutschland der 3. April. Ein Datum kann man nicht einfach kopieren.",
+      "translation": "That is a typical localisation mistake. “03/04/2025” means 4 March in the USA and 3 April in Germany. You cannot simply copy a date.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_uebers_lokalisierung",
+        "g_uebers_lokalisieren"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "deniz",
+      "text": "Und dasselbe gilt für Anreden. Ein englisches „you“ wird im Deutschen mal zu „du“, mal zu „Sie“. Ohne Kontext weiß man nicht, welche Beziehung gemeint ist.",
+      "translation": "And the same applies to forms of address. An English “you” becomes “du” or “Sie” in German. Without context one does not know which relationship is meant.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_uebers_kontext"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Das ist ein schönes Beispiel für etwas, das wir beim Übersetzen oft vergessen: Der Ausgangstext enthält Informationen, die gar nicht in Wörtern stehen.",
+      "translation": "That is a nice example of something we often forget in translation: the source text contains information that is not in the words at all.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_uebers_uebersetzen"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "luca",
+      "text": "Genau. Die Höflichkeit im Italienischen steckt in der Anrede und im Tonfall. Im Deutschen muss ich sie mit anderen Mitteln herstellen: mit einer Partikel, mit einem Konjunktiv, mit einer Nuance.",
+      "translation": "Exactly. Politeness in Italian lies in the form of address and the tone. In German I have to produce it by other means: with a particle, with a subjunctive, with a nuance.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_uebers_nuance",
+        "g_uebers_tonfall"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "sophie",
+      "text": "In der Terminologie ist das einfacher. Ein Begriff muss immer gleich übersetzt werden. Wenn „user“ einmal „Nutzer“ und einmal „Anwender“ heißt, stiftet das Verwirrung.",
+      "translation": "In terminology that is simpler. A term must always be translated the same way. If “user” is once “Nutzer” and once “Anwender”, that creates confusion.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_uebers_terminologie"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "deniz",
+      "text": "Dafür gibt es die Rückübersetzung als Kontrolle. Man übersetzt den Zieltext zurück in die Ausgangssprache und prüft, ob die Nachricht angekommen ist.",
+      "translation": "For that there is back-translation as a check. One translates the target text back into the source language and checks whether the message has arrived.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_uebers_rueckuebersetzung"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Und was ist mit der Lesbarkeit? Soll eine Übersetzung nicht einfach gut klingen, als wäre sie im Deutschen geschrieben?",
+      "translation": "And what about readability? Should a translation not simply sound good, as if it had been written in German?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_uebers_lesbarkeit"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "luca",
+      "text": "Das ist das Ideal. Aber wenn der Autor absichtlich fremd klingt, wenn er lange, verschachtelte Sätze baut, muss ich diese Fremdheit erhalten. Sonst wird aus einem schwierigen Roman ein glattes deutsches Buch.",
+      "translation": "That is the ideal. But if the author deliberately sounds foreign, if he builds long, nested sentences, I must preserve that foreignness. Otherwise a difficult novel becomes a smooth German book.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_uebers_lesbarkeit",
+        "g_uebers_stimme"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "deniz",
+      "text": "Und die Verständlichkeit? Bei einer Konferenz kann ich nicht jeden Satz mit einer Fußnote versehen. Ich muss in Sekunden entscheiden: Erkläre ich die Anspielung im Satz oder lasse ich sie weg?",
+      "translation": "And comprehensibility? At a conference I cannot furnish every sentence with a footnote. I have to decide in seconds: do I explain the allusion within the sentence or leave it out?",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_uebers_verstaendlichkeit",
+        "g_uebers_fussnote",
+        "g_uebers_anspielung"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "sophie",
+      "text": "Das ist der größte Unterschied zwischen Übersetzen und Dolmetschen: Der Übersetzer hat Zeit, der Dolmetscher hat Verantwortung im Augenblick.",
+      "translation": "That is the biggest difference between translating and interpreting: the translator has time, the interpreter has responsibility in the moment.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_uebers_uebersetzen",
+        "g_uebers_dolmetschen"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Und beide tragen Verantwortung. Nicht nur für den Text, sondern für den Leser, der ihm vertraut.",
+      "translation": "And both carry responsibility. Not only for the text but for the reader who trusts it.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_uebers_uebersetzer"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Lokalisierung umfasst Datum, Maße, Währung, Anrede, Bilder und Farben. Terminologie soll konsistent sein (Rückübersetzung als Kontrolle). Lesbarkeit ist nicht Glätte: Die Stimme des Autors und eine absichtliche Fremdheit dürfen bleiben. Verständlichkeit heißt nicht, alles zu vereinfachen.",
+      "translation": "Localisation covers dates, units, currency, forms of address, images and colours. Terminology should be consistent (back-translation as a check). Readability is not smoothness: the author's voice and deliberate foreignness may remain. Comprehensibility does not mean simplifying everything.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_uebers_lokalisierung",
+        "g_uebers_terminologie",
+        "g_uebers_rueckuebersetzung",
+        "g_uebers_lesbarkeit",
+        "g_uebers_verstaendlichkeit"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist die Rückübersetzung und wozu dient sie?",
+      "translation": "What is back-translation and what is it used for?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_uebers_rueckuebersetzung"
+      ],
+      "answers": [
+        "Den Zieltext zurück in die Ausgangssprache übersetzen, um zu prüfen, ob die Nachricht korrekt angekommen ist"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s042"
+    },
+    {
+      "type": "echo",
+      "speaker": "deniz",
+      "text": "Der Übersetzer hat Zeit, der Dolmetscher Verantwortung im Augenblick.",
+      "translation": "The translator has time, the interpreter has responsibility in the moment.",
+      "pause_after_ms": 2200,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_uebers_uebersetzer",
+        "g_uebers_dolmetscher"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Zum Abschluss bittet die Moderatorin jeden Gast, ein Lieblingsbeispiel mitzubringen. Luca hat ein Gedicht vorbereitet, Sophie einen Neologismus aus der Softwarewelt, Deniz einen Satz aus einer Rede. Das Publikum lacht und notiert.",
+      "translation": "Finally the moderator asks each guest to bring a favourite example. Luca has prepared a poem, Sophie a neologism from the software world, Deniz a sentence from a speech. The audience laughs and takes notes.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_uebers_nachdichtung",
+        "g_uebers_neologismus"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Luca, Sie haben ein Gedicht mitgebracht. Warum ist Lyrik besonders schwer?",
+      "translation": "Luca, you have brought a poem. Why is poetry particularly difficult?",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_uebers_uebersetzen"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "luca",
+      "text": "Weil im Gedicht Klang, Rhythmus und Sinn eine Einheit bilden. Ein Wort zu ändern kostet oft mehr als in einem Roman. Manchmal hilft nur eine Nachdichtung: Ich schreibe das Gedicht im Deutschen neu.",
+      "translation": "Because in a poem sound, rhythm and sense form a unity. Changing one word often costs more than in a novel. Sometimes only a creative adaptation helps: I rewrite the poem in German.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_uebers_klang",
+        "g_uebers_rhythmus",
+        "g_uebers_sinn",
+        "g_uebers_nachdichtung"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "sophie",
+      "text": "Mein Beispiel ist ein Neologismus aus der IT: „cloud“. Wörtlich „Wolke“. Aber in der Fachsprache bleibt es oft bei „Cloud“, weil alle sie so nennen. Manchmal siegt die Gewohnheit über die Worttreue.",
+      "translation": "My example is a neologism from IT: “cloud”. Literally “Wolke”. But in specialist language it often stays “Cloud” because everyone calls it that. Sometimes habit defeats literal fidelity.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_uebers_neologismus",
+        "g_uebers_woertlich",
+        "g_uebers_worttreue",
+        "g_uebers_terminologie"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "deniz",
+      "text": "Mein Beispiel ist ein Satz aus einer politischen Rede: „Wir stehen an einem Wendepunkt.“ Auf Englisch „turning point“ – das klingt harmlos. „Zeitenwende“ hätte die ganze Wucht des Originals.",
+      "translation": "My example is a sentence from a political speech: “Wir stehen an einem Wendepunkt.” In English “turning point” – that sounds harmless. “Zeitenwende” would have the full force of the original.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_uebers_uebersetzung",
+        "g_uebers_dolmetschen"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "luca",
+      "text": "Und hier sieht man auch den Mehrwert. Ein Übersetzer, der ein starkes Wort findet, bereichert die Zielsprache. Manche Lehnübersetzungen sind heute ganz selbstverständlich.",
+      "translation": "And here you also see the added value. A translator who finds a strong word enriches the target language. Some loan translations are completely self-evident today.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_uebers_mehrwert",
+        "g_uebers_lehnuebersetzung"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Ist aber jede Übersetzung ein Verlust? Oder kann sie dem Original sogar etwas hinzufügen?",
+      "translation": "But is every translation a loss? Or can it even add something to the original?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_uebers_verlust"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "luca",
+      "text": "Beides. Etwas geht verloren – eine Klangfarbe, eine Anspielung, ein Rhythmus. Und etwas entsteht: Der Text bekommt ein zweites Leben in einer anderen Sprache. Ich nenne das keinen Verrat.",
+      "translation": "Both. Something is lost – a timbre, an allusion, a rhythm. And something arises: the text gets a second life in another language. I do not call that betrayal.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_uebers_verlust",
+        "g_uebers_anspielung",
+        "g_uebers_rhythmus",
+        "g_uebers_uebersetzer"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "sophie",
+      "text": "Und für die Technik gilt: Jede Übersetzung muss funktionieren. Der Nutzer soll die Maschine bedienen können, ohne über die Sprache nachzudenken.",
+      "translation": "And for technology the rule is: every translation must work. The user should be able to operate the machine without thinking about the language.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_uebers_uebersetzung",
+        "g_uebers_terminologie"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "deniz",
+      "text": "Und beim Dolmetschen ist das Ziel nicht Perfektion, sondern Verständigung. Ein kleiner Fehler, den der Zuhörer bemerkt, ist weniger schlimm als eine große Pause.",
+      "translation": "And when interpreting the goal is not perfection but communication. A small error the listener notices is less bad than a long pause.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_uebers_dolmetschen"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Was empfehlen Sie jemandem, der selbst mit dem Übersetzen beginnt?",
+      "translation": "What do you recommend to someone who is starting to translate themselves?",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_uebers_uebersetzen"
+      ],
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "luca",
+      "text": "Lesen Sie den Text laut. Hören Sie die Stimme des Autors. Fragen Sie bei jedem Satz: Was will dieser Satz tun – informieren, berühren, provozieren? Danach wählen Sie den Tonfall.",
+      "translation": "Read the text aloud. Listen to the author's voice. Ask of every sentence: what does this sentence want to do – inform, move, provoke? Then choose the tone.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_uebers_stimme",
+        "g_uebers_tonfall"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "line",
+      "speaker": "sophie",
+      "text": "Und bauen Sie ein Glossar. Konsistenz ist wichtiger als Eleganz. Ein guter Terminus ist ein Versprechen, das Sie dem Leser geben.",
+      "translation": "And build a glossary. Consistency is more important than elegance. A good term is a promise you make to the reader.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_uebers_terminologie"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "line",
+      "speaker": "deniz",
+      "text": "Und üben Sie die Rückübersetzung. Wer seinen eigenen Text zurückübersetzt, merkt sofort, wo die Bedeutung verloren gegangen ist.",
+      "translation": "And practise back-translation. Whoever back-translates their own text notices immediately where the meaning has been lost.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_uebers_rueckuebersetzung"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Ein schönes Schlusswort. „Traduttore, traditore“ – vielleicht ist der Übersetzer kein Verräter, sondern ein Brückenbauer, der auf beiden Ufern steht.",
+      "translation": "A nice closing word. “Traduttore, traditore” – perhaps the translator is not a traitor but a bridge-builder standing on both banks.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_uebers_uebersetzer"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "luca",
+      "text": "Und wer auf beiden Ufern steht, sieht mehr als der, der nur eines kennt. Das ist der Mehrwert der Übersetzung: Sie öffnet einen Blick, den die eigene Sprache allein nicht hätte.",
+      "translation": "And whoever stands on both banks sees more than someone who knows only one. That is the added value of translation: it opens a view that one's own language alone would not have.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_uebers_mehrwert",
+        "g_uebers_uebersetzung"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Übersetzen und Unübersetzbares: Übersetzung, übersetzen, Übersetzer, Dolmetschen, Dolmetscher, Unübersetzbarkeit, unübersetzbar, Äquivalenz, äquivalent, wörtlich, Worttreue, sinngemäß, Sinn, Nuance, Klang, Wortspiel, Redewendung, Metapher, Anspielung, Kulturspezifik, Kontext, Fußnote, Anmerkung, Neologismus, Lehnübersetzung, Spielraum, Treue, treu, Verlust, Mehrwert, Nachdichtung, Rhythmus, Tonfall, Stimme, Lesbarkeit, Verständlichkeit, Rückübersetzung, Terminologie, Lokalisierung, lokalisieren.",
+      "translation": "Word field translation and the untranslatable: translation, to translate, translator, interpreting, interpreter, untranslatability, untranslatable, equivalence, equivalent, literal, literal fidelity, sense-based, sense, nuance, sound, pun, idiom, metaphor, allusion, cultural specificity, context, footnote, note, neologism, loan translation, latitude, fidelity, faithful, loss, added value, creative adaptation, rhythm, tone, voice, readability, comprehensibility, back-translation, terminology, localisation, to localise.",
+      "pause_after_ms": 1050,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_uebers_uebersetzung",
+        "g_uebers_uebersetzen"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Das Symposium endet mit langem Applaus. Die Gäste bleiben noch im Foyer stehen und blättern in zweisprachigen Ausgaben. Irgendwo lacht jemand über eine gelungene Fußnote. Übersetzen, das wird heute klar, ist kein Verrat – es ist eine Einladung, die Welt ein zweites Mal zu lesen.",
+      "translation": "The symposium ends with long applause. The guests linger in the foyer leafing through bilingual editions. Somewhere someone laughs at a successful footnote. Translating, it becomes clear today, is not betrayal – it is an invitation to read the world a second time.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_uebers_uebersetzen",
+        "g_uebers_fussnote"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was versteht Luca unter dem „Mehrwert“ der Übersetzung?",
+      "translation": "What does Luca understand by the “added value” of translation?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_uebers_mehrwert"
+      ],
+      "answers": [
+        "Der Text bekommt ein zweites Leben in einer anderen Sprache; die Übersetzung öffnet einen Blick, den die eigene Sprache allein nicht hätte"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s062"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Unterschiede zwischen Übersetzen und Dolmetschen werden genannt?",
+      "translation": "Which three differences between translating and interpreting are named?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_uebers_dolmetschen"
+      ],
+      "answers": [
+        "Zeit vs. Echtzeit; Fußnoten/Anmerkungen möglich vs. keine; der Übersetzer hat Zeit, der Dolmetscher Verantwortung im Augenblick"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s063"
+    },
+    {
+      "type": "echo",
+      "speaker": "luca",
+      "text": "Der Übersetzer ist kein Verräter, sondern ein Brückenbauer.",
+      "translation": "The translator is not a traitor but a bridge-builder.",
+      "pause_after_ms": 2000,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_uebers_uebersetzer"
+      ],
+      "id": "s064"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wörtlich wäre es Unsinn, sinngemäß ergibt es Sinn.",
+      "translation": "Repeat: Literally it would be nonsense, sense-based it makes sense.",
+      "pause_after_ms": 2000,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s065"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: So wörtlich wie nötig, so frei wie möglich.",
+      "translation": "Repeat: As literal as necessary, as free as possible.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s066"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Der Kontext entscheidet, was Treue bedeutet.",
+      "translation": "Repeat: Context decides what fidelity means.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s067"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Eine Rückübersetzung zeigt, ob die Nachricht angekommen ist.",
+      "translation": "Repeat: A back-translation shows whether the message has arrived.",
+      "pause_after_ms": 2200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s068"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: A good translation sounds as if the text had been written in German.",
+      "translation": "Say: A good translation sounds as if the text had been written in German.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Eine gute Übersetzung klingt, als wäre der Text auf Deutsch geschrieben worden"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s069"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Too much literal fidelity destroys the sound of the original.",
+      "translation": "Say: Too much literal fidelity destroys the sound of the original.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Zu viel Worttreue zerstört den Klang des Originals"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s070"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Every translation brings a small loss with it.",
+      "translation": "Say: Every translation brings a small loss with it.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Jede Übersetzung bringt einen kleinen Verlust mit sich"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s071"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Localisation also includes the date format.",
+      "translation": "Say: Localisation also includes the date format.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Zur Lokalisierung gehört auch das Datumsformat"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s072"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Übersetzung",
+      "translation": "translation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_uebersetzung"
+      ],
+      "id": "s073"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "übersetzen",
+      "translation": "to translate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_uebersetzen"
+      ],
+      "id": "s074"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Übersetzer",
+      "translation": "translator",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_uebersetzer"
+      ],
+      "id": "s075"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Dolmetschen",
+      "translation": "interpreting",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_dolmetschen"
+      ],
+      "id": "s076"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Dolmetscher",
+      "translation": "interpreter",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_dolmetscher"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Unübersetzbarkeit",
+      "translation": "untranslatability",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_unuebersetzbarkeit"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "unübersetzbar",
+      "translation": "untranslatable",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_unuebersetzbar"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Äquivalenz",
+      "translation": "equivalence",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_aequivalenz"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "äquivalent",
+      "translation": "equivalent",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_aequivalent"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "wörtlich",
+      "translation": "literal",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_woertlich"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Worttreue",
+      "translation": "literal fidelity",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_worttreue"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "sinngemäß",
+      "translation": "sense-based / free",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_sinngemaess"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Sinn",
+      "translation": "sense / meaning",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_sinn"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Nuance",
+      "translation": "nuance",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_nuance"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Klang",
+      "translation": "sound",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_klang"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Wortspiel",
+      "translation": "pun / wordplay",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_wortspiel"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Redewendung",
+      "translation": "idiom",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_redensart"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Metapher",
+      "translation": "metaphor",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_metapher"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Anspielung",
+      "translation": "allusion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_anspielung"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Kulturspezifik",
+      "translation": "cultural specificity",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_kulturspezifik"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Kontext",
+      "translation": "context",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_kontext"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Fußnote",
+      "translation": "footnote",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_fussnote"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Anmerkung",
+      "translation": "note / annotation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_anmerkung"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Neologismus",
+      "translation": "neologism",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_neologismus"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Lehnübersetzung",
+      "translation": "loan translation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_lehnuebersetzung"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Spielraum",
+      "translation": "scope / latitude",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_spielraum"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Treue",
+      "translation": "fidelity",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_treue"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "treu",
+      "translation": "faithful",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_treu"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Verlust",
+      "translation": "loss",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_verlust"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Mehrwert",
+      "translation": "added value",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_mehrwert"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Nachdichtung",
+      "translation": "creative adaptation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_nachdichtung"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Rhythmus",
+      "translation": "rhythm",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_rhythmus"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Tonfall",
+      "translation": "tone",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_tonfall"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Stimme",
+      "translation": "voice",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_stimme"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Lesbarkeit",
+      "translation": "readability",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_lesbarkeit"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verständlichkeit",
+      "translation": "comprehensibility",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_verstaendlichkeit"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Rückübersetzung",
+      "translation": "back-translation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_rueckuebersetzung"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Terminologie",
+      "translation": "terminology",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_terminologie"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Lokalisierung",
+      "translation": "localisation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_lokalisierung"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "lokalisieren",
+      "translation": "to localise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_uebers_lokalisieren"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie über Unübersetzbarkeit und Äquivalenz diskutieren, wörtliche und sinngemäße Übersetzungen abwägen und die Stimme eines Textes bewahren.",
+      "translation": "Well done. Now you can discuss untranslatability and equivalence, weigh literal against sense-based translations and preserve a text's voice.",
+      "pause_after_ms": 900,
+      "id": "s113"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Unübersetzbarkeit und Äquivalenz zu diskutieren, wörtliche und sinngemäße Lösungen zu vergleichen, Wortspiele und Kulturbezüge zu erklären, den Spielraum zwischen Treue und Freiheit zu beschreiben und die Werkzeuge der Übersetzer – Fußnote, Lehnübersetzung, Terminologie, Rückübersetzung und Lokalisierung – zu benennen. Bis zum nächsten Mal!",
+      "translation": "Today we learned: to discuss untranslatability and equivalence, compare literal and sense-based solutions, explain puns and cultural references, describe the latitude between fidelity and freedom and name translators' tools – footnote, loan translation, terminology, back-translation and localisation. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s114"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_uebers_uebersetzung",
+      "de": "die Übersetzung",
+      "en": "translation",
+      "pos": "noun",
+      "example_de": "Eine gute Übersetzung klingt, als wäre der Text auf Deutsch geschrieben worden.",
+      "example_en": "A good translation sounds as if the text had been written in German."
+    },
+    {
+      "id": "g_uebers_uebersetzen",
+      "de": "übersetzen",
+      "en": "to translate",
+      "pos": "verb",
+      "example_de": "Sie übersetzt Romane aus dem Italienischen ins Deutsche.",
+      "example_en": "She translates novels from Italian into German."
+    },
+    {
+      "id": "g_uebers_uebersetzer",
+      "de": "der Übersetzer",
+      "en": "translator",
+      "pos": "noun",
+      "example_de": "Der Übersetzer muss den Ton des Autors treffen.",
+      "example_en": "The translator has to capture the author's tone."
+    },
+    {
+      "id": "g_uebers_dolmetschen",
+      "de": "das Dolmetschen",
+      "en": "interpreting",
+      "pos": "noun",
+      "example_de": "Beim Dolmetschen hat man nur wenige Sekunden Zeit.",
+      "example_en": "With interpreting one has only a few seconds."
+    },
+    {
+      "id": "g_uebers_dolmetscher",
+      "de": "der Dolmetscher",
+      "en": "interpreter",
+      "pos": "noun",
+      "example_de": "Der Dolmetscher flüsterte die Übersetzung ins Ohr.",
+      "example_en": "The interpreter whispered the translation into the ear."
+    },
+    {
+      "id": "g_uebers_unuebersetzbarkeit",
+      "de": "die Unübersetzbarkeit",
+      "en": "untranslatability",
+      "pos": "noun",
+      "example_de": "Die Unübersetzbarkeit von Witzen ist ein Lieblingsthema der Fachwelt.",
+      "example_en": "The untranslatability of jokes is a favourite topic of experts."
+    },
+    {
+      "id": "g_uebers_unuebersetzbar",
+      "de": "unübersetzbar",
+      "en": "untranslatable",
+      "pos": "adjective",
+      "example_de": "Manche Wörter gelten als unübersetzbar – doch ganz stimmt das nicht.",
+      "example_en": "Some words are considered untranslatable – but that is not entirely true."
+    },
+    {
+      "id": "g_uebers_aequivalenz",
+      "de": "die Äquivalenz",
+      "en": "equivalence",
+      "pos": "noun",
+      "example_de": "Die Äquivalenz von Original und Übersetzung bleibt ein Ideal.",
+      "example_en": "The equivalence of original and translation remains an ideal."
+    },
+    {
+      "id": "g_uebers_aequivalent",
+      "de": "äquivalent",
+      "en": "equivalent",
+      "pos": "adjective",
+      "example_de": "Gesucht ist ein äquivalenter Ausdruck, nicht ein gleiches Wort.",
+      "example_en": "We are looking for an equivalent expression, not an identical word."
+    },
+    {
+      "id": "g_uebers_woertlich",
+      "de": "wörtlich",
+      "en": "literal",
+      "pos": "adjective",
+      "example_de": "Eine wörtliche Übersetzung klingt oft holprig.",
+      "example_en": "A literal translation often sounds clumsy."
+    },
+    {
+      "id": "g_uebers_worttreue",
+      "de": "die Worttreue",
+      "en": "literal fidelity",
+      "pos": "noun",
+      "example_de": "Zu viel Worttreue zerstört den Klang des Originals.",
+      "example_en": "Too much literal fidelity destroys the original's sound."
+    },
+    {
+      "id": "g_uebers_sinngemaess",
+      "de": "sinngemäß",
+      "en": "sense-based / free",
+      "pos": "adjective",
+      "example_de": "Sie übertrug den Witz sinngemäß statt wörtlich.",
+      "example_en": "She rendered the joke sense-based rather than literally."
+    },
+    {
+      "id": "g_uebers_sinn",
+      "de": "der Sinn",
+      "en": "sense / meaning",
+      "pos": "noun",
+      "example_de": "Der Sinn muss erhalten bleiben, auch wenn die Form wechselt.",
+      "example_en": "The sense must be preserved even when the form changes."
+    },
+    {
+      "id": "g_uebers_nuance",
+      "de": "die Nuance",
+      "en": "nuance",
+      "pos": "noun",
+      "example_de": "Im Französischen steckt in dem Wort eine Nuance, die im Deutschen fehlt.",
+      "example_en": "In French the word carries a nuance that is missing in German."
+    },
+    {
+      "id": "g_uebers_klang",
+      "de": "der Klang",
+      "en": "sound",
+      "pos": "noun",
+      "example_de": "Der Klang der Stimme des Autors muss in der Übersetzung hörbar sein.",
+      "example_en": "The sound of the author's voice must be audible in the translation."
+    },
+    {
+      "id": "g_uebers_wortspiel",
+      "de": "das Wortspiel",
+      "en": "pun / wordplay",
+      "pos": "noun",
+      "example_de": "Ein Wortspiel lässt sich selten eins zu eins übertragen.",
+      "example_en": "A pun can rarely be transferred one-to-one."
+    },
+    {
+      "id": "g_uebers_redensart",
+      "de": "die Redewendung",
+      "en": "idiom",
+      "pos": "noun",
+      "example_de": "Die Redewendung „Ins Fettnäpfchen treten“ hat kein englisches Bild.",
+      "example_en": "The idiom “to put one's foot in it” has no English image."
+    },
+    {
+      "id": "g_uebers_metapher",
+      "de": "die Metapher",
+      "en": "metaphor",
+      "pos": "noun",
+      "example_de": "Eine Metapher zu übersetzen heißt, ein neues Bild zu finden.",
+      "example_en": "Translating a metaphor means finding a new image."
+    },
+    {
+      "id": "g_uebers_anspielung",
+      "de": "die Anspielung",
+      "en": "allusion",
+      "pos": "noun",
+      "example_de": "Die Anspielung auf Goethes Faust verstand das Publikum sofort.",
+      "example_en": "The audience understood the allusion to Goethe's Faust immediately."
+    },
+    {
+      "id": "g_uebers_kulturspezifik",
+      "de": "die Kulturspezifik",
+      "en": "cultural specificity",
+      "pos": "noun",
+      "example_de": "Kulturspezifik zeigt sich oft erst beim Übersetzen.",
+      "example_en": "Cultural specificity often only becomes visible in translation."
+    },
+    {
+      "id": "g_uebers_kontext",
+      "de": "der Kontext",
+      "en": "context",
+      "pos": "noun",
+      "example_de": "Der Kontext entscheidet, ob ein Name übersetzt wird oder nicht.",
+      "example_en": "Context decides whether a name is translated or not."
+    },
+    {
+      "id": "g_uebers_fussnote",
+      "de": "die Fußnote",
+      "en": "footnote",
+      "pos": "noun",
+      "example_de": "Die Übersetzerin erklärte das Wortspiel in einer Fußnote.",
+      "example_en": "The translator explained the pun in a footnote."
+    },
+    {
+      "id": "g_uebers_anmerkung",
+      "de": "die Anmerkung",
+      "en": "note / annotation",
+      "pos": "noun",
+      "example_de": "Ohne Anmerkung wäre die Anspielung unverständlich geblieben.",
+      "example_en": "Without a note the allusion would have remained incomprehensible."
+    },
+    {
+      "id": "g_uebers_neologismus",
+      "de": "der Neologismus",
+      "en": "neologism",
+      "pos": "noun",
+      "example_de": "Für das neue Phänomen erfand sie einen Neologismus.",
+      "example_en": "For the new phenomenon she coined a neologism."
+    },
+    {
+      "id": "g_uebers_lehnuebersetzung",
+      "de": "die Lehnübersetzung",
+      "en": "loan translation",
+      "pos": "noun",
+      "example_de": "„Wolkenkratzer“ ist eine Lehnübersetzung von „skyscraper“.",
+      "example_en": "“Wolkenkratzer” is a loan translation of “skyscraper”."
+    },
+    {
+      "id": "g_uebers_spielraum",
+      "de": "der Spielraum",
+      "en": "scope / latitude",
+      "pos": "noun",
+      "example_de": "Der Übersetzer hat bei einem Gedicht mehr Spielraum als bei einem Vertrag.",
+      "example_en": "The translator has more latitude with a poem than with a contract."
+    },
+    {
+      "id": "g_uebers_treue",
+      "de": "die Treue",
+      "en": "fidelity",
+      "pos": "noun",
+      "example_de": "Treue zum Text heißt nicht, jedes Wort zu kleben.",
+      "example_en": "Fidelity to the text does not mean gluing every word."
+    },
+    {
+      "id": "g_uebers_treu",
+      "de": "treu",
+      "en": "faithful",
+      "pos": "adjective",
+      "example_de": "Die Übersetzung blieb dem Ton treu, veränderte aber das Versmaß.",
+      "example_en": "The translation remained faithful to the tone but changed the metre."
+    },
+    {
+      "id": "g_uebers_verlust",
+      "de": "der Verlust",
+      "en": "loss",
+      "pos": "noun",
+      "example_de": "Jede Übersetzung bringt einen kleinen Verlust mit sich.",
+      "example_en": "Every translation brings a small loss with it."
+    },
+    {
+      "id": "g_uebers_mehrwert",
+      "de": "der Mehrwert",
+      "en": "added value",
+      "pos": "noun",
+      "example_de": "Manchmal entsteht in der Übersetzung ein Mehrwert, der das Original bereichert.",
+      "example_en": "Sometimes an added value arises in the translation that enriches the original."
+    },
+    {
+      "id": "g_uebers_nachdichtung",
+      "de": "die Nachdichtung",
+      "en": "creative adaptation",
+      "pos": "noun",
+      "example_de": "Für die Bühne entstand eine Nachdichtung mit modernem Rhythmus.",
+      "example_en": "For the stage a creative adaptation with a modern rhythm was created."
+    },
+    {
+      "id": "g_uebers_rhythmus",
+      "de": "der Rhythmus",
+      "en": "rhythm",
+      "pos": "noun",
+      "example_de": "Der Rhythmus der Sätze trägt die Spannung des Textes.",
+      "example_en": "The rhythm of the sentences carries the suspense of the text."
+    },
+    {
+      "id": "g_uebers_tonfall",
+      "de": "der Tonfall",
+      "en": "tone",
+      "pos": "noun",
+      "example_de": "Sie traf den leisen, ironischen Tonfall des Autors genau.",
+      "example_en": "She captured the author's quiet, ironic tone exactly."
+    },
+    {
+      "id": "g_uebers_stimme",
+      "de": "die Stimme",
+      "en": "voice",
+      "pos": "noun",
+      "example_de": "Der Leser soll die Stimme des Erzählers wiedererkennen.",
+      "example_en": "The reader should recognise the narrator's voice again."
+    },
+    {
+      "id": "g_uebers_lesbarkeit",
+      "de": "die Lesbarkeit",
+      "en": "readability",
+      "pos": "noun",
+      "example_de": "Lesbarkeit ist kein Gegensatz zur Treue.",
+      "example_en": "Readability is not the opposite of fidelity."
+    },
+    {
+      "id": "g_uebers_verstaendlichkeit",
+      "de": "die Verständlichkeit",
+      "en": "comprehensibility",
+      "pos": "noun",
+      "example_de": "Verständlichkeit gewinnt, wenn man die Leser nicht mit Fußnoten überhäuft.",
+      "example_en": "Comprehensibility improves when you do not overwhelm readers with footnotes."
+    },
+    {
+      "id": "g_uebers_rueckuebersetzung",
+      "de": "die Rückübersetzung",
+      "en": "back-translation",
+      "pos": "noun",
+      "example_de": "Eine Rückübersetzung zeigt, ob die Nachricht angekommen ist.",
+      "example_en": "A back-translation shows whether the message has arrived."
+    },
+    {
+      "id": "g_uebers_terminologie",
+      "de": "die Terminologie",
+      "en": "terminology",
+      "pos": "noun",
+      "example_de": "In der Technik muss die Terminologie konsistent bleiben.",
+      "example_en": "In technical fields the terminology must remain consistent."
+    },
+    {
+      "id": "g_uebers_lokalisierung",
+      "de": "die Lokalisierung",
+      "en": "localisation",
+      "pos": "noun",
+      "example_de": "Zur Lokalisierung gehört auch das Datumsformat.",
+      "example_en": "Localisation also includes the date format."
+    },
+    {
+      "id": "g_uebers_lokalisieren",
+      "de": "lokalisieren",
+      "en": "to localise",
+      "pos": "verb",
+      "example_de": "Sie lokalisieren die Software für den deutschen Markt.",
+      "example_en": "They localise the software for the German market."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1320,
+    "version": 1
+  }
+}

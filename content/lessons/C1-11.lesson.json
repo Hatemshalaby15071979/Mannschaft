@@ -1,0 +1,1668 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C1-11",
+  "level": "C1",
+  "title": {
+    "de": "Wirtschaft und Globalisierung",
+    "en": "Economy and globalisation"
+  },
+  "minutes": 22,
+  "scene": {
+    "setting_de": "Hamburg, Logistikzentrum am Hafen. Auf der Bühne einer Fachkonferenz diskutieren Amira Yilmaz, Leiterin der globalen Lieferkette bei Nordhafen AG, Prof. Dr. Jonas Reiter, Wirtschaftswissenschaftler, Vera Korn, Gewerkschaftssekretärin, und Milan Petrov, Vorstandsvorsitzender der Nordhafen AG. Das Thema: Welthandel zwischen Wachstum, Klimaschutz und sozialer Verantwortung.",
+    "setting_en": "Hamburg, logistics centre at the port. On the stage of a trade conference Amira Yilmaz, head of the global supply chain at Nordhafen AG, Prof Dr Jonas Reiter, economist, Vera Korn, trade union secretary, and Milan Petrov, CEO of Nordhafen AG, are debating. The topic: world trade between growth, climate protection and social responsibility.",
+    "register": "economic-political",
+    "can_do_de": "Ich kann wirtschaftliche Zusammenhänge erklären, Vor- und Nachteile der Globalisierung abwägen, Forderungen an Unternehmen begründen und Lösungen für Lieferketten formulieren.",
+    "can_do_en": "I can explain economic connections, weigh up advantages and disadvantages of globalisation, justify demands on companies and formulate solutions for supply chains.",
+    "situation_tags": [
+      "economy",
+      "globalisation",
+      "sustainability",
+      "debate"
+    ],
+    "grammar_focus": [
+      "konjunktiv-zwei",
+      "passiv",
+      "nominalisierung",
+      "konnektoren"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "moderator",
+      "voice": "de_narrator_m",
+      "lang": "de"
+    },
+    {
+      "role": "amira",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "jonas",
+      "voice": "de_older_m",
+      "lang": "de"
+    },
+    {
+      "role": "vera",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "milan",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Hamburg, ein modernes Logistikzentrum am Hafen. Durch die Fenster sieht man Kräne und Container. Auf der Bühne einer Fachkonferenz sitzen vier Gäste. Amira Yilmaz, Leiterin der globalen Lieferkette, beginnt mit einem Beispiel.",
+      "translation": "Hamburg, a modern logistics centre at the port. Through the windows one can see cranes and containers. Four guests sit on the stage of a trade conference. Amira Yilmaz, head of the global supply chain, begins with an example.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_globalisierung",
+        "g_wirt_logistik",
+        "g_wirt_container"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "amira",
+      "text": "Ein einziges Frachtschiff transportiert bis zu 24.000 Container. Jeder Container enthält Teile für Produkte, die in Europa verkauft werden.",
+      "translation": "A single cargo ship transports up to 24,000 containers. Each container holds parts for products that are sold in Europe.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_wirt_frachtschiff",
+        "g_wirt_container"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Und genau das ist die Kernfrage der Globalisierung: Wir haben effiziente Lieferketten, aber wir haben auch neue Abhängigkeiten geschaffen.",
+      "translation": "And that is precisely the core question of globalisation: we have efficient supply chains, but we have also created new dependencies.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_wirt_globalisierung",
+        "g_wirt_lieferkette"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "milan",
+      "text": "Abhängigkeiten sind nicht per se schlecht. Der Welthandel hat in den letzten dreißig Jahren Millionen Menschen aus Armut geholt. Unsere Firma verkauft Waren in 42 Länder.",
+      "translation": "Dependencies are not bad per se. World trade has lifted millions of people out of poverty over the last thirty years. Our company sells goods in 42 countries.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_wirt_welthandel",
+        "g_wirt_export"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "vera",
+      "text": "Das stimmt. Aber wir müssen auch fragen, zu welchen Bedingungen produziert wird. In manchen Zulieferbetrieben gibt es keine Gewerkschaft und keinen Tarifvertrag.",
+      "translation": "That is true. But we must also ask under what conditions production takes place. In some supplier factories there is no trade union and no collective agreement.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_wirt_gewerkschaft",
+        "g_wirt_tarifvertrag"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "amira",
+      "text": "Deshalb prüfen wir unsere Lieferanten regelmäßig. Aber ehrlich gesagt: Wir kontrollieren die direkten Partner, nicht immer deren Zulieferer.",
+      "translation": "That is why we audit our suppliers regularly. But honestly: we monitor the direct partners, not always their suppliers.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_wirt_sorgfaltspflicht",
+        "g_wirt_lieferkette"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Und genau dort entstehen Risiken. Ein Zoll, ein Streik oder ein Unwetter an einer einzigen Stelle kann die ganze Kette stoppen.",
+      "translation": "And that is exactly where risks arise. A customs duty, a strike or a storm at a single point can stop the whole chain.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_wirt_zoll",
+        "g_wirt_lieferkette"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "milan",
+      "text": "Deshalb investieren wir in Lager und in mehrere Standorte. Wer nur auf den billigsten Standort setzt, verliert bei der nächsten Krise.",
+      "translation": "That is why we are investing in warehouses and several locations. Whoever relies only on the cheapest site loses in the next crisis.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_wirt_investieren",
+        "g_wirt_standort",
+        "g_wirt_investition"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "vera",
+      "text": "Aber Investitionen in Maschinen allein schaffen keine sicheren Arbeitsplätze. Die Beschäftigten brauchen Tarifverträge, faire Löhne und Qualifizierung.",
+      "translation": "But investment in machines alone does not create secure jobs. Employees need collective agreements, fair wages and training.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_wirt_arbeitsplatz",
+        "g_wirt_lohn",
+        "g_wirt_tarifvertrag"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "line",
+      "speaker": "amira",
+      "text": "Da stimme ich zu. Bei uns im Hafen hängen 6.000 Arbeitsplätze direkt am Welthandel. Jeder Zollstreit trifft zuerst die Beschäftigten.",
+      "translation": "I agree with that. In our port 6,000 jobs depend directly on world trade. Every tariff dispute hits employees first.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_wirt_arbeitsplatz",
+        "g_wirt_welthandel",
+        "g_wirt_zoll"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Frau Yilmaz, Sie haben gerade das Wort Abhängigkeit benutzt. Ist das nicht eine Schwäche des Exports?",
+      "translation": "Ms Yilmaz, you just used the word dependency. Is that not a weakness of export?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_export"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "line",
+      "speaker": "amira",
+      "text": "Es ist eine Ambivalenz. Export bringt Umsatz und Wohlstand. Import bringt günstige Rohstoffe. Aber beides macht uns verletzlich.",
+      "translation": "It is an ambivalence. Export brings turnover and prosperity. Import brings cheap raw materials. But both make us vulnerable.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_wirt_umsatz",
+        "g_wirt_import",
+        "g_wirt_rohstoff"
+      ],
+      "id": "s012"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Globalisierung: Wachstum des Welthandels, internationaler Wettbewerb, Spezialisierung, Investitionen und neue Märkte – aber auch Abhängigkeiten, Zolldruck, Standortkonkurrenz und soziale Folgen. Argumentieren Sie mit Vorteil UND Risiko.",
+      "translation": "Globalisation: growth of world trade, international competition, specialisation, investment and new markets – but also dependencies, tariff pressure, competition between locations and social consequences. Argue with advantage AND risk.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_wirt_globalisierung",
+        "g_wirt_wettbewerb"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Vorteile der Globalisierung nennt Milan Petrov?",
+      "translation": "Which advantages of globalisation does Milan Petrov name?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_wirt_globalisierung"
+      ],
+      "answers": [
+        "Welthandel hat Millionen Menschen aus Armut geholt; Export bringt Umsatz und Wohlstand; günstige Importe"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s014"
+    },
+    {
+      "type": "echo",
+      "speaker": "jonas",
+      "text": "Wir haben effiziente Lieferketten, aber wir haben auch neue Abhängigkeiten geschaffen.",
+      "translation": "We have efficient supply chains, but we have also created new dependencies.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_wirt_lieferkette"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Der Moderator wechselt das Thema: Zölle und neue Regeln. Milan Petrov hält ein Papier mit einem Handelsabkommen in der Hand. Vera Korn schüttelt den Kopf.",
+      "translation": "The moderator changes the topic: tariffs and new rules. Milan Petrov holds a paper with a trade agreement in his hand. Vera Korn shakes her head.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_wirt_zoll",
+        "g_wirt_handelsabkommen"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Wir erleben weltweit eine Rückkehr des Protektionismus. Neue Zölle, Subventionen für heimische Unternehmen und lokale Standards.",
+      "translation": "We are seeing a worldwide return of protectionism. New tariffs, subsidies for domestic companies and local standards.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_wirt_protektionismus",
+        "g_wirt_subvention",
+        "g_wirt_standard"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "milan",
+      "text": "Und das ist Gift für unsere Häfen. Wenn jeder Staat seinen Markt abschirmt, verlieren alle. Meine Forderung ist klar: Zölle runter, Handelsabkommen ausbauen, Bürokratie abbauen.",
+      "translation": "And that is poison for our ports. If every state shields its market, everyone loses. My demand is clear: lower tariffs, expand trade agreements, cut bureaucracy.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_wirt_zoll",
+        "g_wirt_handelsabkommen"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "vera",
+      "text": "Aber nicht jede Regulierung ist Bürokratie. Die Sorgfaltspflicht in der Lieferkette hat Menschenrechte in Fabriken geschützt. Wer sie abschafft, schützt nicht den Handel, sondern die Ausbeutung.",
+      "translation": "But not every regulation is bureaucracy. Due diligence in the supply chain has protected human rights in factories. Whoever abolishes it protects not trade but exploitation.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_wirt_sorgfaltspflicht",
+        "g_wirt_regulierung"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "milan",
+      "text": "Frau Korn, ich bin nicht gegen Menschenrechte. Aber die deutschen Regeln gelten nur für deutsche Firmen. Die Konkurrenz in Asien hat dieselben Pflichten nicht.",
+      "translation": "Ms Korn, I am not against human rights. But German rules apply only to German companies. Competitors in Asia do not have the same obligations.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_wirt_konkurrenz",
+        "g_wirt_regulierung"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Das ist ein echtes Problem. Deshalb brauchen wir internationale Standards. Ein nationales Gesetz allein verschiebt die Produktion, ohne das Verhalten zu ändern.",
+      "translation": "That is a real problem. That is why we need international standards. A national law alone shifts production without changing behaviour.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_wirt_standard",
+        "g_wirt_regulierung"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "vera",
+      "text": "Und genau dafür braucht es eine starke Gewerkschaft und faire Tarifverträge – auch in den Herkunftsländern. Das geht nur mit Transparenz entlang der ganzen Kette.",
+      "translation": "And that is precisely why a strong trade union and fair collective agreements are needed – also in the countries of origin. That only works with transparency along the whole chain.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_wirt_gewerkschaft",
+        "g_wirt_tarifvertrag",
+        "g_wirt_transparenz"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "amira",
+      "text": "Wir haben damit angefangen, alle direkten Zulieferer zu veröffentlichen. Bei indirekten Partnern fehlen uns Daten, und genau dort sitzen die größten Risiken.",
+      "translation": "We have begun publishing all direct suppliers. For indirect partners we lack data, and that is exactly where the biggest risks lie.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_wirt_transparenz",
+        "g_wirt_lieferkette"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "milan",
+      "text": "Und jede neue Prüfung kostet Zeit und Geld. Wir konkurrieren mit Häfen, die schneller und billiger sind. Unsere Wettbewerbsfähigkeit steht unter Druck.",
+      "translation": "And every new audit costs time and money. We compete with ports that are faster and cheaper. Our competitiveness is under pressure.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_wirt_wettbewerb",
+        "g_wirt_standort"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Wettbewerbsfähigkeit entsteht aber nicht nur durch niedrige Kosten. Sie entsteht durch Infrastruktur, Fachkräfte und planbare Regeln.",
+      "translation": "Competitiveness does not arise only through low costs. It arises through infrastructure, skilled workers and predictable rules.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_wirt_infrastruktur",
+        "g_wirt_fachkraft"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Handelspolitische Instrumente: Zoll, Subvention, Handelsabkommen, Protektionismus, Regulierung und Deregulierung. Achten Sie auf die Perspektive: Exportnation, Importeur, Beschäftigte, Verbraucher.",
+      "translation": "Trade policy instruments: customs duty, subsidy, trade agreement, protectionism, regulation and deregulation. Pay attention to the perspective: exporting nation, importer, employees, consumers.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_wirt_handelsabkommen",
+        "g_wirt_protektionismus"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche zwei Positionen prallen beim Thema Regulierung aufeinander?",
+      "translation": "Which two positions clash on the topic of regulation?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_wirt_regulierung"
+      ],
+      "answers": [
+        "Milan Petrov: Regeln belasten die Wettbewerbsfähigkeit; Vera Korn: Regeln schützen Menschenrechte und brauchen internationale Standards"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s027"
+    },
+    {
+      "type": "echo",
+      "speaker": "vera",
+      "text": "Wer die Sorgfaltspflicht abschafft, schützt nicht den Handel, sondern die Ausbeutung.",
+      "translation": "Whoever abolishes due diligence protects not trade but exploitation.",
+      "pause_after_ms": 2000,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_wirt_sorgfaltspflicht"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Auf der Leinwand erscheint eine Grafik: Der CO2-Ausstoß der Schifffahrt ist gesunken, aber die Transportmengen steigen. Amira Yilmaz erklärt, wie Nordhafen seine Emissionen senken will.",
+      "translation": "A graphic appears on the screen: CO2 emissions from shipping have fallen, but transport volumes are rising. Amira Yilmaz explains how Nordhafen intends to reduce its emissions.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_wirt_emission"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "amira",
+      "text": "Wir haben zwei Ziele: Wir wollen den Umsatz steigern und die Emissionen senken. Das ist kein Widerspruch, sondern ein Klimaziel, das Teil unserer Strategie ist.",
+      "translation": "We have two goals: we want to increase turnover and reduce emissions. That is not a contradiction but a climate target that is part of our strategy.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_wirt_umsatz",
+        "g_wirt_emission",
+        "g_wirt_klimaziel"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "milan",
+      "text": "Aber ehrlich: Umstellung kostet Geld. Unsere Gewinnmarge ist klein. Wenn wir teurer werden, wandern Kunden zur Konkurrenz ab.",
+      "translation": "But honestly: conversion costs money. Our profit margin is small. If we become more expensive, customers migrate to the competition.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_wirt_gewinn",
+        "g_wirt_konkurrenz"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Dann brauchen Sie einen Rahmen, der die Kosten der Umwelt fair verteilt. Ein CO2-Preis für alle Schiffe und ein Grenzausgleich für Importe wären wirksamer als freiwillige Versprechen.",
+      "translation": "Then you need a framework that distributes environmental costs fairly. A CO2 price for all ships and a border adjustment for imports would be more effective than voluntary promises.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_wirt_emission",
+        "g_wirt_import"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "vera",
+      "text": "Und die Beschäftigten dürfen nicht die Verlierer sein. Wer in der Logistik arbeitet, muss eine Chance auf Weiterbildung haben. Sonst entsteht ein neuer Arbeitsmarkt der Unsicherheit.",
+      "translation": "And employees must not be the losers. Whoever works in logistics must have a chance at further training. Otherwise a new labour market of insecurity emerges.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_wirt_arbeitsmarkt",
+        "g_wirt_logistik"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "amira",
+      "text": "Wir bilden Kranführer zu Automatisierungstechnikern weiter. Aber die Zahl der einfachen Arbeitsplätze sinkt. Das müssen wir offen sagen.",
+      "translation": "We train crane operators to become automation technicians. But the number of simple jobs is falling. We must say that openly.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_wirt_arbeitsplatz",
+        "g_wirt_fachkraft"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "milan",
+      "text": "Deshalb fordern wir, dass der Staat in Häfen und Schienen investiert. Ohne moderne Infrastruktur verlieren wir den Standortvorteil.",
+      "translation": "That is why we demand that the state invest in ports and rails. Without modern infrastructure we lose our locational advantage.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_wirt_investieren",
+        "g_wirt_infrastruktur",
+        "g_wirt_standort"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "vera",
+      "text": "Investitionen ja – aber mit Auflagen. Öffentliches Geld soll an Tarifbindung und gute Arbeit gekoppelt sein.",
+      "translation": "Investment yes – but with conditions. Public money should be tied to collective agreements and good work.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_wirt_investition",
+        "g_wirt_tarifvertrag"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Und an Qualifizierung. Die Fachkräfte von morgen müssen heute ausgebildet werden, nicht erst nach der Krise.",
+      "translation": "And to qualification. The skilled workers of tomorrow must be trained today, not only after the crisis.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_wirt_fachkraft"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "amira",
+      "text": "Nachhaltigkeit beginnt bei den Rohstoffen. Wir kaufen Stahl und Aluminium. Woher sie kommen und wie viel Energie ihre Produktion verbraucht, ist entscheidend.",
+      "translation": "Sustainability begins with raw materials. We buy steel and aluminium. Where they come from and how much energy their production consumes is decisive.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_wirt_nachhaltigkeit",
+        "g_wirt_rohstoff"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "vera",
+      "text": "Und Wasser und Land sind knappe Ressourcen. Ein Lieferkettengesetz muss auch Umweltfolgen prüfen, nicht nur Menschenrechte.",
+      "translation": "And water and land are scarce resources. A supply chain law must also examine environmental consequences, not only human rights.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_wirt_ressource",
+        "g_wirt_sorgfaltspflicht"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Nachhaltigkeit und Wettbewerb: Emissionen senken, Klimaziele einhalten, Ressourcen schonen, nachhaltig investieren. Aber: Wer die Kosten trägt, muss politisch entschieden werden – sonst verliert der Standort.",
+      "translation": "Sustainability and competition: reduce emissions, meet climate targets, conserve resources, invest sustainably. But who bears the costs must be decided politically – otherwise the location loses out.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_wirt_nachhaltigkeit",
+        "g_wirt_nachhaltig"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Maßnahmen fordert das Gremium für den Standort Hamburg?",
+      "translation": "Which three measures does the panel demand for the Hamburg site?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_wirt_standort"
+      ],
+      "answers": [
+        "Investitionen in Infrastruktur, Qualifizierung der Fachkräfte, verlässliche Regeln und faire Wettbewerbsbedingungen"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s041"
+    },
+    {
+      "type": "echo",
+      "speaker": "amira",
+      "text": "Nachhaltigkeit beginnt bei den Rohstoffen.",
+      "translation": "Sustainability begins with raw materials.",
+      "pause_after_ms": 1300,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_wirt_nachhaltigkeit"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Der Moderator bittet um konkrete Lösungen. Auf einem Flipchart stehen drei Stichworte: Transparenz, faire Standards, Investitionen. Die Diskussion wird ruhiger und konstruktiver.",
+      "translation": "The moderator asks for concrete solutions. Three keywords stand on a flipchart: transparency, fair standards, investments. The discussion becomes calmer and more constructive.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_wirt_transparenz",
+        "g_wirt_standard",
+        "g_wirt_investition"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "amira",
+      "text": "Mein Vorschlag: Ein digitales Register für Lieferketten. Jede Stufe wird dokumentiert: Herkunft, Zertifizierung, Arbeitsbedingungen. Nur so können wir Risiken früh erkennen.",
+      "translation": "My proposal: a digital register for supply chains. Every stage is documented: origin, certification, working conditions. Only in this way can we identify risks early.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_wirt_lieferkette",
+        "g_wirt_transparenz"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Das ist ein guter Anfang. Aber freiwillige Register reichen nicht. Wir brauchen verbindliche Standards und wirksame Kontrollen.",
+      "translation": "That is a good start. But voluntary registers are not enough. We need binding standards and effective controls.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_wirt_standard"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "milan",
+      "text": "Verbindlich ja, aber europäisch. Nationale Alleingänge schaden dem Standort. Ein Handelsabkommen mit klaren Menschenrechtsklauseln wäre der bessere Weg.",
+      "translation": "Binding yes, but European. National solo efforts harm the location. A trade agreement with clear human rights clauses would be the better path.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_wirt_standort",
+        "g_wirt_handelsabkommen"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "vera",
+      "text": "Und die Gewerkschaft muss am Tisch sitzen. Kein Abkommen ohne Tarifvertrag und ohne Beteiligung der Beschäftigten.",
+      "translation": "And the trade union must have a seat at the table. No agreement without a collective agreement and without employee participation.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_wirt_gewerkschaft",
+        "g_wirt_tarifvertrag"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Einigen wir uns auf drei Punkte: Erstens Transparenz in der Lieferkette. Zweitens gemeinsame Standards. Drittens öffentliche Investitionen in Infrastruktur und Fachkräfte.",
+      "translation": "Let us agree on three points: first, transparency in the supply chain. Second, common standards. Third, public investment in infrastructure and skilled workers.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_wirt_transparenz",
+        "g_wirt_standard",
+        "g_wirt_infrastruktur",
+        "g_wirt_fachkraft"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "milan",
+      "text": "Und viertens: weniger Protektionismus. Der Welthandel braucht offene Märkte, aber faire Regeln.",
+      "translation": "And fourth: less protectionism. World trade needs open markets, but fair rules.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_wirt_protektionismus",
+        "g_wirt_welthandel"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "vera",
+      "text": "Fair heißt: nicht nur für Unternehmen, sondern auch für die Menschen, die die Waren produzieren.",
+      "translation": "Fair means: not only for companies but also for the people who produce the goods.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_wirt_wettbewerb"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "amira",
+      "text": "Und bezahlbar. Wenn wir die Kosten allein tragen, verlieren wir den Wettbewerb. Wenn wir sie gemeinsam tragen, gewinnen wir vielleicht beides: Umsatz und Glaubwürdigkeit.",
+      "translation": "And affordable. If we bear the costs alone, we lose the competition. If we bear them together, perhaps we gain both: turnover and credibility.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_wirt_wettbewerb",
+        "g_wirt_umsatz"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Das nenne ich Wettbewerbsfähigkeit im 21. Jahrhundert: nicht billiger, sondern besser. Investitionen in Bildung, Technik und nachhaltige Logistik.",
+      "translation": "That is what I call competitiveness in the 21st century: not cheaper but better. Investments in education, technology and sustainable logistics.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_wirt_wettbewerb",
+        "g_wirt_investition",
+        "g_wirt_nachhaltig",
+        "g_wirt_logistik"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei gemeinsamen Punkte nennt Prof. Reiter?",
+      "translation": "Which three common points does Prof Reiter name?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_wirt_standard"
+      ],
+      "answers": [
+        "Transparenz in der Lieferkette, gemeinsame Standards, öffentliche Investitionen in Infrastruktur und Fachkräfte"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s053"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bedeutet für Vera Korn „fair“ in der Globalisierung?",
+      "translation": "What does “fair” mean for Vera Korn in globalisation?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_wirt_globalisierung"
+      ],
+      "answers": [
+        "dass die Regeln nicht nur für Unternehmen, sondern auch für die Menschen gelten, die die Waren produzieren"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s054"
+    },
+    {
+      "type": "echo",
+      "speaker": "jonas",
+      "text": "Nicht billiger, sondern besser.",
+      "translation": "Not cheaper but better.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s055"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Wirtschaft und Globalisierung: Globalisierung, Welthandel, Lieferkette, Zoll, Export, Import, Wettbewerb, Konkurrenz, Standort, Investition, Arbeitsplatz, Arbeitsmarkt, Fachkraft, Lohn, Tarifvertrag, Gewerkschaft, Nachhaltigkeit, Ressource, Rohstoff, Emission, Klimaziel, Verantwortung, Sorgfaltspflicht, Transparenz, Standard, Regulierung, Protektionismus, Subvention, Handelsabkommen, Infrastruktur, Logistik, Container, Frachtschiff, Umsatz, Gewinn.",
+      "translation": "Word field economy and globalisation: globalisation, world trade, supply chain, customs duty, export, import, competition, competitor, location, investment, job, labour market, skilled worker, wage, collective agreement, trade union, sustainability, resource, raw material, emission, climate target, responsibility, due diligence obligation, transparency, standard, regulation, protectionism, subsidy, trade agreement, infrastructure, logistics, container, cargo ship, turnover, profit.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_wirt_globalisierung"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Die Konferenz endet mit einem gemeinsamen Appell: Globalisierung ist kein Schicksal, sondern eine Gestaltungsaufgabe. Wer Lieferketten transparent macht, faire Standards setzt und in Infrastruktur investiert, kann Wohlstand und Verantwortung verbinden.",
+      "translation": "The conference ends with a joint appeal: globalisation is not fate but a task of shaping. Whoever makes supply chains transparent, sets fair standards and invests in infrastructure can combine prosperity and responsibility.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_wirt_globalisierung",
+        "g_wirt_lieferkette",
+        "g_wirt_standard",
+        "g_wirt_verantwortung"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie zwei Risiken und zwei Chancen der Globalisierung.",
+      "translation": "Name two risks and two opportunities of globalisation.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_wirt_globalisierung"
+      ],
+      "answers": [
+        "Chancen: neue Märkte, Wachstum, günstige Waren, Arbeitsplätze; Risiken: Abhängigkeiten, Zollstreit, soziale Ausbeutung, Umweltbelastung"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s058"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wir haben effiziente Lieferketten, aber auch neue Abhängigkeiten.",
+      "translation": "Repeat: We have efficient supply chains, but also new dependencies.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s059"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Sorgfaltspflicht schützt Menschenrechte in der Lieferkette.",
+      "translation": "Repeat: Due diligence protects human rights in the supply chain.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s060"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Nachhaltigkeit beginnt bei den Rohstoffen.",
+      "translation": "Repeat: Sustainability begins with raw materials.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s061"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Nicht billiger, sondern besser.",
+      "translation": "Repeat: Not cheaper but better.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s062"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The customs duty raises the price of the imported goods.",
+      "translation": "Say: The customs duty raises the price of the imported goods.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Der Zoll erhöht den Preis der importierten Ware"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s063"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Every job in the port depends on trade.",
+      "translation": "Say: Every job in the port depends on trade.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Jeder Arbeitsplatz im Hafen hängt am Handel"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s064"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: We need a sustainable logistics.",
+      "translation": "Say: We need a sustainable logistics.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Wir brauchen eine nachhaltige Logistik"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s065"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The trade agreement lowers tariffs.",
+      "translation": "Say: The trade agreement lowers tariffs.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Das Handelsabkommen senkt Zölle"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s066"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Globalisierung",
+      "translation": "globalisation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_globalisierung"
+      ],
+      "id": "s067"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Welthandel",
+      "translation": "world trade",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_welthandel"
+      ],
+      "id": "s068"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Lieferkette",
+      "translation": "supply chain",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_lieferkette"
+      ],
+      "id": "s069"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Zoll",
+      "translation": "customs duty",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_zoll"
+      ],
+      "id": "s070"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Export",
+      "translation": "export",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_export"
+      ],
+      "id": "s071"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Import",
+      "translation": "import",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_import"
+      ],
+      "id": "s072"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Wettbewerb",
+      "translation": "competition",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_wettbewerb"
+      ],
+      "id": "s073"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Konkurrenz",
+      "translation": "competitor / competition",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_konkurrenz"
+      ],
+      "id": "s074"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Standort",
+      "translation": "location / site",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_standort"
+      ],
+      "id": "s075"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Investition",
+      "translation": "investment",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_investition"
+      ],
+      "id": "s076"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "investieren",
+      "translation": "to invest",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_investieren"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Arbeitsplatz",
+      "translation": "job",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_arbeitsplatz"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Arbeitsmarkt",
+      "translation": "labour market",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_arbeitsmarkt"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Fachkraft",
+      "translation": "skilled worker",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_fachkraft"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Lohn",
+      "translation": "wage",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_lohn"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Gehalt",
+      "translation": "salary",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_gehalt"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gewerkschaft",
+      "translation": "trade union",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_gewerkschaft"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Tarifvertrag",
+      "translation": "collective agreement",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_tarifvertrag"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Nachhaltigkeit",
+      "translation": "sustainability",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_nachhaltigkeit"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "nachhaltig",
+      "translation": "sustainable",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_nachhaltig"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Ressource",
+      "translation": "resource",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_ressource"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Rohstoff",
+      "translation": "raw material",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_rohstoff"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Emission",
+      "translation": "emission",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_emission"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Klimaziel",
+      "translation": "climate target",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_klimaziel"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verantwortung",
+      "translation": "responsibility",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_verantwortung"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Sorgfaltspflicht",
+      "translation": "due diligence obligation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_sorgfaltspflicht"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Transparenz",
+      "translation": "transparency",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_transparenz"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Standard",
+      "translation": "standard",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_standard"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Regulierung",
+      "translation": "regulation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_regulierung"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Deregulierung",
+      "translation": "deregulation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_deregulierung"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Protektionismus",
+      "translation": "protectionism",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_protektionismus"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Subvention",
+      "translation": "subsidy",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_subvention"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Handelsabkommen",
+      "translation": "trade agreement",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_handelsabkommen"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Infrastruktur",
+      "translation": "infrastructure",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_infrastruktur"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Logistik",
+      "translation": "logistics",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_logistik"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Container",
+      "translation": "container",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_container"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Frachtschiff",
+      "translation": "cargo ship",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_frachtschiff"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Umsatz",
+      "translation": "turnover",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_umsatz"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Gewinn",
+      "translation": "profit",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_gewinn"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Wettbewerbsfähigkeit",
+      "translation": "competitiveness",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirt_wettbewerbsfaehigkeit"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie wirtschaftliche Zusammenhänge erklären, Globalisierung abwägen und Lösungen für faire Lieferketten formulieren.",
+      "translation": "Well done. Now you can explain economic connections, weigh up globalisation and formulate solutions for fair supply chains.",
+      "pause_after_ms": 900,
+      "id": "s107"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Chancen und Risiken des Welthandels zu benennen, Zölle und Protektionismus einzuordnen, Sorgfaltspflicht und Transparenz zu begründen, Nachhaltigkeit und Wettbewerb abzuwägen und konkrete Maßnahmen für Standort und Beschäftigte vorzuschlagen. Bis zum nächsten Mal!",
+      "translation": "Today we learned: to name opportunities and risks of world trade, to classify tariffs and protectionism, to justify due diligence and transparency, to weigh up sustainability and competition and to propose concrete measures for the location and its employees. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s108"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_wirt_globalisierung",
+      "de": "die Globalisierung",
+      "en": "globalisation",
+      "pos": "noun",
+      "example_de": "Die Globalisierung verbindet Märkte und Menschen.",
+      "example_en": "Globalisation connects markets and people."
+    },
+    {
+      "id": "g_wirt_welthandel",
+      "de": "der Welthandel",
+      "en": "world trade",
+      "pos": "noun",
+      "example_de": "Der Welthandel wächst langsamer als früher.",
+      "example_en": "World trade is growing more slowly than before."
+    },
+    {
+      "id": "g_wirt_lieferkette",
+      "de": "die Lieferkette",
+      "en": "supply chain",
+      "pos": "noun",
+      "example_de": "Die Lieferkette reicht von Asien bis nach Hamburg.",
+      "example_en": "The supply chain stretches from Asia to Hamburg."
+    },
+    {
+      "id": "g_wirt_zoll",
+      "de": "der Zoll",
+      "en": "customs duty",
+      "pos": "noun",
+      "example_de": "Der Zoll erhöht den Preis der importierten Ware.",
+      "example_en": "The customs duty raises the price of the imported goods."
+    },
+    {
+      "id": "g_wirt_export",
+      "de": "der Export",
+      "en": "export",
+      "pos": "noun",
+      "example_de": "Der Export in Drittländer ist gestiegen.",
+      "example_en": "Export to third countries has risen."
+    },
+    {
+      "id": "g_wirt_import",
+      "de": "der Import",
+      "en": "import",
+      "pos": "noun",
+      "example_de": "Der Import von Rohstoffen ist teurer geworden.",
+      "example_en": "The import of raw materials has become more expensive."
+    },
+    {
+      "id": "g_wirt_wettbewerb",
+      "de": "der Wettbewerb",
+      "en": "competition",
+      "pos": "noun",
+      "example_de": "Der Wettbewerb zwingt alle zu niedrigen Kosten.",
+      "example_en": "Competition forces everyone to keep costs low."
+    },
+    {
+      "id": "g_wirt_konkurrenz",
+      "de": "die Konkurrenz",
+      "en": "competitor / competition",
+      "pos": "noun",
+      "example_de": "Die Konkurrenz aus Übersee wächst.",
+      "example_en": "Competition from overseas is growing."
+    },
+    {
+      "id": "g_wirt_standort",
+      "de": "der Standort",
+      "en": "location / site",
+      "pos": "noun",
+      "example_de": "Der Standort Hamburg ist für uns zentral.",
+      "example_en": "The Hamburg site is central for us."
+    },
+    {
+      "id": "g_wirt_investition",
+      "de": "die Investition",
+      "en": "investment",
+      "pos": "noun",
+      "example_de": "Die Investition in neue Kräne kostet Millionen.",
+      "example_en": "The investment in new cranes costs millions."
+    },
+    {
+      "id": "g_wirt_investieren",
+      "de": "investieren",
+      "en": "to invest",
+      "pos": "verb",
+      "example_de": "Wir investieren in Schienen und Terminals.",
+      "example_en": "We are investing in rails and terminals."
+    },
+    {
+      "id": "g_wirt_arbeitsplatz",
+      "de": "der Arbeitsplatz",
+      "en": "job",
+      "pos": "noun",
+      "example_de": "Jeder Arbeitsplatz im Hafen hängt am Handel.",
+      "example_en": "Every job in the port depends on trade."
+    },
+    {
+      "id": "g_wirt_arbeitsmarkt",
+      "de": "der Arbeitsmarkt",
+      "en": "labour market",
+      "pos": "noun",
+      "example_de": "Der Arbeitsmarkt verändert sich durch Automatisierung.",
+      "example_en": "The labour market is changing through automation."
+    },
+    {
+      "id": "g_wirt_fachkraft",
+      "de": "die Fachkraft",
+      "en": "skilled worker",
+      "pos": "noun",
+      "example_de": "Die Firma sucht dringend Fachkräfte.",
+      "example_en": "The company urgently needs skilled workers."
+    },
+    {
+      "id": "g_wirt_lohn",
+      "de": "der Lohn",
+      "en": "wage",
+      "pos": "noun",
+      "example_de": "Der Lohn wurde nach zwei Jahren erhöht.",
+      "example_en": "The wage was raised after two years."
+    },
+    {
+      "id": "g_wirt_gehalt",
+      "de": "das Gehalt",
+      "en": "salary",
+      "pos": "noun",
+      "example_de": "Das Gehalt wird monatlich ausgezahlt.",
+      "example_en": "The salary is paid monthly."
+    },
+    {
+      "id": "g_wirt_gewerkschaft",
+      "de": "die Gewerkschaft",
+      "en": "trade union",
+      "pos": "noun",
+      "example_de": "Die Gewerkschaft fordert faire Bedingungen.",
+      "example_en": "The trade union demands fair conditions."
+    },
+    {
+      "id": "g_wirt_tarifvertrag",
+      "de": "der Tarifvertrag",
+      "en": "collective agreement",
+      "pos": "noun",
+      "example_de": "Der Tarifvertrag gilt für alle Beschäftigten.",
+      "example_en": "The collective agreement applies to all employees."
+    },
+    {
+      "id": "g_wirt_nachhaltigkeit",
+      "de": "die Nachhaltigkeit",
+      "en": "sustainability",
+      "pos": "noun",
+      "example_de": "Nachhaltigkeit ist kein Luxus, sondern eine Notwendigkeit.",
+      "example_en": "Sustainability is not a luxury but a necessity."
+    },
+    {
+      "id": "g_wirt_nachhaltig",
+      "de": "nachhaltig",
+      "en": "sustainable",
+      "pos": "adjective",
+      "example_de": "Wir brauchen eine nachhaltige Logistik.",
+      "example_en": "We need sustainable logistics."
+    },
+    {
+      "id": "g_wirt_ressource",
+      "de": "die Ressource",
+      "en": "resource",
+      "pos": "noun",
+      "example_de": "Wasser ist eine knappe Ressource.",
+      "example_en": "Water is a scarce resource."
+    },
+    {
+      "id": "g_wirt_rohstoff",
+      "de": "der Rohstoff",
+      "en": "raw material",
+      "pos": "noun",
+      "example_de": "Der Rohstoff stammt aus Südamerika.",
+      "example_en": "The raw material comes from South America."
+    },
+    {
+      "id": "g_wirt_emission",
+      "de": "die Emission",
+      "en": "emission",
+      "pos": "noun",
+      "example_de": "Die Emissionen sollen bis 2030 sinken.",
+      "example_en": "Emissions are to fall by 2030."
+    },
+    {
+      "id": "g_wirt_klimaziel",
+      "de": "das Klimaziel",
+      "en": "climate target",
+      "pos": "noun",
+      "example_de": "Das Klimaziel ist nur mit Partnern erreichbar.",
+      "example_en": "The climate target is only achievable with partners."
+    },
+    {
+      "id": "g_wirt_verantwortung",
+      "de": "die Verantwortung",
+      "en": "responsibility",
+      "pos": "noun",
+      "example_de": "Der Konzern trägt Verantwortung für seine Zulieferer.",
+      "example_en": "The corporation bears responsibility for its suppliers."
+    },
+    {
+      "id": "g_wirt_sorgfaltspflicht",
+      "de": "die Sorgfaltspflicht",
+      "en": "due diligence obligation",
+      "pos": "noun",
+      "example_de": "Die Sorgfaltspflicht verlangt Prüfung der Menschenrechte.",
+      "example_en": "The due diligence obligation requires checking human rights."
+    },
+    {
+      "id": "g_wirt_transparenz",
+      "de": "die Transparenz",
+      "en": "transparency",
+      "pos": "noun",
+      "example_de": "Transparenz in der Lieferkette schafft Vertrauen.",
+      "example_en": "Transparency in the supply chain creates trust."
+    },
+    {
+      "id": "g_wirt_standard",
+      "de": "der Standard",
+      "en": "standard",
+      "pos": "noun",
+      "example_de": "Der soziale Standard muss weltweit gelten.",
+      "example_en": "The social standard must apply worldwide."
+    },
+    {
+      "id": "g_wirt_regulierung",
+      "de": "die Regulierung",
+      "en": "regulation",
+      "pos": "noun",
+      "example_de": "Die Regulierung setzt klare Grenzen.",
+      "example_en": "The regulation sets clear limits."
+    },
+    {
+      "id": "g_wirt_deregulierung",
+      "de": "die Deregulierung",
+      "en": "deregulation",
+      "pos": "noun",
+      "example_de": "Deregulierung allein löst keine Probleme.",
+      "example_en": "Deregulation alone solves no problems."
+    },
+    {
+      "id": "g_wirt_protektionismus",
+      "de": "der Protektionismus",
+      "en": "protectionism",
+      "pos": "noun",
+      "example_de": "Protektionismus schützt wenige und schadet vielen.",
+      "example_en": "Protectionism protects a few and harms many."
+    },
+    {
+      "id": "g_wirt_subvention",
+      "de": "die Subvention",
+      "en": "subsidy",
+      "pos": "noun",
+      "example_de": "Die Subvention stützt die heimische Produktion.",
+      "example_en": "The subsidy supports domestic production."
+    },
+    {
+      "id": "g_wirt_handelsabkommen",
+      "de": "das Handelsabkommen",
+      "en": "trade agreement",
+      "pos": "noun",
+      "example_de": "Das Handelsabkommen senkt Zölle.",
+      "example_en": "The trade agreement lowers tariffs."
+    },
+    {
+      "id": "g_wirt_infrastruktur",
+      "de": "die Infrastruktur",
+      "en": "infrastructure",
+      "pos": "noun",
+      "example_de": "Die Infrastruktur der Häfen muss modernisiert werden.",
+      "example_en": "The infrastructure of the ports must be modernised."
+    },
+    {
+      "id": "g_wirt_logistik",
+      "de": "die Logistik",
+      "en": "logistics",
+      "pos": "noun",
+      "example_de": "Die Logistik plant jede Route im Voraus.",
+      "example_en": "Logistics plans every route in advance."
+    },
+    {
+      "id": "g_wirt_container",
+      "de": "der Container",
+      "en": "container",
+      "pos": "noun",
+      "example_de": "Der Container wird auf das Schiff verladen.",
+      "example_en": "The container is loaded onto the ship."
+    },
+    {
+      "id": "g_wirt_frachtschiff",
+      "de": "das Frachtschiff",
+      "en": "cargo ship",
+      "pos": "noun",
+      "example_de": "Das Frachtschiff fährt nach Singapur.",
+      "example_en": "The cargo ship sails to Singapore."
+    },
+    {
+      "id": "g_wirt_umsatz",
+      "de": "der Umsatz",
+      "en": "turnover",
+      "pos": "noun",
+      "example_de": "Der Umsatz steigt im dritten Quartal.",
+      "example_en": "Turnover rises in the third quarter."
+    },
+    {
+      "id": "g_wirt_gewinn",
+      "de": "der Gewinn",
+      "en": "profit",
+      "pos": "noun",
+      "example_de": "Der Gewinn bleibt trotz höherer Kosten stabil.",
+      "example_en": "Profit remains stable despite higher costs."
+    },
+    {
+      "id": "g_wirt_wettbewerbsfaehigkeit",
+      "de": "die Wettbewerbsfähigkeit",
+      "en": "competitiveness",
+      "pos": "noun",
+      "example_de": "Unsere Wettbewerbsfähigkeit steht unter Druck.",
+      "example_en": "Our competitiveness is under pressure."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1320,
+    "version": 1
+  }
+}

@@ -1,0 +1,1853 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C2-05",
+  "level": "C2",
+  "title": {
+    "de": "Philosophie im Alltag",
+    "en": "Philosophy in everyday life"
+  },
+  "minutes": 22,
+  "scene": {
+    "setting_de": "Leipzig, ein Philosophisches Café in einer Buchhandlung. Dr. Hannah Weiss, Philosophin und Moderatorin einer beliebten Gesprächsreihe, hat drei Gäste eingeladen: Clemens, pensionierter Lehrer und Leser der Stoa, Nadia, Gründerin eines Start-ups, und Oskar, Studierender. Auf einem Schild an der Tür steht: „Philosophie ist die Kunst, bessere Fragen zu stellen.“",
+    "setting_en": "Leipzig, a philosophical café in a bookshop. Dr Hannah Weiss, philosopher and host of a popular conversation series, has invited three guests: Clemens, retired teacher and reader of Stoicism, Nadia, founder of a start-up, and Oskar, a student. A sign on the door reads: “Philosophy is the art of asking better questions.”",
+    "register": "philosophical-reflective",
+    "can_do_de": "Ich kann philosophische Fragen des Alltags erörtern, zwischen Kontrolle und Gelassenheit unterscheiden, alltägliche Entscheidungen ethisch begründen und Werkzeuge der Selbstreflexion benennen und anwenden.",
+    "can_do_en": "I can discuss philosophical questions of everyday life, distinguish between control and equanimity, justify everyday decisions ethically and name and apply tools of self-reflection.",
+    "situation_tags": [
+      "philosophy",
+      "everyday",
+      "ethics",
+      "reflection"
+    ],
+    "grammar_focus": [
+      "konjunktiv-zwei",
+      "nominalisierung",
+      "passiv",
+      "konnektoren"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_m",
+      "lang": "de"
+    },
+    {
+      "role": "moderator",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "clemens",
+      "voice": "de_older_m",
+      "lang": "de"
+    },
+    {
+      "role": "nadia",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "oskar",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Leipzig, ein Philosophisches Café in einer Buchhandlung. Zwischen Regalen mit alten Ausgaben sitzen etwa dreißig Menschen. Dr. Hannah Weiss begrüßt ihre drei Gäste und stellt die Frage des Abends vor.",
+      "translation": "Leipzig, a philosophical café in a bookshop. Between shelves of old editions about thirty people are seated. Dr Hannah Weiss welcomes her three guests and presents the question of the evening.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_phil_philosophie",
+        "g_phil_alltag"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Guten Abend. Unsere Frage heute lautet: Was heißt es, philosophisch zu leben? Nicht in Büchern, sondern im Alltag – beim Arbeiten, beim Warten, beim Umgang mit Enttäuschung.",
+      "translation": "Good evening. Our question tonight is: what does it mean to live philosophically? Not in books but in everyday life – at work, while waiting, in dealing with disappointment.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_phil_philosophisch",
+        "g_phil_alltag"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "clemens",
+      "text": "Für mich beginnt Philosophie mit einer einfachen Unterscheidung: Was liegt in meiner Kontrolle und was nicht? Das Wetter, die Meinung anderer, die Vergangenheit – das kann ich nicht ändern.",
+      "translation": "For me philosophy begins with a simple distinction: what is within my control and what is not? The weather, other people's opinions, the past – I cannot change those.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_phil_philosophie",
+        "g_phil_kontrolle"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Das klingt nach der Stoa. Was folgt für Sie aus dieser Unterscheidung?",
+      "translation": "That sounds like Stoicism. What follows for you from this distinction?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_stoa"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "clemens",
+      "text": "Dass ich meine Energie auf das richte, was ich beeinflussen kann: meine Haltung, meine Entscheidungen, meine Worte. Gelassenheit ist dann kein Rückzug, sondern Konzentration.",
+      "translation": "That I direct my energy to what I can influence: my attitude, my decisions, my words. Equanimity is then not withdrawal but concentration.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_phil_haltung",
+        "g_phil_entscheidung",
+        "g_phil_gelassenheit"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "nadia",
+      "text": "Ich höre diesen Rat oft, und ehrlich gesagt macht mich das manchmal wütend. Wenn ich loslasse, verliert meine Firma Kunden. Gelassenheit klingt für mich wie ein Luxus für Menschen ohne Verantwortung.",
+      "translation": "I often hear this advice, and honestly it sometimes makes me angry. If I let go, my company loses customers. Equanimity sounds to me like a luxury for people without responsibility.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_phil_loslassen",
+        "g_phil_gelassenheit",
+        "g_phil_verantwortung"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Ein berechtigter Einwand. Clemens, ist die Stoa eine Philosophie für Menschen, die sich zurückziehen können?",
+      "translation": "A justified objection. Clemens, is Stoicism a philosophy for people who can afford to withdraw?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_phil_stoa"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "clemens",
+      "text": "Nein. Der Stoiker ist kein Mensch ohne Gefühle. Er akzeptiert nur, dass nicht alles von ihm abhängt. Er plant, arbeitet und kämpft – aber er hängt sein Glück nicht an das Ergebnis allein.",
+      "translation": "No. The Stoic is not a person without feelings. He merely accepts that not everything depends on him. He plans, works and fights – but he does not tie his happiness to the result alone.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_phil_stoisch",
+        "g_phil_glueck"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Das ist ein wichtiger Unterschied: Verantwortung übernehmen, ohne die Kontrolle über alles zu beanspruchen. Ist das nicht die Grundfrage jedes Berufslebens?",
+      "translation": "That is an important distinction: taking responsibility without claiming control over everything. Is that not the fundamental question of every working life?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_phil_verantwortung",
+        "g_phil_kontrolle",
+        "g_phil_grundfrage"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Die stoische Unterscheidung: In unserer Kontrolle liegen Urteile, Absichten, Entscheidungen und Haltungen. Nicht in unserer Kontrolle liegen Ergebnisse, Ruf, Besitz, Körper und Zukunft. Gelassenheit bedeutet nicht Gleichgültigkeit, sondern die Energie dorthin lenken, wo sie wirkt.",
+      "translation": "The Stoic distinction: within our control lie judgements, intentions, decisions and attitudes. Not within our control lie outcomes, reputation, possessions, the body and the future. Equanimity does not mean indifference but directing energy where it has an effect.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_phil_stoa",
+        "g_phil_kontrolle",
+        "g_phil_gelassenheit"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Dinge liegen laut Clemens nicht in unserer Kontrolle?",
+      "translation": "Which things, according to Clemens, are not within our control?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_phil_kontrolle"
+      ],
+      "answers": [
+        "Das Wetter, die Meinung anderer und die Vergangenheit"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s011"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist Gelassenheit für Clemens – und was nicht?",
+      "translation": "What is equanimity for Clemens – and what is it not?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_phil_gelassenheit"
+      ],
+      "answers": [
+        "Kein Rückzug und keine Gleichgültigkeit, sondern Konzentration der Energie auf das, was man beeinflussen kann"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s012"
+    },
+    {
+      "type": "echo",
+      "speaker": "clemens",
+      "text": "Was liegt in meiner Kontrolle und was nicht?",
+      "translation": "What is within my control and what is not?",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_phil_kontrolle"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Hannah Weiss wendet sich an Oskar, den jüngsten Gast. Er hat sich vorgemeldet und erzählt von einer Schwierigkeit, die viele im Publikum kennen: den kleinen Entscheidungen des Tages.",
+      "translation": "Hannah Weiss turns to Oskar, the youngest guest. He has volunteered and tells of a difficulty familiar to many in the audience: the small decisions of the day.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_phil_alltag"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "oskar",
+      "text": "Ich habe ein Problem, das mir fast täglich passiert. Ich setze mich hin, um zu lernen, und greife nach zehn Minuten zum Handy. Danach sage ich mir: Das nächste Mal klappt es besser. Aber es klappt nie.",
+      "translation": "I have a problem that happens to me almost daily. I sit down to study and ten minutes later I reach for my phone. Afterwards I tell myself: next time it will work better. But it never does.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_phil_alltaeglich",
+        "g_phil_gewohnheit"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Das ist ein sehr alltägliches Beispiel. Wo würdest du hier mit dem Philosophieren anfangen?",
+      "translation": "That is a very everyday example. Where would you begin philosophising here?",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_phil_alltaeglich",
+        "g_phil_philosophie"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "oskar",
+      "text": "Vielleicht bei der Frage, warum ich mir etwas verspreche, das ich nicht tue. Ich weiß ja, dass es falsch ist – und mache es trotzdem.",
+      "translation": "Perhaps with the question of why I promise myself something that I do not do. I know it is wrong – and still I do it.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_phil_zweifel"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Du beschreibst eine Selbsttäuschung. Wir reden uns ein, dass wir morgen mehr Zeit haben, mehr Willenskraft, bessere Absichten. Philosophie fragt: Welche Annahme steckt dahinter – und stimmt sie?",
+      "translation": "You are describing self-deception. We tell ourselves that tomorrow we will have more time, more willpower, better intentions. Philosophy asks: which assumption lies behind it – and is it true?",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_phil_selbsttaeuschung",
+        "g_phil_annahme"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "nadia",
+      "text": "Aus der Unternehmenspraxis sage ich: Man kann sich keine bessere Zukunft versprechen, man muss Systeme ändern. Handy weg, Fokuszeit im Kalender. Das ist keine Frage des Willens.",
+      "translation": "From business practice I would say: you cannot promise yourself a better future, you must change systems. Put the phone away, focus time in the calendar. That is not a question of willpower.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_phil_annahme",
+        "g_phil_entscheidung"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "clemens",
+      "text": "Und genau das ist auch eine stoische Einsicht: Nicht auf die Willenskraft hoffen, sondern die Umgebung gestalten. Tugend ist eine Gewohnheit, die man übt, nicht ein Gefühl, auf das man wartet.",
+      "translation": "And that is precisely a Stoic insight: do not rely on willpower, shape the environment. Virtue is a habit one practises, not a feeling one waits for.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_phil_stoisch",
+        "g_phil_tugend",
+        "g_phil_gewohnheit"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Oskar, du könntest auch fragen: Was liegt in meiner Kontrolle? Nicht die Lust auf das Handy, aber wohl die Entscheidung, wo es liegt. Und die Frage, welche Gewohnheit ich stärken will.",
+      "translation": "Oskar, you could also ask: what is within my control? Not the urge for the phone, but perhaps the decision where it lies. And the question which habit I want to strengthen.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_phil_kontrolle",
+        "g_phil_entscheidung",
+        "g_phil_gewohnheit"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "oskar",
+      "text": "Dann ist Freiheit also nicht, dass ich tun kann, was ich will. Sondern dass ich wählen kann, welche Gewohnheit ich aufbaue?",
+      "translation": "Then freedom is not that I can do what I want. Rather that I can choose which habit I build up?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_phil_freiheit",
+        "g_phil_waehlen",
+        "g_phil_gewohnheit"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Sehr schön. Die Philosophie unterscheidet oft zwischen Beliebigkeit und Freiheit. Wer jeder Lust sofort folgt, wird von seinen Impulsen bestimmt. Freiheit beginnt mit der Wahl.",
+      "translation": "Very nice. Philosophy often distinguishes between arbitrariness and freedom. Whoever follows every desire immediately is determined by their impulses. Freedom begins with choice.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_phil_philosophie",
+        "g_phil_freiheit",
+        "g_phil_wahl"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Gewohnheit und Freiheit: Eine Gewohnheit entsteht durch Wiederholung. Selbsttäuschung ist eine unbewusste Annahme („Morgen bin ich disziplinierter“). Philosophisch wird es, wenn man die Annahme hinterfragt und die Umwelt neu gestaltet – nicht auf Willenskraft hofft.",
+      "translation": "Habit and freedom: a habit arises through repetition. Self-deception is an unconscious assumption (“Tomorrow I will be more disciplined”). It becomes philosophical when one questions the assumption and redesigns the environment – instead of relying on willpower.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_phil_gewohnheit",
+        "g_phil_selbsttaeuschung",
+        "g_phil_annahme",
+        "g_phil_hinterfragen"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Annahme steckt hinter Oskars Selbsttäuschung?",
+      "translation": "Which assumption lies behind Oskar's self-deception?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_phil_selbsttaeuschung"
+      ],
+      "answers": [
+        "Dass er morgen mehr Zeit, mehr Willenskraft oder bessere Absichten haben wird"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s025"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie unterscheidet die Moderatorin Beliebigkeit und Freiheit?",
+      "translation": "How does the moderator distinguish arbitrariness and freedom?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_phil_freiheit"
+      ],
+      "answers": [
+        "Wer jeder Lust sofort folgt, wird von Impulsen bestimmt; Freiheit beginnt mit der Wahl der Gewohnheit"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s026"
+    },
+    {
+      "type": "echo",
+      "speaker": "moderator",
+      "text": "Freiheit beginnt mit der Wahl.",
+      "translation": "Freedom begins with choice.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_phil_freiheit",
+        "g_phil_wahl"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Das Gespräch wird konkreter. Nadia erzählt von einer schwierigen Entscheidung in ihrer Firma. Es geht um einen Auftrag, der viel Geld bringt, aber biologisch nicht nachhaltig ist. Das Publikum hört aufmerksam zu.",
+      "translation": "The conversation becomes more concrete. Nadia tells of a difficult decision in her company. It concerns a profitable contract that is not environmentally sustainable. The audience listens attentively.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_phil_entscheidung"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "nadia",
+      "text": "Der Auftrag würde das Jahr retten. Aber ich müsste eine Lieferkette wählen, die ich für falsch halte. Ich habe schlecht geschlafen. Mein Gewissen meldet sich, mein Bankkonto auch.",
+      "translation": "The contract would save the year. But I would have to choose a supply chain I consider wrong. I slept badly. My conscience speaks up, and so does my bank account.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_phil_gewissen",
+        "g_phil_wahl",
+        "g_phil_entscheidung"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "clemens",
+      "text": "Was sagt die Tugend? Nicht, dass man Verantwortung immer gleich versteht. Aber dass man ihr nicht ausweicht. Eine Entscheidung, die nur dem Gewinn folgt, lässt den Charakter verhungern.",
+      "translation": "What does virtue say? Not that one always understands responsibility in the same way. But that one does not evade it. A decision that follows only profit starves the character.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_phil_tugend",
+        "g_phil_verantwortung",
+        "g_phil_entscheidung"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "nadia",
+      "text": "Aber ich habe auch Verantwortung für meine Mitarbeitenden. Wenn die Firma überlebt, sichere ich Arbeitsplätze. Ist das nicht auch ethisch?",
+      "translation": "But I also have responsibility for my employees. If the company survives, I secure jobs. Is that not also ethical?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_phil_verantwortung",
+        "g_phil_ethisch"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Ja – oft kollidieren zwei Pflichten. Die Ethik kennt dafür ein gutes Prüfverfahren: Was würde ich tun, wenn alle in meiner Lage so handelten? Und welche Werte will ich am Ende vertreten haben?",
+      "translation": "Yes – often two duties collide. Ethics has a good test for this: what would I do if everyone in my position acted that way? And which values do I want to have stood for in the end?",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_phil_ethik",
+        "g_phil_moral"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "oskar",
+      "text": "Und wenn beide Antworten wehtun? Was macht man dann?",
+      "translation": "And if both answers hurt? What does one do then?",
+      "pause_after_ms": 750,
+      "gloss": [
+        "g_phil_ethik"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Dann muss man entscheiden und die Verantwortung für die Entscheidung tragen. Freiheit heißt nicht, dass es keine falsche Wahl gibt. Sie heißt, dass man wählen und zu seiner Wahl stehen kann.",
+      "translation": "Then one must decide and bear responsibility for the decision. Freedom does not mean that there is no wrong choice. It means that one can choose and stand by one's choice.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_phil_entscheiden",
+        "g_phil_verantwortung",
+        "g_phil_freiheit",
+        "g_phil_wahl"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "nadia",
+      "text": "Ein alter Kunde hat mir einmal gesagt: Ethische Entscheidungen sind oft nicht die angenehmen. Man trainiert sie, wie man einen Muskel trainiert. Ich werde den Auftrag ablehnen und eine Alternative suchen.",
+      "translation": "An old customer once told me: ethical decisions are often not the pleasant ones. One trains them like a muscle. I will decline the contract and look for an alternative.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_phil_ethisch",
+        "g_phil_entscheidung"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "clemens",
+      "text": "Und dann brauchst du auch Gelassenheit gegenüber dem Ergebnis. Du hast klar entschieden. Wie der Markt reagiert, liegt nicht allein bei dir.",
+      "translation": "And then you also need equanimity towards the result. You have decided clearly. How the market reacts does not lie with you alone.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_phil_gelassenheit",
+        "g_phil_entscheiden"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Ethische Prüffragen: 1. Welche Werte stehen auf dem Spiel? 2. Was würde ich tun, wenn alle so handelten (Verallgemeinerung)? 3. Welche Pflichten kollidieren – und welche wiegt schwerer? 4. Welche Haltung hätte ich gern rückblickend vertreten?",
+      "translation": "Ethical test questions: 1. Which values are at stake? 2. What would I do if everyone acted that way (universalisation)? 3. Which duties collide – and which weighs more? 4. Which attitude would I like to have stood for in retrospect?",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_phil_ethik",
+        "g_phil_moral",
+        "g_phil_haltung"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Prüffragen nennt die Moderatorin für eine ethische Entscheidung?",
+      "translation": "Which test questions does the moderator name for an ethical decision?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_phil_ethik"
+      ],
+      "answers": [
+        "Was wäre, wenn alle so handelten? Welche Pflichten kollidieren? Welche Werte will ich vertreten haben?"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s038"
+    },
+    {
+      "type": "echo",
+      "speaker": "moderator",
+      "text": "Was würde ich tun, wenn alle in meiner Lage so handelten?",
+      "translation": "What would I do if everyone in my position acted that way?",
+      "pause_after_ms": 2000,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_phil_ethik"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Die Moderatorin wechselt zum Begriff des Glücks. Clemens zitiert einen antiken Gedanken, Nadia widerspricht, Oskar fragt nach dem Unterschied zwischen Glück und Sinn. Ein lebhaftes Gespräch entsteht.",
+      "translation": "The moderator moves to the concept of happiness. Clemens quotes an ancient idea, Nadia objects, Oskar asks about the difference between happiness and meaning. A lively discussion arises.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_phil_glueck",
+        "g_phil_sinn"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "clemens",
+      "text": "Die Alten hatten zwei Begriffe: ein angenehmes Leben, das wir Glück nennen, und ein gelungenes Leben. Das gelungene Leben ist nicht immer bequem. Aber es ist ein sinnvolles Leben.",
+      "translation": "The ancients had two terms: a pleasant life, which we call happiness, and a successful life. The successful life is not always comfortable. But it is a meaningful life.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_phil_glueck",
+        "g_phil_sinnvoll",
+        "g_phil_sinn"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "nadia",
+      "text": "Ich dachte immer: Wer erfolgreich ist, ist glücklich. Die Statistik sagt das Gegenteil. Zu viele Menschen erreichen ein Ziel und fühlen sich am nächsten Montag leer.",
+      "translation": "I always thought: whoever is successful is happy. The statistics say the opposite. Too many people reach a goal and feel empty the following Monday.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_phil_glueck",
+        "g_phil_sinn"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Das leere Gefühl nach dem Erfolg ist ein klassisches Beispiel. Man gewöhnt sich schnell an neue Ziele. Der Augenblick des Erreichens ist flüchtig. Sinn dagegen braucht ein Ganzes, in das ein Moment eingebettet ist.",
+      "translation": "The empty feeling after success is a classic example. One quickly gets used to new goals. The moment of attainment is fleeting. Meaning, by contrast, needs a whole in which a moment is embedded.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_phil_glueck",
+        "g_phil_augenblick",
+        "g_phil_sinn"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "oskar",
+      "text": "Dann ist Glück weder falsch noch oberflächlich. Man darf doch Freude haben, ohne dass gleich alles sinnvoll sein muss?",
+      "translation": "Then happiness is neither wrong nor superficial. One may surely have joy without everything having to be meaningful all at once?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_phil_glueck",
+        "g_phil_sinnvoll"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Ja, absolut. Ein gutes Essen, ein Abend mit Freunden – das gehört zum Wohlbefinden. Die Frage ist nur, ob wir unser Leben nur an solchen Momenten messen. Dauerhaftes Wohlbefinden entsteht oft aus einer Haltung.",
+      "translation": "Yes, absolutely. A good meal, an evening with friends – that belongs to well-being. The question is only whether we measure our life solely by such moments. Lasting well-being often arises from an attitude.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_phil_wohlbefinden",
+        "g_phil_haltung"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "clemens",
+      "text": "Die Stoa würde sagen: Menschens Glück hängt weniger von dem ab, was geschieht, als von dem, was wir daraus machen. Der Augenblick der Entscheidung ist der Ort, an dem Freiheit entsteht.",
+      "translation": "Stoicism would say: a person's happiness depends less on what happens than on what we make of it. The moment of decision is the place where freedom arises.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_phil_stoa",
+        "g_phil_glueck",
+        "g_phil_augenblick",
+        "g_phil_freiheit"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "nadia",
+      "text": "Und die Achtsamkeit? Ist das nicht genau das Training, im Augenblick zu sein, statt immer an den nächsten Quartalsabschluss zu denken?",
+      "translation": "And mindfulness? Is that not precisely the training to be in the moment instead of always thinking about the next quarterly close?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_phil_achtsamkeit",
+        "g_phil_augenblick"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Achtsamkeit ist eine Übung, den Augenblick wahrzunehmen, ohne ihn sofort zu bewerten. Sie kann mit der Stoa zusammenwirken: erst sehen, was ist – dann fragen, was in meiner Kontrolle liegt.",
+      "translation": "Mindfulness is a practice of perceiving the moment without immediately judging it. It can work together with Stoicism: first see what is – then ask what lies within my control.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_phil_achtsamkeit",
+        "g_phil_augenblick",
+        "g_phil_stoa",
+        "g_phil_kontrolle"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "oskar",
+      "text": "Und wie genau übt man das? Ich meine, philosophisch gesehen – nicht nur mit einer App.",
+      "translation": "And how exactly does one practise that? Philosophically speaking, I mean – not just with an app.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_phil_philosophisch"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Durch Selbstreflexion und durch Fragen. Ein einfaches Tagebuch kann genügen: Was habe ich heute entschieden? Welche Annahme stand dahinter? Was hat mich in Ruhe gelassen? Und was nicht?",
+      "translation": "Through self-reflection and questioning. A simple journal can suffice: what did I decide today? Which assumption lay behind it? What left me calm? And what did not?",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_phil_selbstreflexion",
+        "g_phil_entscheiden",
+        "g_phil_annahme",
+        "g_phil_ruhe"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "clemens",
+      "text": "Und der Perspektivwechsel: Man stelle sich vor, ein Freund hätte dasselbe Problem. Was würde man ihm raten? Meist sind wir strenger mit uns selbst als mit anderen.",
+      "translation": "And the change of perspective: imagine a friend had the same problem. What would you advise them? Usually we are stricter with ourselves than with others.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_phil_perspektivwechsel"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "nadia",
+      "text": "Ich mache das im Team. Bevor wir eine große Entscheidung treffen, stellt jemand die Frage: Würden wir das in fünf Jahren noch genauso sehen?",
+      "translation": "I do that in my team. Before we make a major decision, someone asks the question: would we see it the same way in five years?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_phil_entscheidung",
+        "g_phil_entscheiden"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Werkzeuge der Selbstreflexion: Tagebuch (Was habe ich entschieden? Welche Annahme stand dahinter?), Perspektivwechsel (Was würde ich einem Freund raten?), die Fünf-Jahres-Frage, das Zweifeln als Methode: eine Überzeugung prüfen, statt sie nur zu verteidigen.",
+      "translation": "Tools of self-reflection: journal (what did I decide? which assumption lay behind it?), change of perspective (what would I advise a friend?), the five-year question, doubt as a method: examine a conviction instead of merely defending it.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_phil_selbstreflexion",
+        "g_phil_perspektivwechsel",
+        "g_phil_zweifel",
+        "g_phil_zweifeln"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Werkzeuge der Selbstreflexion werden genannt?",
+      "translation": "Which three tools of self-reflection are mentioned?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_phil_selbstreflexion"
+      ],
+      "answers": [
+        "Tagebuch/Journaling, Perspektivwechsel (Was würde ich einem Freund raten?) und die Fünf-Jahres-Frage"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s054"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie unterscheidet Clemens Glück und Sinn?",
+      "translation": "How does Clemens distinguish happiness and meaning?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_phil_glueck"
+      ],
+      "answers": [
+        "Glück ist das angenehme Leben; Sinn gehört zum gelungenen Leben, das nicht immer bequem, aber sinnvoll ist"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s055"
+    },
+    {
+      "type": "echo",
+      "speaker": "clemens",
+      "text": "Der Augenblick der Entscheidung ist der Ort, an dem Freiheit entsteht.",
+      "translation": "The moment of decision is the place where freedom arises.",
+      "pause_after_ms": 2000,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_phil_augenblick",
+        "g_phil_entscheidung",
+        "g_phil_freiheit"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Zum Abschluss kehrt Hannah Weiss zur Ausgangsfrage zurück. Die Gäste sollen in einem Satz sagen, was philosophisch leben für sie bedeutet. Das Publikum klatscht, als Clemens den letzten Satz spricht.",
+      "translation": "Finally Hannah Weiss returns to the opening question. The guests are to say in one sentence what living philosophically means to them. The audience applauds when Clemens speaks the final sentence.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_phil_weisheit"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "nadia",
+      "text": "Philosophisch leben heißt für mich: innehalten, bevor ich reagiere. Und entscheiden statt nur zu funktionieren.",
+      "translation": "Living philosophically means for me: pause before I react. And decide instead of merely functioning.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_phil_entscheiden",
+        "g_phil_freiheit"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "oskar",
+      "text": "Für mich heißt es: meine Annahmen hinterfragen und nicht so tun, als hätte ich die Zukunft schon gesehen.",
+      "translation": "For me it means: question my assumptions and not act as if I had already seen the future.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_phil_annahme",
+        "g_phil_hinterfragen",
+        "g_phil_zweifel"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "clemens",
+      "text": "Und für mich: das Wichtige nicht vergessen über dem Dringenden. Weisheit ist die Erinnerung daran, was wirklich zählt – und die Gelassenheit, das Unwichtige loszulassen.",
+      "translation": "And for me: not forgetting the important over the urgent. Wisdom is the remembrance of what really counts – and the equanimity to let go of what does not matter.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_phil_weisheit",
+        "g_phil_gelassenheit",
+        "g_phil_loslassen"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Das ist ein schöner Schluss. Philosophie ist kein Besitz von Wahrheiten, sondern eine Übung: aufmerksam sein, fragen, sich selbst prüfen und gelassen handeln.",
+      "translation": "That is a nice conclusion. Philosophy is not the possession of truths but a practice: being attentive, asking, examining oneself and acting with equanimity.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_phil_philosophie",
+        "g_phil_achtsamkeit",
+        "g_phil_gelassenheit"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "line",
+      "speaker": "nadia",
+      "text": "Ich nehme mit, dass Gelassenheit kein Luxus ist. Sie ist ein Werkzeug, gerade wenn man Verantwortung hat.",
+      "translation": "I take away that equanimity is not a luxury. It is a tool, especially when one has responsibility.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_phil_gelassenheit",
+        "g_phil_verantwortung"
+      ],
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "oskar",
+      "text": "Und ich versuche es morgen mit dem Handy in der anderen Ecke des Zimmers. Kleine Entscheidung, große Wirkung.",
+      "translation": "And tomorrow I will try leaving the phone in the other corner of the room. Small decision, big effect.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_phil_entscheidung",
+        "g_phil_gewohnheit"
+      ],
+      "id": "s063"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Genau so beginnt der Alltag der Philosophie. Vielen Dank für Ihre Aufmerksamkeit – und gute Fragen auf dem Heimweg.",
+      "translation": "Exactly how the everyday life of philosophy begins. Thank you for your attention – and good questions on the way home.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_phil_alltag",
+        "g_phil_philosophie"
+      ],
+      "id": "s064"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Merksätze: Kontrolle (Was liegt bei mir?) – Gelassenheit (Energie auf das Beeinflussbare richten) – Gewohnheit (üben statt hoffen) – Ethik (Verallgemeinerung und Pflichtenkollision prüfen) – Sinn (den Augenblick in ein Ganzes einbetten) – Selbstreflexion (fragen, Perspektive wechseln, zweifeln).",
+      "translation": "Key rules: control (what lies with me?) – equanimity (direct energy to what can be influenced) – habit (practise instead of hoping) – ethics (test universalisation and conflicts of duty) – meaning (embed the moment in a whole) – self-reflection (ask, change perspective, doubt).",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_phil_kontrolle",
+        "g_phil_ethik",
+        "g_phil_sinn"
+      ],
+      "id": "s065"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bedeutet „philosophisch leben“ für Nadia, Oskar und Clemens jeweils in einem Satz?",
+      "translation": "What does “living philosophically” mean for Nadia, Oskar and Clemens respectively in one sentence?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_phil_alltag"
+      ],
+      "answers": [
+        "Nadia: innehalten, bevor ich reagiere, und entscheiden statt nur zu funktionieren; Oskar: Annahmen hinterfragen und nicht so tun, als kenne ich die Zukunft; Clemens: das Wichtige nicht über dem Dringenden vergessen und gelassen loslassen"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s066"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Rolle spielt der Zweifel in der Philosophie?",
+      "translation": "What role does doubt play in philosophy?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_phil_zweifel"
+      ],
+      "answers": [
+        "Er ist ein Werkzeug des Denkens: Überzeugungen prüfen und Annahmen hinterfragen, statt sie nur zu verteidigen"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s067"
+    },
+    {
+      "type": "echo",
+      "speaker": "moderator",
+      "text": "Philosophie ist keine Sammlung von Antworten, sondern eine Übung im Fragen.",
+      "translation": "Philosophy is not a collection of answers but a practice of asking.",
+      "pause_after_ms": 2200,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_phil_philosophie"
+      ],
+      "id": "s068"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Philosophie im Alltag: Philosophie, philosophisch, Alltag, alltäglich, Grundfrage, Weisheit, Zweifel, zweifeln, Annahme, hinterfragen, Selbstreflexion, Gelassenheit, stoisch, Stoa, Tugend, Ethik, ethisch, Moral, Gewissen, Verantwortung, Freiheit, Wahl, wählen, Entscheidung, sich entscheiden, Unsicherheit, Kontrolle, loslassen, Achtsamkeit, Ruhe, Augenblick, Sinn, sinnvoll, Glück, Wohlbefinden, Erkenntnis, Haltung, Gewohnheit, Selbsttäuschung, Perspektivwechsel.",
+      "translation": "Word field philosophy in everyday life: philosophy, philosophical, everyday life, everyday, fundamental question, wisdom, doubt, to doubt, assumption, to question, self-reflection, equanimity, stoic, Stoicism, virtue, ethics, ethical, morality, conscience, responsibility, freedom, choice, to choose, decision, to decide, uncertainty, control, to let go, mindfulness, calm, moment, meaning, meaningful, happiness, well-being, insight, attitude, habit, self-deception, change of perspective.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_phil_philosophie",
+        "g_phil_alltag"
+      ],
+      "id": "s069"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Die Veranstaltung endet mit Applaus und einem langen Nachgespräch an den Tischen. Die Gäste bleiben noch eine Stunde sitzen. Es zeigt sich: Philosophie braucht keine Bühne – sie braucht nur die Bereitschaft, eine Gewohnheit des Denkens zu ändern. Und manchmal beginnt sie mit der Frage, wo das Handy liegt.",
+      "translation": "The event ends with applause and a long follow-up conversation at the tables. The guests stay for another hour. It becomes clear: philosophy needs no stage – it needs only the willingness to change a habit of thought. And sometimes it begins with the question of where the phone is.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_phil_philosophie",
+        "g_phil_gewohnheit"
+      ],
+      "id": "s070"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie ein Beispiel für eine alltägliche Entscheidung, die ethisch relevant sein kann.",
+      "translation": "Name an example of an everyday decision that can be ethically relevant.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_phil_alltaeglich",
+        "g_phil_ethisch"
+      ],
+      "answers": [
+        "Zum Beispiel ein Auftrag, der Profit bringt, aber der Umwelt schadet; oder eine kleine Lüge im Alltag"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s071"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Was liegt in meiner Kontrolle und was nicht?",
+      "translation": "Repeat: What is within my control and what is not?",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s072"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Gelassenheit ist kein Rückzug, sondern Konzentration.",
+      "translation": "Repeat: Equanimity is not withdrawal but concentration.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s073"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Freiheit beginnt mit der Wahl der Gewohnheit.",
+      "translation": "Repeat: Freedom begins with the choice of habit.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s074"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Der Augenblick der Entscheidung ist der Ort, an dem Freiheit entsteht.",
+      "translation": "Repeat: The moment of decision is the place where freedom arises.",
+      "pause_after_ms": 2300,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s075"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Philosophy begins with a good question.",
+      "translation": "Say: Philosophy begins with a good question.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Philosophie beginnt mit einer guten Frage"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s076"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Many of our assumptions about happiness are untested.",
+      "translation": "Say: Many of our assumptions about happiness are untested.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Viele unserer Annahmen über das Glück sind ungeprüft"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s077"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Habit arises through repetition.",
+      "translation": "Say: Habit arises through repetition.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Gewohnheit entsteht durch Wiederholung"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s078"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Wisdom grows not through haste but through reflection.",
+      "translation": "Say: Wisdom grows not through haste but through reflection.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Weisheit wächst nicht durch Eile, sondern durch Nachdenken"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Philosophie",
+      "translation": "philosophy",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_philosophie"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "philosophisch",
+      "translation": "philosophical",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_philosophisch"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Alltag",
+      "translation": "everyday life",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_alltag"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "alltäglich",
+      "translation": "everyday",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_alltaeglich"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Grundfrage",
+      "translation": "fundamental question",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_grundfrage"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Weisheit",
+      "translation": "wisdom",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_weisheit"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Zweifel",
+      "translation": "doubt",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_zweifel"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "zweifeln",
+      "translation": "to doubt",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_zweifeln"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Annahme",
+      "translation": "assumption",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_annahme"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "hinterfragen",
+      "translation": "to question / to examine critically",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_hinterfragen"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Selbstreflexion",
+      "translation": "self-reflection",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_selbstreflexion"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gelassenheit",
+      "translation": "equanimity / calm",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_gelassenheit"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "stoisch",
+      "translation": "stoic",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_stoisch"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Stoa",
+      "translation": "Stoicism",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_stoa"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Tugend",
+      "translation": "virtue",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_tugend"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Ethik",
+      "translation": "ethics",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_ethik"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "ethisch",
+      "translation": "ethical",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_ethisch"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Moral",
+      "translation": "morality",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_moral"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Gewissen",
+      "translation": "conscience",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_gewissen"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verantwortung",
+      "translation": "responsibility",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_verantwortung"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Freiheit",
+      "translation": "freedom",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_freiheit"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Wahl",
+      "translation": "choice",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_wahl"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "wählen",
+      "translation": "to choose",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_waehlen"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Entscheidung",
+      "translation": "decision",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_entscheidung"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "sich entscheiden",
+      "translation": "to decide",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_entscheiden"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Unsicherheit",
+      "translation": "uncertainty",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_unsicherheit"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Kontrolle",
+      "translation": "control",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_kontrolle"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "loslassen",
+      "translation": "to let go",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_loslassen"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Achtsamkeit",
+      "translation": "mindfulness",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_achtsamkeit"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Ruhe",
+      "translation": "calm / quiet",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_ruhe"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Augenblick",
+      "translation": "moment",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_augenblick"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Sinn",
+      "translation": "meaning",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_sinn"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "sinnvoll",
+      "translation": "meaningful",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_sinnvoll"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Glück",
+      "translation": "happiness / luck",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_glueck"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Wohlbefinden",
+      "translation": "well-being",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_wohlbefinden"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Erkenntnis",
+      "translation": "insight",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_erkenntnis"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Haltung",
+      "translation": "attitude / stance",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_haltung"
+      ],
+      "id": "s116"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gewohnheit",
+      "translation": "habit",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_gewohnheit"
+      ],
+      "id": "s117"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Selbsttäuschung",
+      "translation": "self-deception",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_selbsttaeuschung"
+      ],
+      "id": "s118"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Perspektivwechsel",
+      "translation": "change of perspective",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_phil_perspektivwechsel"
+      ],
+      "id": "s119"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie philosophische Fragen des Alltags erörtern, Gelassenheit und Kontrolle unterscheiden und ethische Entscheidungen begründet prüfen.",
+      "translation": "Well done. Now you can discuss philosophical questions of everyday life, distinguish equanimity and control and examine ethical decisions with reasons.",
+      "pause_after_ms": 900,
+      "id": "s120"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: die stoische Unterscheidung von Kontrolle und Gelassenheit, den Umgang mit Gewohnheiten und Selbsttäuschung, ethische Prüffragen bei Pflichtenkollisionen, den Unterschied zwischen Glück und Sinn und Werkzeuge der Selbstreflexion. Bis zum nächsten Mal!",
+      "translation": "Today we learned: the Stoic distinction between control and equanimity, dealing with habits and self-deception, ethical test questions for conflicts of duty, the difference between happiness and meaning and tools of self-reflection. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s121"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_phil_philosophie",
+      "de": "die Philosophie",
+      "en": "philosophy",
+      "pos": "noun",
+      "example_de": "Philosophie beginnt mit einer guten Frage.",
+      "example_en": "Philosophy begins with a good question."
+    },
+    {
+      "id": "g_phil_philosophisch",
+      "de": "philosophisch",
+      "en": "philosophical",
+      "pos": "adjective",
+      "example_de": "Seine Frage war überraschend philosophisch.",
+      "example_en": "His question was surprisingly philosophical."
+    },
+    {
+      "id": "g_phil_alltag",
+      "de": "der Alltag",
+      "en": "everyday life",
+      "pos": "noun",
+      "example_de": "Philosophie zeigt sich oft erst im Alltag.",
+      "example_en": "Philosophy often shows itself only in everyday life."
+    },
+    {
+      "id": "g_phil_alltaeglich",
+      "de": "alltäglich",
+      "en": "everyday",
+      "pos": "adjective",
+      "example_de": "Auch eine alltägliche Entscheidung kann moralisch sein.",
+      "example_en": "Even an everyday decision can be moral."
+    },
+    {
+      "id": "g_phil_grundfrage",
+      "de": "die Grundfrage",
+      "en": "fundamental question",
+      "pos": "noun",
+      "example_de": "Die Grundfrage lautet: Was kann ich wirklich beeinflussen?",
+      "example_en": "The fundamental question is: what can I really influence?"
+    },
+    {
+      "id": "g_phil_weisheit",
+      "de": "die Weisheit",
+      "en": "wisdom",
+      "pos": "noun",
+      "example_de": "Weisheit wächst nicht durch Eile, sondern durch Nachdenken.",
+      "example_en": "Wisdom grows not through haste but through reflection."
+    },
+    {
+      "id": "g_phil_zweifel",
+      "de": "der Zweifel",
+      "en": "doubt",
+      "pos": "noun",
+      "example_de": "Der Zweifel ist ein Werkzeug des Denkens.",
+      "example_en": "Doubt is a tool of thinking."
+    },
+    {
+      "id": "g_phil_zweifeln",
+      "de": "zweifeln",
+      "en": "to doubt",
+      "pos": "verb",
+      "example_de": "Wer an allem zweifelt, lernt, genauer hinzuschauen.",
+      "example_en": "Whoever doubts everything learns to look more closely."
+    },
+    {
+      "id": "g_phil_annahme",
+      "de": "die Annahme",
+      "en": "assumption",
+      "pos": "noun",
+      "example_de": "Viele unserer Annahmen über das Glück sind ungeprüft.",
+      "example_en": "Many of our assumptions about happiness are untested."
+    },
+    {
+      "id": "g_phil_hinterfragen",
+      "de": "hinterfragen",
+      "en": "to question / to examine critically",
+      "pos": "verb",
+      "example_de": "Man sollte Gewohnheiten regelmäßig hinterfragen.",
+      "example_en": "One should regularly question habits."
+    },
+    {
+      "id": "g_phil_selbstreflexion",
+      "de": "die Selbstreflexion",
+      "en": "self-reflection",
+      "pos": "noun",
+      "example_de": "Selbstreflexion hilft, eigene Fehler zu erkennen.",
+      "example_en": "Self-reflection helps to recognise one's own mistakes."
+    },
+    {
+      "id": "g_phil_gelassenheit",
+      "de": "die Gelassenheit",
+      "en": "equanimity / calm",
+      "pos": "noun",
+      "example_de": "Gelassenheit ist kein Desinteresse, sondern innere Ruhe.",
+      "example_en": "Equanimity is not indifference but inner calm."
+    },
+    {
+      "id": "g_phil_stoisch",
+      "de": "stoisch",
+      "en": "stoic",
+      "pos": "adjective",
+      "example_de": "Er blieb stoisch ruhig, als der Zug ausfiel.",
+      "example_en": "He remained stoically calm when the train was cancelled."
+    },
+    {
+      "id": "g_phil_stoa",
+      "de": "die Stoa",
+      "en": "Stoicism",
+      "pos": "noun",
+      "example_de": "Die Stoa lehrt, zwischen Kontrolle und Schicksal zu unterscheiden.",
+      "example_en": "Stoicism teaches to distinguish between control and fate."
+    },
+    {
+      "id": "g_phil_tugend",
+      "de": "die Tugend",
+      "en": "virtue",
+      "pos": "noun",
+      "example_de": "Gerechtigkeit gilt als eine zentrale Tugend.",
+      "example_en": "Justice is considered a central virtue."
+    },
+    {
+      "id": "g_phil_ethik",
+      "de": "die Ethik",
+      "en": "ethics",
+      "pos": "noun",
+      "example_de": "Die Ethik fragt, was richtiges Handeln ist.",
+      "example_en": "Ethics asks what right action is."
+    },
+    {
+      "id": "g_phil_ethisch",
+      "de": "ethisch",
+      "en": "ethical",
+      "pos": "adjective",
+      "example_de": "Eine ethisch schwierige Entscheidung gehört nicht nur ins Unternehmen.",
+      "example_en": "An ethically difficult decision does not belong to the company alone."
+    },
+    {
+      "id": "g_phil_moral",
+      "de": "die Moral",
+      "en": "morality",
+      "pos": "noun",
+      "example_de": "Moral zeigt sich in kleinen Gesten, nicht nur in großen Reden.",
+      "example_en": "Morality shows itself in small gestures, not only in grand speeches."
+    },
+    {
+      "id": "g_phil_gewissen",
+      "de": "das Gewissen",
+      "en": "conscience",
+      "pos": "noun",
+      "example_de": "Sein Gewissen meldete sich erst am Abend.",
+      "example_en": "His conscience only spoke up in the evening."
+    },
+    {
+      "id": "g_phil_verantwortung",
+      "de": "die Verantwortung",
+      "en": "responsibility",
+      "pos": "noun",
+      "example_de": "Freiheit bringt Verantwortung mit sich.",
+      "example_en": "Freedom brings responsibility with it."
+    },
+    {
+      "id": "g_phil_freiheit",
+      "de": "die Freiheit",
+      "en": "freedom",
+      "pos": "noun",
+      "example_de": "Freiheit heißt, zwischen Möglichkeiten zu wählen.",
+      "example_en": "Freedom means choosing between possibilities."
+    },
+    {
+      "id": "g_phil_wahl",
+      "de": "die Wahl",
+      "en": "choice",
+      "pos": "noun",
+      "example_de": "Jede Wahl schließt andere Möglichkeiten aus.",
+      "example_en": "Every choice excludes other possibilities."
+    },
+    {
+      "id": "g_phil_waehlen",
+      "de": "wählen",
+      "en": "to choose",
+      "pos": "verb",
+      "example_de": "Wir wählen nicht nur, was wir tun, sondern auch, wie wir es bewerten.",
+      "example_en": "We choose not only what we do but also how we judge it."
+    },
+    {
+      "id": "g_phil_entscheidung",
+      "de": "die Entscheidung",
+      "en": "decision",
+      "pos": "noun",
+      "example_de": "Bei der Entscheidung half eine ruhige Nacht.",
+      "example_en": "A calm night helped with the decision."
+    },
+    {
+      "id": "g_phil_entscheiden",
+      "de": "sich entscheiden",
+      "en": "to decide",
+      "pos": "verb",
+      "example_de": "Sie entschied sich für Ehrlichkeit.",
+      "example_en": "She decided in favour of honesty."
+    },
+    {
+      "id": "g_phil_unsicherheit",
+      "de": "die Unsicherheit",
+      "en": "uncertainty",
+      "pos": "noun",
+      "example_de": "Unsicherheit lässt sich nicht vermeiden, nur gestalten.",
+      "example_en": "Uncertainty cannot be avoided, only shaped."
+    },
+    {
+      "id": "g_phil_kontrolle",
+      "de": "die Kontrolle",
+      "en": "control",
+      "pos": "noun",
+      "example_de": "Manche Dinge entziehen sich unserer Kontrolle.",
+      "example_en": "Some things elude our control."
+    },
+    {
+      "id": "g_phil_loslassen",
+      "de": "loslassen",
+      "en": "to let go",
+      "pos": "verb",
+      "example_de": "Loslassen heißt nicht, gleichgültig zu werden.",
+      "example_en": "Letting go does not mean becoming indifferent."
+    },
+    {
+      "id": "g_phil_achtsamkeit",
+      "de": "die Achtsamkeit",
+      "en": "mindfulness",
+      "pos": "noun",
+      "example_de": "Achtsamkeit beginnt mit einem bewussten Atemzug.",
+      "example_en": "Mindfulness begins with a deliberate breath."
+    },
+    {
+      "id": "g_phil_ruhe",
+      "de": "die Ruhe",
+      "en": "calm / quiet",
+      "pos": "noun",
+      "example_de": "Wer innere Ruhe hat, reagiert nicht sofort.",
+      "example_en": "Whoever has inner calm does not react immediately."
+    },
+    {
+      "id": "g_phil_augenblick",
+      "de": "der Augenblick",
+      "en": "moment",
+      "pos": "noun",
+      "example_de": "Der Augenblick ist der einzige Ort, an dem wir leben.",
+      "example_en": "The moment is the only place where we live."
+    },
+    {
+      "id": "g_phil_sinn",
+      "de": "der Sinn",
+      "en": "meaning",
+      "pos": "noun",
+      "example_de": "Viele Menschen suchen nicht nur Glück, sondern Sinn.",
+      "example_en": "Many people seek not only happiness but meaning."
+    },
+    {
+      "id": "g_phil_sinnvoll",
+      "de": "sinnvoll",
+      "en": "meaningful",
+      "pos": "adjective",
+      "example_de": "Eine sinnvolle Aufgabe verändert den Umgang mit Zeit.",
+      "example_en": "A meaningful task changes the way one deals with time."
+    },
+    {
+      "id": "g_phil_glueck",
+      "de": "das Glück",
+      "en": "happiness / luck",
+      "pos": "noun",
+      "example_de": "Glück ist kein Zustand, den man dauerhaft besitzt.",
+      "example_en": "Happiness is not a state one possesses permanently."
+    },
+    {
+      "id": "g_phil_wohlbefinden",
+      "de": "das Wohlbefinden",
+      "en": "well-being",
+      "pos": "noun",
+      "example_de": "Wohlbefinden hängt nicht nur vom Einkommen ab.",
+      "example_en": "Well-being does not depend on income alone."
+    },
+    {
+      "id": "g_phil_erkenntnis",
+      "de": "die Erkenntnis",
+      "en": "insight",
+      "pos": "noun",
+      "example_de": "Die Erkenntnis kam ihr beim Spaziergang.",
+      "example_en": "The insight came to her during a walk."
+    },
+    {
+      "id": "g_phil_haltung",
+      "de": "die Haltung",
+      "en": "attitude / stance",
+      "pos": "noun",
+      "example_de": "Haltung zeigt sich darin, wie man mit Verlust umgeht.",
+      "example_en": "Attitude shows in how one deals with loss."
+    },
+    {
+      "id": "g_phil_gewohnheit",
+      "de": "die Gewohnheit",
+      "en": "habit",
+      "pos": "noun",
+      "example_de": "Gewohnheiten entstehen durch Wiederholung.",
+      "example_en": "Habits arise through repetition."
+    },
+    {
+      "id": "g_phil_selbsttaeuschung",
+      "de": "die Selbsttäuschung",
+      "en": "self-deception",
+      "pos": "noun",
+      "example_de": "Selbsttäuschung macht Entscheidungen angenehm, aber nicht richtig.",
+      "example_en": "Self-deception makes decisions comfortable but not right."
+    },
+    {
+      "id": "g_phil_perspektivwechsel",
+      "de": "der Perspektivwechsel",
+      "en": "change of perspective",
+      "pos": "noun",
+      "example_de": "Ein Perspektivwechsel machte das Problem kleiner.",
+      "example_en": "A change of perspective made the problem smaller."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1320,
+    "version": 1
+  }
+}

@@ -1,0 +1,1712 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B2-07",
+  "level": "B2",
+  "title": {
+    "de": "Wissenschaft und Studium",
+    "en": "Science and studies"
+  },
+  "minutes": 20,
+  "scene": {
+    "setting_de": "Anna besucht ihren Cousin Lukas an der Universität. Lukas schreibt seine Masterarbeit über Schlaf und Lernen. Bei einer Poster-Session stellt seine Professorin Frau Dr. Franke eine Studie vor, die beide genauer besprechen.",
+    "setting_en": "Anna visits her cousin Lukas at the university. Lukas is writing his master's thesis on sleep and learning. At a poster session his professor Dr Franke presents a study that they discuss in more detail.",
+    "register": "academic",
+    "can_do_de": "Ich kann über Studium und Forschung sprechen, eine Studie beschreiben, Daten und Ergebnisse erklären und zwischen Zusammenhang und Ursache unterscheiden.",
+    "can_do_en": "I can talk about studying and research, describe a study, explain data and results and distinguish between correlation and cause.",
+    "situation_tags": [
+      "university",
+      "science",
+      "research",
+      "academic"
+    ],
+    "grammar_focus": [
+      "passiv",
+      "konnektoren",
+      "vergleiche",
+      "indirekte-fragen"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "lukas",
+      "voice": "de_young_m",
+      "lang": "de"
+    },
+    {
+      "role": "franke",
+      "voice": "de_older_f",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna besucht ihren Cousin Lukas an der Universität. Lukas steht vor einem Plakat und erklärt ihr sein Forschungsprojekt. Er schreibt gerade seine Masterarbeit.",
+      "translation": "Anna visits her cousin Lukas at the university. Lukas stands in front of a poster and explains his research project to her. He is currently writing his master's thesis.",
+      "pause_after_ms": 800,
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wow, die Universität ist riesig. Wie lange studierst du hier schon?",
+      "translation": "Wow, the university is huge. How long have you been studying here?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_universitaet",
+        "g_studieren"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Ich bin im vierten Semester. Nächstes Jahr mache ich meinen Masterabschluss.",
+      "translation": "I am in my fourth semester. Next year I will complete my master's degree.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_semester",
+        "g_masterabschluss"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und wie ist das Studium so? Sind die Vorlesungen schwer?",
+      "translation": "And what is the degree programme like? Are the lectures difficult?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_studium",
+        "g_vorlesung"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Die Vorlesungen sind manchmal voll, aber die Seminare sind super. Dort diskutieren wir echte Studien.",
+      "translation": "The lectures are sometimes packed, but the seminars are great. There we discuss real studies.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_vorlesung",
+        "g_seminar",
+        "g_studie"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und die Prüfungen? Ich habe gehört, sie sollen anspruchsvoll sein.",
+      "translation": "And the exams? I heard they are supposed to be demanding.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pruefung"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Die Prüfungen sind schwer, aber machbar. Ich lerne lieber in der Bibliothek als zu Hause.",
+      "translation": "The exams are hard but doable. I prefer studying in the library to studying at home.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pruefung"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Studium: Studium, Universität, Semester, Vorlesung, Seminar, Prüfung, Masterabschluss, Stipendium. Formulierungen: Ich bin im vierten Semester. Ich studiere …",
+      "translation": "Word field studies: degree programme, university, semester, lecture, seminar, exam, master's degree, scholarship. Phrases: I am in my fourth semester. I study…",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s008"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "In welchem Semester ist Lukas?",
+      "translation": "Which semester is Lukas in?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_semester"
+      ],
+      "answers": [
+        "im vierten Semester",
+        "vierte Semester"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s009"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Woran arbeitest du gerade? Dein Plakat sieht spannend aus.",
+      "translation": "What are you working on right now? Your poster looks exciting.",
+      "pause_after_ms": 700,
+      "id": "s010"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Mein Thema ist Schlaf und Lernen. Ich untersuche, wie Schlaf die Konzentration von Schülern beeinflusst.",
+      "translation": "My topic is sleep and learning. I am examining how sleep influences pupils' concentration.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_thema",
+        "g_untersuchen"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und wie lautet deine Forschungsfrage?",
+      "translation": "And what is your research question?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_forschungsfrage"
+      ],
+      "id": "s012"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Meine Forschungsfrage lautet: Gibt es einen Zusammenhang zwischen Schlafdauer und Noten?",
+      "translation": "My research question is: Is there a correlation between sleep duration and grades?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_forschungsfrage",
+        "g_zusammenhang"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und deine Hypothese?",
+      "translation": "And your hypothesis?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_hypothese"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Meine Hypothese ist, dass mehr Schlaf zu besseren Noten führt.",
+      "translation": "My hypothesis is that more sleep leads to better grades.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hypothese"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie gehst du vor? Wer macht bei deiner Umfrage mit?",
+      "translation": "How do you proceed? Who takes part in your survey?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_umfrage"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Ich habe eine Umfrage mit 200 Teilnehmern durchgeführt. Die Daten werte ich gerade aus.",
+      "translation": "I conducted a survey with 200 participants. I am currently evaluating the data.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_umfrage",
+        "g_teilnehmer",
+        "g_daten",
+        "g_auswerten"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie viele Teilnehmer hatte Lukas' Umfrage?",
+      "translation": "How many participants did Lukas' survey have?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_umfrage"
+      ],
+      "answers": [
+        "200 Teilnehmer",
+        "zweihundert"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s018"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Eine Studie beschreiben: Das Thema ist … Die Forschungsfrage lautet … Die Hypothese ist, dass … Die Methode ist … Die Daten werden ausgewertet.",
+      "translation": "Describing a study: The topic is… The research question is… The hypothesis is that… The method is… The data are evaluated.",
+      "pause_after_ms": 1000,
+      "speed": 0.99,
+      "skippable": true,
+      "id": "s019"
+    },
+    {
+      "type": "echo",
+      "speaker": "lukas",
+      "text": "Meine Hypothese ist, dass mehr Schlaf zu besseren Noten führt.",
+      "translation": "My hypothesis is that more sleep leads to better grades.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s020"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Am Nachmittag findet eine Poster-Session statt. Professorin Franke stellt eine neue Studie vor. Anna und Lukas hören gespannt zu.",
+      "translation": "In the afternoon a poster session takes place. Professor Franke presents a new study. Anna and Lukas listen attentively.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_professorin",
+        "g_studie"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "franke",
+      "text": "Willkommen zu unserer Studie. Wir untersuchen, wie sich Schlaf auf das Gedächtnis auswirkt.",
+      "translation": "Welcome to our study. We examine how sleep affects memory.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_studie",
+        "g_untersuchen",
+        "g_wirkung"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "franke",
+      "text": "Unsere Stichprobe umfasst 200 Studierende zwischen 18 und 30 Jahren.",
+      "translation": "Our sample comprises 200 students between 18 and 30 years old.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_stichprobe"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Entschuldigung, Frau Franke. Welche Methode haben Sie verwendet?",
+      "translation": "Excuse me, Ms Franke. Which method did you use?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_methode"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "franke",
+      "text": "Gute Frage. Wir haben ein Experiment im Labor durchgeführt und zusätzlich eine Umfrage ausgewertet.",
+      "translation": "Good question. We conducted an experiment in the laboratory and additionally evaluated a survey.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_experiment",
+        "g_labor",
+        "g_umfrage",
+        "g_auswerten"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Was ist das wichtigste Ergebnis?",
+      "translation": "What is the most important result?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_ergebnis"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "line",
+      "speaker": "franke",
+      "text": "Im Durchschnitt schliefen die Teilnehmer 6,8 Stunden. Nach sieben Nächten mit acht Stunden Schlaf stieg die Konzentration um 15 Prozent.",
+      "translation": "On average the participants slept 6.8 hours. After seven nights with eight hours of sleep, concentration rose by 15 percent.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_durchschnitt",
+        "g_teilnehmer",
+        "g_zunahme"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist eine deutliche Zunahme. Gibt es auch einen Beweis für den Zusammenhang?",
+      "translation": "That is a clear increase. Is there also proof of the correlation?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_zunahme",
+        "g_beweis",
+        "g_zusammenhang"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "franke",
+      "text": "Die Ergebnisse belegen einen starken Zusammenhang. Aber wir wissen noch nicht, ob Schlaf die Ursache ist.",
+      "translation": "The results prove a strong correlation. But we don't yet know whether sleep is the cause.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ergebnis",
+        "g_belegen",
+        "g_zusammenhang",
+        "g_ursache"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Warum nicht? Die Wirkung scheint doch klar zu sein.",
+      "translation": "Why not? The effect seems clear after all.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_wirkung"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "franke",
+      "text": "Vorsicht: Studierende mit viel Schlaf lernen vielleicht allgemein regelmäßiger. Das könnte die Ursache sein.",
+      "translation": "Careful: students who sleep a lot may generally study more regularly. That could be the cause.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_ursache"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wichtig in der Wissenschaft: Zusammenhang ist nicht Ursache. Formulierungen: Die Ergebnisse belegen … / Die Ergebnisse zeigen einen Zusammenhang, aber keinen Beweis für die Ursache.",
+      "translation": "Important in science: correlation is not causation. Phrases: The results prove… / The results show a correlation, but no proof of the cause.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s032"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist der Unterschied zwischen Zusammenhang und Ursache?",
+      "translation": "What is the difference between correlation and cause?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_zusammenhang",
+        "g_ursache"
+      ],
+      "answers": [
+        "Zusammenhang bedeutet nur, dass zwei Dinge zusammen auftreten; Ursache bedeutet, dass das eine das andere verursacht"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie groß war die Abnahme der Fehler in der Lerngruppe?",
+      "translation": "How large was the decrease in errors in the study group?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_abnahme"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "franke",
+      "text": "Die Fehler nahmen um 20 Prozent ab. Die Wirkung war nach zwei Wochen noch messbar.",
+      "translation": "Errors decreased by 20 percent. The effect was still measurable after two weeks.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_abnahme",
+        "g_wirkung"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Und wie passt das zu meiner Masterarbeit? Ich erforsche ja das Lernen von Schülern.",
+      "translation": "And how does that fit my master's thesis? I am researching how pupils learn.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_masterabschluss"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "franke",
+      "text": "Sehr gut. Deine Stichprobe ist anders, aber du kannst die Theorie aus unserer Studie übernehmen.",
+      "translation": "Very good. Your sample is different, but you can adopt the theory from our study.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_stichprobe",
+        "g_theorie",
+        "g_studie"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Und meine Ergebnisse mit Ihren vergleichen?",
+      "translation": "And compare my results with yours?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_ergebnis"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "franke",
+      "text": "Genau. Wichtig ist, dass du jede Quelle korrekt angibst und die Befunde sachlich bewertest.",
+      "translation": "Exactly. It is important that you cite every source correctly and assess the findings objectively.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_quelle",
+        "g_befund"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was soll Lukas laut Frau Franke tun?",
+      "translation": "What does Lukas have to do according to Ms Franke?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_quelle"
+      ],
+      "answers": [
+        "jede Quelle korrekt angeben und die Befunde sachlich bewerten"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s040"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wissenschaftliche Grundbegriffe: Hypothese, Methode, Stichprobe, Daten, Ergebnis, Befund, Theorie, Quelle, Veröffentlichung.",
+      "translation": "Basic scientific terms: hypothesis, method, sample, data, result, finding, theory, source, publication.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Frau Franke, wann wird Ihre Studie veröffentlicht?",
+      "translation": "Ms Franke, when will your study be published?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_veroeffentlichung",
+        "g_studie"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "line",
+      "speaker": "franke",
+      "text": "Die Veröffentlichung erscheint im Herbst in einer Fachzeitschrift. Ich halte vorher einen Vortrag darüber.",
+      "translation": "The publication will appear in autumn in a specialist journal. Before that I will give a talk about it.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_veroeffentlichung",
+        "g_vortrag"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kommen auch andere Forscher zu dem Vortrag?",
+      "translation": "Will other researchers also come to the talk?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_vortrag",
+        "g_forscherin"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "franke",
+      "text": "Ja, Forscher aus ganz Europa. Danach diskutieren wir die Ergebnisse offen.",
+      "translation": "Yes, researchers from all over Europe. Afterwards we discuss the results openly.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_forscherin",
+        "g_ergebnis"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Darf ich dort meinen Zwischenstand vorstellen?",
+      "translation": "May I present my interim results there?",
+      "pause_after_ms": 700,
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "franke",
+      "text": "Gern. Schick mir vorher eine kurze Zusammenfassung mit deinen Befunden.",
+      "translation": "With pleasure. Send me a short summary with your findings beforehand.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_befund"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "echo",
+      "speaker": "franke",
+      "text": "Die Ergebnisse belegen einen starken Zusammenhang.",
+      "translation": "The results prove a strong correlation.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s048"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "An welcher Veranstaltung will Frau Franke teilnehmen?",
+      "translation": "Which event will Ms Franke take part in?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_vortrag"
+      ],
+      "answers": [
+        "an einem Vortrag",
+        "Vortrag"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie finanziert du eigentlich dein Studium? Arbeitest du nebenbei?",
+      "translation": "How are you financing your studies? Do you work on the side?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_studium"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Zum Glück habe ich ein Stipendium. Das deckt die Miete und die Bücher.",
+      "translation": "Luckily I have a scholarship. That covers the rent and the books.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_stipendium"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ein Stipendium ist großartig. Musstest du dafür viele Unterlagen einreichen?",
+      "translation": "A scholarship is great. Did you have to submit many documents for it?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_stipendium"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Ja, aber es hat sich gelohnt. Ohne das Stipendium hätte ich nebenbei arbeiten müssen.",
+      "translation": "Yes, but it was worth it. Without the scholarship I would have had to work on the side.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_stipendium"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Überlegst du, nach dem Master zu promovieren?",
+      "translation": "Are you considering doing a doctorate after the master's?",
+      "pause_after_ms": 700,
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Vielleicht. Ich möchte erst meine Forschung abschließen und sehen, ob mir die Arbeit gefällt.",
+      "translation": "Maybe. First I want to finish my research and see whether I like the work.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_forschung"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und was machst du dann beruflich?",
+      "translation": "And what will you do professionally then?",
+      "pause_after_ms": 700,
+      "id": "s056"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Ich könnte in der Forschung bleiben oder an einer Schule arbeiten. Beides reizt mich.",
+      "translation": "I could stay in research or work at a school. Both appeal to me.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_forschung"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie finanziert Lukas sein Studium?",
+      "translation": "How does Lukas finance his studies?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_stipendium"
+      ],
+      "answers": [
+        "mit einem Stipendium",
+        "Stipendium"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich finde Wissenschaft faszinierend. Früher dachte ich, Forscher sitzen nur im Labor.",
+      "translation": "I find science fascinating. I used to think researchers only sit in the laboratory.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wissenschaft",
+        "g_forscherin",
+        "g_labor"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Viele denken das. Aber wir reden auch viel, schreiben Texte und halten Vorträge.",
+      "translation": "Many think that. But we also talk a lot, write texts and give talks.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vortrag"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Vielleicht mache ich auch eine Weiterbildung an der Universität.",
+      "translation": "Maybe I will also do a further training course at the university.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_universitaet"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Das wäre toll. Es gibt Abendkurse, die man neben dem Beruf machen kann.",
+      "translation": "That would be great. There are evening courses you can do alongside your job.",
+      "pause_after_ms": 800,
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann schicke mir mal die Informationen. Vielleicht ist Wissenschaft doch etwas für mich.",
+      "translation": "Then send me the information. Maybe science is something for me after all.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wissenschaft"
+      ],
+      "id": "s063"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Über Zukunft sprechen: Ich überlege, ob … Ich könnte … Beides reizt mich. Es gibt Kurse, die man neben dem Beruf machen kann.",
+      "translation": "Talking about the future: I am considering whether… I could… Both appeal to me. There are courses you can do alongside your job.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s064"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Komm einfach nächste Woche zu meinem Vortrag. Dann bekommst du einen Einblick in die Methode.",
+      "translation": "Just come to my talk next week. Then you'll get an insight into the method.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vortrag",
+        "g_methode"
+      ],
+      "id": "s065"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sehr gern. Und ich bringe Fragen mit!",
+      "translation": "With pleasure. And I'll bring questions!",
+      "pause_after_ms": 700,
+      "id": "s066"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Abgemacht. Bis nächste Woche!",
+      "translation": "Deal. See you next week!",
+      "pause_after_ms": 700,
+      "id": "s067"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche zwei Aufgaben nennt Lukas außer dem Forschen im Labor?",
+      "translation": "Which two tasks does Lukas mention besides research in the laboratory?",
+      "pause_after_ms": 400,
+      "answers": [
+        "Texte schreiben und Vorträge halten"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s068"
+    },
+    {
+      "type": "echo",
+      "speaker": "lukas",
+      "text": "Vielleicht mache ich auch eine Weiterbildung an der Universität.",
+      "translation": "Maybe I will also do a further training course at the university.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s069"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Forschungsfrage lautet: Gibt es einen Zusammenhang zwischen Schlaf und Noten?",
+      "translation": "Repeat: The research question is: Is there a correlation between sleep and grades?",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s070"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Daten werden mit einer Software ausgewertet.",
+      "translation": "Repeat: The data are evaluated with software.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s071"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Ergebnisse belegen einen starken Zusammenhang, aber keine Ursache.",
+      "translation": "Repeat: The results prove a strong correlation, but no cause.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s072"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Im Durchschnitt schliefen die Teilnehmer 6,8 Stunden.",
+      "translation": "Repeat: On average the participants slept 6.8 hours.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s073"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The sample comprises 200 students.",
+      "translation": "Say: The sample comprises 200 students.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Stichprobe umfasst 200 Studierende"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s074"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: I am writing my master's thesis on sleep and learning.",
+      "translation": "Say: I am writing my master's thesis on sleep and learning.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Ich schreibe meine Masterarbeit über Schlaf und Lernen"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s075"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Correlation is not cause.",
+      "translation": "Say: Correlation is not cause.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Zusammenhang ist nicht Ursache"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s076"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Anna hat viel über Studium und Forschung gelernt. Lukas arbeitet weiter an seiner Masterarbeit, und nächste Woche hört Anna seinen Vortrag.",
+      "translation": "Anna has learned a lot about studies and research. Lukas continues working on his master's thesis, and next week Anna will hear his talk.",
+      "pause_after_ms": 900,
+      "id": "s077"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Forschung",
+      "translation": "the research",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_forschung"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Wissenschaft",
+      "translation": "the science",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wissenschaft"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Studium",
+      "translation": "the degree programme",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_studium"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "studieren",
+      "translation": "to study at university",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_studieren"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Universität",
+      "translation": "the university",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_universitaet"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Semester",
+      "translation": "the semester",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_semester"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Vorlesung",
+      "translation": "the lecture",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vorlesung"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Seminar",
+      "translation": "the seminar",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_seminar"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Prüfung",
+      "translation": "the exam",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pruefung"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Masterabschluss",
+      "translation": "the master's degree",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_masterabschluss"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Professorin",
+      "translation": "the professor",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_professorin"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Forscherin",
+      "translation": "the researcher",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_forscherin"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Thema",
+      "translation": "the topic",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_thema"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Forschungsfrage",
+      "translation": "the research question",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_forschungsfrage"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Hypothese",
+      "translation": "the hypothesis",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hypothese"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Studie",
+      "translation": "the study",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_studie"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Umfrage",
+      "translation": "the survey",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_umfrage"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Teilnehmer",
+      "translation": "the participant",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_teilnehmer"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Daten",
+      "translation": "the data",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_daten"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Ergebnis",
+      "translation": "the result",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ergebnis"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Befund",
+      "translation": "the finding",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_befund"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Beweis",
+      "translation": "the proof",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_beweis"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "belegen",
+      "translation": "to prove",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_belegen"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "untersuchen",
+      "translation": "to examine",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_untersuchen"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "auswerten",
+      "translation": "to evaluate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_auswerten"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Methode",
+      "translation": "the method",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_methode"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Stichprobe",
+      "translation": "the sample",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_stichprobe"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Durchschnitt",
+      "translation": "the average",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_durchschnitt"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Zunahme",
+      "translation": "the increase",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zunahme"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Abnahme",
+      "translation": "the decrease",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_abnahme"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Zusammenhang",
+      "translation": "the correlation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zusammenhang"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Ursache",
+      "translation": "the cause",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ursache"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Wirkung",
+      "translation": "the effect",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wirkung"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Theorie",
+      "translation": "the theory",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_theorie"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Quelle",
+      "translation": "the source",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_quelle"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Veröffentlichung",
+      "translation": "the publication",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_veroeffentlichung"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Stipendium",
+      "translation": "the scholarship",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_stipendium"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Vortrag",
+      "translation": "the talk",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vortrag"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Labor",
+      "translation": "the laboratory",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_labor"
+      ],
+      "id": "s116"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Experiment",
+      "translation": "the experiment",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_experiment"
+      ],
+      "id": "s117"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie eine Studie beschreiben, Daten erklären und zwischen Zusammenhang und Ursache unterscheiden.",
+      "translation": "Well done. Now you can describe a study, explain data and distinguish between correlation and cause.",
+      "pause_after_ms": 900,
+      "id": "s118"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: über Studium und Forschung sprechen, eine Studie mit Hypothese, Methode und Stichprobe beschreiben, Daten auswerten und Ergebnisse sachlich bewerten. Bis zum nächsten Mal!",
+      "translation": "Today we learned: talking about studies and research, describing a study with hypothesis, method and sample, evaluating data and assessing results objectively. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s119"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_forschung",
+      "de": "die Forschung",
+      "en": "the research",
+      "pos": "noun",
+      "example_de": "Die Forschung zu diesem Thema ist neu.",
+      "example_en": "The research on this topic is new."
+    },
+    {
+      "id": "g_wissenschaft",
+      "de": "die Wissenschaft",
+      "en": "the science",
+      "pos": "noun",
+      "example_de": "Wissenschaft braucht Geduld und Neugier.",
+      "example_en": "Science needs patience and curiosity."
+    },
+    {
+      "id": "g_studium",
+      "de": "das Studium",
+      "en": "the degree programme",
+      "pos": "noun",
+      "example_de": "Sein Studium dauert vier Semester.",
+      "example_en": "His degree programme takes four semesters."
+    },
+    {
+      "id": "g_studieren",
+      "de": "studieren",
+      "en": "to study at university",
+      "pos": "verb",
+      "example_de": "Lukas studiert Psychologie in Leipzig.",
+      "example_en": "Lukas studies psychology in Leipzig."
+    },
+    {
+      "id": "g_universitaet",
+      "de": "die Universität",
+      "en": "the university",
+      "pos": "noun",
+      "example_de": "Die Universität ist über 500 Jahre alt.",
+      "example_en": "The university is over 500 years old."
+    },
+    {
+      "id": "g_semester",
+      "de": "das Semester",
+      "en": "the semester",
+      "pos": "noun",
+      "example_de": "Im nächsten Semester schreibe ich meine Arbeit.",
+      "example_en": "Next semester I will write my thesis."
+    },
+    {
+      "id": "g_vorlesung",
+      "de": "die Vorlesung",
+      "en": "the lecture",
+      "pos": "noun",
+      "example_de": "Die Vorlesung beginnt um neun Uhr.",
+      "example_en": "The lecture begins at nine o'clock."
+    },
+    {
+      "id": "g_seminar",
+      "de": "das Seminar",
+      "en": "the seminar",
+      "pos": "noun",
+      "example_de": "Im Seminar diskutieren wir die Ergebnisse.",
+      "example_en": "In the seminar we discuss the results."
+    },
+    {
+      "id": "g_pruefung",
+      "de": "die Prüfung",
+      "en": "the exam",
+      "pos": "noun",
+      "example_de": "Die Prüfung war anspruchsvoll.",
+      "example_en": "The exam was demanding."
+    },
+    {
+      "id": "g_masterabschluss",
+      "de": "der Masterabschluss",
+      "en": "the master's degree",
+      "pos": "noun",
+      "example_de": "Sie macht gerade ihren Masterabschluss.",
+      "example_en": "She is currently doing her master's degree."
+    },
+    {
+      "id": "g_professorin",
+      "de": "die Professorin",
+      "en": "the professor",
+      "pos": "noun",
+      "example_de": "Die Professorin leitet die Studie.",
+      "example_en": "The professor leads the study."
+    },
+    {
+      "id": "g_forscherin",
+      "de": "die Forscherin",
+      "en": "the researcher",
+      "pos": "noun",
+      "example_de": "Die Forscherin stellt ihre Ergebnisse vor.",
+      "example_en": "The researcher presents her results."
+    },
+    {
+      "id": "g_thema",
+      "de": "das Thema",
+      "en": "the topic",
+      "pos": "noun",
+      "example_de": "Das Thema meiner Arbeit ist Schlaf.",
+      "example_en": "The topic of my thesis is sleep."
+    },
+    {
+      "id": "g_forschungsfrage",
+      "de": "die Forschungsfrage",
+      "en": "the research question",
+      "pos": "noun",
+      "example_de": "Die Forschungsfrage ist klar formuliert.",
+      "example_en": "The research question is clearly formulated."
+    },
+    {
+      "id": "g_hypothese",
+      "de": "die Hypothese",
+      "en": "the hypothesis",
+      "pos": "noun",
+      "example_de": "Die Hypothese muss geprüft werden.",
+      "example_en": "The hypothesis must be tested."
+    },
+    {
+      "id": "g_studie",
+      "de": "die Studie",
+      "en": "the study",
+      "pos": "noun",
+      "example_de": "An der Studie nehmen 200 Personen teil.",
+      "example_en": "200 people take part in the study."
+    },
+    {
+      "id": "g_umfrage",
+      "de": "die Umfrage",
+      "en": "the survey",
+      "pos": "noun",
+      "example_de": "Die Umfrage dauerte drei Wochen.",
+      "example_en": "The survey lasted three weeks."
+    },
+    {
+      "id": "g_teilnehmer",
+      "de": "der Teilnehmer",
+      "en": "the participant",
+      "pos": "noun",
+      "example_de": "Jeder Teilnehmer füllte den Fragebogen aus.",
+      "example_en": "Every participant filled in the questionnaire."
+    },
+    {
+      "id": "g_daten",
+      "de": "die Daten",
+      "en": "the data",
+      "pos": "noun",
+      "example_de": "Die Daten werden anonym gespeichert.",
+      "example_en": "The data are stored anonymously."
+    },
+    {
+      "id": "g_ergebnis",
+      "de": "das Ergebnis",
+      "en": "the result",
+      "pos": "noun",
+      "example_de": "Das Ergebnis überrascht die Forscher.",
+      "example_en": "The result surprises the researchers."
+    },
+    {
+      "id": "g_befund",
+      "de": "der Befund",
+      "en": "the finding",
+      "pos": "noun",
+      "example_de": "Der Befund bestätigt unsere Hypothese.",
+      "example_en": "The finding confirms our hypothesis."
+    },
+    {
+      "id": "g_beweis",
+      "de": "der Beweis",
+      "en": "the proof",
+      "pos": "noun",
+      "example_de": "Es gibt noch keinen Beweis dafür.",
+      "example_en": "There is no proof of that yet."
+    },
+    {
+      "id": "g_belegen",
+      "de": "belegen",
+      "en": "to prove",
+      "pos": "verb",
+      "example_de": "Die Studie belegt den Zusammenhang.",
+      "example_en": "The study proves the connection."
+    },
+    {
+      "id": "g_untersuchen",
+      "de": "untersuchen",
+      "en": "to examine",
+      "pos": "verb",
+      "example_de": "Wir untersuchen das Schlafverhalten von Schülern.",
+      "example_en": "We examine the sleep behaviour of pupils."
+    },
+    {
+      "id": "g_auswerten",
+      "de": "auswerten",
+      "en": "to evaluate",
+      "pos": "verb",
+      "example_de": "Die Daten werden mit einer Software ausgewertet.",
+      "example_en": "The data are evaluated with software."
+    },
+    {
+      "id": "g_methode",
+      "de": "die Methode",
+      "en": "the method",
+      "pos": "noun",
+      "example_de": "Welche Methode verwendet die Studie?",
+      "example_en": "Which method does the study use?"
+    },
+    {
+      "id": "g_stichprobe",
+      "de": "die Stichprobe",
+      "en": "the sample",
+      "pos": "noun",
+      "example_de": "Die Stichprobe umfasst 200 Studierende.",
+      "example_en": "The sample comprises 200 students."
+    },
+    {
+      "id": "g_durchschnitt",
+      "de": "der Durchschnitt",
+      "en": "the average",
+      "pos": "noun",
+      "example_de": "Im Durchschnitt schlafen sie sieben Stunden.",
+      "example_en": "On average they sleep seven hours."
+    },
+    {
+      "id": "g_zunahme",
+      "de": "die Zunahme",
+      "en": "the increase",
+      "pos": "noun",
+      "example_de": "Es gibt eine Zunahme der Konzentration.",
+      "example_en": "There is an increase in concentration."
+    },
+    {
+      "id": "g_abnahme",
+      "de": "die Abnahme",
+      "en": "the decrease",
+      "pos": "noun",
+      "example_de": "Die Abnahme der Fehler war deutlich.",
+      "example_en": "The decrease in errors was clear."
+    },
+    {
+      "id": "g_zusammenhang",
+      "de": "der Zusammenhang",
+      "en": "the correlation",
+      "pos": "noun",
+      "example_de": "Gibt es einen Zusammenhang zwischen Schlaf und Noten?",
+      "example_en": "Is there a correlation between sleep and grades?"
+    },
+    {
+      "id": "g_ursache",
+      "de": "die Ursache",
+      "en": "the cause",
+      "pos": "noun",
+      "example_de": "Die Ursache ist noch unklar.",
+      "example_en": "The cause is still unclear."
+    },
+    {
+      "id": "g_wirkung",
+      "de": "die Wirkung",
+      "en": "the effect",
+      "pos": "noun",
+      "example_de": "Die Wirkung des Trainings ist messbar.",
+      "example_en": "The effect of the training is measurable."
+    },
+    {
+      "id": "g_theorie",
+      "de": "die Theorie",
+      "en": "the theory",
+      "pos": "noun",
+      "example_de": "Die Theorie stammt aus dem Jahr 1995.",
+      "example_en": "The theory dates from 1995."
+    },
+    {
+      "id": "g_quelle",
+      "de": "die Quelle",
+      "en": "the source",
+      "pos": "noun",
+      "example_de": "Bitte geben Sie jede Quelle genau an.",
+      "example_en": "Please cite every source precisely."
+    },
+    {
+      "id": "g_veroeffentlichung",
+      "de": "die Veröffentlichung",
+      "en": "the publication",
+      "pos": "noun",
+      "example_de": "Die Veröffentlichung erscheint im Herbst.",
+      "example_en": "The publication appears in autumn."
+    },
+    {
+      "id": "g_stipendium",
+      "de": "das Stipendium",
+      "en": "the scholarship",
+      "pos": "noun",
+      "example_de": "Sie hat ein Stipendium für ihr Studium.",
+      "example_en": "She has a scholarship for her studies."
+    },
+    {
+      "id": "g_vortrag",
+      "de": "der Vortrag",
+      "en": "the talk",
+      "pos": "noun",
+      "example_de": "Sein Vortrag dauert zwanzig Minuten.",
+      "example_en": "His talk lasts twenty minutes."
+    },
+    {
+      "id": "g_labor",
+      "de": "das Labor",
+      "en": "the laboratory",
+      "pos": "noun",
+      "example_de": "Das Experiment findet im Labor statt.",
+      "example_en": "The experiment takes place in the laboratory."
+    },
+    {
+      "id": "g_experiment",
+      "de": "das Experiment",
+      "en": "the experiment",
+      "pos": "noun",
+      "example_de": "Das Experiment wurde zweimal wiederholt.",
+      "example_en": "The experiment was repeated twice."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1200,
+    "version": 1
+  }
+}

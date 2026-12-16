@@ -1,0 +1,1076 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B1-06",
+  "level": "B1",
+  "title": {
+    "de": "Nachrichten verstehen",
+    "en": "Understanding the news"
+  },
+  "minutes": 18,
+  "scene": {
+    "setting_de": "Anna und Tom sprechen über die Nachrichten des Tages: ein Bahnstreik, steigende Mieten und das Wetter. Sie üben, Meldungen zusammenzufassen und Quellen zu bewerten.",
+    "setting_en": "Anna and Tom talk about the day's news: a rail strike, rising rents and the weather. They practise summarising reports and judging sources.",
+    "register": "neutral",
+    "can_do_de": "Ich kann Nachrichten zusammenfassen, nach Details fragen, Quellen bewerten und das Passiv sowie den Konjunktiv in Meldungen erkennen.",
+    "can_do_en": "I can summarise news, ask about details, judge sources, and recognise the passive and subjunctive in reports.",
+    "situation_tags": [
+      "news",
+      "media",
+      "passive",
+      "reported-speech"
+    ],
+    "grammar_focus": [
+      "passiv",
+      "konjunktiv-eins",
+      "indirekte-rede",
+      "temporale-angaben"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna hört morgens die Nachrichten im Radio. Heute geht es um einen Streik bei der Bahn.",
+      "pause_after_ms": 800,
+      "translation": "Anna listens to the news on the radio in the morning. Today it is about a rail strike."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Hast du die Nachrichten heute Morgen gehört?",
+      "pause_after_ms": 700,
+      "translation": "Did you hear the news this morning?"
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Nur teilweise. Worum ging es?",
+      "pause_after_ms": 700,
+      "translation": "Only partly. What was it about?"
+    },
+    {
+      "id": "s004",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Es ging um einen Streik bei der Bahn. Die Züge fallen morgen aus.",
+      "pause_after_ms": 900,
+      "translation": "It was about a rail strike. The trains are cancelled tomorrow."
+    },
+    {
+      "id": "s005",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist ärgerlich. Wie lange soll der Streik dauern?",
+      "pause_after_ms": 800,
+      "translation": "That's annoying. How long is the strike supposed to last?"
+    },
+    {
+      "id": "s006",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Laut Nachrichten dauert er zwei Tage.",
+      "pause_after_ms": 800,
+      "translation": "According to the news it lasts two days."
+    },
+    {
+      "id": "s007",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Die Züge fallen morgen aus.",
+      "pause_after_ms": 1200,
+      "translation": "The trains are cancelled tomorrow.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s008",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Worum geht es in der wichtigsten Meldung?",
+      "pause_after_ms": 400,
+      "translation": "What is the main report about?",
+      "answers": [
+        "um einen Streik bei der Bahn",
+        "Bahnstreik",
+        "Streik"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s009",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wer hat den Streik angekündigt?",
+      "pause_after_ms": 700,
+      "translation": "Who announced the strike?"
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Gewerkschaft hat ihn angekündigt. Die Verhandlungen sind gescheitert.",
+      "pause_after_ms": 900,
+      "translation": "The union announced it. The negotiations have failed."
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wurden die Verhandlungen wirklich abgebrochen?",
+      "pause_after_ms": 800,
+      "translation": "Were the negotiations really broken off?"
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, sie wurden ohne Ergebnis beendet.",
+      "pause_after_ms": 800,
+      "translation": "Yes, they were ended without a result."
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das habe ich nicht mitbekommen.",
+      "pause_after_ms": 700,
+      "translation": "I didn't catch that."
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Meldung wurde heute Nacht veröffentlicht.",
+      "pause_after_ms": 800,
+      "translation": "The report was published last night."
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was fordern die Beschäftigten?",
+      "pause_after_ms": 700,
+      "translation": "What are the employees demanding?"
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sie fordern höhere Löhne und kürzere Arbeitszeiten.",
+      "pause_after_ms": 900,
+      "translation": "They are demanding higher wages and shorter working hours."
+    },
+    {
+      "id": "s017",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Sie fordern höhere Löhne.",
+      "pause_after_ms": 1200,
+      "translation": "They are demanding higher wages.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s018",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was fordern die Beschäftigten?",
+      "pause_after_ms": 400,
+      "translation": "What are the employees demanding?",
+      "answers": [
+        "höhere Löhne und kürzere Arbeitszeiten",
+        "höhere Löhne",
+        "kürzere Arbeitszeiten"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wie viele Menschen sind betroffen?",
+      "pause_after_ms": 700,
+      "translation": "How many people are affected?"
+    },
+    {
+      "id": "s020",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nach Schätzungen sind es Hunderttausende Pendler.",
+      "pause_after_ms": 900,
+      "translation": "According to estimates it is hundreds of thousands of commuters."
+    },
+    {
+      "id": "s021",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gibt es einen Ersatzverkehr?",
+      "pause_after_ms": 700,
+      "translation": "Is there replacement transport?"
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Es gibt Busse, aber sie sind überfüllt.",
+      "pause_after_ms": 800,
+      "translation": "There are buses, but they are overcrowded."
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Dann sollte man früher losfahren.",
+      "pause_after_ms": 700,
+      "translation": "Then one should leave earlier."
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Genau. Die Behörden empfehlen, zu Hause zu bleiben.",
+      "pause_after_ms": 900,
+      "translation": "Exactly. The authorities recommend staying at home."
+    },
+    {
+      "id": "s025",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was empfehlen die Behörden?",
+      "pause_after_ms": 400,
+      "translation": "What do the authorities recommend?",
+      "answers": [
+        "zu Hause zu bleiben",
+        "früher losfahren"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wie hat die Bahn reagiert?",
+      "pause_after_ms": 700,
+      "translation": "How did the railway react?"
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Bahn hat sich entschuldigt und einen Notfahrplan angekündigt.",
+      "pause_after_ms": 900,
+      "translation": "The railway apologised and announced an emergency timetable."
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wurde der Notfahrplan schon veröffentlicht?",
+      "pause_after_ms": 800,
+      "translation": "Has the emergency timetable been published yet?"
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, er steht auf der Webseite der Bahn.",
+      "pause_after_ms": 800,
+      "translation": "Yes, it is on the railway's website."
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Kann man die Fahrkarte erstatten lassen?",
+      "pause_after_ms": 800,
+      "translation": "Can the ticket be refunded?"
+    },
+    {
+      "id": "s031",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, die Tickets können erstattet werden.",
+      "pause_after_ms": 800,
+      "translation": "Yes, the tickets can be refunded."
+    },
+    {
+      "id": "s032",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Die Tickets können erstattet werden.",
+      "pause_after_ms": 1200,
+      "translation": "The tickets can be refunded.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist immerhin etwas.",
+      "pause_after_ms": 700,
+      "translation": "That's something at least."
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Außerdem werden zusätzliche Züge am Abend eingesetzt.",
+      "pause_after_ms": 900,
+      "translation": "In addition, extra trains will be used in the evening."
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Werden die Informationen aktualisiert?",
+      "pause_after_ms": 700,
+      "translation": "Is the information being updated?"
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, die Meldung wird laufend ergänzt.",
+      "pause_after_ms": 800,
+      "translation": "Yes, the report is being added to continuously."
+    },
+    {
+      "id": "s037",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was passiert mit den Fahrkarten?",
+      "pause_after_ms": 400,
+      "translation": "What happens with the tickets?",
+      "answers": [
+        "sie können erstattet werden",
+        "Erstattung"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wo hast du das gelesen?",
+      "pause_after_ms": 600,
+      "translation": "Where did you read that?"
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "anna",
+      "text": "In der Zeitung und in einer Nachrichten-App.",
+      "pause_after_ms": 800,
+      "translation": "In the newspaper and in a news app."
+    },
+    {
+      "id": "s040",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Sind die Quellen verlässlich?",
+      "pause_after_ms": 700,
+      "translation": "Are the sources reliable?"
+    },
+    {
+      "id": "s041",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Zeitung ist seriös, die App prüft ihre Meldungen.",
+      "pause_after_ms": 900,
+      "translation": "The newspaper is reputable, the app checks its reports."
+    },
+    {
+      "id": "s042",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Man sollte trotzdem mehrere Quellen vergleichen.",
+      "pause_after_ms": 800,
+      "translation": "One should still compare several sources."
+    },
+    {
+      "id": "s043",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das stimmt. Falschnachrichten verbreiten sich schnell.",
+      "pause_after_ms": 800,
+      "translation": "That's true. Fake news spreads quickly."
+    },
+    {
+      "id": "s044",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Falschnachrichten verbreiten sich schnell.",
+      "pause_after_ms": 1200,
+      "translation": "Fake news spreads quickly.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s045",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Woran erkennt man eine Falschnachricht?",
+      "pause_after_ms": 700,
+      "translation": "How do you recognise fake news?"
+    },
+    {
+      "id": "s046",
+      "type": "line",
+      "speaker": "anna",
+      "text": "An reißerischen Überschriften und fehlenden Quellen.",
+      "pause_after_ms": 800,
+      "translation": "By sensational headlines and missing sources."
+    },
+    {
+      "id": "s047",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist ein gutes Kriterium.",
+      "pause_after_ms": 700,
+      "translation": "That is a good criterion."
+    },
+    {
+      "id": "s048",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Nachrichtensprache: Die Meldung wird veröffentlicht. Die Verhandlungen wurden abgebrochen. Das Passiv rückt die Handlung in den Vordergrund.",
+      "pause_after_ms": 900,
+      "translation": "News language: the report is published. The negotiations were broken off. The passive puts the action in the foreground.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s049",
+      "type": "line",
+      "speaker": "anna",
+      "text": "In den Nachrichten wird oft das Passiv benutzt.",
+      "pause_after_ms": 800,
+      "translation": "The passive is often used in the news."
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Zum Beispiel?",
+      "pause_after_ms": 500,
+      "translation": "For example?"
+    },
+    {
+      "id": "s051",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Verhandlungen wurden abgebrochen. Nicht: Jemand brach die Verhandlungen ab.",
+      "pause_after_ms": 1000,
+      "translation": "The negotiations were broken off. Not: someone broke off the negotiations."
+    },
+    {
+      "id": "s052",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Verstehe. So bleibt der Handelnde oft unklar.",
+      "pause_after_ms": 900,
+      "translation": "I see. That way the person acting often stays unclear."
+    },
+    {
+      "id": "s053",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Genau. Das ist typisch für Nachrichtensprache.",
+      "pause_after_ms": 800,
+      "translation": "Exactly. That is typical of news language."
+    },
+    {
+      "id": "s054",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum wird in Nachrichten oft das Passiv verwendet?",
+      "pause_after_ms": 400,
+      "translation": "Why is the passive often used in the news?",
+      "answers": [
+        "weil der Handelnde unklar bleibt",
+        "die Handlung steht im Vordergrund"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s055",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Außerdem werden Aussagen indirekt wiedergegeben.",
+      "pause_after_ms": 800,
+      "translation": "In addition, statements are reported indirectly."
+    },
+    {
+      "id": "s056",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wie meinst du das?",
+      "pause_after_ms": 600,
+      "translation": "What do you mean?"
+    },
+    {
+      "id": "s057",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Bahn sagte, der Notfahrplan sei fertig.",
+      "pause_after_ms": 900,
+      "translation": "The railway said the emergency timetable was ready."
+    },
+    {
+      "id": "s058",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Also mit Konjunktiv.",
+      "pause_after_ms": 700,
+      "translation": "So with the subjunctive."
+    },
+    {
+      "id": "s059",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Richtig, mit Konjunktiv eins.",
+      "pause_after_ms": 700,
+      "translation": "Correct, with subjunctive one."
+    },
+    {
+      "id": "s060",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Form benutzt man für indirekte Rede?",
+      "pause_after_ms": 400,
+      "translation": "Which form is used for reported speech?",
+      "answers": [
+        "den Konjunktiv",
+        "Konjunktiv eins"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s061",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Züge fallen morgen aus.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: The trains are cancelled tomorrow.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s062",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Verhandlungen wurden ohne Ergebnis beendet.",
+      "pause_after_ms": 1400,
+      "translation": "Repeat: The negotiations were ended without a result.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s063",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Tickets können erstattet werden.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: The tickets can be refunded.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s064",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Meldung wird laufend ergänzt.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: The report is being added to continuously.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s065",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gibt es noch andere Themen heute?",
+      "pause_after_ms": 700,
+      "translation": "Are there other topics today?"
+    },
+    {
+      "id": "s066",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, es gibt eine Meldung über die Mieten in der Stadt.",
+      "pause_after_ms": 800,
+      "translation": "Yes, there is a report about rents in the city."
+    },
+    {
+      "id": "s067",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was steht da?",
+      "pause_after_ms": 500,
+      "translation": "What does it say?"
+    },
+    {
+      "id": "s068",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Mieten sind im letzten Jahr um acht Prozent gestiegen.",
+      "pause_after_ms": 900,
+      "translation": "Rents rose by eight percent last year."
+    },
+    {
+      "id": "s069",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das überrascht mich nicht.",
+      "pause_after_ms": 700,
+      "translation": "That doesn't surprise me."
+    },
+    {
+      "id": "s070",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Stadt plant neue Sozialwohnungen.",
+      "pause_after_ms": 800,
+      "translation": "The city is planning new social housing."
+    },
+    {
+      "id": "s071",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wie viele sollen gebaut werden?",
+      "pause_after_ms": 700,
+      "translation": "How many are to be built?"
+    },
+    {
+      "id": "s072",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Laut Plan sollen zweitausend Wohnungen entstehen.",
+      "pause_after_ms": 900,
+      "translation": "According to the plan, two thousand flats are to be built."
+    },
+    {
+      "id": "s073",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Zweitausend Wohnungen sollen entstehen.",
+      "pause_after_ms": 1200,
+      "translation": "Two thousand flats are to be built.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s074",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Um wie viel sind die Mieten gestiegen?",
+      "pause_after_ms": 400,
+      "translation": "By how much did rents rise?",
+      "answers": [
+        "um acht Prozent",
+        "8 Prozent"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s075",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und was ist mit dem Wetter?",
+      "pause_after_ms": 600,
+      "translation": "And what about the weather?"
+    },
+    {
+      "id": "s076",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Es wird morgen windig und regnerisch.",
+      "pause_after_ms": 800,
+      "translation": "It will be windy and rainy tomorrow."
+    },
+    {
+      "id": "s077",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Dann nehme ich einen Schirm mit.",
+      "pause_after_ms": 700,
+      "translation": "Then I'll take an umbrella."
+    },
+    {
+      "id": "s078",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gute Idee. Es wird außerdem kälter.",
+      "pause_after_ms": 800,
+      "translation": "Good idea. It will also get colder."
+    },
+    {
+      "id": "s079",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wie kalt wird es?",
+      "pause_after_ms": 600,
+      "translation": "How cold will it get?"
+    },
+    {
+      "id": "s080",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nachts werden fünf Grad erwartet.",
+      "pause_after_ms": 800,
+      "translation": "Five degrees are expected at night."
+    },
+    {
+      "id": "s081",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Nachts werden fünf Grad erwartet.",
+      "pause_after_ms": 1200,
+      "translation": "Five degrees are expected at night.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s082",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich sollte meine Jacke suchen.",
+      "pause_after_ms": 700,
+      "translation": "I should look for my jacket."
+    },
+    {
+      "id": "s083",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, der Herbst ist da.",
+      "pause_after_ms": 600,
+      "translation": "Yes, autumn is here."
+    },
+    {
+      "id": "s084",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gibt es noch eine wichtige Meldung?",
+      "pause_after_ms": 700,
+      "translation": "Is there another important report?"
+    },
+    {
+      "id": "s085",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ein Sportverein hat ein Turnier gewonnen.",
+      "pause_after_ms": 800,
+      "translation": "A sports club has won a tournament."
+    },
+    {
+      "id": "s086",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist eine schöne Nachricht zum Schluss.",
+      "pause_after_ms": 800,
+      "translation": "That's a nice piece of news to end with."
+    },
+    {
+      "id": "s087",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Themen fasst Anna zusammen?",
+      "pause_after_ms": 400,
+      "translation": "Which three topics does Anna summarise?",
+      "answers": [
+        "Bahnstreik, Mieten und Wetter",
+        "Streik, Mieten, Wetter"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s088",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Soll ich dir die wichtigsten Punkte zusammenfassen?",
+      "pause_after_ms": 800,
+      "translation": "Shall I summarise the most important points for you?"
+    },
+    {
+      "id": "s089",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja, bitte. Ich habe nur wenig Zeit.",
+      "pause_after_ms": 800,
+      "translation": "Yes, please. I only have a little time."
+    },
+    {
+      "id": "s090",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Erstens der Bahnstreik. Zweitens die steigenden Mieten. Drittens das Wetter.",
+      "pause_after_ms": 1000,
+      "translation": "First the rail strike. Second the rising rents. Third the weather."
+    },
+    {
+      "id": "s091",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Danke, das ist klar.",
+      "pause_after_ms": 600,
+      "translation": "Thanks, that's clear."
+    },
+    {
+      "id": "s092",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Erstens der Bahnstreik, zweitens die Mieten, drittens das Wetter.",
+      "pause_after_ms": 1400,
+      "translation": "First the rail strike, second the rents, third the weather.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s093",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The report was published last night.",
+      "pause_after_ms": 400,
+      "translation": "Say: The report was published last night.",
+      "answers": [
+        "Die Meldung wurde heute Nacht veröffentlicht"
+      ],
+      "answer_pause_ms": 4000
+    },
+    {
+      "id": "s094",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The tickets can be refunded.",
+      "pause_after_ms": 400,
+      "translation": "Say: The tickets can be refunded.",
+      "answers": [
+        "Die Tickets können erstattet werden"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s095",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna und Tom haben die Nachrichten gemeinsam eingeordnet. Sie wissen jetzt, welche Meldungen wichtig sind.",
+      "pause_after_ms": 800,
+      "translation": "Anna and Tom have put the news in context together. They now know which reports are important."
+    },
+    {
+      "id": "s096",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie Nachrichten zusammenfassen, nachfragen und Quellen bewerten.",
+      "pause_after_ms": 900,
+      "translation": "Well done. Now you can summarise news, ask follow-up questions, and judge sources."
+    },
+    {
+      "id": "s097",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Nachrichten verstehen, das Passiv erkennen, indirekte Rede nutzen und Quellen prüfen. Bis zum nächsten Mal!",
+      "pause_after_ms": 1000,
+      "translation": "Today we learned: understanding news, recognising the passive, using reported speech, and checking sources. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_nachricht",
+      "de": "die Nachricht",
+      "en": "news item / message",
+      "pos": "noun",
+      "example_de": "die Nachrichten hören",
+      "example_en": "listen to the news"
+    },
+    {
+      "id": "g_streik",
+      "de": "der Streik",
+      "en": "strike",
+      "pos": "noun",
+      "example_de": "ein Streik bei der Bahn",
+      "example_en": "a rail strike"
+    },
+    {
+      "id": "g_gewerkschaft",
+      "de": "die Gewerkschaft",
+      "en": "trade union",
+      "pos": "noun",
+      "example_de": "die Gewerkschaft hat den Streik angekündigt",
+      "example_en": "the union announced the strike"
+    },
+    {
+      "id": "g_verhandlung",
+      "de": "die Verhandlung",
+      "en": "negotiation",
+      "pos": "noun",
+      "example_de": "die Verhandlungen sind gescheitert",
+      "example_en": "the negotiations failed"
+    },
+    {
+      "id": "g_meldung",
+      "de": "die Meldung",
+      "en": "report",
+      "pos": "noun",
+      "example_de": "die Meldung wurde veröffentlicht",
+      "example_en": "the report was published"
+    },
+    {
+      "id": "g_quelle",
+      "de": "die Quelle",
+      "en": "source",
+      "pos": "noun",
+      "example_de": "eine verlässliche Quelle",
+      "example_en": "a reliable source"
+    },
+    {
+      "id": "g_verlaesslich",
+      "de": "verlässlich",
+      "en": "reliable",
+      "pos": "adjective",
+      "example_de": "die Quellen sind verlässlich",
+      "example_en": "the sources are reliable"
+    },
+    {
+      "id": "g_ueberschrift",
+      "de": "die Überschrift",
+      "en": "headline",
+      "pos": "noun",
+      "example_de": "eine reißerische Überschrift",
+      "example_en": "a sensational headline"
+    },
+    {
+      "id": "g_falschnachricht",
+      "de": "die Falschnachricht",
+      "en": "fake news",
+      "pos": "noun",
+      "example_de": "Falschnachrichten verbreiten sich schnell",
+      "example_en": "fake news spreads quickly"
+    },
+    {
+      "id": "g_miete",
+      "de": "die Miete",
+      "en": "rent",
+      "pos": "noun",
+      "example_de": "die Mieten sind gestiegen",
+      "example_en": "rents have risen"
+    },
+    {
+      "id": "g_sozialwohnung",
+      "de": "die Sozialwohnung",
+      "en": "social housing",
+      "pos": "noun",
+      "example_de": "neue Sozialwohnungen bauen",
+      "example_en": "build new social housing"
+    },
+    {
+      "id": "g_pendler",
+      "de": "der Pendler",
+      "en": "commuter",
+      "pos": "noun",
+      "example_de": "Hunderttausende Pendler",
+      "example_en": "hundreds of thousands of commuters"
+    },
+    {
+      "id": "g_ersatzverkehr",
+      "de": "der Ersatzverkehr",
+      "en": "replacement transport",
+      "pos": "noun",
+      "example_de": "einen Ersatzverkehr einrichten",
+      "example_en": "set up replacement transport"
+    },
+    {
+      "id": "g_notfahrplan",
+      "de": "der Notfahrplan",
+      "en": "emergency timetable",
+      "pos": "noun",
+      "example_de": "einen Notfahrplan ankündigen",
+      "example_en": "announce an emergency timetable"
+    },
+    {
+      "id": "g_erstatten",
+      "de": "erstatten",
+      "en": "to refund",
+      "pos": "verb",
+      "example_de": "die Tickets erstatten",
+      "example_en": "refund the tickets"
+    },
+    {
+      "id": "g_passiv",
+      "de": "das Passiv",
+      "en": "passive voice",
+      "pos": "noun",
+      "example_de": "das Passiv benutzen",
+      "example_en": "use the passive"
+    },
+    {
+      "id": "g_konjunktiv",
+      "de": "der Konjunktiv",
+      "en": "subjunctive",
+      "pos": "noun",
+      "example_de": "der Konjunktiv eins",
+      "example_en": "subjunctive one"
+    },
+    {
+      "id": "g_ankuendigen",
+      "de": "ankündigen",
+      "en": "to announce",
+      "pos": "verb",
+      "example_de": "einen Streik ankündigen",
+      "example_en": "announce a strike"
+    },
+    {
+      "id": "g_scheitern",
+      "de": "scheitern",
+      "en": "to fail",
+      "pos": "verb",
+      "example_de": "die Verhandlungen scheitern",
+      "example_en": "the negotiations fail"
+    },
+    {
+      "id": "g_ueberfuellt",
+      "de": "überfüllt",
+      "en": "overcrowded",
+      "pos": "adjective",
+      "example_de": "die Busse sind überfüllt",
+      "example_en": "the buses are overcrowded"
+    },
+    {
+      "id": "g_reisserisch",
+      "de": "reißerisch",
+      "en": "sensational",
+      "pos": "adjective",
+      "example_de": "eine reißerische Überschrift",
+      "example_en": "a sensational headline"
+    },
+    {
+      "id": "g_schaetzung",
+      "de": "die Schätzung",
+      "en": "estimate",
+      "pos": "noun",
+      "example_de": "nach Schätzungen",
+      "example_en": "according to estimates"
+    }
+  ]
+}

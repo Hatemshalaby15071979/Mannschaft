@@ -5,5 +5,5 @@ Read AGENTS.md for the working rules and the ledger, and GOVERNANCE.md for the
 repo map and the documentation policy.
 """
 
-__version__ = "6.0.1"
+__version__ = "6.2.0"
 SCHEMA = "lesson-script/v1"

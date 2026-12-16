@@ -1,0 +1,1650 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C1-10",
+  "level": "C1",
+  "title": {
+    "de": "Literatur und Sprache",
+    "en": "Literature and language"
+  },
+  "minutes": 21,
+  "scene": {
+    "setting_de": "Literaturhaus Leipzig, voller Saal. Die Schriftstellerin Mara Lind stellt ihren Roman „Die Stille zwischen den Worten“ vor. Der Moderator Dr. Jan Hahn spricht mit ihr, mit dem Literaturkritiker Dr. Jonas Feld und mit der Lektorin Yara Sommer über Sprache, Mehrdeutigkeit und Übersetzung.",
+    "setting_en": "Leipzig Literature House, full hall. The writer Mara Lind presents her novel “The Silence Between the Words”. The moderator Dr Jan Hahn talks with her, with literary critic Dr Jonas Feld and with editor Yara Sommer about language, ambiguity and translation.",
+    "register": "literary-reflective",
+    "can_do_de": "Ich kann literarische Texte beschreiben und deuten, Stilmittel benennen, Mehrdeutigkeit erklären und über Übersetzungsprobleme sprechen.",
+    "can_do_en": "I can describe and interpret literary texts, name stylistic devices, explain ambiguity and talk about translation problems.",
+    "situation_tags": [
+      "literature",
+      "language",
+      "culture",
+      "discussion"
+    ],
+    "grammar_focus": [
+      "konjunktiv-zwei",
+      "nominalisierung",
+      "passiv",
+      "konnektoren"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "moderator",
+      "voice": "de_narrator_m",
+      "lang": "de"
+    },
+    {
+      "role": "mara",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "feld",
+      "voice": "de_older_m",
+      "lang": "de"
+    },
+    {
+      "role": "sommer",
+      "voice": "de_older_f",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Literaturhaus Leipzig, ein voller Saal. Auf dem Podium sitzt die Schriftstellerin Mara Lind neben dem Moderator Dr. Jan Hahn. Sie beginnt mit dem ersten Satz ihres Romans: „Am Ende war die Stille zwischen den Worten lauter als jede Frage.“",
+      "translation": "Leipzig Literature House, a full hall. On the podium the writer Mara Lind sits next to moderator Dr Jan Hahn. She begins with the first sentence of her novel: “In the end the silence between the words was louder than any question.”",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_lit_literatur",
+        "g_lit_roman",
+        "g_lit_autorin"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Frau Lind, Ihr Roman spielt an einem einzigen Tag. Warum diese Verdichtung?",
+      "translation": "Ms Lind, your novel takes place on a single day. Why this compression?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_roman"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Ich wollte, dass die Handlung sich fast in Echtzeit entfaltet. Ein Tag reicht, um eine ganze Lebensgeschichte zu zeigen.",
+      "translation": "I wanted the plot to unfold almost in real time. One day is enough to show an entire life story.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_lit_handlung"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "feld",
+      "text": "Mir fällt auf, dass Ihr Erzähler nicht zuverlässig ist. Er berichtet über seine Schwester, aber wir erfahren nie ihre Sicht.",
+      "translation": "I notice that your narrator is not reliable. He reports about his sister, but we never learn her view.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lit_erzaehler",
+        "g_lit_perspektive"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Genau. Das ist Absicht. Die Leserin soll spüren, dass jede Erinnerung eine Konstruktion ist.",
+      "translation": "Exactly. That is intentional. The reader should feel that every memory is a construction.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lit_leserin",
+        "g_lit_erzaehlweise"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Und trotzdem fühlt man sich dem Erzähler sehr nahe. Das gelingt durch die leise Ironie im Ton.",
+      "translation": "And yet one feels very close to the narrator. That succeeds through the quiet irony in the tone.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lit_ironie",
+        "g_lit_stil"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "feld",
+      "text": "Allerdings ist die Sprache streckenweise sehr hermetisch. Ich musste den zweiten Absatz dreimal lesen.",
+      "translation": "However, the language is very hermetic in places. I had to read the second paragraph three times.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_lit_sprache"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Das freut mich ehrlich gesagt. Ich mag Texte, die einem Widerstand leisten. Ein Text, der sich zu leicht lesen lässt, verliert zu schnell seine Mehrdeutigkeit.",
+      "translation": "That honestly pleases me. I like texts that resist. A text that is too easy to read loses its ambiguity too quickly.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lit_mehrdeutigkeit"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Was bedeutet „Mehrdeutigkeit“ für Sie konkret?",
+      "translation": "What does “ambiguity” mean for you concretely?",
+      "pause_after_ms": 750,
+      "gloss": [
+        "g_lit_mehrdeutigkeit"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Ein Satz kann gleichzeitig Trost und Vorwurf sein. Ich lege keine Bedeutung fest, ich öffne den Raum für zwei oder drei.",
+      "translation": "A sentence can be comfort and reproach at the same time. I do not fix a meaning; I open the space for two or three.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_lit_bedeutung",
+        "g_lit_mehrdeutig"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Aber ist Mehrdeutigkeit nicht auch eine Zumutung für die Leserin?",
+      "translation": "But is ambiguity not also an imposition on the reader?",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_lit_leserin",
+        "g_lit_mehrdeutigkeit"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Ja, durchaus. Gute Literatur fordert etwas. Sie sagt nicht vorher, was man fühlen soll.",
+      "translation": "Yes, indeed. Good literature demands something. It does not predict what one should feel.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lit_literatur"
+      ],
+      "id": "s012"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Literarische Mittel: Metapher, Vergleich, Symbol, Motiv, Ironie, Perspektivwechsel, innerer Monolog, offener Schluss. Mehrdeutigkeit entsteht durch Auslassung und durch Figuren, die sich widersprechen.",
+      "translation": "Literary devices: metaphor, simile, symbol, motif, irony, change of perspective, interior monologue, open ending. Ambiguity arises through omission and through characters who contradict themselves.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_lit_metapher",
+        "g_lit_motiv",
+        "g_lit_ironie"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum ist der Erzähler laut Dr. Feld „unzuverlässig“?",
+      "translation": "Why is the narrator “unreliable” according to Dr Feld?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_lit_erzaehler"
+      ],
+      "answers": [
+        "Er berichtet über seine Schwester, aber wir erfahren nie ihre Sicht"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s014"
+    },
+    {
+      "type": "echo",
+      "speaker": "mara",
+      "text": "Gute Literatur fordert etwas. Sie sagt nicht vorher, was man fühlen soll.",
+      "translation": "Good literature demands something. It does not predict what one should feel.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s015"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Mara Lind liest eine kurze Passage. Danach herrscht einen Moment Stille. Dr. Feld bittet um eine Analyse der Sprachbilder, Frau Sommer fragt nach dem Rhythmus.",
+      "translation": "Mara Lind reads a short passage. Afterwards there is silence for a moment. Dr Feld asks for an analysis of the images, Ms Sommer asks about the rhythm.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_lit_sprachbild",
+        "g_lit_rhythmus"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "feld",
+      "text": "In der Passage taucht das Bild des Meeres dreimal auf. Ist das eine Metapher für die Erinnerung?",
+      "translation": "In the passage the image of the sea appears three times. Is that a metaphor for memory?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lit_bild",
+        "g_lit_metapher"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Vielleicht. Das Meer ist für mich vor allem ein Klang: es kommt zurück, egal wie oft man den Satz beendet.",
+      "translation": "Perhaps. The sea is above all a sound for me: it returns no matter how often one finishes the sentence.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_lit_klang",
+        "g_lit_metapher"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Der Rhythmus ist tatsächlich auffällig. Kurze Sätze, dann ein langer Satz, der fast atemlos wirkt.",
+      "translation": "The rhythm is indeed striking. Short sentences, then a long sentence that seems almost breathless.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lit_rhythmus"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Ich lese meine Texte laut Korrektur. Wenn ich beim Lesen ins Stolpern komme, ändere ich den Satz.",
+      "translation": "I proofread my texts aloud. When I stumble while reading, I change the sentence.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lit_klang",
+        "g_lit_stil"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "feld",
+      "text": "Das erklärt die Musikalität. Aber ist ein Roman in erster Linie ein Klangereignis oder ein Erkenntnisinstrument?",
+      "translation": "That explains the musicality. But is a novel primarily a sound event or an instrument of knowledge?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_lit_roman",
+        "g_lit_klang"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Warum nicht beides? Die Sprache bleibt nicht auf der Oberfläche. Sie kann etwas sichtbar machen, das wir sonst überhören.",
+      "translation": "Why not both? Language does not stay on the surface. It can make visible something we would otherwise fail to hear.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_lit_sprache"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Ich sehe das ähnlich. Der Stil ist bei Ihnen keine Verzierung, sondern Teil der Bedeutung.",
+      "translation": "I see it similarly. In your work style is not decoration but part of the meaning.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lit_stil",
+        "g_lit_bedeutung"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Darf ich auf die Gattung zu sprechen kommen? Ihr Buch wird als Roman bezeichnet, enthält aber viele essayistische Passagen.",
+      "translation": "May I come to the genre? Your book is labelled a novel but contains many essayistic passages.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_lit_gattung"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Ich habe lange mit der Form gerungen. Am Ende war mir wichtig, dass die Reflexion die Handlung nicht ersetzt, sondern vorantreibt.",
+      "translation": "I wrestled with the form for a long time. In the end what mattered to me was that reflection does not replace the plot but drives it forward.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lit_gattung",
+        "g_lit_handlung"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "feld",
+      "text": "Manche Kritiker werfen Ihnen vor, der Roman sei zu theoretisch. Was antworten Sie?",
+      "translation": "Some critics accuse you of the novel being too theoretical. What do you answer?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lit_kritik",
+        "g_lit_roman"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Ich antworte, dass die Figuren durch ihre Gedanken handeln. Wer den Text nur auf die Handlung reduziert, überliest die Spannung.",
+      "translation": "I answer that the characters act through their thoughts. Whoever reduces the text to the plot overlooks the tension.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_lit_figur",
+        "g_lit_spannung"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Die Spannung ist tatsächlich stark. Sie entsteht nicht aus äußeren Ereignissen, sondern aus dem, was nicht gesagt wird.",
+      "translation": "The tension is indeed strong. It does not arise from external events but from what is not said.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_lit_spannung"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Über Literatur sprechen: Der Text handelt von … – Im Zentrum steht … – Auffällig ist die Erzählperspektive … – Die Metapher lässt sich als … deuten. – Der Stil ist knapp, bildreich, ironisch, fragmentarisch. – Der Schluss bleibt offen / mehrdeutig.",
+      "translation": "Talking about literature: The text is about … – At the centre is … – Striking is the narrative perspective … – The metaphor can be read as … – The style is concise, rich in imagery, ironic, fragmentary. – The ending remains open / ambiguous.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_lit_interpretation",
+        "g_lit_stil"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was macht laut Frau Sommer den Stil der Autorin aus?",
+      "translation": "What characterises the author's style according to Ms Sommer?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_lit_stil"
+      ],
+      "answers": [
+        "Der Stil ist keine Verzierung, sondern Teil der Bedeutung; die Spannung entsteht aus dem, was nicht gesagt wird"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s030"
+    },
+    {
+      "type": "echo",
+      "speaker": "sommer",
+      "text": "Der Stil ist keine Verzierung, sondern Teil der Bedeutung.",
+      "translation": "Style is not decoration but part of the meaning.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_lit_stil"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Dr. Hahn spricht über die Lesung in London und die englische Übersetzung. Der Übersetzer habe ihm geschrieben, ein Wortspiel im Kapitel sieben sei unübersetzbar gewesen.",
+      "translation": "Dr Hahn talks about the reading in London and the English translation. The translator wrote to him that a pun in chapter seven had been untranslatable.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_lit_uebersetzung",
+        "g_lit_wortspiel"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Frau Lind, wie gehen Sie mit dem Gedanken um, dass Ihr Text in einer anderen Sprache anders klingt?",
+      "translation": "Ms Lind, how do you deal with the thought that your text sounds different in another language?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lit_sprache"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Am Anfang hat mir das Angst gemacht. Heute finde ich: Eine Übersetzung ist kein Verlust, sondern eine zweite Lesart.",
+      "translation": "At first that frightened me. Today I think: a translation is not a loss but a second reading.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_lit_uebersetzung"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "feld",
+      "text": "Aber das Wortspiel in Kapitel sieben lässt sich nicht übertragen. Ist das kein Verlust?",
+      "translation": "But the pun in chapter seven cannot be carried over. Is that not a loss?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lit_wortspiel",
+        "g_lit_uebersetzen"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Doch, ein kleiner. Aber der Übersetzer hat an anderer Stelle ein neues Wortspiel erfunden. Das ist nicht Verrat, sondern Handwerk.",
+      "translation": "Yes, a small one. But the translator invented a new pun elsewhere. That is not betrayal but craft.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_lit_uebersetzen",
+        "g_lit_uebersetzung"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Als Lektorin kann ich das bestätigen. Wir arbeiten oft mit dem Original und der Übersetzung gleichzeitig, um solche Stellen zu finden.",
+      "translation": "As an editor I can confirm that. We often work with the original and the translation at the same time in order to find such passages.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_lit_original",
+        "g_lit_uebersetzung"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Ist das Original dem Leser immer überlegen?",
+      "translation": "Is the original always superior to the reader?",
+      "pause_after_ms": 750,
+      "gloss": [
+        "g_lit_original",
+        "g_lit_leser"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "feld",
+      "text": "Nein. Das Original ist nicht heiliger als die Übersetzung. Beide sind Texte mit eigenen Entscheidungen.",
+      "translation": "No. The original is no more sacred than the translation. Both are texts with their own decisions.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lit_original",
+        "g_lit_uebersetzung"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Und manchmal hat eine Übersetzung eine Klarheit, die das Original nicht hat. Die Sprache des Originals war für mich manchmal wie ein Nebel.",
+      "translation": "And sometimes a translation has a clarity that the original does not have. The language of the original was sometimes like a fog for me.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lit_uebersetzung",
+        "g_lit_sprache"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Wobei ich hoffe, dass Ihr neues Manuskript nicht ganz so neblig ist. Wir wollen es im Frühjahr veröffentlichen.",
+      "translation": "Though I hope your new manuscript is not quite so foggy. We want to publish it in spring.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_lit_manuskript",
+        "g_lit_verlag"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Keine Sorge. Es ist klarer geworden, aber die Mehrdeutigkeit bleibt.",
+      "translation": "No worries. It has become clearer, but the ambiguity remains.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_lit_mehrdeutigkeit"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum findet Mara Lind eine Übersetzung keinen Verlust?",
+      "translation": "Why does Mara Lind not consider a translation a loss?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_lit_uebersetzung"
+      ],
+      "answers": [
+        "weil sie eine zweite Lesart ist und der Übersetzer an anderer Stelle ein neues Wortspiel erfindet"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s043"
+    },
+    {
+      "type": "echo",
+      "speaker": "feld",
+      "text": "Das Original ist nicht heiliger als die Übersetzung.",
+      "translation": "The original is no more sacred than the translation.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_lit_original"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Zum Abschluss diskutiert die Runde über Literaturkritik und die Frage, ob ein Roman die Wirklichkeit verändern kann. Mara Lind liest einen letzten Satz. Das Publikum applaudiert.",
+      "translation": "At the end the group discusses literary criticism and the question of whether a novel can change reality. Mara Lind reads a final sentence. The audience applauds.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_lit_kritik",
+        "g_lit_roman"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "feld",
+      "text": "Sie haben in einem Interview gesagt, Literatur könne die Welt nicht retten. Ist das nicht eine bequeme Ausrede?",
+      "translation": "You said in an interview that literature cannot save the world. Is that not a convenient excuse?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_lit_literatur"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Ich glaube nicht, dass ein Roman die Welt rettet. Aber er kann einen Menschen verändern, und der verändert vielleicht seine Umgebung.",
+      "translation": "I do not believe that a novel saves the world. But it can change a person, and that person perhaps changes their surroundings.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lit_roman"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Und er kann Sprache verändern. Ein gutes Buch bringt Wörter in Umlauf, die vorher niemand benutzt hat.",
+      "translation": "And it can change language. A good book circulates words that nobody used before.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lit_sprache"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Was ist dann die Aufgabe der Literaturkritik?",
+      "translation": "What, then, is the task of literary criticism?",
+      "pause_after_ms": 750,
+      "gloss": [
+        "g_lit_kritik"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "feld",
+      "text": "Sie soll den Text nicht benoten, sondern ihn genauer lesen und zeigen, wie er funktioniert. Eine gute Kritik ist eine Einladung, kein Urteil.",
+      "translation": "It should not grade the text but read it more closely and show how it works. A good review is an invitation, not a verdict.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_lit_kritik"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Und sie darf den Text auseinandernehmen. Nur sollte sie nicht vergessen, dass ein Buch auch ein Geschenk ist.",
+      "translation": "And it may take the text apart. It should just not forget that a book is also a gift.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lit_roman"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Das gefällt mir: Kritik als genaue Zuwendung. Sie braucht Geduld mit Mehrdeutigkeit und Liebe zum einzelnen Satz.",
+      "translation": "I like that: criticism as precise attention. It needs patience with ambiguity and love for the individual sentence.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_lit_kritik",
+        "g_lit_mehrdeutigkeit"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Ein guter Schluss. Frau Lind, wir danken Ihnen und Ihren Gesprächspartnern.",
+      "translation": "A good ending. Ms Lind, we thank you and your conversation partners.",
+      "pause_after_ms": 800,
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Danke, dass Sie genau zugehört haben. Das ist für eine Autorin das schönste Kompliment.",
+      "translation": "Thank you for listening closely. For an author that is the loveliest compliment.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_lit_autorin"
+      ],
+      "id": "s054"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist laut Dr. Feld die Aufgabe der Literaturkritik?",
+      "translation": "What is the task of literary criticism according to Dr Feld?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_lit_kritik"
+      ],
+      "answers": [
+        "den Text genau lesen und zeigen, wie er funktioniert; eine Einladung, kein Urteil"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s055"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie endet der Roman laut Gespräch?",
+      "translation": "How does the novel end according to the conversation?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_lit_roman"
+      ],
+      "answers": [
+        "offen beziehungsweise mehrdeutig; der Schluss lässt sich als Hoffnung deuten"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s056"
+    },
+    {
+      "type": "echo",
+      "speaker": "mara",
+      "text": "Ein Buch ist auch ein Geschenk.",
+      "translation": "A book is also a gift.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s057"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Literatur und Sprache: Literatur, Sprache, Roman, Erzählung, Gedicht, Autorin, Leserin, Erzähler, Perspektive, Metapher, Bild, Rhythmus, Klang, Stil, Sprachbild, mehrdeutig, Mehrdeutigkeit, Interpretation, deuten, Bedeutung, Handlung, Figur, Konflikt, Motiv, Thema, Gattung, Erzählweise, Spannung, Ironie, Humor, übersetzen, Übersetzung, Wortspiel, Original, Verlag, Manuskript, Kritik.",
+      "translation": "Word field literature and language: literature, language, novel, story, poem, author, reader, narrator, perspective, metaphor, image, rhythm, sound, style, linguistic image, ambiguous, ambiguity, interpretation, to read, meaning, plot, character, conflict, motif, theme, genre, narrative mode, tension, irony, humour, to translate, translation, pun, original, publishing house, manuscript, review.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_lit_literatur",
+        "g_lit_sprache"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Der Abend im Literaturhaus hat gezeigt, wie reich und vieldeutig Sprache sein kann. Wer genau liest, entdeckt zwischen den Worten nicht nur eine Geschichte, sondern auch einen neuen Blick auf die Welt.",
+      "translation": "The evening at the Literature House showed how rich and ambiguous language can be. Whoever reads closely discovers between the words not only a story but also a new view of the world.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_lit_sprache",
+        "g_lit_leser"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei literarische Mittel und ihre Wirkung.",
+      "translation": "Name three literary devices and their effect.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_lit_metapher"
+      ],
+      "answers": [
+        "Metapher, Ironie, Motiv, offener Schluss, Perspektivwechsel, innerer Monolog"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s060"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Mehrdeutigkeit bleibt.",
+      "translation": "Repeat: The ambiguity remains.",
+      "pause_after_ms": 1300,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s061"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Der Schluss bleibt absichtlich mehrdeutig.",
+      "translation": "Repeat: The ending deliberately remains ambiguous.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s062"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Das Wortspiel geht in der Übersetzung verloren.",
+      "translation": "Repeat: The pun gets lost in translation.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s063"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Der Stil ist keine Verzierung, sondern Teil der Bedeutung.",
+      "translation": "Repeat: Style is not decoration but part of the meaning.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s064"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The narrator is not reliable.",
+      "translation": "Say: The narrator is not reliable.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Der Erzähler ist nicht zuverlässig"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s065"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The metaphor can be read as hope.",
+      "translation": "Say: The metaphor can be read as hope.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Metapher lässt sich als Hoffnung deuten"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s066"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The review praised the language of the novel.",
+      "translation": "Say: The review praised the language of the novel.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Kritik lobte die Sprache des Romans"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s067"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Her style is clear and quiet.",
+      "translation": "Say: Her style is clear and quiet.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Ihr Stil ist klar und leise"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s068"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Literatur",
+      "translation": "literature",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_literatur"
+      ],
+      "id": "s069"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Sprache",
+      "translation": "language",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_sprache"
+      ],
+      "id": "s070"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Roman",
+      "translation": "novel",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_roman"
+      ],
+      "id": "s071"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Erzählung",
+      "translation": "story",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_erzaehlung"
+      ],
+      "id": "s072"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Gedicht",
+      "translation": "poem",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_gedicht"
+      ],
+      "id": "s073"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Autor",
+      "translation": "author",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_autor"
+      ],
+      "id": "s074"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Autorin",
+      "translation": "author (f)",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_autorin"
+      ],
+      "id": "s075"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Leser",
+      "translation": "reader",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_leser"
+      ],
+      "id": "s076"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Leserin",
+      "translation": "reader (f)",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_leserin"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Erzähler",
+      "translation": "narrator",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_erzaehler"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Perspektive",
+      "translation": "perspective",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_perspektive"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Metapher",
+      "translation": "metaphor",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_metapher"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Bild",
+      "translation": "image",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_bild"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Rhythmus",
+      "translation": "rhythm",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_rhythmus"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Klang",
+      "translation": "sound",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_klang"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Stil",
+      "translation": "style",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_stil"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Sprachbild",
+      "translation": "linguistic image",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_sprachbild"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "mehrdeutig",
+      "translation": "ambiguous",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_mehrdeutig"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Mehrdeutigkeit",
+      "translation": "ambiguity",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_mehrdeutigkeit"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Interpretation",
+      "translation": "interpretation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_interpretation"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "interpretieren",
+      "translation": "to interpret",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_interpretieren"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "deuten",
+      "translation": "to read",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_deuten"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Bedeutung",
+      "translation": "meaning",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_bedeutung"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Handlung",
+      "translation": "plot",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_handlung"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Figur",
+      "translation": "character",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_figur"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Konflikt",
+      "translation": "conflict",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_konflikt"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Motiv",
+      "translation": "motif",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_motiv"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Thema",
+      "translation": "theme",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_thema"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gattung",
+      "translation": "genre",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_gattung"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Erzählweise",
+      "translation": "narrative mode",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_erzaehlweise"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Spannung",
+      "translation": "tension",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_spannung"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Ironie",
+      "translation": "irony",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_ironie"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Humor",
+      "translation": "humour",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_humor"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "übersetzen",
+      "translation": "to translate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_uebersetzen"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Übersetzung",
+      "translation": "translation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_uebersetzung"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Wortspiel",
+      "translation": "pun",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_wortspiel"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Original",
+      "translation": "original",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_original"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Verlag",
+      "translation": "publishing house",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_verlag"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Manuskript",
+      "translation": "manuscript",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_manuskript"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Kritik",
+      "translation": "review",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lit_kritik"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie literarische Texte beschreiben, Stilmittel benennen und über Mehrdeutigkeit und Übersetzung reflektieren.",
+      "translation": "Well done. Now you can describe literary texts, name stylistic devices and reflect on ambiguity and translation.",
+      "pause_after_ms": 900,
+      "id": "s109"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Figuren und Erzählperspektive zu analysieren, Metaphern und Rhythmus zu deuten, Mehrdeutigkeit als Stilmittel zu verstehen und über die Arbeit des Übersetzens zu sprechen. Bis zum nächsten Mal!",
+      "translation": "Today we learned: to analyse characters and narrative perspective, to interpret metaphors and rhythm, to understand ambiguity as a stylistic device and to talk about the work of translation. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s110"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_lit_literatur",
+      "de": "die Literatur",
+      "en": "literature",
+      "pos": "noun",
+      "example_de": "Literatur kann Welten eröffnen.",
+      "example_en": "Literature can open up worlds."
+    },
+    {
+      "id": "g_lit_sprache",
+      "de": "die Sprache",
+      "en": "language",
+      "pos": "noun",
+      "example_de": "Sprache verändert sich ständig.",
+      "example_en": "Language changes constantly."
+    },
+    {
+      "id": "g_lit_roman",
+      "de": "der Roman",
+      "en": "novel",
+      "pos": "noun",
+      "example_de": "Ihr neuer Roman spielt in Leipzig.",
+      "example_en": "Her new novel is set in Leipzig."
+    },
+    {
+      "id": "g_lit_erzaehlung",
+      "de": "die Erzählung",
+      "en": "story",
+      "pos": "noun",
+      "example_de": "Die Erzählung hat einen offenen Schluss.",
+      "example_en": "The story has an open ending."
+    },
+    {
+      "id": "g_lit_gedicht",
+      "de": "das Gedicht",
+      "en": "poem",
+      "pos": "noun",
+      "example_de": "Das Gedicht besteht aus vier Strophen.",
+      "example_en": "The poem consists of four stanzas."
+    },
+    {
+      "id": "g_lit_autor",
+      "de": "der Autor",
+      "en": "author",
+      "pos": "noun",
+      "example_de": "Der Autor liest aus seinem Werk.",
+      "example_en": "The author reads from his work."
+    },
+    {
+      "id": "g_lit_autorin",
+      "de": "die Autorin",
+      "en": "author (f)",
+      "pos": "noun",
+      "example_de": "Die Autorin schreibt am liebsten morgens.",
+      "example_en": "The author prefers to write in the morning."
+    },
+    {
+      "id": "g_lit_leser",
+      "de": "der Leser",
+      "en": "reader",
+      "pos": "noun",
+      "example_de": "Der Leser wird zum Mitwisser gemacht.",
+      "example_en": "The reader is made a confidant."
+    },
+    {
+      "id": "g_lit_leserin",
+      "de": "die Leserin",
+      "en": "reader (f)",
+      "pos": "noun",
+      "example_de": "Die Leserin muss selbst entscheiden.",
+      "example_en": "The reader has to decide for herself."
+    },
+    {
+      "id": "g_lit_erzaehler",
+      "de": "der Erzähler",
+      "en": "narrator",
+      "pos": "noun",
+      "example_de": "Der Erzähler ist nicht immer zuverlässig.",
+      "example_en": "The narrator is not always reliable."
+    },
+    {
+      "id": "g_lit_perspektive",
+      "de": "die Perspektive",
+      "en": "perspective",
+      "pos": "noun",
+      "example_de": "Der Roman wechselt die Perspektive.",
+      "example_en": "The novel changes perspective."
+    },
+    {
+      "id": "g_lit_metapher",
+      "de": "die Metapher",
+      "en": "metaphor",
+      "pos": "noun",
+      "example_de": "Die Metapher ist schön, aber schwer zu deuten.",
+      "example_en": "The metaphor is beautiful but hard to interpret."
+    },
+    {
+      "id": "g_lit_bild",
+      "de": "das Bild",
+      "en": "image",
+      "pos": "noun",
+      "example_de": "Das Bild des Meeres kehrt oft zurück.",
+      "example_en": "The image of the sea returns often."
+    },
+    {
+      "id": "g_lit_rhythmus",
+      "de": "der Rhythmus",
+      "en": "rhythm",
+      "pos": "noun",
+      "example_de": "Der Rhythmus der Sätze trägt die Stimmung.",
+      "example_en": "The rhythm of the sentences carries the mood."
+    },
+    {
+      "id": "g_lit_klang",
+      "de": "der Klang",
+      "en": "sound",
+      "pos": "noun",
+      "example_de": "Der Klang der Wörter ist entscheidend.",
+      "example_en": "The sound of the words is decisive."
+    },
+    {
+      "id": "g_lit_stil",
+      "de": "der Stil",
+      "en": "style",
+      "pos": "noun",
+      "example_de": "Ihr Stil ist klar und leise.",
+      "example_en": "Her style is clear and quiet."
+    },
+    {
+      "id": "g_lit_sprachbild",
+      "de": "das Sprachbild",
+      "en": "linguistic image",
+      "pos": "noun",
+      "example_de": "Das Sprachbild stammt aus der Musik.",
+      "example_en": "The linguistic image comes from music."
+    },
+    {
+      "id": "g_lit_mehrdeutig",
+      "de": "mehrdeutig",
+      "en": "ambiguous",
+      "pos": "adjective",
+      "example_de": "Der Schluss bleibt absichtlich mehrdeutig.",
+      "example_en": "The ending deliberately remains ambiguous."
+    },
+    {
+      "id": "g_lit_mehrdeutigkeit",
+      "de": "die Mehrdeutigkeit",
+      "en": "ambiguity",
+      "pos": "noun",
+      "example_de": "Mehrdeutigkeit ist kein Fehler, sondern eine Chance.",
+      "example_en": "Ambiguity is not a flaw but an opportunity."
+    },
+    {
+      "id": "g_lit_interpretation",
+      "de": "die Interpretation",
+      "en": "interpretation",
+      "pos": "noun",
+      "example_de": "Ihre Interpretation überzeugt mich.",
+      "example_en": "Your interpretation convinces me."
+    },
+    {
+      "id": "g_lit_interpretieren",
+      "de": "interpretieren",
+      "en": "to interpret",
+      "pos": "verb",
+      "example_de": "Man kann den Text verschieden interpretieren.",
+      "example_en": "One can interpret the text in different ways."
+    },
+    {
+      "id": "g_lit_deuten",
+      "de": "deuten",
+      "en": "to read",
+      "pos": "verb",
+      "example_de": "Die letzte Szene lässt sich als Hoffnung deuten.",
+      "example_en": "The last scene can be read as hope."
+    },
+    {
+      "id": "g_lit_bedeutung",
+      "de": "die Bedeutung",
+      "en": "meaning",
+      "pos": "noun",
+      "example_de": "Die Bedeutung erschließt sich erst am Ende.",
+      "example_en": "The meaning only unfolds at the end."
+    },
+    {
+      "id": "g_lit_handlung",
+      "de": "die Handlung",
+      "en": "plot",
+      "pos": "noun",
+      "example_de": "Die Handlung spielt an einem einzigen Tag.",
+      "example_en": "The plot takes place on a single day."
+    },
+    {
+      "id": "g_lit_figur",
+      "de": "die Figur",
+      "en": "character",
+      "pos": "noun",
+      "example_de": "Die Figur bleibt geheimnisvoll.",
+      "example_en": "The character remains mysterious."
+    },
+    {
+      "id": "g_lit_konflikt",
+      "de": "der Konflikt",
+      "en": "conflict",
+      "pos": "noun",
+      "example_de": "Im Zentrum steht ein innerer Konflikt.",
+      "example_en": "At the centre is an inner conflict."
+    },
+    {
+      "id": "g_lit_motiv",
+      "de": "das Motiv",
+      "en": "motif",
+      "pos": "noun",
+      "example_de": "Das Motiv der Tür zieht sich durch den Text.",
+      "example_en": "The motif of the door runs through the text."
+    },
+    {
+      "id": "g_lit_thema",
+      "de": "das Thema",
+      "en": "theme",
+      "pos": "noun",
+      "example_de": "Das zentrale Thema ist Erinnerung.",
+      "example_en": "The central theme is memory."
+    },
+    {
+      "id": "g_lit_gattung",
+      "de": "die Gattung",
+      "en": "genre",
+      "pos": "noun",
+      "example_de": "Zwischen Roman und Essay entsteht eine neue Gattung.",
+      "example_en": "Between novel and essay a new genre emerges."
+    },
+    {
+      "id": "g_lit_erzaehlweise",
+      "de": "die Erzählweise",
+      "en": "narrative mode",
+      "pos": "noun",
+      "example_de": "Die Erzählweise ist fragmentarisch.",
+      "example_en": "The narrative mode is fragmentary."
+    },
+    {
+      "id": "g_lit_spannung",
+      "de": "die Spannung",
+      "en": "tension",
+      "pos": "noun",
+      "example_de": "Die Spannung entsteht durch Auslassungen.",
+      "example_en": "The tension arises through omissions."
+    },
+    {
+      "id": "g_lit_ironie",
+      "de": "die Ironie",
+      "en": "irony",
+      "pos": "noun",
+      "example_de": "Die Ironie ist fein und bitter.",
+      "example_en": "The irony is subtle and bitter."
+    },
+    {
+      "id": "g_lit_humor",
+      "de": "der Humor",
+      "en": "humour",
+      "pos": "noun",
+      "example_de": "Der Humor der Autorin ist leise.",
+      "example_en": "The author's humour is quiet."
+    },
+    {
+      "id": "g_lit_uebersetzen",
+      "de": "übersetzen",
+      "en": "to translate",
+      "pos": "verb",
+      "example_de": "Es ist schwer, diesen Satz zu übersetzen.",
+      "example_en": "It is hard to translate this sentence."
+    },
+    {
+      "id": "g_lit_uebersetzung",
+      "de": "die Übersetzung",
+      "en": "translation",
+      "pos": "noun",
+      "example_de": "Die Übersetzung ist gelungen.",
+      "example_en": "The translation is successful."
+    },
+    {
+      "id": "g_lit_wortspiel",
+      "de": "das Wortspiel",
+      "en": "pun",
+      "pos": "noun",
+      "example_de": "Das Wortspiel geht in der Übersetzung verloren.",
+      "example_en": "The pun gets lost in translation."
+    },
+    {
+      "id": "g_lit_original",
+      "de": "das Original",
+      "en": "original",
+      "pos": "noun",
+      "example_de": "Im Original klingt der Satz anders.",
+      "example_en": "In the original the sentence sounds different."
+    },
+    {
+      "id": "g_lit_verlag",
+      "de": "der Verlag",
+      "en": "publishing house",
+      "pos": "noun",
+      "example_de": "Der Verlag plant eine Neuauflage.",
+      "example_en": "The publishing house is planning a new edition."
+    },
+    {
+      "id": "g_lit_manuskript",
+      "de": "das Manuskript",
+      "en": "manuscript",
+      "pos": "noun",
+      "example_de": "Das Manuskript umfasst 320 Seiten.",
+      "example_en": "The manuscript comprises 320 pages."
+    },
+    {
+      "id": "g_lit_kritik",
+      "de": "die Kritik",
+      "en": "review",
+      "pos": "noun",
+      "example_de": "Die Kritik lobte die Sprache des Romans.",
+      "example_en": "The review praised the novel's language."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1260,
+    "version": 1
+  }
+}

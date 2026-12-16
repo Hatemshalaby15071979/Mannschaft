@@ -1,0 +1,712 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A2-06",
+  "level": "A2",
+  "title": {
+    "de": "Hobbys und Freizeit",
+    "en": "Hobbies and free time"
+  },
+  "minutes": 14,
+  "scene": {
+    "setting_de": "Anna und Tom sprechen über ihre Hobbys und Freizeitaktivitäten. Sie planen einen gemeinsamen Ausflug.",
+    "setting_en": "Anna and Tom talk about their hobbies and free-time activities. They plan a shared outing.",
+    "register": "informal",
+    "can_do_de": "Ich kann über Hobbys sprechen, Pläne für die Freizeit machen und einfache Vergleiche von Aktivitäten ziehen.",
+    "can_do_en": "I can talk about hobbies, make free-time plans, and draw simple comparisons of activities.",
+    "situation_tags": [
+      "hobbies",
+      "free-time",
+      "planning",
+      "comparisons"
+    ],
+    "grammar_focus": [
+      "modalverben",
+      "adverbien-haufigkeit",
+      "vergleichsformen",
+      "trennbare-verben"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna und Tom sitzen in einem Park. Sie sprechen über ihre Freizeit.",
+      "pause_after_ms": 800,
+      "translation": "Anna and Tom sit in a park. They talk about their free time."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was machst du am Wochenende?",
+      "pause_after_ms": 600,
+      "translation": "What do you do on the weekend?"
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich spiele oft Tennis mit Freunden.",
+      "pause_after_ms": 700,
+      "translation": "I often play tennis with friends.",
+      "gloss": [
+        "g_oft",
+        "g_tennis"
+      ]
+    },
+    {
+      "id": "s004",
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Ich spiele oft Tennis mit Freunden.",
+      "pause_after_ms": 1200,
+      "translation": "I often play tennis with friends.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s005",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Klingt gut. Ich lese gern Romane.",
+      "pause_after_ms": 700,
+      "translation": "Sounds good. I like reading novels.",
+      "gloss": [
+        "g_roman"
+      ]
+    },
+    {
+      "id": "s006",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Welche Art von Romanen?",
+      "pause_after_ms": 500,
+      "translation": "What kind of novels?"
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich lese meistens Krimis und historische Romane.",
+      "pause_after_ms": 800,
+      "translation": "I mostly read crime novels and historical novels."
+    },
+    {
+      "id": "s008",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "meistens Krimis und historische Romane.",
+      "pause_after_ms": 1200,
+      "translation": "mostly crime novels and historical novels.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s009",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Romane liest Anna?",
+      "pause_after_ms": 400,
+      "translation": "Which novels does Anna read?",
+      "answers": [
+        "Krimis und historische Romane",
+        "Krimis",
+        "historische Romane"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich bin kein großer Lese-Mensch.",
+      "pause_after_ms": 600,
+      "translation": "I'm not a big reader."
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kein Problem. Ich kann dir gern Bücher empfehlen.",
+      "pause_after_ms": 800,
+      "translation": "No problem. I can gladly recommend books to you."
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist nett von dir. Danke!",
+      "pause_after_ms": 600,
+      "translation": "That's nice of you. Thanks!"
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was machst du im Sommer?",
+      "pause_after_ms": 600,
+      "translation": "What do you do in summer?"
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Im Sommer gehe ich gern in den See schwimmen.",
+      "pause_after_ms": 800,
+      "translation": "In summer I like to go swimming in the lake.",
+      "gloss": [
+        "g_see"
+      ]
+    },
+    {
+      "id": "s015",
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Im Sommer gehe ich in den See schwimmen.",
+      "pause_after_ms": 1200,
+      "translation": "In summer I go swimming in the lake.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich schwimme nicht gern. Mir ist das Wasser zu kalt.",
+      "pause_after_ms": 800,
+      "translation": "I don't like swimming. The water is too cold for me."
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wirklich? Ich finde es herrlich.",
+      "pause_after_ms": 600,
+      "translation": "Really? I find it wonderful."
+    },
+    {
+      "id": "s018",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum schwimmt Anna nicht gern?",
+      "pause_after_ms": 400,
+      "translation": "Why doesn't Anna like swimming?",
+      "answers": [
+        "das Wasser ist zu kalt",
+        "zu kalt"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was für Musik hörst du?",
+      "pause_after_ms": 600,
+      "translation": "What kind of music do you listen to?"
+    },
+    {
+      "id": "s020",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich höre Rock und Indie. Und du?",
+      "pause_after_ms": 700,
+      "translation": "I listen to rock and indie. And you?"
+    },
+    {
+      "id": "s021",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich höre gern Jazz und klassische Musik.",
+      "pause_after_ms": 800,
+      "translation": "I like listening to jazz and classical music."
+    },
+    {
+      "id": "s022",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich höre gern Jazz.",
+      "pause_after_ms": 1200,
+      "translation": "I like listening to jazz.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s023",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Gerund-like structures: Ich spiele Tennis. Ich schwimme gern. Ich lese Bücher.",
+      "pause_after_ms": 800,
+      "translation": "Verb structures: I play tennis. I like to swim. I read books.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Möchtest du gern etwas gemeinsam unternehmen?",
+      "pause_after_ms": 700,
+      "translation": "Would you like to do something together?"
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja! Wie wäre ein Ausflug am Samstag?",
+      "pause_after_ms": 700,
+      "translation": "Yes! How about a trip on Saturday?"
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Am Samstag habe ich Zeit. Wohin?",
+      "pause_after_ms": 600,
+      "translation": "On Saturday I have time. Where?"
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wir können in den Wald wandern oder an den See fahren.",
+      "pause_after_ms": 800,
+      "translation": "We can hike in the forest or drive to the lake."
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wandern klingt besser. Das ist entspannter.",
+      "pause_after_ms": 800,
+      "translation": "Hiking sounds better. That's more relaxing."
+    },
+    {
+      "id": "s029",
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Wandern ist entspannter.",
+      "pause_after_ms": 1200,
+      "translation": "Hiking is more relaxing.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s030",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was planen Anna und Tom?",
+      "pause_after_ms": 400,
+      "translation": "What are Anna and Tom planning?",
+      "answers": [
+        "Wandern",
+        "einen Ausflug",
+        "Wandern am Samstag"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s031",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gut. Wann treffen wir uns?",
+      "pause_after_ms": 600,
+      "translation": "Good. When do we meet?"
+    },
+    {
+      "id": "s032",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Am Samstag um neun Uhr am Bahnhof.",
+      "pause_after_ms": 700,
+      "translation": "On Saturday at nine o'clock at the train station."
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Perfekt. Ich nehme eine Flasche Wasser mit.",
+      "pause_after_ms": 700,
+      "translation": "Perfect. I'll bring a bottle of water."
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich bringe den Rucksack und eine Decke.",
+      "pause_after_ms": 800,
+      "translation": "I'll bring the backpack and a blanket."
+    },
+    {
+      "id": "s035",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bringt Tom mit?",
+      "pause_after_ms": 400,
+      "translation": "What does Tom bring?",
+      "answers": [
+        "einen Rucksack und eine Decke",
+        "Rucksack und Decke"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Soll ich Kekse mitbringen?",
+      "pause_after_ms": 600,
+      "translation": "Should I bring cookies?"
+    },
+    {
+      "id": "s037",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja, gern! Ich backe auch gern.",
+      "pause_after_ms": 700,
+      "translation": "Yes, gladly! I also like baking."
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gut gemacht. Dann sehen wir uns am Samstag!",
+      "pause_after_ms": 600,
+      "translation": "Well done. Then see you on Saturday!"
+    },
+    {
+      "id": "s039",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna und Tom freuen sich auf den Ausflug.",
+      "pause_after_ms": 700,
+      "translation": "Anna and Tom look forward to the trip."
+    },
+    {
+      "id": "s040",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie über Hobbys und Freizeitpläne sprechen.",
+      "pause_after_ms": 800,
+      "translation": "Well done. Now you can talk about hobbies and free-time plans."
+    },
+    {
+      "id": "s041",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Am Freitag sehe ich gern Filme.",
+      "translation": "On Friday I like watching movies.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_film"
+      ]
+    },
+    {
+      "id": "s042",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Welche Filme? Komödien oder Dramen?",
+      "translation": "Which movies? Comedies or dramas?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_komoedie",
+        "g_dramen"
+      ]
+    },
+    {
+      "id": "s043",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich mag Komödien, aber ich schaue auch gern Dramen.",
+      "translation": "I like comedies, but I also like watching dramas.",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "s044",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich mag Komödien.",
+      "translation": "I like comedies.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s045",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Machst du auch Sport?",
+      "translation": "Do you also exercise?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_sport"
+      ]
+    },
+    {
+      "id": "s046",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ich gehe zweimal die Woche laufen.",
+      "translation": "Yes, I go running twice a week.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_laufen"
+      ]
+    },
+    {
+      "id": "s047",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie oft läuft Anna?",
+      "translation": "How often does Anna run?",
+      "pause_after_ms": 400,
+      "answers": [
+        "zweimal die Woche",
+        "zwei mal",
+        "zweimal"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s048",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gut! Laufen ist besser als Schwimmen für mich.",
+      "translation": "Good! For me running is better than swimming.",
+      "pause_after_ms": 700
+    },
+    {
+      "id": "s049",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Für mich ist Lesen die beste Freizeitaktivität.",
+      "translation": "For me reading is the best free-time activity.",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "s050",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist für Anna die beste Freizeitaktivität?",
+      "translation": "What is the best free-time activity for Anna?",
+      "pause_after_ms": 400,
+      "answers": [
+        "Lesen",
+        "lesen"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s051",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich spiele oft Tennis.",
+      "translation": "Repeat: I often play tennis.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s052",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Im Sommer gehe ich in den See schwimmen.",
+      "translation": "Repeat: In summer I go swimming in the lake.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s053",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich bringe einen Rucksack mit.",
+      "translation": "Repeat: I'll bring a backpack.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s054",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Häufigkeit: immer, oft, manchmal, selten, nie. Beispiel: Ich gehe selten joggen.",
+      "translation": "Frequency: always, often, sometimes, rarely, never. Example: I rarely jog.",
+      "pause_after_ms": 800,
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s055",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: über Hobbys sprechen, Vergleiche ziehen und einen Ausflug planen. Bis zum nächsten Mal!",
+      "pause_after_ms": 900,
+      "translation": "Today we learned: talking about hobbies, drawing comparisons, and planning a trip. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_oft",
+      "de": "oft",
+      "en": "often",
+      "pos": "adverb",
+      "example_de": "Ich spiele oft Tennis.",
+      "example_en": "I often play tennis."
+    },
+    {
+      "id": "g_tennis",
+      "de": "Tennis",
+      "en": "tennis",
+      "pos": "noun",
+      "example_de": "Tennis spielen",
+      "example_en": "play tennis"
+    },
+    {
+      "id": "g_roman",
+      "de": "der Roman",
+      "en": "novel",
+      "pos": "noun",
+      "example_de": "Ich lese gern Romane.",
+      "example_en": "I like reading novels."
+    },
+    {
+      "id": "g_krimi",
+      "de": "der Krimi",
+      "en": "crime novel",
+      "pos": "noun",
+      "example_de": "Krimis lesen",
+      "example_en": "read crime novels"
+    },
+    {
+      "id": "g_see",
+      "de": "der See",
+      "en": "lake",
+      "pos": "noun",
+      "example_de": "in den See schwimmen",
+      "example_en": "go swimming in the lake"
+    },
+    {
+      "id": "g_zu_kalt",
+      "de": "zu kalt",
+      "en": "too cold",
+      "pos": "phrase",
+      "example_de": "Mir ist das Wasser zu kalt.",
+      "example_en": "The water is too cold for me."
+    },
+    {
+      "id": "g_herrlich",
+      "de": "herrlich",
+      "en": "wonderful/great",
+      "pos": "adjective",
+      "example_de": "Ich finde es herrlich.",
+      "example_en": "I find it wonderful."
+    },
+    {
+      "id": "g_jazz",
+      "de": "Jazz",
+      "en": "jazz",
+      "pos": "noun",
+      "example_de": "Ich höre gern Jazz.",
+      "example_en": "I like listening to jazz."
+    },
+    {
+      "id": "g_ausflug",
+      "de": "der Ausflug",
+      "en": "outing/trip",
+      "pos": "noun",
+      "example_de": "einen Ausflug machen",
+      "example_en": "go on a trip"
+    },
+    {
+      "id": "g_wandern",
+      "de": "wandern",
+      "en": "to hike",
+      "pos": "verb",
+      "example_de": "in den Wald wandern",
+      "example_en": "hike in the forest"
+    },
+    {
+      "id": "g_wald",
+      "de": "der Wald",
+      "en": "forest",
+      "pos": "noun",
+      "example_de": "in den Wald",
+      "example_en": "into the forest"
+    },
+    {
+      "id": "g_entspannter",
+      "de": "entspannter",
+      "en": "more relaxing",
+      "pos": "adjective",
+      "example_de": "Das ist entspannter.",
+      "example_en": "That is more relaxing."
+    },
+    {
+      "id": "g_film",
+      "de": "der Film",
+      "en": "movie",
+      "pos": "noun",
+      "example_de": "Ich sehe gern Filme.",
+      "example_en": "I like watching movies."
+    },
+    {
+      "id": "g_komoedie",
+      "de": "die Komödie",
+      "en": "comedy",
+      "pos": "noun",
+      "example_de": "Ich mag Komödien.",
+      "example_en": "I like comedies."
+    },
+    {
+      "id": "g_dramen",
+      "de": "die Dramen (Pl.)",
+      "en": "dramas",
+      "pos": "noun",
+      "example_de": "Ich schaue auch gern Dramen.",
+      "example_en": "I also like watching dramas."
+    },
+    {
+      "id": "g_sport",
+      "de": "Sport",
+      "en": "sport/exercise",
+      "pos": "noun",
+      "example_de": "Machst du auch Sport?",
+      "example_en": "Do you also exercise?"
+    },
+    {
+      "id": "g_laufen",
+      "de": "laufen",
+      "en": "to run",
+      "pos": "verb",
+      "example_de": "Ich gehe laufen.",
+      "example_en": "I go running."
+    },
+    {
+      "id": "g_joggen",
+      "de": "joggen",
+      "en": "to jog",
+      "pos": "verb",
+      "example_de": "Ich gehe selten joggen.",
+      "example_en": "I rarely jog."
+    }
+  ]
+}

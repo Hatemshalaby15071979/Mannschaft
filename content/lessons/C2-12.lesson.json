@@ -1,0 +1,1753 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C2-12",
+  "level": "C2",
+  "title": {
+    "de": "Meisterschaft und Wiederholung",
+    "en": "Mastery and review"
+  },
+  "minutes": 22,
+  "scene": {
+    "setting_de": "Berlin, ein heller Seminarraum im Dachgeschoss mit Blick auf die Dächer. Auf einem Tisch liegen Lernkarten, Notizbücher und drei Mappen mit dem Titel „Lernbiografie“. Dr. Elisabeth Sommer leitet den letzten Workshop der Reihe „Meisterschaft und Wiederholung“. Die Teilnehmer sind Malik, Rosa und Viktor, der pensionierte Ingenieur. An der Tafel steht: „Üben – Wiederholen – Anwenden – Reflektieren“.",
+    "setting_en": "Berlin, a bright top-floor seminar room overlooking the roofs. On a table lie flashcards, notebooks and three folders titled “Learning biography”. Dr Elisabeth Sommer leads the final workshop in the series “Mastery and review”. The participants are Malik, Rosa and Viktor, the retired engineer. On the board it says: “Practise – review – apply – reflect”.",
+    "register": "reflective-motivational",
+    "can_do_de": "Ich kann über Meisterschaft und lebenslanges Lernen reflektieren, Lernstrategien wie verteilte Wiederholung und Fehleranalyse erklären, einen eigenen Lernplan mit Zielen und Zwischenzielen entwerfen und beschreiben, wie Übung, Anwendung und Feedback zusammenspielen.",
+    "can_do_en": "I can reflect on mastery and lifelong learning, explain learning strategies such as spaced repetition and error analysis, draft my own learning plan with goals and intermediate goals and describe how practice, application and feedback interact.",
+    "situation_tags": [
+      "learning",
+      "reflection",
+      "language",
+      "career"
+    ],
+    "grammar_focus": [
+      "konnektoren",
+      "konjunktiv-zwei",
+      "nominalisierung",
+      "passiv"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_m",
+      "lang": "de"
+    },
+    {
+      "role": "sommer",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "malik",
+      "voice": "de_young_m",
+      "lang": "de"
+    },
+    {
+      "role": "rosa",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "viktor",
+      "voice": "de_older_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Berlin, ein heller Seminarraum mit Blick auf die Dächer. Auf dem Tisch liegen Lernkarten, Notizbücher und drei Mappen mit dem Titel „Lernbiografie“. Dr. Elisabeth Sommer begrüßt die Runde zum letzten Workshop. An der Tafel steht: „Üben – Wiederholen – Anwenden – Reflektieren“.",
+      "translation": "Berlin, a bright seminar room overlooking the roofs. On the table lie flashcards, notebooks and three folders titled “Learning biography”. Dr Elisabeth Sommer welcomes the group to the last workshop. On the board it says: “Practise – review – apply – reflect”.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_meist_meisterschaft",
+        "g_meist_wiederholung",
+        "g_meist_ueben"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Herzlich willkommen zur letzten Runde. Unser Thema heißt „Meisterschaft und Wiederholung“. Meisterschaft ist kein Zustand, den man erreicht, sondern eine Haltung, die man täglich übt.",
+      "translation": "Welcome to the last round. Our topic is “Mastery and review”. Mastery is not a state one reaches but an attitude one practises daily.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_meist_meisterschaft",
+        "g_meist_meister",
+        "g_meist_ueben"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "malik",
+      "text": "Als ich mit A1 begann, dachte ich, ein Meister macht keine Fehler. Heute weiß ich: Ein Meister weiß, welche Fehler er noch macht – und übt genau dort.",
+      "translation": "When I began with A1 I thought a master makes no mistakes. Today I know: a master knows which mistakes he still makes – and practises exactly there.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_meist_beherrschen",
+        "g_meist_fehler",
+        "g_meist_ueben"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "rosa",
+      "text": "Mir hat geholfen, dass ich nicht wiederholt habe, was ich schon konnte. Ich habe immer an der Grenze geübt: ein Thema, das ich gerade noch nicht beherrschte.",
+      "translation": "What helped me was not repeating what I could already do. I always practised at the edge: a topic I could just not yet master.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_meist_wiederholen",
+        "g_meist_ueben",
+        "g_meist_beherrschen"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "viktor",
+      "text": "Ich bin Ingenieur und mag Systeme. Ich habe gemerkt: Ohne Wiederholung vergisst man das meiste. Also habe ich ein System gebaut – Karten, feste Zeiten, ein kleines Ziel pro Woche.",
+      "translation": "I am an engineer and like systems. I noticed: without review one forgets most things. So I built a system – cards, fixed times, a small goal per week.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_meist_wiederholung",
+        "g_meist_vergessen",
+        "g_meist_lernkarte",
+        "g_meist_ziel"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Und das ist der Kern: Meisterschaft entsteht nicht durch eine große Anstrengung, sondern durch viele kleine, wiederholte Schritte. Geduld und Ausdauer schlagen Talent.",
+      "translation": "And that is the core: mastery does not arise through one big effort but through many small, repeated steps. Patience and persistence beat talent.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_meist_meisterschaft",
+        "g_meist_geduld",
+        "g_meist_ausdauer"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Meisterschaft ist eine Haltung, kein Endzustand. Der Meister kennt seine Fehler und übt an der eigenen Grenze („deliberate practice“). Nicht wiederholen, was man schon kann, sondern gezielt das üben, was noch fehlt. Geduld und Ausdauer sind wichtiger als Talent.",
+      "translation": "Mastery is an attitude, not an end state. The master knows his mistakes and practises at his own edge (“deliberate practice”). Do not repeat what you can already do but deliberately practise what is still missing. Patience and persistence matter more than talent.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_meist_meisterschaft",
+        "g_meist_meister",
+        "g_meist_fehler",
+        "g_meist_geduld",
+        "g_meist_ausdauer"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bedeutet Meisterschaft nach Sommer, und was ist „Üben an der Grenze“?",
+      "translation": "What does mastery mean according to Sommer, and what is “practising at the edge”?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_meist_meisterschaft"
+      ],
+      "answers": [
+        "Meisterschaft ist eine täglich geübte Haltung, kein Endzustand; Üben an der Grenze heißt, gezielt das zu trainieren, was man noch nicht beherrscht, statt das Bekannte zu wiederholen"
+      ],
+      "answer_pause_ms": 5500,
+      "id": "s008"
+    },
+    {
+      "type": "echo",
+      "speaker": "sommer",
+      "text": "Meisterschaft ist kein Zustand, sondern eine Haltung.",
+      "translation": "Mastery is not a state but an attitude.",
+      "pause_after_ms": 2100,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_meist_meisterschaft"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Rosa zeigt ihren Lernplan auf einem großen Blatt. Drei Lernblöcke pro Woche, ein Zwischenziel, eine feste Uhrzeit am Morgen. Malik seufzt, als er die Uhrzeit liest. Viktor nickt anerkennend.",
+      "translation": "Rosa shows her learning plan on a large sheet. Three study blocks per week, an intermediate goal, a fixed morning time. Malik sighs when he reads the time. Viktor nods approvingly.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_meist_plan",
+        "g_meist_zwischenziel",
+        "g_meist_zeiteinteilung"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "line",
+      "speaker": "rosa",
+      "text": "Mein Plan sind drei Blöcke von je zwanzig Minuten: Montag, Mittwoch, Freitag. Mornings vor der Arbeit. Jedes Mal eine Übung Sprechen und eine Übung Hören.",
+      "translation": "My plan is three blocks of twenty minutes each: Monday, Wednesday, Friday. Mornings before work. Each time one speaking exercise and one listening exercise.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_meist_plan",
+        "g_meist_uebung",
+        "g_meist_zeiteinteilung"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "line",
+      "speaker": "malik",
+      "text": "Ich habe es immer am Wochenende versucht: drei Stunden am Samstag. Dann bin ich erschöpft und vergesse bis Mittwoch alles wieder.",
+      "translation": "I always tried at the weekend: three hours on Saturday. Then I am exhausted and by Wednesday I have forgotten everything again.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_meist_vergessen",
+        "g_meist_wiederholen"
+      ],
+      "id": "s012"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Genau. Lange, seltene Sitzungen sind ein Rückschritt für die Routine. Zwanzig Minuten täglich schlagen drei Stunden am Sonntag. Disziplin heißt hier vor allem: klein anfangen und dranbleiben.",
+      "translation": "Exactly. Long, rare sessions are a setback for the routine. Twenty minutes daily beat three hours on Sunday. Discipline here means above all: start small and stay with it.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_meist_rueckschritt",
+        "g_meist_routine",
+        "g_meist_disziplin"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "viktor",
+      "text": "Ich habe mir eine Gewohnheit gebaut: Nach dem Frühstück zehn Lernkarten, vor dem Schlafengehen fünf Minuten Tagebuch auf Deutsch. Das ist keine Anstrengung mehr, das ist Alltag.",
+      "translation": "I built myself a habit: ten flashcards after breakfast, five minutes of diary in German before bed. That is no longer an effort, it is everyday life.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_meist_gewohnheit",
+        "g_meist_lernkarte",
+        "g_meist_uebung"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Und deshalb ist ein Zwischenziel so wichtig. Ein großes Ziel wie „C2“ ist zu weit weg. Ein Zwischenziel wie „Diese Woche halte ich einen Kurzvortrag über mein Fachgebiet“ ist konkret und prüfbar.",
+      "translation": "And that is why an intermediate goal is so important. A big goal like “C2” is too far away. An intermediate goal like “This week I give a short talk about my field” is concrete and testable.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_meist_zwischenziel",
+        "g_meist_ziel",
+        "g_meist_pruefung"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "rosa",
+      "text": "Ich habe mir außerdem ein Vorbild gesucht: eine Sprecherin im Radio, die ich fast täglich höre. Ich versuche, ihren Rhythmus und ihre Gelassenheit nachzuahmen.",
+      "translation": "I also chose a role model: a radio presenter I listen to almost daily. I try to imitate her rhythm and her composure.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_meist_vorbild",
+        "g_meist_geduld"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "viktor",
+      "text": "Und ich habe bemerkt, dass ich Rückschritte nicht als Niederlage sehe. Ein Tag ohne Übung ist ein Signal: Vielleicht ist mein Plan zu voll. Dann kürze ich ihn.",
+      "translation": "And I noticed that I do not see setbacks as defeat. A day without practice is a signal: perhaps my plan is too full. Then I shorten it.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_meist_rueckschritt",
+        "g_meist_plan",
+        "g_meist_uebung"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Gewohnheiten und Plan: kleine, feste Lernblöcke (z. B. 20 Minuten an drei Tagen) schlagen seltene Marathon-Sitzungen. Konkrete Zwischenziele machen Fortschritt prüfbar. Routine, Disziplin und Geduld tragen langfristig. Ein Vorbild hilft beim Nachahmen von Rhythmus und Ausdruck. Rückschritte als Signal verstehen, nicht als Niederlage.",
+      "translation": "Habits and plan: small, fixed study blocks (e.g. 20 minutes on three days) beat rare marathon sessions. Concrete intermediate goals make progress testable. Routine, discipline and patience carry long-term. A role model helps with imitating rhythm and expression. Understand setbacks as a signal, not a defeat.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_meist_routine",
+        "g_meist_disziplin",
+        "g_meist_zwischenziel",
+        "g_meist_zeiteinteilung",
+        "g_meist_gewohnheit",
+        "g_meist_vorbild"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum sind kurze tägliche Lernblöcke besser als eine lange Wochenend-Sitzung?",
+      "translation": "Why are short daily study blocks better than one long weekend session?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_meist_routine"
+      ],
+      "answers": [
+        "Sie bauen eine Routine und Gewohnheit auf, verhindern das Vergessen durch häufigere Wiederholung und passen besser zur menschlichen Ausdauer und Konzentration"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s019"
+    },
+    {
+      "type": "echo",
+      "speaker": "rosa",
+      "text": "Ein Tag ohne Übung ist ein Signal, keine Niederlage.",
+      "translation": "A day without practice is a signal, not a defeat.",
+      "pause_after_ms": 2000,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_meist_uebung",
+        "g_meist_rueckschritt"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Viktor breitet seine Lernkarten auf dem Tisch aus. Auf der Vorderseite steht eine Frage, auf der Rückseite eine Erklärung. Er dreht die Karte um und prüft sich selbst.",
+      "translation": "Viktor spreads his flashcards on the table. On the front is a question, on the back an explanation. He turns the card over and tests himself.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_meist_lernkarte",
+        "g_meist_abruf"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "viktor",
+      "text": "Mein System heißt verteilte Wiederholung. Eine Karte sehe ich am ersten Tag, dann nach drei Tagen, nach einer Woche, nach einem Monat. Jedes Mal versuche ich, die Antwort zuerst abzurufen.",
+      "translation": "My system is called spaced repetition. I see a card on day one, then after three days, after a week, after a month. Each time I try to retrieve the answer first.",
+      "pause_after_ms": 1150,
+      "gloss": [
+        "g_meist_verteilte_wiederholung",
+        "g_meist_lernkarte",
+        "g_meist_abruf",
+        "g_meist_wiederholung"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Das ist der Unterschied zwischen Lesen und Lernen. Wer den Text nur ansieht, denkt: Ich kenne das. Wer sich selbst abfragt, merkt, ob er es wirklich behalten hat.",
+      "translation": "That is the difference between reading and learning. Whoever only looks at the text thinks: I know that. Whoever tests themselves notices whether they have really retained it.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_meist_abruf",
+        "g_meist_behalten",
+        "g_meist_vergessen"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "malik",
+      "text": "Ich habe immer alles neu gelesen, bis es vertraut klang. Aber im Gespräch war es dann weg. Warum?",
+      "translation": "I always reread everything until it sounded familiar. But in conversation it was gone. Why?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_meist_vergessen",
+        "g_meist_abruf"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Weil Vertrautheit und Können nicht dasselbe sind. Vergessen ist völlig normal. Kurve: Nach einem Tag ist viel weg, nach einer Woche noch mehr. Verteiltes Wiederholen genau vor dem Vergessen ist der wirksamste Hebel.",
+      "translation": "Because familiarity and ability are not the same. Forgetting is entirely normal. Curve: after a day much is gone, after a week even more. Spaced review right before forgetting is the most effective lever.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_meist_vergessen",
+        "g_meist_verteilte_wiederholung",
+        "g_meist_behalten"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "rosa",
+      "text": "Und ich mische die Themen. Nicht alles zu einem Thema, sondern Vokabeln, Grammatik und Sprechen durcheinander – wie im echten Leben.",
+      "translation": "And I mix the topics. Not everything on one topic, but vocabulary, grammar and speaking mixed up – as in real life.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_meist_uebung",
+        "g_meist_anwendung"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Sehr gut. Das nennt man verschränktes Üben. Und dann gehört noch die Vertiefung dazu: Ich nehme ein Wort und frage, in welchen Situationen es passt, wo es nicht passt, welches Wort ähnlich klingt.",
+      "translation": "Very good. That is called interleaved practice. And then deepening belongs to it: I take a word and ask in which situations it fits, where it does not, which word sounds similar.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_meist_vertiefung",
+        "g_meist_anwendung"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "viktor",
+      "text": "Bei mir hilft Anwendung am meisten: Ich schreibe E-Mails auf Deutsch und lese sie laut vor. Was ich selbst benutze, bleibt. Was ich nur erkenne, verschwindet.",
+      "translation": "For me application helps most: I write emails in German and read them aloud. What I use myself stays. What I only recognise disappears.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_meist_anwendung",
+        "g_meist_behalten",
+        "g_meist_vergessen"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "rosa",
+      "text": "Und irgendwann wird es automatisch. Ich muss nicht mehr über die Endungen nachdenken. Diese Automatisierung kommt von allein, wenn ich genug wiederhole.",
+      "translation": "And at some point it becomes automatic. I no longer have to think about the endings. This automatisation comes by itself if I repeat enough.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_meist_automatisierung",
+        "g_meist_wiederholen"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Und das höchste Ziel ist der Transfer: das Gelernte in einer ganz neuen Situation anwenden – ein Gespräch mit einem Kunden, ein Vortrag, ein Streitgespräch. Erst dort zeigt sich Meisterschaft.",
+      "translation": "And the highest goal is transfer: applying what is learned in a completely new situation – a conversation with a client, a talk, a debate. Only there does mastery show itself.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_meist_transfer",
+        "g_meist_anwendung",
+        "g_meist_meisterschaft"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Lernpsychologie: 1. Verteilte Wiederholung (spaced repetition): Karten in wachsenden Abständen wiederholen, kurz vor dem Vergessen. 2. Aktiver Abruf (retrieval): erst antworten, dann prüfen. 3. Verschränktes Üben und Vertiefung: verschiedene Themen und Perspektiven mischen. 4. Anwendung im Alltag. 5. Automatisierung durch Wiederholung. 6. Transfer auf neue Situationen als höchstes Ziel.",
+      "translation": "Learning psychology: 1. Spaced repetition: review cards at increasing intervals, shortly before forgetting. 2. Active retrieval: answer first, then check. 3. Interleaved practice and deepening: mix topics and perspectives. 4. Application in everyday life. 5. Automatisation through repetition. 6. Transfer to new situations as the highest goal.",
+      "pause_after_ms": 1050,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_meist_verteilte_wiederholung",
+        "g_meist_abruf",
+        "g_meist_vertiefung",
+        "g_meist_anwendung",
+        "g_meist_automatisierung",
+        "g_meist_transfer"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist verteilte Wiederholung, und warum ist aktiver Abruf besser als wiederholtes Lesen?",
+      "translation": "What is spaced repetition, and why is active retrieval better than repeated reading?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_meist_verteilte_wiederholung"
+      ],
+      "answers": [
+        "Karten/Inhalte in wachsenden Abständen wiederholen, kurz bevor man sie vergisst; aktiver Abruf zwingt das Gehirn, Wissen selbst hervorzubringen, während Lesen nur Vertrautheit erzeugt"
+      ],
+      "answer_pause_ms": 5500,
+      "id": "s032"
+    },
+    {
+      "type": "echo",
+      "speaker": "viktor",
+      "text": "Was ich selbst benutze, bleibt; was ich nur erkenne, verschwindet.",
+      "translation": "What I use myself stays; what I only recognise disappears.",
+      "pause_after_ms": 2200,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_meist_behalten",
+        "g_meist_vergessen",
+        "g_meist_anwendung"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Malik öffnet seine Lernbiografie und zeigt eine Tabelle mit Fehlern, die sich seit Monaten wiederholen. Rosa und Viktor beugen sich über das Blatt. Sommer bittet ihn, die Fehleranalyse zu erklären.",
+      "translation": "Malik opens his learning biography and shows a table of mistakes that have repeated for months. Rosa and Viktor lean over the sheet. Sommer asks him to explain the error analysis.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_meist_fehleranalyse",
+        "g_meist_fehler",
+        "g_meist_reflexion"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "malik",
+      "text": "Ich habe eine Woche lang jede Korrektur aus dem Unterricht gesammelt. Drei Fehler kamen immer wieder: die Präposition bei „interessiert an“, das Genus bei „der Nutzen“ und der Konjunktiv.",
+      "translation": "I collected every correction from lessons for a week. Three mistakes kept recurring: the preposition with “interessiert an”, the gender of “der Nutzen” and the subjunctive.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_meist_korrektur",
+        "g_meist_fehleranalyse",
+        "g_meist_fehler"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Und was hast du dann mit der Liste gemacht? Eine Fehleranalyse ist ja kein Beet, in dem man die Fehler einfach betrachtet.",
+      "translation": "And what did you do with the list then? An error analysis is not a flower bed where you simply look at the mistakes.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_meist_fehleranalyse"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "malik",
+      "text": "Ich habe für jeden Fehler eine eigene Übung gebaut. Fünf Sätze mit „interessiert an“, zehn Lernkarten zum Genus, vier Sätze im Konjunktiv. Und ich habe mir eine Aufnahme angehört und mich selbst korrigiert.",
+      "translation": "I built a separate exercise for each mistake. Five sentences with “interessiert an”, ten flashcards on gender, four sentences in the subjunctive. And I listened to a recording and corrected myself.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_meist_uebung",
+        "g_meist_lernkarte",
+        "g_meist_selbstkontrolle",
+        "g_meist_korrektur"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "rosa",
+      "text": "Ich bitte meine Tandempartnerin jeden Freitag um Feedback. Sie sagt mir eine Sache, die ich gut gemacht habe, und eine, die ich besser machen kann.",
+      "translation": "I ask my tandem partner for feedback every Friday. She tells me one thing I did well and one I can do better.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_meist_feedback"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "viktor",
+      "text": "Und ich schreibe nach jeder Lernwoche drei Sätze: Was war neu? Was war schwer? Was will ich nächste Woche ändern? Diese Reflexion ist mir inzwischen heiliger als das Vokabellernen.",
+      "translation": "And after each learning week I write three sentences: what was new? what was difficult? what do I want to change next week? This reflection has become more sacred to me than vocabulary learning.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_meist_reflexion",
+        "g_meist_wiederholung"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Fehler sind Fenster. Wer sie notiert, korrigiert und analysiert, lernt mehr als jemand, der sie wegwischt. Wichtig ist nur: nicht alle Fehler auf einmal – nehmt euch pro Woche einen Schwerpunkt.",
+      "translation": "Mistakes are windows. Whoever notes, corrects and analyses them learns more than someone who wipes them away. The only important thing: not all mistakes at once – take one focus per week.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_meist_fehler",
+        "g_meist_korrektur",
+        "g_meist_fehleranalyse"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "malik",
+      "text": "Und ich habe mir vorgenommen, mich mündlich zu prüfen: Ich nehme meine Antworten auf und höre sie eine Woche später an. Meine Selbstkontrolle war am Anfang unangenehm.",
+      "translation": "And I resolved to test myself orally: I record my answers and listen to them a week later. My self-monitoring was unpleasant at the beginning.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_meist_selbstkontrolle",
+        "g_meist_pruefung"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Das bestätigt die Forschung: Wer seinen Fortschritt nach dem Üben zwei Minuten reflektiert, schätzt ihn beim nächsten Mal realistischer ein und lernt nachhaltiger. Selbstkontrolle ist kein Zweifel, sondern ein Werkzeug.",
+      "translation": "That confirms research: whoever reflects on their progress for two minutes after practising estimates it more realistically next time and learns more sustainably. Self-monitoring is not doubt but a tool.",
+      "pause_after_ms": 1150,
+      "gloss": [
+        "g_meist_fortschritt",
+        "g_meist_reflexion",
+        "g_meist_selbstkontrolle",
+        "g_meist_behalten"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Feedback und Reflexion: Fehler sammeln, nach Häufigkeit sortieren, in Übungen und Lernkarten umwandeln. Regelmäßiges Feedback durch Lehrende oder Tandempartner, Selbstkontrolle durch Aufnahmen, wöchentliche Reflexion (Was war neu? Was war schwer? Was ändere ich?). Fehler sind Fenster, nicht Versagen. Pro Woche einen Schwerpunkt wählen.",
+      "translation": "Feedback and reflection: collect mistakes, sort by frequency, turn them into exercises and flashcards. Regular feedback from teachers or tandem partners, self-monitoring via recordings, weekly reflection (what was new? what was difficult? what will I change?). Mistakes are windows, not failure. Choose one focus per week.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_meist_feedback",
+        "g_meist_korrektur",
+        "g_meist_selbstkontrolle",
+        "g_meist_reflexion",
+        "g_meist_fehleranalyse"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was empfiehlt Sommer für die Arbeit mit Fehlern, und welche Rolle spielt Selbstkontrolle?",
+      "translation": "What does Sommer recommend for working with mistakes, and what role does self-monitoring play?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_meist_fehleranalyse"
+      ],
+      "answers": [
+        "Fehler notieren, nach Häufigkeit sortieren, in Übungen umwandeln, Feedback einholen und die eigene Leistung reflektieren; Selbstkontrolle (z. B. Aufnahmen) macht Fortschritt messbar und ist ein Werkzeug, kein Ausdruck von Zweifel"
+      ],
+      "answer_pause_ms": 5500,
+      "id": "s044"
+    },
+    {
+      "type": "echo",
+      "speaker": "sommer",
+      "text": "Fehler sind Fenster, nicht Versagen.",
+      "translation": "Mistakes are windows, not failure.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_meist_fehler"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Zum Schluss legt Sommer die Tafel frei und bittet alle, ihre Lernbiografie in einem Satz vorzustellen. Draußen geht die Sonne über den Dächern unter. Viktor räumt seine Lernkarten zusammen.",
+      "translation": "Finally Sommer clears the board and asks everyone to present their learning biography in one sentence. Outside the sun sets over the roofs. Viktor gathers his flashcards.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_meist_meisterschaft",
+        "g_meist_wiederholung"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "malik",
+      "text": "Meine Lernbiografie in einem Satz: Ich habe Sprechen gelernt, indem ich Fehler gesammelt, geübt und mit einem Lächeln korrigiert habe.",
+      "translation": "My learning biography in one sentence: I learned to speak by collecting mistakes, practising and correcting them with a smile.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_meist_fehler",
+        "g_meist_ueben",
+        "g_meist_korrektur"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "rosa",
+      "text": "Und meine: Meisterschaft ist die Freude am Üben, nicht der Stolz auf das Können. Wer neugierig bleibt, hält die Sprache lebendig.",
+      "translation": "And mine: mastery is the joy of practising, not pride in ability. Whoever stays curious keeps the language alive.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_meist_meisterschaft",
+        "g_meist_ueben",
+        "g_meist_neugier"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "viktor",
+      "text": "Meine: Mit Geduld, Ausdauer und einem guten System wird aus einer Fremdsprache ein Lebensteil. Lebenslang lernen heißt, nie fertig sein zu müssen.",
+      "translation": "Mine: with patience, persistence and a good system, a foreign language becomes part of life. Lifelong learning means never having to be finished.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_meist_geduld",
+        "g_meist_ausdauer",
+        "g_meist_lebenslang"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Das ist ein schöner Abschluss. Die Prüfung ist ein Meilenstein, der Abschluss ein Anfang. Ich wünsche Ihnen, dass Sie die Neugier behalten und das Lernen als lebenslangen Weg verstehen.",
+      "translation": "That is a lovely conclusion. The exam is a milestone, the degree a beginning. I wish you keep your curiosity and understand learning as a lifelong path.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_meist_pruefung",
+        "g_meist_abschluss",
+        "g_meist_neugier",
+        "g_meist_lebenslang"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "malik",
+      "text": "Und ich lehre jetzt meinen Nachbarn – beim Erklären merke ich erst, was ich selbst noch nicht verstanden habe. Lernen durch Lehren funktioniert wirklich.",
+      "translation": "And I now teach my neighbour – it is only when explaining that I notice what I have not yet understood myself. Learning by teaching really works.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_meist_unterricht",
+        "g_meist_reflexion",
+        "g_meist_meisterschaft"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "rosa",
+      "text": "Ich habe außerdem eine Lerngruppe gegründet. Wir treffen uns einmal im Monat, sprechen nur Deutsch und geben uns gegenseitig Feedback. Das ist mein neues Vorbild für Routine.",
+      "translation": "I also founded a study group. We meet once a month, speak only German and give each other feedback. That is my new model for routine.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_meist_routine",
+        "g_meist_feedback",
+        "g_meist_vorbild"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "viktor",
+      "text": "Und ich lese jeden Abend zehn Minuten deutsche Nachrichten. Nicht um zu prüfen, was ich weiß, sondern um zu genießen, dass ich sie verstehe.",
+      "translation": "And I read ten minutes of German news every evening. Not to test what I know but to enjoy that I understand it.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_meist_neugier",
+        "g_meist_behalten"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Sehr schön. Meisterschaft hat also zwei Gesichter: die tägliche Übung – und die Freude daran. Ohne das Zweite hält man das Erste nicht durch.",
+      "translation": "Very nice. So mastery has two faces: daily practice – and the joy in it. Without the second, one cannot keep up the first.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_meist_meisterschaft",
+        "g_meist_uebung",
+        "g_meist_ausdauer"
+      ],
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "malik",
+      "text": "Ich nehme mir für die nächste Woche ein einziges Zwischenziel mit: Ich halte einen zweiminütigen Vortrag über meinen Lieblingsfilm – ohne Notizen.",
+      "translation": "For next week I take one single intermediate goal: I will give a two-minute talk about my favourite film – without notes.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_meist_zwischenziel",
+        "g_meist_transfer",
+        "g_meist_plan"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "line",
+      "speaker": "sommer",
+      "text": "Perfekt. Das ist Transfer in Reinform: eine neue Situation, eine klare Aufgabe, ein messbares Ziel. Und danach: reflektieren, wiederholen, weitergehen.",
+      "translation": "Perfect. That is transfer in its purest form: a new situation, a clear task, a measurable goal. And afterwards: reflect, review, keep going.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_meist_transfer",
+        "g_meist_ziel",
+        "g_meist_reflexion",
+        "g_meist_wiederholen"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Meisterschaft und Wiederholung: Meisterschaft, Meister, meisterhaft, beherrschen, Wiederholung, wiederholen, üben, Übung, Routine, Gewohnheit, Disziplin, Ausdauer, Geduld, Fortschritt, Rückschritt, Fehler, Fehleranalyse, Korrektur, Feedback, Selbstkontrolle, Reflexion, Ziel, Zwischenziel, Plan, Zeiteinteilung, verteilte Wiederholung, Lernkarte, Abruf, behalten, vergessen, Vertiefung, Anwendung, Transfer, Automatisierung, Vorbild, Unterricht, Prüfung, Abschluss, lebenslang, Neugier.",
+      "translation": "Word field mastery and review: mastery, master, masterly, to master, repetition, to review, to practise, practice, routine, habit, discipline, stamina, patience, progress, setback, mistake, error analysis, correction, feedback, self-monitoring, reflection, goal, intermediate goal, plan, time management, spaced repetition, flashcard, retrieval, to retain, to forget, deepening, application, transfer, automatisation, role model, teaching, exam, completion, lifelong, curiosity.",
+      "pause_after_ms": 1050,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_meist_meisterschaft",
+        "g_meist_wiederholung"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Der Workshop endet mit Applaus und einem letzten Blick auf die Tafel. Wer die vier Wörter – üben, wiederholen, anwenden, reflektieren – als Kreislauf begreift, wird nie aufhören zu lernen. Draußen leuchten die Fenster der Stadt.",
+      "translation": "The workshop ends with applause and a last look at the board. Whoever grasps the four words – practise, review, apply, reflect – as a cycle will never stop learning. Outside the city's windows are glowing.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_meist_ueben",
+        "g_meist_wiederholen",
+        "g_meist_anwendung",
+        "g_meist_reflexion",
+        "g_meist_lebenslang"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum ist „Lernen durch Lehren“ ein wirksames Mittel der Meisterschaft?",
+      "translation": "Why is “learning by teaching” an effective means of mastery?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_meist_meisterschaft"
+      ],
+      "answers": [
+        "Beim Erklären muss man den Stoff selbst strukturieren und Lücken erkennen; man merkt erst dann, was man noch nicht wirklich verstanden hat"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s059"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche vier Schritte bilden den Kreislauf des Lernens auf der Tafel?",
+      "translation": "Which four steps form the learning cycle on the board?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_meist_ueben"
+      ],
+      "answers": [
+        "Üben – Wiederholen – Anwenden – Reflektieren"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s060"
+    },
+    {
+      "type": "echo",
+      "speaker": "sommer",
+      "text": "Üben – Wiederholen – Anwenden – Reflektieren.",
+      "translation": "Practise – review – apply – reflect.",
+      "pause_after_ms": 2400,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_meist_ueben",
+        "g_meist_wiederholung",
+        "g_meist_anwendung",
+        "g_meist_reflexion"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Meisterschaft ist kein Zustand, sondern eine Haltung.",
+      "translation": "Repeat: Mastery is not a state but an attitude.",
+      "pause_after_ms": 2100,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s062"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ein Tag ohne Übung ist ein Signal, keine Niederlage.",
+      "translation": "Repeat: A day without practice is a signal, not a defeat.",
+      "pause_after_ms": 2200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s063"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Was ich selbst benutze, bleibt.",
+      "translation": "Repeat: What I use myself stays.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s064"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Fehler sind Fenster, nicht Versagen.",
+      "translation": "Repeat: Mistakes are windows, not failure.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s065"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Spaced repetition is the most effective tool against forgetting.",
+      "translation": "Say: Spaced repetition is the most effective tool against forgetting.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Verteilte Wiederholung ist das wirksamste Werkzeug gegen das Vergessen"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s066"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Active retrieval consolidates knowledge more strongly than mere reading.",
+      "translation": "Say: Active retrieval consolidates knowledge more strongly than mere reading.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Aktiver Abruf festigt das Wissen stärker als bloßes Lesen"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s067"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The exam is a milestone, not an endpoint.",
+      "translation": "Say: The exam is a milestone, not an endpoint.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Prüfung ist ein Meilenstein, kein Endpunkt"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s068"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Curiosity keeps the language alive.",
+      "translation": "Say: Curiosity keeps the language alive.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Neugier hält die Sprache lebendig"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s069"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Meisterschaft",
+      "translation": "mastery",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_meisterschaft"
+      ],
+      "id": "s070"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Meister",
+      "translation": "master",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_meister"
+      ],
+      "id": "s071"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "meisterhaft",
+      "translation": "masterly",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_meisterhaft"
+      ],
+      "id": "s072"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "beherrschen",
+      "translation": "to master",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_beherrschen"
+      ],
+      "id": "s073"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Wiederholung",
+      "translation": "repetition / review",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_wiederholung"
+      ],
+      "id": "s074"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "wiederholen",
+      "translation": "to repeat / review",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_wiederholen"
+      ],
+      "id": "s075"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "üben",
+      "translation": "to practise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_ueben"
+      ],
+      "id": "s076"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Übung",
+      "translation": "practice / exercise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_uebung"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Routine",
+      "translation": "routine",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_routine"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gewohnheit",
+      "translation": "habit",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_gewohnheit"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Disziplin",
+      "translation": "discipline",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_disziplin"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Ausdauer",
+      "translation": "stamina / persistence",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_ausdauer"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Geduld",
+      "translation": "patience",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_geduld"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Fortschritt",
+      "translation": "progress",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_fortschritt"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Rückschritt",
+      "translation": "setback",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_rueckschritt"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Fehler",
+      "translation": "mistake",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_fehler"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Fehleranalyse",
+      "translation": "error analysis",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_fehleranalyse"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Korrektur",
+      "translation": "correction",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_korrektur"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Feedback",
+      "translation": "feedback",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_feedback"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Selbstkontrolle",
+      "translation": "self-monitoring",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_selbstkontrolle"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Reflexion",
+      "translation": "reflection",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_reflexion"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Ziel",
+      "translation": "goal",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_ziel"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Zwischenziel",
+      "translation": "intermediate goal",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_zwischenziel"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Plan",
+      "translation": "plan",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_plan"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Zeiteinteilung",
+      "translation": "time management",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_zeiteinteilung"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die verteilte Wiederholung",
+      "translation": "spaced repetition",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_verteilte_wiederholung"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Lernkarte",
+      "translation": "flashcard",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_lernkarte"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Abruf",
+      "translation": "retrieval",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_abruf"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "behalten",
+      "translation": "to retain / remember",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_behalten"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "vergessen",
+      "translation": "to forget",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_vergessen"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Vertiefung",
+      "translation": "deepening",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_vertiefung"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Anwendung",
+      "translation": "application",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_anwendung"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Transfer",
+      "translation": "transfer",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_transfer"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Automatisierung",
+      "translation": "automatisation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_automatisierung"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Vorbild",
+      "translation": "role model",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_vorbild"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Unterricht",
+      "translation": "lessons / teaching",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_unterricht"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Prüfung",
+      "translation": "exam",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_pruefung"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Abschluss",
+      "translation": "completion / degree",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_abschluss"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "lebenslang",
+      "translation": "lifelong",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_lebenslang"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Neugier",
+      "translation": "curiosity",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meist_neugier"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie über Meisterschaft und lebenslanges Lernen reflektieren, wirksame Lernstrategien erklären, Fehler analysieren und Ihren eigenen Lernplan mit Zielen und Zwischenzielen entwerfen.",
+      "translation": "Well done. Now you can reflect on mastery and lifelong learning, explain effective learning strategies, analyse mistakes and draft your own learning plan with goals and intermediate goals.",
+      "pause_after_ms": 900,
+      "id": "s110"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Meisterschaft als täglich geübte Haltung zu verstehen, mit verteilter Wiederholung, aktivem Abruf und Anwendung zu lernen, Fehleranalyse, Feedback und Selbstkontrolle zu nutzen, Ziele, Zwischenziele und Routinen zu planen und den Kreislauf aus Üben, Wiederholen, Anwenden und Reflektieren als lebenslangen Weg zu sehen. Bis zum nächsten Mal!",
+      "translation": "Today we learned: to understand mastery as a daily practised attitude, to learn with spaced repetition, active retrieval and application, to use error analysis, feedback and self-monitoring, to plan goals, intermediate goals and routines and to see the cycle of practising, reviewing, applying and reflecting as a lifelong path. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s111"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_meist_meisterschaft",
+      "de": "die Meisterschaft",
+      "en": "mastery",
+      "pos": "noun",
+      "example_de": "Meisterschaft entsteht durch tägliches Üben, nicht durch ein einmaliges Ereignis.",
+      "example_en": "Mastery arises through daily practice, not through a one-off event."
+    },
+    {
+      "id": "g_meist_meister",
+      "de": "der Meister",
+      "en": "master",
+      "pos": "noun",
+      "example_de": "Ein Meister weiß auch, was er noch nicht kann.",
+      "example_en": "A master also knows what he cannot yet do."
+    },
+    {
+      "id": "g_meist_meisterhaft",
+      "de": "meisterhaft",
+      "en": "masterly",
+      "pos": "adjective",
+      "example_de": "Sie formulierte ihre Rede meisterhaft klar.",
+      "example_en": "She formulated her speech in a masterly clear way."
+    },
+    {
+      "id": "g_meist_beherrschen",
+      "de": "beherrschen",
+      "en": "to master",
+      "pos": "verb",
+      "example_de": "Nach vielen Jahren beherrscht er die Sprache sicher.",
+      "example_en": "After many years he masters the language confidently."
+    },
+    {
+      "id": "g_meist_wiederholung",
+      "de": "die Wiederholung",
+      "en": "repetition / review",
+      "pos": "noun",
+      "example_de": "Die Wiederholung ist kein Rückschritt, sondern ein Fundament.",
+      "example_en": "Repetition is not a step backwards but a foundation."
+    },
+    {
+      "id": "g_meist_wiederholen",
+      "de": "wiederholen",
+      "en": "to repeat / review",
+      "pos": "verb",
+      "example_de": "Sie wiederholt die Vokabeln in festen Abständen.",
+      "example_en": "She reviews the vocabulary at fixed intervals."
+    },
+    {
+      "id": "g_meist_ueben",
+      "de": "üben",
+      "en": "to practise",
+      "pos": "verb",
+      "example_de": "Er übt jeden Morgen zehn Minuten Sprechen.",
+      "example_en": "He practises speaking for ten minutes every morning."
+    },
+    {
+      "id": "g_meist_uebung",
+      "de": "die Übung",
+      "en": "practice / exercise",
+      "pos": "noun",
+      "example_de": "Die Übung macht den Unterschied zwischen Wissen und Können.",
+      "example_en": "Practice makes the difference between knowledge and ability."
+    },
+    {
+      "id": "g_meist_routine",
+      "de": "die Routine",
+      "en": "routine",
+      "pos": "noun",
+      "example_de": "Eine feste Routine hilft, dranzubleiben.",
+      "example_en": "A fixed routine helps to stay on the ball."
+    },
+    {
+      "id": "g_meist_gewohnheit",
+      "de": "die Gewohnheit",
+      "en": "habit",
+      "pos": "noun",
+      "example_de": "Lernen wird leichter, wenn es zur Gewohnheit wird.",
+      "example_en": "Learning becomes easier when it becomes a habit."
+    },
+    {
+      "id": "g_meist_disziplin",
+      "de": "die Disziplin",
+      "en": "discipline",
+      "pos": "noun",
+      "example_de": "Zur Disziplin gehört auch, Pausen einzuhalten.",
+      "example_en": "Discipline also includes keeping breaks."
+    },
+    {
+      "id": "g_meist_ausdauer",
+      "de": "die Ausdauer",
+      "en": "stamina / persistence",
+      "pos": "noun",
+      "example_de": "Wer eine Sprache lernt, braucht Ausdauer über Jahre.",
+      "example_en": "Whoever learns a language needs persistence over years."
+    },
+    {
+      "id": "g_meist_geduld",
+      "de": "die Geduld",
+      "en": "patience",
+      "pos": "noun",
+      "example_de": "Geduld ist der beste Lehrer beim Sprechen.",
+      "example_en": "Patience is the best teacher when speaking."
+    },
+    {
+      "id": "g_meist_fortschritt",
+      "de": "der Fortschritt",
+      "en": "progress",
+      "pos": "noun",
+      "example_de": "Der Fortschritt zeigt sich oft erst nach Wochen.",
+      "example_en": "Progress often only becomes visible after weeks."
+    },
+    {
+      "id": "g_meist_rueckschritt",
+      "de": "der Rückschritt",
+      "en": "setback",
+      "pos": "noun",
+      "example_de": "Ein Tag ohne Übung ist kein Rückschritt, sondern ein Signal.",
+      "example_en": "A day without practice is not a setback but a signal."
+    },
+    {
+      "id": "g_meist_fehler",
+      "de": "der Fehler",
+      "en": "mistake",
+      "pos": "noun",
+      "example_de": "Jeder Fehler ist eine Information über die nächste Übung.",
+      "example_en": "Every mistake is information about the next exercise."
+    },
+    {
+      "id": "g_meist_fehleranalyse",
+      "de": "die Fehleranalyse",
+      "en": "error analysis",
+      "pos": "noun",
+      "example_de": "Die Fehleranalyse zeigte, dass er die Zeitformen mied.",
+      "example_en": "The error analysis showed that he avoided the tenses."
+    },
+    {
+      "id": "g_meist_korrektur",
+      "de": "die Korrektur",
+      "en": "correction",
+      "pos": "noun",
+      "example_de": "Die Korrektur durch die Lehrerin war wertvoller als jede Note.",
+      "example_en": "The teacher's correction was more valuable than any grade."
+    },
+    {
+      "id": "g_meist_feedback",
+      "de": "das Feedback",
+      "en": "feedback",
+      "pos": "noun",
+      "example_de": "Ohne Feedback wiederholt man dieselben Fehler.",
+      "example_en": "Without feedback one repeats the same mistakes."
+    },
+    {
+      "id": "g_meist_selbstkontrolle",
+      "de": "die Selbstkontrolle",
+      "en": "self-monitoring",
+      "pos": "noun",
+      "example_de": "Mit einer Aufnahme lernt sie die Selbstkontrolle.",
+      "example_en": "With a recording she learns self-monitoring."
+    },
+    {
+      "id": "g_meist_reflexion",
+      "de": "die Reflexion",
+      "en": "reflection",
+      "pos": "noun",
+      "example_de": "Reflexion verwandelt Erfahrung in Erkenntnis.",
+      "example_en": "Reflection turns experience into insight."
+    },
+    {
+      "id": "g_meist_ziel",
+      "de": "das Ziel",
+      "en": "goal",
+      "pos": "noun",
+      "example_de": "Ihr Ziel ist es, frei und genau zu sprechen.",
+      "example_en": "Her goal is to speak freely and precisely."
+    },
+    {
+      "id": "g_meist_zwischenziel",
+      "de": "das Zwischenziel",
+      "en": "intermediate goal",
+      "pos": "noun",
+      "example_de": "Ein Zwischenziel macht den Weg sichtbar.",
+      "example_en": "An intermediate goal makes the path visible."
+    },
+    {
+      "id": "g_meist_plan",
+      "de": "der Plan",
+      "en": "plan",
+      "pos": "noun",
+      "example_de": "Der Plan umfasst drei Lernblöcke pro Woche.",
+      "example_en": "The plan includes three learning blocks per week."
+    },
+    {
+      "id": "g_meist_zeiteinteilung",
+      "de": "die Zeiteinteilung",
+      "en": "time management",
+      "pos": "noun",
+      "example_de": "Gute Zeiteinteilung schlägt lange, aber seltene Sitzungen.",
+      "example_en": "Good time management beats long but rare sessions."
+    },
+    {
+      "id": "g_meist_verteilte_wiederholung",
+      "de": "die verteilte Wiederholung",
+      "en": "spaced repetition",
+      "pos": "noun",
+      "example_de": "Verteilte Wiederholung ist das wirksamste Werkzeug gegen Vergessen.",
+      "example_en": "Spaced repetition is the most effective tool against forgetting."
+    },
+    {
+      "id": "g_meist_lernkarte",
+      "de": "die Lernkarte",
+      "en": "flashcard",
+      "pos": "noun",
+      "example_de": "Auf jeder Lernkarte steht nur ein Gedanke.",
+      "example_en": "Each flashcard holds only one thought."
+    },
+    {
+      "id": "g_meist_abruf",
+      "de": "der Abruf",
+      "en": "retrieval",
+      "pos": "noun",
+      "example_de": "Der aktive Abruf festigt das Wissen stärker als bloßes Lesen.",
+      "example_en": "Active retrieval consolidates knowledge more strongly than mere reading."
+    },
+    {
+      "id": "g_meist_behalten",
+      "de": "behalten",
+      "en": "to retain / remember",
+      "pos": "verb",
+      "example_de": "Wer selbst formuliert, behält mehr.",
+      "example_en": "Whoever formulates it themselves retains more."
+    },
+    {
+      "id": "g_meist_vergessen",
+      "de": "vergessen",
+      "en": "to forget",
+      "pos": "verb",
+      "example_de": "Niemand kann alles behalten; Vergessen gehört zum Lernen.",
+      "example_en": "Nobody can retain everything; forgetting is part of learning."
+    },
+    {
+      "id": "g_meist_vertiefung",
+      "de": "die Vertiefung",
+      "en": "deepening",
+      "pos": "noun",
+      "example_de": "Die Vertiefung eines Themas beginnt mit Fragen.",
+      "example_en": "The deepening of a topic begins with questions."
+    },
+    {
+      "id": "g_meist_anwendung",
+      "de": "die Anwendung",
+      "en": "application",
+      "pos": "noun",
+      "example_de": "Die Anwendung im Alltag macht das Gelernte lebendig.",
+      "example_en": "Application in everyday life makes what is learned vivid."
+    },
+    {
+      "id": "g_meist_transfer",
+      "de": "der Transfer",
+      "en": "transfer",
+      "pos": "noun",
+      "example_de": "Der Transfer auf neue Situationen ist das höchste Lernziel.",
+      "example_en": "Transfer to new situations is the highest learning aim."
+    },
+    {
+      "id": "g_meist_automatisierung",
+      "de": "die Automatisierung",
+      "en": "automatisation",
+      "pos": "noun",
+      "example_de": "Durch Automatisierung wird Sprechen flüssiger.",
+      "example_en": "Automatisation makes speaking more fluent."
+    },
+    {
+      "id": "g_meist_vorbild",
+      "de": "das Vorbild",
+      "en": "role model",
+      "pos": "noun",
+      "example_de": "Ihr Vorbild war eine Lehrerin, die nie die Geduld verlor.",
+      "example_en": "Her role model was a teacher who never lost patience."
+    },
+    {
+      "id": "g_meist_unterricht",
+      "de": "der Unterricht",
+      "en": "lessons / teaching",
+      "pos": "noun",
+      "example_de": "Der Unterricht gibt Struktur, das Üben danach gibt Können.",
+      "example_en": "Lessons give structure, practice afterwards gives ability."
+    },
+    {
+      "id": "g_meist_pruefung",
+      "de": "die Prüfung",
+      "en": "exam",
+      "pos": "noun",
+      "example_de": "Die Prüfung ist ein Meilenstein, kein Endpunkt.",
+      "example_en": "The exam is a milestone, not an endpoint."
+    },
+    {
+      "id": "g_meist_abschluss",
+      "de": "der Abschluss",
+      "en": "completion / degree",
+      "pos": "noun",
+      "example_de": "Der Abschluss öffnet Türen, doch das Lernen geht weiter.",
+      "example_en": "The degree opens doors, yet learning continues."
+    },
+    {
+      "id": "g_meist_lebenslang",
+      "de": "lebenslang",
+      "en": "lifelong",
+      "pos": "adjective",
+      "example_de": "Sprachenlernen ist ein lebenslanger Prozess.",
+      "example_en": "Language learning is a lifelong process."
+    },
+    {
+      "id": "g_meist_neugier",
+      "de": "die Neugier",
+      "en": "curiosity",
+      "pos": "noun",
+      "example_de": "Neugier hält die Sprache lebendig.",
+      "example_en": "Curiosity keeps the language alive."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1320,
+    "version": 1
+  }
+}

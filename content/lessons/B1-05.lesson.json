@@ -1,0 +1,1027 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B1-05",
+  "level": "B1",
+  "title": {
+    "de": "Meinung sagen und diskutieren",
+    "en": "Stating opinions and discussing"
+  },
+  "minutes": 16,
+  "scene": {
+    "setting_de": "Anna und Tom diskutieren über die Einführung von Homeoffice in ihrem Unternehmen. Sie äußern Pro und Contra und suchen Kompromisse.",
+    "setting_en": "Anna and Tom discuss the introduction of home office at their company. They state pros and cons and look for compromises.",
+    "register": "neutral",
+    "can_do_de": "Ich kann meine Meinung klar ausdrücken, Argumente nennen, nachfragen und einen Kompromiss vorschlagen.",
+    "can_do_en": "I can clearly express my opinion, give arguments, ask questions, and propose a compromise.",
+    "situation_tags": [
+      "discussion",
+      "opinion",
+      "work",
+      "negotiation"
+    ],
+    "grammar_focus": [
+      "meinungsauesserungen",
+      "argumente-nennen",
+      "konjunktionen-although",
+      "kompromisse"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna und Tom sitzen zusammen. Sie diskutieren über Homeoffice.",
+      "pause_after_ms": 800,
+      "translation": "Anna and Tom sit together. They discuss home office."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was denkst du über die Einführung von Homeoffice in unserem Unternehmen?",
+      "pause_after_ms": 900,
+      "translation": "What do you think about the introduction of home office at our company?"
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich bin dafür. Es gibt viele Vorteile.",
+      "pause_after_ms": 800,
+      "translation": "I'm in favor of it. There are many advantages."
+    },
+    {
+      "id": "s004",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Welche Vorteile siehst du am meisten?",
+      "pause_after_ms": 700,
+      "translation": "Which advantages do you see most?"
+    },
+    {
+      "id": "s005",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Erstens sparen wir Fahrtzeit. Zweitens können wir konzentrierter arbeiten.",
+      "pause_after_ms": 1000,
+      "translation": "First, we save commuting time. Second, we can work more focused."
+    },
+    {
+      "id": "s006",
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Erstens sparen wir Fahrtzeit.",
+      "pause_after_ms": 1200,
+      "translation": "First, we save commuting time.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s007",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche zwei Vorteile nennt Tom?",
+      "pause_after_ms": 400,
+      "translation": "Which two advantages does Tom name?",
+      "answers": [
+        "Fahrtzeit sparen und konzentrierter arbeiten",
+        "konzentrierter arbeiten",
+        "Fahrtzeit"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s008",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das sehe ich ähnlich. Allerdings fehlt mir der persönliche Kontakt.",
+      "pause_after_ms": 900,
+      "translation": "I see it similarly. However, I miss the personal contact."
+    },
+    {
+      "id": "s009",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Stimmt. Deshalb schlage ich zwei Tage im Büro vor.",
+      "pause_after_ms": 900,
+      "translation": "True. That's why I suggest two days in the office."
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das wäre ein guter Kompromiss.",
+      "pause_after_ms": 700,
+      "translation": "That would be a good compromise."
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was ist dein größtes Gegenargument?",
+      "pause_after_ms": 700,
+      "translation": "What is your biggest counterargument?"
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Mir machen Sorgen, dass wir weniger kommunizieren.",
+      "pause_after_ms": 800,
+      "translation": "I'm worried that we'll communicate less."
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Dafür können wir feste Online-Meetings einplanen.",
+      "pause_after_ms": 900,
+      "translation": "For that, we can plan fixed online meetings."
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist eine sinnvolle Idee.",
+      "pause_after_ms": 600,
+      "translation": "That is a sensible idea."
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was sagst du zu der Regelung bei der Arbeitszeit?",
+      "pause_after_ms": 800,
+      "translation": "What do you say about the rule on working hours?"
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich würde flexible Zeiten vorschlagen.",
+      "pause_after_ms": 700,
+      "translation": "I would suggest flexible hours."
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Flexibler klingt gut, aber es braucht klare Regeln.",
+      "pause_after_ms": 800,
+      "translation": "Flexible sounds good, but it needs clear rules."
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Genau. Wir sollten Kernzeiten festlegen.",
+      "pause_after_ms": 700,
+      "translation": "Exactly. We should set core hours."
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was wären sinnvolle Kernzeiten?",
+      "pause_after_ms": 700,
+      "translation": "What would sensible core hours be?"
+    },
+    {
+      "id": "s020",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Zum Beispiel von neun bis drei Uhr.",
+      "pause_after_ms": 800,
+      "translation": "For example from nine to three o'clock."
+    },
+    {
+      "id": "s021",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das finde ich akzeptabel.",
+      "pause_after_ms": 600,
+      "translation": "I find that acceptable."
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie stehst du zu der Frage der Ausstattung?",
+      "pause_after_ms": 800,
+      "translation": "How do you stand on the question of equipment?"
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das Unternehmen sollte Laptops und Monitore stellen.",
+      "pause_after_ms": 900,
+      "translation": "The company should provide laptops and monitors."
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Damit stimme ich überein. Das ist eine faire Lösung.",
+      "pause_after_ms": 900,
+      "translation": "I agree with that. That is a fair solution."
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und die Erstattung für Arbeitszimmer?",
+      "pause_after_ms": 700,
+      "translation": "And the compensation for home offices?"
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich würde eine kleine Pauschale vorschlagen.",
+      "pause_after_ms": 800,
+      "translation": "I would suggest a small flat-rate amount."
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Eine Pauschale von zehn Euro pro Tag wäre gerecht.",
+      "pause_after_ms": 900,
+      "translation": "A flat rate of ten euros per day would be fair."
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das klingt vernünftig.",
+      "pause_after_ms": 500,
+      "translation": "That sounds reasonable."
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und wie sieht es mit dem Datenschutz aus?",
+      "pause_after_ms": 700,
+      "translation": "And how about data protection?"
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wir brauchen eine sichere Verbindung und Schulungen.",
+      "pause_after_ms": 800,
+      "translation": "We need a secure connection and training."
+    },
+    {
+      "id": "s031",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sehr wichtig. Sonst entstehen Risiken.",
+      "pause_after_ms": 800,
+      "translation": "Very important. Otherwise risks arise."
+    },
+    {
+      "id": "s032",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Stimmt. Das sollten wir gemeinsam regeln.",
+      "pause_after_ms": 800,
+      "translation": "True. We should regulate that together."
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe Bedenken wegen der Work-Life-Balance.",
+      "pause_after_ms": 800,
+      "translation": "I have concerns about work-life balance."
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gut, dass du es sagst. Man kann leicht zu lange arbeiten.",
+      "pause_after_ms": 900,
+      "translation": "Good that you say it. You can easily work too long."
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Deshalb sollte es klare Grenzen geben.",
+      "pause_after_ms": 800,
+      "translation": "That's why there should be clear limits."
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Absolut. Ein Recht auf Nichterreichbarkeit ist sinnvoll.",
+      "pause_after_ms": 900,
+      "translation": "Absolutely. A right to be unreachable is sensible."
+    },
+    {
+      "id": "s037",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das unterstütze ich voll.",
+      "pause_after_ms": 600,
+      "translation": "I fully support that."
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie kommst du mit der neuen Regelung klar?",
+      "pause_after_ms": 700,
+      "translation": "How do you get along with the new rule?"
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich genieße die Freiheit, aber ich vermisse das Team.",
+      "pause_after_ms": 900,
+      "translation": "I enjoy the freedom, but I miss the team."
+    },
+    {
+      "id": "s040",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Mir geht es genauso.",
+      "pause_after_ms": 600,
+      "translation": "I feel the same way."
+    },
+    {
+      "id": "s041",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Deshalb sind zwei Büro-Tage eine gute Balance.",
+      "pause_after_ms": 900,
+      "translation": "That's why two office days are a good balance."
+    },
+    {
+      "id": "s042",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Einverstanden. Lass uns einen Probelauf von drei Monaten starten.",
+      "pause_after_ms": 900,
+      "translation": "Agreed. Let's start a trial of three months."
+    },
+    {
+      "id": "s043",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Eine gute Idee. Danach evaluieren wir das Ergebnis.",
+      "pause_after_ms": 900,
+      "translation": "A good idea. Afterwards we evaluate the result."
+    },
+    {
+      "id": "s044",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nach welchen Kriterien?",
+      "pause_after_ms": 500,
+      "translation": "According to which criteria?"
+    },
+    {
+      "id": "s045",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Leistung, Zufriedenheit und Kommunikation.",
+      "pause_after_ms": 900,
+      "translation": "Performance, satisfaction and communication."
+    },
+    {
+      "id": "s046",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Genauso. Das ist eine faire Messung.",
+      "pause_after_ms": 800,
+      "translation": "Exactly the same. That is a fair measurement."
+    },
+    {
+      "id": "s047",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was schlagst du für die Kommunikation vor?",
+      "pause_after_ms": 700,
+      "translation": "What do you suggest for communication?"
+    },
+    {
+      "id": "s048",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Kurze tägliche Updates und wöchentliche Meetings.",
+      "pause_after_ms": 900,
+      "translation": "Short daily updates and weekly meetings."
+    },
+    {
+      "id": "s049",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist eine gute Struktur.",
+      "pause_after_ms": 600,
+      "translation": "That is a good structure."
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und ein offenes Angebot für Rückfragen.",
+      "pause_after_ms": 800,
+      "translation": "And an open offer for questions."
+    },
+    {
+      "id": "s051",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das sehe ich sehr positiv.",
+      "pause_after_ms": 600,
+      "translation": "I see that very positively."
+    },
+    {
+      "id": "s052",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gibt es noch offene Punkte?",
+      "pause_after_ms": 500,
+      "translation": "Are there any open points?"
+    },
+    {
+      "id": "s053",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja, die Frage der Kostenübernahme bei Strom.",
+      "pause_after_ms": 800,
+      "translation": "Yes, the question of cost coverage for electricity."
+    },
+    {
+      "id": "s054",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Da bin ich unsicher. Das klären wir mit dem Finanzamt.",
+      "pause_after_ms": 900,
+      "translation": "I'm uncertain about that. We'll clarify it with the tax office."
+    },
+    {
+      "id": "s055",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Sinnvoll. Das ist ein wichtiger Punkt.",
+      "pause_after_ms": 800,
+      "translation": "Sensible. That is an important point."
+    },
+    {
+      "id": "s056",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was hältst du von der Telearbeits-Regelung?",
+      "pause_after_ms": 700,
+      "translation": "What do you think of the telework rule?"
+    },
+    {
+      "id": "s057",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich unterstütze sie, aber sie braucht klare Grenzen.",
+      "pause_after_ms": 900,
+      "translation": "I support it, but it needs clear limits."
+    },
+    {
+      "id": "s058",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das sehe ich genauso.",
+      "pause_after_ms": 600,
+      "translation": "I see it the same way."
+    },
+    {
+      "id": "s059",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Zu viel Arbeit von zu Hause kann stressig sein.",
+      "pause_after_ms": 900,
+      "translation": "Too much work from home can be stressful."
+    },
+    {
+      "id": "s060",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Genau. Deshalb brauchen wir Pausen-Regeln.",
+      "pause_after_ms": 900,
+      "translation": "Exactly. That's why we need break rules."
+    },
+    {
+      "id": "s061",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Einverstanden. Feste Pausenzeiten sind gut.",
+      "pause_after_ms": 800,
+      "translation": "Agreed. Fixed break times are good."
+    },
+    {
+      "id": "s062",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und regelmäßige Teamtreffen halten den Zusammenhalt.",
+      "pause_after_ms": 900,
+      "translation": "And regular team meetings maintain the cohesion."
+    },
+    {
+      "id": "s063",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Stimmt. Das ist ein guter Ausgleich.",
+      "pause_after_ms": 800,
+      "translation": "True. That is a good balance."
+    },
+    {
+      "id": "s064",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Könntest du die Regelung schriftlich zusammenfassen?",
+      "pause_after_ms": 800,
+      "translation": "Could you summarize the rule in writing?"
+    },
+    {
+      "id": "s065",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Klar. Ich erstelle einen kurzen Entwurf.",
+      "pause_after_ms": 800,
+      "translation": "Sure. I'll create a short draft."
+    },
+    {
+      "id": "s066",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist perfekt. Wir prüfen ihn gemeinsam.",
+      "pause_after_ms": 800,
+      "translation": "That is perfect. We'll check it together."
+    },
+    {
+      "id": "s067",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Danach können wir das Unternehmen informieren.",
+      "pause_after_ms": 800,
+      "translation": "After that we can inform the company."
+    },
+    {
+      "id": "s068",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gut gemacht. Die Diskussion war produktiv.",
+      "pause_after_ms": 800,
+      "translation": "Well done. The discussion was productive."
+    },
+    {
+      "id": "s069",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja, wir haben einen guten Weg gefunden.",
+      "pause_after_ms": 700,
+      "translation": "Yes, we found a good way."
+    },
+    {
+      "id": "s070",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Meinungsäußerung: Ich bin dafür/dagegen. Ich sehe das ähnlich. Ich habe Bedenken. Ich unterstütze das. Ich bin unsicher.",
+      "pause_after_ms": 800,
+      "translation": "Expression of opinion: I'm in favor/against. I see it similarly. I have concerns. I support it. I'm uncertain.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s071",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich bin für die Einführung von Homeoffice.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I'm in favor of the introduction of home office.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s072",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich sehe das ähnlich, aber es braucht klare Regeln.",
+      "pause_after_ms": 1400,
+      "translation": "Repeat: I see it similarly, but it needs clear rules.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s073",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Das wäre ein guter Kompromiss.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: That would be a good compromise.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s074",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich habe Bedenken wegen der Work-Life-Balance.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I have concerns about work-life balance.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s075",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie drücken Sie eine Gegenposition höflich aus?",
+      "pause_after_ms": 400,
+      "translation": "How do you express an opposing position politely?",
+      "answers": [
+        "Ich sehe das ähnlich, aber...",
+        "Das sehe ich anders"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s076",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was schlug Tom als Kompromiss vor?",
+      "pause_after_ms": 400,
+      "translation": "What did Tom propose as a compromise?",
+      "answers": [
+        "zwei Tage im Büro",
+        "2 Büro-Tage"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s077",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: I would suggest flexible working hours.",
+      "pause_after_ms": 400,
+      "translation": "Say: I would suggest flexible working hours.",
+      "answers": [
+        "Ich würde flexible Arbeitszeiten vorschlagen"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s078",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna und Tom haben eine einvernehmliche Regelung gefunden.",
+      "pause_after_ms": 700,
+      "translation": "Anna and Tom have found a mutually agreed rule."
+    },
+    {
+      "id": "s079",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie Meinungen äußern, argumentieren und Kompromisse finden.",
+      "pause_after_ms": 900,
+      "translation": "Well done. Now you can express opinions, argue, and find compromises."
+    },
+    {
+      "id": "s080",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was sagst du zu der Frage der Reisekosten?",
+      "translation": "What do you say about the question of travel expenses?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_reisekosten"
+      ]
+    },
+    {
+      "id": "s081",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Die sollten wir transparent festlegen.",
+      "translation": "We should set them transparently.",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "s082",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Stimme zu. Klare Grenzen schaffen Vertrauen.",
+      "translation": "Agreed. Clear limits create trust.",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "s083",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und die Erstattung von Büromaterial?",
+      "translation": "And the compensation for office materials?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_bueromaterial"
+      ]
+    },
+    {
+      "id": "s084",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Da bin ich offen. Eine Pauschale reicht.",
+      "translation": "I'm open to that. A flat rate is enough.",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "s085",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Eine Pauschale reicht.",
+      "translation": "A flat rate is enough.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s086",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was hältst du von der Teamkultur?",
+      "translation": "What do you think of the team culture?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_teamkultur"
+      ]
+    },
+    {
+      "id": "s087",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die bleibt wichtig. Wir brauchen gemeinsame Momente.",
+      "translation": "It stays important. We need shared moments.",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "s088",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Einmal im Quartal ein Team-Event wäre gut.",
+      "translation": "A team event once a quarter would be good.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_event"
+      ]
+    },
+    {
+      "id": "s089",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sehr gut. Das stärkt das Gemeinschaftsgefühl.",
+      "translation": "Very good. That strengthens the sense of community.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_gemeinschaftsgefuehl"
+      ]
+    },
+    {
+      "id": "s090",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was schlägt Tom für die Teamkultur vor?",
+      "translation": "What does Tom propose for team culture?",
+      "pause_after_ms": 400,
+      "answers": [
+        "ein Team-Event",
+        "Team-Event"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s091",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und die Einführung neuer Tools?",
+      "translation": "And the introduction of new tools?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_tool"
+      ]
+    },
+    {
+      "id": "s092",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wir sollten eine Plattform für die Zusammenarbeit wählen.",
+      "translation": "We should choose a platform for collaboration.",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "s093",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist eine kluge Entscheidung.",
+      "translation": "That is a clever decision.",
+      "pause_after_ms": 600
+    },
+    {
+      "id": "s094",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Meinungen klar äußern, Pro und Contra nennen und Kompromisse finden. Bis zum nächsten Mal!",
+      "pause_after_ms": 900,
+      "translation": "Today we learned: expressing opinions clearly, naming pros and cons, and finding compromises. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_homeoffice",
+      "de": "das Homeoffice",
+      "en": "home office",
+      "pos": "noun",
+      "example_de": "die Einführung von Homeoffice",
+      "example_en": "the introduction of home office"
+    },
+    {
+      "id": "g_vorteil",
+      "de": "der Vorteil",
+      "en": "advantage",
+      "pos": "noun",
+      "example_de": "viele Vorteile",
+      "example_en": "many advantages"
+    },
+    {
+      "id": "g_fahrtzeit",
+      "de": "die Fahrtzeit",
+      "en": "commuting time",
+      "pos": "noun",
+      "example_de": "Fahrtzeit sparen",
+      "example_en": "save commuting time"
+    },
+    {
+      "id": "g_konzentriert",
+      "de": "konzentriert",
+      "en": "focused",
+      "pos": "adjective",
+      "example_de": "konzentrierter arbeiten",
+      "example_en": "work more focused"
+    },
+    {
+      "id": "g_persoenlich",
+      "de": "persönlich",
+      "en": "personal",
+      "pos": "adjective",
+      "example_de": "der persönliche Kontakt",
+      "example_en": "the personal contact"
+    },
+    {
+      "id": "g_kompromiss",
+      "de": "der Kompromiss",
+      "en": "compromise",
+      "pos": "noun",
+      "example_de": "ein Kompromiss",
+      "example_en": "a compromise"
+    },
+    {
+      "id": "g_kernzeit",
+      "de": "die Kernzeit",
+      "en": "core hour",
+      "pos": "noun",
+      "example_de": "Kernzeiten festlegen",
+      "example_en": "set core hours"
+    },
+    {
+      "id": "g_ausstattung",
+      "de": "die Ausstattung",
+      "en": "equipment",
+      "pos": "noun",
+      "example_de": "die Frage der Ausstattung",
+      "example_en": "the question of equipment"
+    },
+    {
+      "id": "g_paeschule",
+      "de": "die Pauschale",
+      "en": "flat-rate amount",
+      "pos": "noun",
+      "example_de": "eine kleine Pauschale",
+      "example_en": "a small flat-rate amount"
+    },
+    {
+      "id": "g_datenschutz",
+      "de": "der Datenschutz",
+      "en": "data protection",
+      "pos": "noun",
+      "example_de": "die Frage des Datenschutzes",
+      "example_en": "the question of data protection"
+    },
+    {
+      "id": "g_balance",
+      "de": "die Work-Life-Balance",
+      "en": "work-life balance",
+      "pos": "noun",
+      "example_de": "Bedenken wegen der Work-Life-Balance",
+      "example_en": "concerns about work-life balance"
+    },
+    {
+      "id": "g_erreichen",
+      "de": "erreichbar",
+      "en": "reachable/available",
+      "pos": "adjective",
+      "example_de": "Recht auf Nichterreichbarkeit",
+      "example_en": "right to be unreachable"
+    },
+    {
+      "id": "g_einvernehmlich",
+      "de": "einvernehmlich",
+      "en": "mutually agreed",
+      "pos": "adverb",
+      "example_de": "eine einvernehmliche Regelung",
+      "example_en": "a mutually agreed rule"
+    },
+    {
+      "id": "g_produktiv",
+      "de": "produktiv",
+      "en": "productive",
+      "pos": "adjective",
+      "example_de": "die Diskussion war produktiv",
+      "example_en": "the discussion was productive"
+    },
+    {
+      "id": "g_zusammenhalt",
+      "de": "der Zusammenhalt",
+      "en": "cohesion",
+      "pos": "noun",
+      "example_de": "den Zusammenhalt halten",
+      "example_en": "maintain the cohesion"
+    },
+    {
+      "id": "g_reisekosten",
+      "de": "die Reisekosten",
+      "en": "travel expenses",
+      "pos": "noun",
+      "example_de": "die Frage der Reisekosten",
+      "example_en": "the question of travel expenses"
+    },
+    {
+      "id": "g_bueromaterial",
+      "de": "das Büromaterial",
+      "en": "office materials",
+      "pos": "noun",
+      "example_de": "die Erstattung von Büromaterial",
+      "example_en": "the compensation for office materials"
+    },
+    {
+      "id": "g_teamkultur",
+      "de": "die Teamkultur",
+      "en": "team culture",
+      "pos": "noun",
+      "example_de": "Was hältst du von der Teamkultur?",
+      "example_en": "What do you think of the team culture?"
+    },
+    {
+      "id": "g_event",
+      "de": "das Event",
+      "en": "event",
+      "pos": "noun",
+      "example_de": "ein Team-Event",
+      "example_en": "a team event"
+    },
+    {
+      "id": "g_gemeinschaftsgefuehl",
+      "de": "das Gemeinschaftsgefühl",
+      "en": "sense of community",
+      "pos": "noun",
+      "example_de": "stärkt das Gemeinschaftsgefühl",
+      "example_en": "strengthens the sense of community"
+    },
+    {
+      "id": "g_tool",
+      "de": "das Tool",
+      "en": "tool",
+      "pos": "noun",
+      "example_de": "neue Tools",
+      "example_en": "new tools"
+    }
+  ]
+}

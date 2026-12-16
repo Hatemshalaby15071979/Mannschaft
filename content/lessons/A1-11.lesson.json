@@ -1,0 +1,854 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A1-11",
+  "level": "A1",
+  "title": {
+    "de": "In der Stadt: Wegbeschreibung",
+    "en": "In the city: directions"
+  },
+  "minutes": 12,
+  "scene": {
+    "setting_de": "Ein Tourist fragt Anna nach dem Weg zum Bahnhof. Anna erklärt den Weg einfach und klar.",
+    "setting_en": "A tourist asks Anna for the way to the train station. Anna explains the way simply and clearly.",
+    "register": "formal",
+    "can_do_de": "Ich kann nach dem Weg fragen und einen einfachen Weg beschreiben.",
+    "can_do_en": "I can ask for directions and describe a simple route.",
+    "situation_tags": [
+      "city",
+      "directions",
+      "tourist",
+      "transport"
+    ],
+    "grammar_focus": [
+      "imperativ",
+      "praepositionen-ort",
+      "geradeaus-links-rechts",
+      "dativ-wo"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tourist",
+      "voice": "de_older_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Ein Tourist steht in der Stadt. Er sucht den Bahnhof.",
+      "pause_after_ms": 800,
+      "translation": "A tourist is standing in the city. He is looking for the train station."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "tourist",
+      "text": "Entschuldigung, können Sie mir helfen?",
+      "pause_after_ms": 700,
+      "translation": "Excuse me, can you help me?",
+      "gloss": [
+        "g_koennen_sie_helfen"
+      ]
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, natürlich.",
+      "pause_after_ms": 400,
+      "translation": "Yes, of course."
+    },
+    {
+      "id": "s004",
+      "type": "line",
+      "speaker": "tourist",
+      "text": "Wo ist der Bahnhof, bitte?",
+      "pause_after_ms": 700,
+      "translation": "Where is the train station, please?",
+      "gloss": [
+        "g_bahnhof"
+      ]
+    },
+    {
+      "id": "s005",
+      "type": "echo",
+      "speaker": "tourist",
+      "text": "Wo ist der Bahnhof, bitte?",
+      "pause_after_ms": 1200,
+      "translation": "Where is the train station, please?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s006",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was sucht der Tourist?",
+      "pause_after_ms": 400,
+      "translation": "What is the tourist looking for?",
+      "answers": [
+        "den Bahnhof",
+        "Bahnhof"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gehen Sie hier geradeaus.",
+      "pause_after_ms": 700,
+      "translation": "Go straight ahead here.",
+      "gloss": [
+        "g_geradeaus",
+        "g_gehen_sie"
+      ]
+    },
+    {
+      "id": "s008",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Gehen Sie geradeaus.",
+      "pause_after_ms": 1200,
+      "translation": "Go straight ahead.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s009",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Für den Weg: Gehen Sie geradeaus. Biegen Sie links ab. Biegen Sie rechts ab.",
+      "pause_after_ms": 800,
+      "translation": "For directions: Go straight. Turn left. Turn right.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann biegen Sie an der Ampel links ab.",
+      "pause_after_ms": 800,
+      "translation": "Then turn left at the traffic light.",
+      "gloss": [
+        "g_biegen_sie_ab",
+        "g_ampel",
+        "g_links"
+      ]
+    },
+    {
+      "id": "s011",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Biegen Sie an der Ampel links ab.",
+      "pause_after_ms": 1200,
+      "translation": "Turn left at the traffic light.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s012",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wo soll der Tourist links abbiegen?",
+      "pause_after_ms": 400,
+      "translation": "Where should the tourist turn left?",
+      "answers": [
+        "an der Ampel",
+        "Ampel"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "tourist",
+      "text": "An der Ampel links. Okay.",
+      "pause_after_ms": 600,
+      "translation": "Left at the traffic light. Okay."
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann gehen Sie geradeaus bis zur Kirche.",
+      "pause_after_ms": 800,
+      "translation": "Then go straight ahead until the church.",
+      "gloss": [
+        "g_bis_zu",
+        "g_kirche"
+      ]
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "tourist",
+      "text": "Ist es weit?",
+      "pause_after_ms": 500,
+      "translation": "Is it far?",
+      "gloss": [
+        "g_weit"
+      ]
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nein, es ist nicht weit. Nur fünf Minuten zu Fuß.",
+      "pause_after_ms": 800,
+      "translation": "No, it is not far. Only five minutes on foot.",
+      "gloss": [
+        "g_zu_fuss",
+        "g_fuenf_minuten"
+      ]
+    },
+    {
+      "id": "s017",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Nur fünf Minuten zu Fuß.",
+      "pause_after_ms": 1200,
+      "translation": "Only five minutes on foot.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s018",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie weit ist es?",
+      "pause_after_ms": 400,
+      "translation": "How far is it?",
+      "answers": [
+        "fünf Minuten",
+        "5 Minuten",
+        "nicht weit"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "tourist",
+      "text": "Gut. Und nach der Kirche?",
+      "pause_after_ms": 600,
+      "translation": "Good. And after the church?"
+    },
+    {
+      "id": "s020",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nach der Kirche biegen Sie rechts ab.",
+      "pause_after_ms": 700,
+      "translation": "After the church turn right.",
+      "gloss": [
+        "g_rechts"
+      ]
+    },
+    {
+      "id": "s021",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Biegen Sie rechts ab.",
+      "pause_after_ms": 1200,
+      "translation": "Turn right.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Der Bahnhof ist dann auf der linken Seite.",
+      "pause_after_ms": 800,
+      "translation": "The train station is then on the left side.",
+      "gloss": [
+        "g_auf_der_linken_seite"
+      ]
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "tourist",
+      "text": "Auf der linken Seite. Verstanden.",
+      "pause_after_ms": 700,
+      "translation": "On the left side. Understood.",
+      "gloss": [
+        "g_verstanden"
+      ]
+    },
+    {
+      "id": "s024",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Auf welcher Seite ist der Bahnhof?",
+      "pause_after_ms": 400,
+      "translation": "On which side is the train station?",
+      "answers": [
+        "auf der linken Seite",
+        "links",
+        "linken Seite"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "tourist",
+      "text": "Gibt es auch einen Bus?",
+      "pause_after_ms": 600,
+      "translation": "Is there also a bus?"
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, die Buslinie fünf fährt zum Bahnhof.",
+      "pause_after_ms": 800,
+      "translation": "Yes, bus line five goes to the train station.",
+      "gloss": [
+        "g_buslinie",
+        "g_faehrt_zu"
+      ]
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "tourist",
+      "text": "Wo ist die Haltestelle?",
+      "pause_after_ms": 600,
+      "translation": "Where is the bus stop?",
+      "gloss": [
+        "g_haltestelle"
+      ]
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Haltestelle ist dort drüben, neben der Bank.",
+      "pause_after_ms": 800,
+      "translation": "The stop is over there, next to the bank.",
+      "gloss": [
+        "g_drueben",
+        "g_bank"
+      ]
+    },
+    {
+      "id": "s029",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Neben der Bank.",
+      "pause_after_ms": 1200,
+      "translation": "Next to the bank.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s030",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wo ist die Haltestelle?",
+      "pause_after_ms": 400,
+      "translation": "Where is the bus stop?",
+      "answers": [
+        "neben der Bank",
+        "dort drüben",
+        "neben der Bank drüben"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s031",
+      "type": "line",
+      "speaker": "tourist",
+      "text": "Danke. Ist der Bahnhof in der Nähe?",
+      "pause_after_ms": 700,
+      "translation": "Thanks. Is the train station nearby?",
+      "gloss": [
+        "g_in_der_naehe"
+      ]
+    },
+    {
+      "id": "s032",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ganz in der Nähe. Sie können auch zu Fuß gehen.",
+      "pause_after_ms": 800,
+      "translation": "Yes, very nearby. You can also walk."
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "tourist",
+      "text": "Ich gehe lieber zu Fuß. Vielen Dank!",
+      "pause_after_ms": 700,
+      "translation": "I prefer to walk. Thank you very much!"
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gern geschehen. Einen guten Weg!",
+      "pause_after_ms": 600,
+      "translation": "You're welcome. Have a good trip!",
+      "gloss": [
+        "g_guten_weg"
+      ]
+    },
+    {
+      "id": "s035",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Orte in der Stadt: der Bahnhof, die Kirche, die Bank, die Haltestelle, der Park.",
+      "pause_after_ms": 800,
+      "translation": "Places in the city: train station, church, bank, bus stop, park.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "tourist",
+      "text": "Entschuldigung, noch eine Frage. Gibt es hier einen Geldautomaten?",
+      "pause_after_ms": 800,
+      "translation": "Excuse me, one more question. Is there an ATM here?",
+      "gloss": [
+        "g_geldautomat"
+      ]
+    },
+    {
+      "id": "s037",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, bei der Bank gibt es einen Geldautomaten.",
+      "pause_after_ms": 700,
+      "translation": "Yes, at the bank there is an ATM."
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "tourist",
+      "text": "Perfekt. Danke!",
+      "pause_after_ms": 400,
+      "translation": "Perfect. Thanks!"
+    },
+    {
+      "id": "s039",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wo ist der Bahnhof, bitte?",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: Where is the train station, please?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s040",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Gehen Sie hier geradeaus.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: Go straight ahead here.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s041",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Biegen Sie an der Ampel links ab.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: Turn left at the traffic light.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s042",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Es ist nur fünf Minuten zu Fuß.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: It's only five minutes on foot.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s043",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Go straight ahead.",
+      "pause_after_ms": 400,
+      "translation": "Say: Go straight ahead.",
+      "answers": [
+        "Gehen Sie geradeaus",
+        "Geradeaus"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s044",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bedeutet zu Fuß?",
+      "pause_after_ms": 400,
+      "translation": "What does zu Fuß mean?",
+      "answers": [
+        "on foot",
+        "walking",
+        "zu Fuß gehen",
+        "gehen"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s045",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Der Tourist findet den Bahnhof ohne Problem.",
+      "pause_after_ms": 700,
+      "translation": "The tourist finds the train station without a problem."
+    },
+    {
+      "id": "s046",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie nach dem Weg fragen und Wege erklären.",
+      "pause_after_ms": 800,
+      "translation": "Well done. Now you can ask for directions and explain routes."
+    },
+    {
+      "id": "s047",
+      "type": "line",
+      "speaker": "tourist",
+      "text": "Gibt es hier in der Nähe ein Café?",
+      "translation": "Is there a café nearby here?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_cafe"
+      ]
+    },
+    {
+      "id": "s048",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, gehen Sie geradeaus. Das Café ist neben der Kirche.",
+      "translation": "Yes, go straight ahead. The café is next to the church.",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "s049",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Das Café ist neben der Kirche.",
+      "translation": "The café is next to the church.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "tourist",
+      "text": "Und ein Supermarkt?",
+      "translation": "And a supermarket?",
+      "pause_after_ms": 500,
+      "gloss": [
+        "g_supermarkt"
+      ]
+    },
+    {
+      "id": "s051",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Der Supermarkt ist gegenüber dem Bahnhof.",
+      "translation": "The supermarket is opposite the train station.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_gegenueber"
+      ]
+    },
+    {
+      "id": "s052",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wo ist der Supermarkt?",
+      "translation": "Where is the supermarket?",
+      "pause_after_ms": 400,
+      "answers": [
+        "gegenüber dem Bahnhof",
+        "gegenueber dem Bahnhof"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s053",
+      "type": "line",
+      "speaker": "tourist",
+      "text": "Vielen Dank für Ihre Hilfe!",
+      "translation": "Thank you very much for your help!",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_hilfe"
+      ]
+    },
+    {
+      "id": "s054",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Bitte schön!",
+      "translation": "You're welcome!",
+      "pause_after_ms": 400
+    },
+    {
+      "id": "s055",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Nützliche Fragen: Wo ist...? Gibt es hier...? Wie komme ich zu...?",
+      "translation": "Useful questions: Where is...? Is there here...? How do I get to...?",
+      "pause_after_ms": 800,
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s056",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: geradeaus gehen, links und rechts abbiegen und Orte in der Stadt nennen. Bis zum nächsten Mal!",
+      "pause_after_ms": 900,
+      "translation": "Today we learned: going straight, turning left and right, and naming places in the city. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_koennen_sie_helfen",
+      "de": "Können Sie mir helfen?",
+      "en": "Can you help me?",
+      "pos": "phrase",
+      "example_de": "Können Sie mir helfen?",
+      "example_en": "Can you help me?"
+    },
+    {
+      "id": "g_bahnhof",
+      "de": "der Bahnhof",
+      "en": "train station",
+      "pos": "noun",
+      "example_de": "Wo ist der Bahnhof, bitte?",
+      "example_en": "Where is the train station, please?"
+    },
+    {
+      "id": "g_geradeaus",
+      "de": "geradeaus",
+      "en": "straight ahead",
+      "pos": "adverb",
+      "example_de": "Gehen Sie hier geradeaus.",
+      "example_en": "Go straight ahead here."
+    },
+    {
+      "id": "g_gehen_sie",
+      "de": "Gehen Sie ...",
+      "en": "Go ... (formal)",
+      "pos": "phrase",
+      "example_de": "Gehen Sie geradeaus.",
+      "example_en": "Go straight ahead."
+    },
+    {
+      "id": "g_biegen_sie_ab",
+      "de": "Biegen Sie ... ab.",
+      "en": "Turn ...",
+      "pos": "phrase",
+      "example_de": "Biegen Sie links ab.",
+      "example_en": "Turn left."
+    },
+    {
+      "id": "g_ampel",
+      "de": "die Ampel",
+      "en": "traffic light",
+      "pos": "noun",
+      "example_de": "an der Ampel",
+      "example_en": "at the traffic light"
+    },
+    {
+      "id": "g_links",
+      "de": "links",
+      "en": "left",
+      "pos": "adverb",
+      "example_de": "Biegen Sie links ab.",
+      "example_en": "Turn left."
+    },
+    {
+      "id": "g_bis_zu",
+      "de": "bis zu",
+      "en": "until/to",
+      "pos": "preposition",
+      "example_de": "bis zur Kirche",
+      "example_en": "until the church"
+    },
+    {
+      "id": "g_kirche",
+      "de": "die Kirche",
+      "en": "church",
+      "pos": "noun",
+      "example_de": "bis zur Kirche",
+      "example_en": "until the church"
+    },
+    {
+      "id": "g_weit",
+      "de": "weit",
+      "en": "far",
+      "pos": "adjective",
+      "example_de": "Ist es weit?",
+      "example_en": "Is it far?"
+    },
+    {
+      "id": "g_zu_fuss",
+      "de": "zu Fuß",
+      "en": "on foot",
+      "pos": "phrase",
+      "example_de": "fünf Minuten zu Fuß",
+      "example_en": "five minutes on foot"
+    },
+    {
+      "id": "g_fuenf_minuten",
+      "de": "fünf Minuten",
+      "en": "five minutes",
+      "pos": "phrase",
+      "example_de": "Nur fünf Minuten zu Fuß.",
+      "example_en": "Only five minutes on foot."
+    },
+    {
+      "id": "g_rechts",
+      "de": "rechts",
+      "en": "right",
+      "pos": "adverb",
+      "example_de": "Biegen Sie rechts ab.",
+      "example_en": "Turn right."
+    },
+    {
+      "id": "g_auf_der_linken_seite",
+      "de": "auf der linken Seite",
+      "en": "on the left side",
+      "pos": "phrase",
+      "example_de": "Der Bahnhof ist auf der linken Seite.",
+      "example_en": "The train station is on the left side."
+    },
+    {
+      "id": "g_verstanden",
+      "de": "Verstanden.",
+      "en": "Understood.",
+      "pos": "phrase",
+      "example_de": "Verstanden.",
+      "example_en": "Understood."
+    },
+    {
+      "id": "g_buslinie",
+      "de": "die Buslinie",
+      "en": "bus line",
+      "pos": "noun",
+      "example_de": "die Buslinie fünf",
+      "example_en": "bus line five"
+    },
+    {
+      "id": "g_faehrt_zu",
+      "de": "fahren zu",
+      "en": "to go to",
+      "pos": "verb",
+      "example_de": "fährt zum Bahnhof",
+      "example_en": "goes to the train station"
+    },
+    {
+      "id": "g_haltestelle",
+      "de": "die Haltestelle",
+      "en": "stop (bus/tram)",
+      "pos": "noun",
+      "example_de": "Wo ist die Haltestelle?",
+      "example_en": "Where is the bus stop?"
+    },
+    {
+      "id": "g_drueben",
+      "de": "drüben",
+      "en": "over there",
+      "pos": "adverb",
+      "example_de": "dort drüben",
+      "example_en": "over there"
+    },
+    {
+      "id": "g_bank",
+      "de": "die Bank",
+      "en": "bank",
+      "pos": "noun",
+      "example_de": "neben der Bank",
+      "example_en": "next to the bank"
+    },
+    {
+      "id": "g_in_der_naehe",
+      "de": "in der Nähe",
+      "en": "nearby",
+      "pos": "phrase",
+      "example_de": "Ist der Bahnhof in der Nähe?",
+      "example_en": "Is the train station nearby?"
+    },
+    {
+      "id": "g_guten_weg",
+      "de": "Einen guten Weg!",
+      "en": "Have a good trip!",
+      "pos": "phrase",
+      "example_de": "Einen guten Weg!",
+      "example_en": "Have a good trip!"
+    },
+    {
+      "id": "g_geldautomat",
+      "de": "der Geldautomat",
+      "en": "ATM",
+      "pos": "noun",
+      "example_de": "Gibt es hier einen Geldautomaten?",
+      "example_en": "Is there an ATM here?"
+    },
+    {
+      "id": "g_cafe",
+      "de": "das Café",
+      "en": "café",
+      "pos": "noun",
+      "example_de": "Gibt es hier in der Nähe ein Café?",
+      "example_en": "Is there a café nearby here?"
+    },
+    {
+      "id": "g_supermarkt",
+      "de": "der Supermarkt",
+      "en": "supermarket",
+      "pos": "noun",
+      "example_de": "Und ein Supermarkt?",
+      "example_en": "And a supermarket?"
+    },
+    {
+      "id": "g_gegenueber",
+      "de": "gegenüber",
+      "en": "opposite",
+      "pos": "preposition",
+      "example_de": "gegenüber dem Bahnhof",
+      "example_en": "opposite the train station"
+    },
+    {
+      "id": "g_hilfe",
+      "de": "die Hilfe",
+      "en": "help",
+      "pos": "noun",
+      "example_de": "Vielen Dank für Ihre Hilfe!",
+      "example_en": "Thank you very much for your help!"
+    }
+  ]
+}

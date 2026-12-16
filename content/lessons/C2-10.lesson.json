@@ -1,0 +1,1874 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C2-10",
+  "level": "C2",
+  "title": {
+    "de": "Humor und Wortspiel",
+    "en": "Humour and wordplay"
+  },
+  "minutes": 22,
+  "scene": {
+    "setting_de": "Köln, ein kleiner Kellerclub mit roten Samtstühlen und einer Bühne aus Holzbohlen. Mara Vogt, Kabarettistin und Gastgeberin des Abends, leitet einen offenen Workshop „Wie ein Witz funktioniert“. Zu Gast sind Jonas, Stand-up-Comedian, Kerstin, Slam-Poetin, und Prof. Dr. Brenner, Humorforscher. Auf einer Kreidetafel steht: „Erwartung – Bruch – Pointe“.",
+    "setting_en": "Cologne, a small cellar club with red velvet chairs and a stage of wooden boards. Mara Vogt, cabaret artist and host of the evening, leads an open workshop “How a joke works”. The guests are Jonas, stand-up comedian, Kerstin, slam poet, and Prof Dr Brenner, humour researcher. On a chalkboard it says: “Expectation – break – punchline”.",
+    "register": "humorous-analytical",
+    "can_do_de": "Ich kann den Aufbau von Witzen erklären, Wortspiele und Mehrdeutigkeiten analysieren, Ironie, Sarkasmus und Untertreibung unterscheiden, über die Grenzen des Humors sprechen und selbst einen kurzen humorvollen Beitrag mit passendem Timing halten.",
+    "can_do_en": "I can explain the structure of jokes, analyse puns and ambiguities, distinguish irony, sarcasm and understatement, discuss the limits of humour and deliver a short humorous contribution with suitable timing.",
+    "situation_tags": [
+      "humour",
+      "wordplay",
+      "literature",
+      "communication"
+    ],
+    "grammar_focus": [
+      "konnektoren",
+      "konjunktiv-zwei",
+      "passiv",
+      "nominalisierung"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_m",
+      "lang": "de"
+    },
+    {
+      "role": "mara",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "jonas",
+      "voice": "de_young_m",
+      "lang": "de"
+    },
+    {
+      "role": "kerstin",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "brenner",
+      "voice": "de_older_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Köln, ein Kellerclub mit roten Samtstühlen. Auf der Bühne steht ein Mikrofon, daneben eine Kreidetafel. Mara Vogt begrüßt das Publikum und stellt ihre drei Gäste vor. Der Abend beginnt mit einer Frage an den Humorforscher.",
+      "translation": "Cologne, a cellar club with red velvet chairs. On the stage stands a microphone next to a chalkboard. Mara Vogt welcomes the audience and introduces her three guests. The evening begins with a question to the humour researcher.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_humor_humor",
+        "g_humor_publikum"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Willkommen zu „Wie ein Witz funktioniert“. Herr Professor Brenner, was ist der Unterschied zwischen Komik und Humor?",
+      "translation": "Welcome to “How a joke works”. Professor Brenner, what is the difference between comedy and humour?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_humor_komik",
+        "g_humor_humor"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "brenner",
+      "text": "Komik ist ein Handwerk: ein Effekt, der ein Lachen auslöst. Humor ist eine Haltung: die Fähigkeit, die Welt mit Abstand zu sehen. Ein Witz kann komisch sein, ohne humorvoll zu sein.",
+      "translation": "Comedy is a craft: an effect that triggers laughter. Humour is an attitude: the ability to see the world at a distance. A joke can be funny without being humorous.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_humor_komik",
+        "g_humor_humor",
+        "g_humor_witz",
+        "g_humor_komisch",
+        "g_humor_humorvoll"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Als Comedian lebe ich vom Handwerk. Ein Witz besteht aus zwei Teilen: dem Setup, das eine Erwartung aufbaut, und der Pointe, die sie bricht. Das Lachen kommt aus der Überraschung.",
+      "translation": "As a comedian I live from the craft. A joke consists of two parts: the setup that builds an expectation, and the punchline that breaks it. Laughter comes from surprise.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_humor_witz",
+        "g_humor_erwartung",
+        "g_humor_pointe",
+        "g_humor_lachen",
+        "g_humor_ueberraschung"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Dann ist ein Witz eigentlich ein kleiner Betrug: Man führt das Publikum in die Irre – und belohnt es dafür.",
+      "translation": "Then a joke is actually a small deception: you lead the audience astray – and reward it for it.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_humor_witz",
+        "g_humor_publikum"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "kerstin",
+      "text": "Und das Timing entscheidet. Dieselben Worte können tot sein oder das ganze Publikum zum Lachen bringen. Es hängt von der Pause vor der Pointe ab.",
+      "translation": "And timing decides. The same words can be dead or make the whole audience laugh. It depends on the pause before the punchline.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_humor_timing",
+        "g_humor_lachen_verb",
+        "g_humor_publikum",
+        "g_humor_pause",
+        "g_humor_pointe"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "brenner",
+      "text": "Die Theorie nennt das Inkongruenz. Zwei Vorstellungen passen nicht zusammen, und das Gehirn löst die Spannung mit einem Lacher. Je überraschender der Bruch, desto stärker die Reaktion.",
+      "translation": "Theory calls that incongruity. Two ideas do not fit together, and the brain resolves the tension with a laugh. The more surprising the break, the stronger the reaction.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_humor_inkongruenz",
+        "g_humor_lacher",
+        "g_humor_ueberraschung",
+        "g_humor_reaktion"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Deshalb ist eine zu frühe Pointe tödlich. Das Publikum braucht einen Moment, um die Erwartung aufzubauen. Und nach der Pointe braucht es eine Pause, sonst redet man in den Lacher hinein.",
+      "translation": "That is why a too-early punchline is fatal. The audience needs a moment to build the expectation. And after the punchline it needs a pause, otherwise you talk into the laugh.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_humor_pointe",
+        "g_humor_publikum",
+        "g_humor_erwartung",
+        "g_humor_pause",
+        "g_humor_lacher"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "kerstin",
+      "text": "Und dann gibt es den Lacher, der keiner ist: ein höfliches Lächeln, ein Husten. Der Raum entscheidet, nicht der Text allein.",
+      "translation": "And then there is the laugh that is not one: a polite smile, a cough. The room decides, not the text alone.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_humor_lacher",
+        "g_humor_lachen_verb"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Aufbau des Witzes: 1. Setup baut Erwartung auf. 2. Pointe bricht die Erwartung durch Inkongruenz und Überraschung. 3. Pause vor der Pointe erhöht die Spannung, Pause danach lässt den Lacher zu. 4. Timing und Reaktion des Publikums sind Teil des Witzes. Komik = Handwerk, Humor = Haltung.",
+      "translation": "Structure of a joke: 1. setup builds expectation. 2. punchline breaks expectation through incongruity and surprise. 3. pause before the punchline raises tension, pause after allows the laugh. 4. timing and audience reaction are part of the joke. Comedy = craft, humour = attitude.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_humor_witz",
+        "g_humor_erwartung",
+        "g_humor_pointe",
+        "g_humor_inkongruenz",
+        "g_humor_timing"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Teile und Wirkmittel machen einen Witz aus?",
+      "translation": "Which three parts and effects make up a joke?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_humor_witz"
+      ],
+      "answers": [
+        "Setup (Erwartung), Pointe (Bruch/Überraschung/Inkongruenz), Timing mit Pause vor und nach der Pointe"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s011"
+    },
+    {
+      "type": "echo",
+      "speaker": "jonas",
+      "text": "Das Lachen kommt aus der Überraschung.",
+      "translation": "Laughter comes from surprise.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_humor_lachen",
+        "g_humor_ueberraschung"
+      ],
+      "id": "s012"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Jonas probiert einen Kurzwitz aus. Er stellt sich ans Mikrofon, wartet einen Moment und erzählt von einem Mann in der Bäckerei. Das Publikum lacht erst, als er selbst ernst bleibt.",
+      "translation": "Jonas tries out a short joke. He stands at the microphone, waits a moment and tells about a man in a bakery. The audience only laughs when he stays serious himself.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_humor_witz"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Ein Mann geht in eine Bäckerei und sagt: „Ich hätte gern ein Brot.“ Fragt die Verkäuferin: „Wollen Sie es mitnehmen?“ Sagt er: „Nein, ich lasse es hier.“",
+      "translation": "A man goes into a bakery and says: “I would like a loaf of bread.” The shop assistant asks: “Do you want to take it with you?” He says: “No, I am leaving it here.”",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_humor_witz",
+        "g_humor_missverstaendnis",
+        "g_humor_pointe"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Warum funktioniert der? Er lebt von einem Missverständnis: „Mitnehmen“ heißt für die Verkäuferin so viel wie „einpacken“, für den Kunden aber „wegtragen“.",
+      "translation": "Why does that work? It lives on a misunderstanding: for the shop assistant “mitnehmen” means roughly “to wrap up”, but for the customer “to carry away”.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_humor_missverstaendnis",
+        "g_humor_zweideutigkeit"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Genau. Die Situation ist alltäglich, die Erwartung ist klar – und dann kommt die wörtliche Lesart. Je näher am Alltag, desto größer die Situationskomik.",
+      "translation": "Exactly. The situation is everyday, the expectation is clear – and then the literal reading comes. The closer to everyday life, the greater the situational comedy.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_humor_erwartung",
+        "g_humor_situationskomik"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "kerstin",
+      "text": "Und wenn man den Witz erklärt, ist er tot. Genau das machen wir gerade. Aber ein Publikum verzeiht es, wenn man danach einen besseren bringt.",
+      "translation": "And if you explain the joke, it is dead. That is exactly what we are doing right now. But an audience forgives it if you follow with a better one.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_humor_witz",
+        "g_humor_publikum"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "brenner",
+      "text": "Das Lachen hat übrigens eine soziale Funktion. Wer mitlacht, zeigt: Ich gehöre dazu. Deshalb lachen wir in Gruppen stärker als allein.",
+      "translation": "Laughter by the way has a social function. Whoever laughs along shows: I belong. That is why we laugh more strongly in groups than alone.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_humor_lachen",
+        "g_humor_lachen_verb"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Und deshalb ist ein Lacher auch ein Geschenk des Publikums. Der Comedian kann ihn nicht erzwingen, er kann nur die Gelegenheit schaffen.",
+      "translation": "And that is why a laugh is also a gift from the audience. The comedian cannot force it, he can only create the opportunity.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_humor_lacher",
+        "g_humor_publikum"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Situationskomik: ein alltäglicher Rahmen, eine klare Erwartung und ein Missverständnis oder eine wörtliche Lesart als Bruch. Humor ist sozial: Lachen schafft Zugehörigkeit. Ein Witz ist tot, wenn man ihn erklärt – Ausnahme: Man liefert gleich einen besseren nach.",
+      "translation": "Situational comedy: an everyday frame, a clear expectation and a misunderstanding or literal reading as the break. Humour is social: laughter creates belonging. A joke is dead once explained – exception: you immediately supply a better one.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_humor_situationskomik",
+        "g_humor_missverstaendnis",
+        "g_humor_lachen",
+        "g_humor_erwartung"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum funktioniert der Bäckerei-Witz, und was passiert, wenn man ihn erklärt?",
+      "translation": "Why does the bakery joke work, and what happens if you explain it?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_humor_missverstaendnis"
+      ],
+      "answers": [
+        "Er lebt von der Zweideutigkeit von „mitnehmen“ (einpacken vs. wegtragen) und der wörtlichen Lesart; erklärt verliert er seinen Überraschungseffekt"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s021"
+    },
+    {
+      "type": "echo",
+      "speaker": "mara",
+      "text": "Ein Lacher ist ein Geschenk des Publikums.",
+      "translation": "A laugh is a gift from the audience.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_humor_lacher",
+        "g_humor_publikum"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Kerstin schreibt zwei Sätze an die Tafel. Beide klingen fast gleich, bedeuten aber das Gegenteil. Sie bittet Jonas, sie laut vorzulesen – einmal mit Betonung auf „um“, einmal auf „fahren“.",
+      "translation": "Kerstin writes two sentences on the board. Both sound almost the same but mean the opposite. She asks Jonas to read them aloud – once stressing “um”, once “fahren”.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_humor_wortspiel",
+        "g_humor_wortwitz"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "kerstin",
+      "text": "„Er hat den Mann umgefahren.“ Und: „Er hat den Mann umfahren.“ Beim ersten liegt der Mann am Boden, beim zweiten fährt er weiter. Ein einziger Buchstabe, zwei Welten.",
+      "translation": "“Er hat den Mann umgefahren.” And: “Er hat den Mann umfahren.” In the first the man is on the ground, in the second he keeps driving. One single letter, two worlds.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_humor_wortspiel",
+        "g_humor_wortwitz",
+        "g_humor_zweideutigkeit"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Das ist ein klassischer Wortwitz mit der Vorsilbe „um“. Man nennt das auch Zweideutigkeit durch Betonung. Der Witz braucht keine Pointe im klassischen Sinn – der Bruch liegt im Satz selbst.",
+      "translation": "That is a classic pun with the prefix “um”. It is also called ambiguity through stress. The joke needs no punchline in the classic sense – the break lies in the sentence itself.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_humor_wortwitz",
+        "g_humor_zweideutigkeit",
+        "g_humor_pointe",
+        "g_humor_witz"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "brenner",
+      "text": "Wortspiele arbeiten mit drei Werkzeugen: Homophonie (gleich klingend), Polysemie (mehrere Bedeutungen) und Wortzerlegung. Sie sind meist kurz – und deshalb leicht zu merken.",
+      "translation": "Puns work with three tools: homophony (sounding the same), polysemy (several meanings) and word decomposition. They are usually short – and therefore easy to remember.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_humor_wortspiel",
+        "g_humor_wortwitz"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "line",
+      "speaker": "kerstin",
+      "text": "Und dann gibt es den Kalauer. „Was macht ein Clown im Büro? – Faxen.“ Der ist so flach, dass man ihn schon wieder gut findet. Oder auch nicht.",
+      "translation": "And then there is the groaner. “What does a clown do in the office? – Make fax puns.” It is so flat that you find it good again. Or not.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_humor_kalauer"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Ein Kalauer ist ein Wortspiel, das absichtlich schlecht ist. Das Publikum stöhnt – und das Stöhnen ist auch eine Reaktion. Manche Comedians bauen drei Kalauer hintereinander ein, bis der Lacher kommt.",
+      "translation": "A groaner is a pun that is deliberately bad. The audience groans – and the groan is also a reaction. Some comedians build in three groaners in a row until the laugh comes.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_humor_kalauer",
+        "g_humor_wortspiel",
+        "g_humor_publikum",
+        "g_humor_reaktion",
+        "g_humor_lacher"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Wortspiele sind auch ein Geschenk für Übersetzer, oder? Sie lassen sich selten übertragen.",
+      "translation": "Puns are also a gift for translators, aren't they? They can rarely be transferred.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_humor_wortspiel",
+        "g_humor_wortwitz"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "kerstin",
+      "text": "Ein Albtraum ist das. Im Italienischen funktioniert ein Wortwitz, im Deutschen klingt er wie ein Lexikon. Dann muss man einen neuen Witz mit demselben Effekt erfinden – oder auf einen Kalauer ausweichen.",
+      "translation": "It is a nightmare. In Italian a pun works, in German it sounds like a dictionary. Then you have to invent a new joke with the same effect – or fall back on a groaner.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_humor_wortwitz",
+        "g_humor_witz",
+        "g_humor_kalauer"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "brenner",
+      "text": "Und die Anspielung. Ein Wortspiel kann auf einem Zitat, einem Film oder einem Politiker aufbauen. Wer die Anspielung nicht kennt, lacht nicht – und fühlt sich ausgeschlossen.",
+      "translation": "And allusion. A pun can build on a quotation, a film or a politician. Whoever does not know the allusion does not laugh – and feels excluded.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_humor_anspielung",
+        "g_humor_wortspiel"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortwitz-Werkzeuge: 1. Homophonie (gleich klingende Wörter: Lehre/Leere). 2. Polysemie und Betonung (umfahren/umfahren). 3. Wortzerlegung. 4. Kalauer: absichtlich schlechter Witz, Reaktion ist das Stöhnen. 5. Anspielung: setzt gemeinsames Wissen voraus. Übersetzen: Wortwitze oft durch neue Witze mit gleichem Effekt ersetzen.",
+      "translation": "Pun tools: 1. homophony (same-sounding words: Lehre/Leere). 2. polysemy and stress (umfahren/umfahren). 3. word decomposition. 4. groaner: deliberately bad joke, the reaction is groaning. 5. allusion: presupposes shared knowledge. Translating: puns often replaced by new jokes with the same effect.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_humor_wortwitz",
+        "g_humor_wortspiel",
+        "g_humor_kalauer",
+        "g_humor_anspielung",
+        "g_humor_zweideutigkeit"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Werkzeuge machen einen Wortwitz aus? Nennen Sie zwei Beispiele.",
+      "translation": "Which tools make a pun? Give two examples.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_humor_wortwitz"
+      ],
+      "answers": [
+        "Homophonie, Polysemie/Betonung, Wortzerlegung, Kalauer, Anspielung – z. B. „umfahren/umfahren“, „Was macht ein Clown im Büro? Faxen“"
+      ],
+      "answer_pause_ms": 5500,
+      "id": "s033"
+    },
+    {
+      "type": "echo",
+      "speaker": "kerstin",
+      "text": "Ein einziger Buchstabe, zwei Welten.",
+      "translation": "One single letter, two worlds.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_humor_wortspiel"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Mara bittet das Publikum um eine Situation: Es regnet in Strömen, und jemand sagt: „Schönes Wetter heute.“ Alle lachen. Kerstin nimmt das Stichwort auf.",
+      "translation": "Mara asks the audience for a situation: It is pouring with rain and someone says: “Nice weather today.” Everyone laughs. Kerstin picks up the cue.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_humor_ironie",
+        "g_humor_publikum"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Was passiert in diesem Satz? Der Widerspruch zwischen Wetter und Worten ist so deutlich, dass jeder die Ironie hört.",
+      "translation": "What happens in this sentence? The contradiction between weather and words is so clear that everyone hears the irony.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_humor_ironie"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "kerstin",
+      "text": "Ironie sagt das Gegenteil des Gemeinten, aber mit einem Signal. Der Tonfall, ein Lächeln oder die Situation zeigt: Ich meine es anders.",
+      "translation": "Irony says the opposite of what is meant, but with a signal. The tone, a smile or the situation shows: I mean it differently.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_humor_ironie",
+        "g_humor_ironisch"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "brenner",
+      "text": "Sarkasmus ist die schärfere Schwester. Er will nicht nur witzig sein, sondern treffen. „Das war ja klar“ nach einem Fehler ist selten freundlich.",
+      "translation": "Sarcasm is the sharper sister. It does not just want to be funny but to hit home. “That was obvious” after a mistake is rarely friendly.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_humor_sarkasmus",
+        "g_humor_sarkastisch"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Und „Das war nicht schlecht“ für eine großartige Leistung ist eine Untertreibung. Sie klingt wie Lob von oben herab – oder wie ein Insiderwitz.",
+      "translation": "And “That was not bad” for a great performance is an understatement. It sounds like condescending praise – or like an inside joke.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_humor_untertreibung",
+        "g_humor_witz"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Sarkasmus verletzt oft mehr, als der Sprecher denkt. Das Opfer lacht vielleicht mit, aber es merkt sich den Satz.",
+      "translation": "Sarcasm often hurts more than the speaker thinks. The victim may laugh along, but remembers the sentence.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_humor_sarkasmus"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "brenner",
+      "text": "Die Satire dagegen überzeichnet bewusst. Sie nimmt ein Missverhältnis und dreht es größer, bis die Kritik sichtbar wird. Sie zielt auf Zustände, nicht auf einzelne Personen.",
+      "translation": "Satire, by contrast, deliberately exaggerates. It takes a disproportion and turns it up until the criticism becomes visible. It aims at conditions, not at individuals.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_humor_satire",
+        "g_humor_satirisch",
+        "g_humor_uebertreibung"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "kerstin",
+      "text": "Und die Übertreibung ist ihr Werkzeug. „Der Zug hatte drei Stunden Verspätung“ wird zu „Ich bin in diesem Zug gealtert“. Die Untertreibung macht es umgekehrt: „Ein bisschen windig“ beim Sturm.",
+      "translation": "And exaggeration is its tool. “The train was three hours late” becomes “I aged on this train”. Understatement does the opposite: “A bit windy” in a storm.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_humor_uebertreibung",
+        "g_humor_untertreibung"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Beim Wetterbericht wäre das eine Warnung. Im Gespräch ist es ein Witz, weil jeder die Untertreibung als solche erkennt.",
+      "translation": "In a weather forecast that would be a warning. In conversation it is a joke because everyone recognises the understatement as such.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_humor_untertreibung",
+        "g_humor_witz"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Ironie meint das Gegenteil, signalisiert durch Ton, Lächeln oder Situation. Sarkasmus ist die verletzende, angreifende Form. Satire überzeichnet Zustände, um zu kritisieren. Übertreibung vergrößert, Untertreibung verkleinert – beides erzeugt Komik durch Kontrast. „Das war nicht schlecht“ kann Lob oder Spott sein.",
+      "translation": "Irony means the opposite, signalled by tone, smile or situation. Sarcasm is the hurtful, attacking form. Satire exaggerates conditions in order to criticise. Exaggeration magnifies, understatement minimises – both produce comedy through contrast. “That was not bad” can be praise or mockery.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_humor_ironie",
+        "g_humor_sarkasmus",
+        "g_humor_satire",
+        "g_humor_uebertreibung",
+        "g_humor_untertreibung"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie unterscheiden sich Ironie, Sarkasmus und Satire?",
+      "translation": "How do irony, sarcasm and satire differ?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_humor_ironie"
+      ],
+      "answers": [
+        "Ironie meint das Gegenteil des Gesagten (mit Signal), Sarkasmus ist die scharfe, verletzende Form, Satire überzeichnet Zustände, um zu kritisieren"
+      ],
+      "answer_pause_ms": 5500,
+      "id": "s045"
+    },
+    {
+      "type": "echo",
+      "speaker": "kerstin",
+      "text": "Die Übertreibung macht es größer, die Untertreibung kleiner.",
+      "translation": "Exaggeration makes it bigger, understatement smaller.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_humor_uebertreibung",
+        "g_humor_untertreibung"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Brenner erzählt von einer Pflegestation im Nachtdienst. Kerstin hat ein Gedicht über ihren ersten misslungenen Auftritt mitgebracht. Dann wechselt das Gespräch zu einer ernsteren Frage.",
+      "translation": "Brenner tells of a nursing ward on the night shift. Kerstin has brought a poem about her first failed performance. Then the conversation turns to a more serious question.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_humor_galgenhumor",
+        "g_humor_selbstironie"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "brenner",
+      "text": "Galgenhumor entsteht an Orten, an denen man sonst verzweifeln würde. Die Pfleger machten Witze über den Kaffeeautomaten, der besser funktioniert als der Aufzug. Lachen schafft Abstand, ohne die Lage zu verharmlosen.",
+      "translation": "Gallows humour arises in places where one would otherwise despair. The nurses joked about the coffee machine that works better than the lift. Laughter creates distance without making light of the situation.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_humor_galgenhumor",
+        "g_humor_lachen"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "kerstin",
+      "text": "Selbstironie ist der Humor, den man nicht verliehen bekommt. Wer über sich lacht, nimmt dem Angriff die Spitze – aber nur, wenn es aus Überzeugung kommt, nicht aus Angst.",
+      "translation": "Self-deprecating humour is the humour you cannot be given. Whoever laughs about themselves takes the edge off an attack – but only if it comes from conviction, not fear.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_humor_selbstironie",
+        "g_humor_selbstironisch",
+        "g_humor_humor"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Und das ist die Grenze: Humor, der auf Kosten Schwächerer geht, ist kein Humor mehr. Ein Tabubruch kann Kunst sein – oder bloß eine Beleidigung.",
+      "translation": "And that is the boundary: humour at the expense of the weaker is no longer humour. A taboo break can be art – or merely an insult.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_humor_grenze",
+        "g_humor_humor",
+        "g_humor_tabubruch"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "brenner",
+      "text": "Die Frage ist nicht, ob etwas tabu ist, sondern wen der Witz trifft. Wenn das Opfer nicht mitlachen kann, hat der Witz seinen Preis.",
+      "translation": "The question is not whether something is taboo, but whom the joke hits. If the victim cannot laugh along, the joke has its price.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_humor_tabu",
+        "g_humor_witz",
+        "g_humor_publikum"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Über Geschmack streiten wir uns, aber nicht über die Grenze. Ein guter Comedian testet, wo das Publikum noch mitgeht, und nicht, wie tief es fällt.",
+      "translation": "We argue about taste, but not about the boundary. A good comedian tests where the audience still goes along, not how far it falls.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_humor_geschmack",
+        "g_humor_grenze",
+        "g_humor_publikum"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Galgenhumor: Lachen angesichts von Not und Tod, als Abstand ohne Verharmlosung. Selbstironie: über sich selbst lachen, aus Stärke. Grenzen des Humors: kein Spott über Schwächere, kein Tabubruch auf Kosten von Opfern. Geschmack ist verhandelbar, die Grenze – wo Menschen verletzt werden – nicht.",
+      "translation": "Gallows humour: laughter in the face of hardship and death, as distance without trivialising. Self-deprecating humour: laughing at oneself, from strength. Limits of humour: no mockery of the weaker, no taboo break at the expense of victims. Taste is negotiable, the boundary – where people are hurt – is not.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_humor_galgenhumor",
+        "g_humor_selbstironie",
+        "g_humor_grenze",
+        "g_humor_tabubruch",
+        "g_humor_geschmack"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was unterscheidet einen Tabubruch von einer bloßen Beleidigung?",
+      "translation": "What distinguishes a taboo break from a mere insult?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_humor_tabubruch"
+      ],
+      "answers": [
+        "Nicht das Tabu allein, sondern wen der Witz trifft: Wenn das Opfer nicht mitlachen kann, ist die Grenze überschritten; Kunst zielt auf Zustände und schafft Abstand"
+      ],
+      "answer_pause_ms": 5500,
+      "id": "s054"
+    },
+    {
+      "type": "echo",
+      "speaker": "brenner",
+      "text": "Die Grenze des Humors liegt dort, wo Menschen verletzt werden.",
+      "translation": "The boundary of humour lies where people are hurt.",
+      "pause_after_ms": 2200,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_humor_grenze",
+        "g_humor_humor"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Mara stellt ein Mikrofon in die Mitte. Jeder Gast bekommt eine Minute. Kerstin beginnt mit einem selbstironischen Gedicht über ihren ersten Auftritt vor drei Zuhörern.",
+      "translation": "Mara places a microphone in the middle. Each guest gets one minute. Kerstin begins with a self-deprecating poem about her first performance in front of three listeners.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_humor_selbstironisch",
+        "g_humor_publikum"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "line",
+      "speaker": "kerstin",
+      "text": "Mein erster Auftritt war vor drei Menschen: dem Wirt, seinem Hund und meiner Angst. Ich las mein Gedicht, der Hund gähnte – seitdem weiß ich, was Publikum heißt.",
+      "translation": "My first performance was in front of three beings: the landlord, his dog and my fear. I read my poem, the dog yawned – since then I know what audience means.",
+      "pause_after_ms": 1150,
+      "gloss": [
+        "g_humor_selbstironie",
+        "g_humor_publikum"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Das Publikum lacht und klatscht. Jonas tritt ans Mikrofon und bringt einen Kalauer.",
+      "translation": "The audience laughs and claps. Jonas steps up to the microphone and delivers a groaner.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_humor_publikum",
+        "g_humor_lachen_verb",
+        "g_humor_kalauer"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Warum nehmen Clowns kein Taxi? Weil sie immer Faxen machen.",
+      "translation": "Why do clowns never take a taxi? Because they are always clowning around – “making fax jokes”.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_humor_kalauer",
+        "g_humor_wortspiel"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Das war so flach, dass er fast schon wieder gut ist. Ein Kalauer lebt von der Reaktion – und Ihr Stöhnen war laut genug.",
+      "translation": "That was so flat that it is almost good again. A groaner lives on the reaction – and your groaning was loud enough.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_humor_kalauer",
+        "g_humor_reaktion",
+        "g_humor_publikum"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "line",
+      "speaker": "jonas",
+      "text": "Genau: Die Reaktion ist Teil der Pointe. Ein stiller Raum tötet jeden Witz, ein lautes Stöhnen macht den Kalauer zum Lacher.",
+      "translation": "Exactly: the reaction is part of the punchline. A silent room kills any joke, a loud groan turns the groaner into a laugh.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_humor_reaktion",
+        "g_humor_pointe",
+        "g_humor_witz",
+        "g_humor_lacher"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Dann der Schluss: eine Übertreibung aus dem Alltag, mit Pointe und Pause.",
+      "translation": "Then the finale: an exaggeration from everyday life, with punchline and pause.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_uebertreibung",
+        "g_humor_pointe",
+        "g_humor_pause"
+      ],
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "kerstin",
+      "text": "Mein Wecker klingelt morgens so laut, dass die Nachbarn jedes Mal „Guten Morgen“ brüllen, wenn ich die Augen öffne.",
+      "translation": "My alarm clock rings so loudly in the morning that the neighbours shout “Good morning” every time I open my eyes.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_humor_uebertreibung",
+        "g_humor_witz"
+      ],
+      "id": "s063"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Die Pause vor der Pointe war perfekt. Das Timing saß, und die Überraschung kam genau, als niemand sie erwartete.",
+      "translation": "The pause before the punchline was perfect. The timing was right, and the surprise came exactly when nobody expected it.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_humor_pause",
+        "g_humor_timing",
+        "g_humor_pointe",
+        "g_humor_ueberraschung"
+      ],
+      "id": "s064"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Applaus und Gelächter füllen den Kellerclub. Mara hebt die Hände.",
+      "translation": "Applause and laughter fill the cellar club. Mara raises her hands.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_humor_applaus",
+        "g_humor_lachen"
+      ],
+      "id": "s065"
+    },
+    {
+      "type": "line",
+      "speaker": "mara",
+      "text": "Danke! Denken Sie morgen daran: Erwartung, Bruch, Pointe – und lachen Sie nur, wenn Sie es auch meinen.",
+      "translation": "Thank you! Remember tomorrow: expectation, break, punchline – and only laugh when you mean it.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_humor_erwartung",
+        "g_humor_pointe",
+        "g_humor_lachen_verb"
+      ],
+      "id": "s066"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Humor und Wortspiel: Komik, komisch, Humor, humorvoll, Witz, Scherz, Wortwitz, Wortspiel, Pointe, Lachen, lachen, Lacher, Ironie, ironisch, Sarkasmus, sarkastisch, Satire, satirisch, Übertreibung, Untertreibung, Anspielung, Zweideutigkeit, Missverständnis, Kalauer, Timing, Pause, Überraschung, Erwartung, Inkongruenz, Tabubruch, tabu, Galgenhumor, Situationskomik, Selbstironie, selbstironisch, Publikum, Reaktion, Applaus, Geschmack, Grenze.",
+      "translation": "Word field humour and wordplay: comedy, funny, humour, humorous, joke, jest, pun, wordplay, punchline, laughter, to laugh, laugh, irony, ironic, sarcasm, sarcastic, satire, satirical, exaggeration, understatement, allusion, ambiguity, misunderstanding, groaner, timing, pause, surprise, expectation, incongruity, taboo break, taboo, gallows humour, situational comedy, self-deprecating humour, self-deprecating, audience, reaction, applause, taste, boundary.",
+      "pause_after_ms": 1050,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_humor_humor",
+        "g_humor_wortspiel"
+      ],
+      "id": "s067"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Der Abend endet mit langem Applaus. Die Zuhörer gehen lachend die Kellertreppe hinauf, und manche erzählen sich schon den nächsten Witz. Humor, so wird heute klar, ist kein Beiwerk – er ist eine Art, die Welt zu verstehen.",
+      "translation": "The evening ends with long applause. The listeners climb the cellar stairs laughing, and some are already telling each other the next joke. Humour, it becomes clear today, is not an accessory – it is a way of understanding the world.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_humor_applaus",
+        "g_humor_publikum",
+        "g_humor_witz",
+        "g_humor_humor"
+      ],
+      "id": "s068"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum ist ein Lacher ein „Geschenk des Publikums“, und was bedeutet das für den Comedian?",
+      "translation": "Why is a laugh a “gift from the audience”, and what does that mean for the comedian?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_humor_lacher"
+      ],
+      "answers": [
+        "Der Comedian kann das Lachen nicht erzwingen, er schafft nur die Gelegenheit; die Reaktion des Publikums gehört zum Witz dazu"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s069"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was gelehrt Kerstin über Selbstironie und ihre Grenze?",
+      "translation": "What does Kerstin teach about self-deprecating humour and its limit?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_humor_selbstironie"
+      ],
+      "answers": [
+        "Selbstironie nimmt einem Angriff die Spitze, wenn sie aus Überzeugung und Stärke kommt – nicht aus Angst; sie darf nicht auf Kosten Schwächerer gehen"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s070"
+    },
+    {
+      "type": "echo",
+      "speaker": "mara",
+      "text": "Erwartung, Bruch, Pointe – und lachen Sie nur, wenn Sie es auch meinen.",
+      "translation": "Expectation, break, punchline – and only laugh when you mean it.",
+      "pause_after_ms": 2400,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_humor_erwartung",
+        "g_humor_pointe",
+        "g_humor_lachen_verb"
+      ],
+      "id": "s071"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Das Lachen kommt aus der Überraschung.",
+      "translation": "Repeat: Laughter comes from surprise.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s072"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ein Lacher ist ein Geschenk des Publikums.",
+      "translation": "Repeat: A laugh is a gift from the audience.",
+      "pause_after_ms": 2000,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s073"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Grenze des Humors liegt dort, wo Menschen verletzt werden.",
+      "translation": "Repeat: The boundary of humour lies where people are hurt.",
+      "pause_after_ms": 2400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s074"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Timing ist alles – die Pause vor der Pointe entscheidet.",
+      "translation": "Repeat: Timing is everything – the pause before the punchline decides.",
+      "pause_after_ms": 2200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s075"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: A joke consists of expectation and punchline.",
+      "translation": "Say: A joke consists of expectation and punchline.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Ein Witz besteht aus Erwartung und Pointe"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s076"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Sarcasm hurts more than the speaker thinks.",
+      "translation": "Say: Sarcasm hurts more than the speaker thinks.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Sarkasmus verletzt mehr, als der Sprecher denkt"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s077"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Satire exaggerates in order to criticise.",
+      "translation": "Say: Satire exaggerates in order to criticise.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Satire überzeichnet, um zu kritisieren"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s078"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Puns can rarely be translated one-to-one.",
+      "translation": "Say: Puns can rarely be translated one-to-one.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Wortspiele lassen sich selten eins zu eins übertragen"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Komik",
+      "translation": "comedy / comic quality",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_komik"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "komisch",
+      "translation": "funny / odd",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_komisch"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Humor",
+      "translation": "humour",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_humor"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "humorvoll",
+      "translation": "humorous",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_humorvoll"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Witz",
+      "translation": "joke",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_witz"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Scherz",
+      "translation": "joke / jest",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_scherz"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Wortwitz",
+      "translation": "pun / play on words",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_wortwitz"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Wortspiel",
+      "translation": "pun / wordplay",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_wortspiel"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Pointe",
+      "translation": "punchline",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_pointe"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Lachen",
+      "translation": "laughter",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_lachen"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "lachen",
+      "translation": "to laugh",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_lachen_verb"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Lacher",
+      "translation": "laugh",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_lacher"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Ironie",
+      "translation": "irony",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_ironie"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "ironisch",
+      "translation": "ironic",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_ironisch"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Sarkasmus",
+      "translation": "sarcasm",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_sarkasmus"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "sarkastisch",
+      "translation": "sarcastic",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_sarkastisch"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Satire",
+      "translation": "satire",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_satire"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "satirisch",
+      "translation": "satirical",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_satirisch"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Übertreibung",
+      "translation": "exaggeration",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_uebertreibung"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Untertreibung",
+      "translation": "understatement",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_untertreibung"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Anspielung",
+      "translation": "allusion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_anspielung"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Zweideutigkeit",
+      "translation": "ambiguity / double meaning",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_zweideutigkeit"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Missverständnis",
+      "translation": "misunderstanding",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_missverstaendnis"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Kalauer",
+      "translation": "groaner / cheap pun",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_kalauer"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Timing",
+      "translation": "timing",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_timing"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Pause",
+      "translation": "pause",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_pause"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Überraschung",
+      "translation": "surprise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_ueberraschung"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Erwartung",
+      "translation": "expectation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_erwartung"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Inkongruenz",
+      "translation": "incongruity",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_inkongruenz"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Tabubruch",
+      "translation": "taboo break",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_tabubruch"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "tabu",
+      "translation": "taboo",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_tabu"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Galgenhumor",
+      "translation": "gallows humour",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_galgenhumor"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Situationskomik",
+      "translation": "situational comedy",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_situationskomik"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Selbstironie",
+      "translation": "self-deprecating humour",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_selbstironie"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "selbstironisch",
+      "translation": "self-deprecating",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_selbstironisch"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Publikum",
+      "translation": "audience",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_publikum"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Reaktion",
+      "translation": "reaction",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_reaktion"
+      ],
+      "id": "s116"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Applaus",
+      "translation": "applause",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_applaus"
+      ],
+      "id": "s117"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Geschmack",
+      "translation": "taste",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_geschmack"
+      ],
+      "id": "s118"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Grenze",
+      "translation": "boundary / limit",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_humor_grenze"
+      ],
+      "id": "s119"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie den Aufbau von Witzen erklären, Wortspiele und Zweideutigkeiten analysieren, Ironie und Sarkasmus unterscheiden, über die Grenzen des Humors sprechen und selbst einen kurzen Beitrag mit passendem Timing halten.",
+      "translation": "Well done. Now you can explain the structure of jokes, analyse puns and ambiguities, distinguish irony and sarcasm, discuss the limits of humour and deliver a short contribution with suitable timing.",
+      "pause_after_ms": 900,
+      "id": "s120"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Komik als Handwerk und Humor als Haltung zu verstehen, den Aufbau aus Setup, Pointe und Timing zu erklären, Wortwitze und Kalauer zu analysieren, Ironie, Sarkasmus, Satire, Übertreibung und Untertreibung zu unterscheiden, über Galgenhumor, Selbstironie und die Grenzen des Humors zu sprechen und einen Auftritt vor Publikum zu halten. Bis zum nächsten Mal!",
+      "translation": "Today we learned: to understand comedy as craft and humour as attitude, explain the structure of setup, punchline and timing, analyse puns and groaners, distinguish irony, sarcasm, satire, exaggeration and understatement, discuss gallows humour, self-deprecating humour and the limits of humour, and perform in front of an audience. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s121"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_humor_komik",
+      "de": "die Komik",
+      "en": "comedy / comic quality",
+      "pos": "noun",
+      "example_de": "Die Komik der Szene entsteht aus dem Kontrast zwischen Anspruch und Wirklichkeit.",
+      "example_en": "The comedy of the scene arises from the contrast between claim and reality."
+    },
+    {
+      "id": "g_humor_komisch",
+      "de": "komisch",
+      "en": "funny / odd",
+      "pos": "adjective",
+      "example_de": "Der Witz war nicht komisch, aber die Situation war es.",
+      "example_en": "The joke was not funny, but the situation was."
+    },
+    {
+      "id": "g_humor_humor",
+      "de": "der Humor",
+      "en": "humour",
+      "pos": "noun",
+      "example_de": "Humor ist die Fähigkeit, über sich selbst zu lachen.",
+      "example_en": "Humour is the ability to laugh at oneself."
+    },
+    {
+      "id": "g_humor_humorvoll",
+      "de": "humorvoll",
+      "en": "humorous",
+      "pos": "adjective",
+      "example_de": "Sie hielt eine humorvolle Rede auf den Jubilar.",
+      "example_en": "She gave a humorous speech about the guest of honour."
+    },
+    {
+      "id": "g_humor_witz",
+      "de": "der Witz",
+      "en": "joke",
+      "pos": "noun",
+      "example_de": "Ein Witz lebt von der unerwarteten Pointe.",
+      "example_en": "A joke lives on the unexpected punchline."
+    },
+    {
+      "id": "g_humor_scherz",
+      "de": "der Scherz",
+      "en": "joke / jest",
+      "pos": "noun",
+      "example_de": "Das war nur ein Scherz, nimm es nicht ernst.",
+      "example_en": "That was only a jest, do not take it seriously."
+    },
+    {
+      "id": "g_humor_wortwitz",
+      "de": "der Wortwitz",
+      "en": "pun / play on words",
+      "pos": "noun",
+      "example_de": "Der Wortwitz funktioniert nur, wenn man beide Bedeutungen kennt.",
+      "example_en": "The pun only works if one knows both meanings."
+    },
+    {
+      "id": "g_humor_wortspiel",
+      "de": "das Wortspiel",
+      "en": "pun / wordplay",
+      "pos": "noun",
+      "example_de": "Sie liebt Wortspiele, die man laut vorlesen muss.",
+      "example_en": "She loves puns that have to be read aloud."
+    },
+    {
+      "id": "g_humor_pointe",
+      "de": "die Pointe",
+      "en": "punchline",
+      "pos": "noun",
+      "example_de": "Die Pointe kommt ganz am Ende, nach einer kurzen Pause.",
+      "example_en": "The punchline comes right at the end, after a short pause."
+    },
+    {
+      "id": "g_humor_lachen",
+      "de": "das Lachen",
+      "en": "laughter",
+      "pos": "noun",
+      "example_de": "Sein Lachen war ansteckend.",
+      "example_en": "His laughter was contagious."
+    },
+    {
+      "id": "g_humor_lachen_verb",
+      "de": "lachen",
+      "en": "to laugh",
+      "pos": "verb",
+      "example_de": "Über diesen Kalauer kann niemand lachen.",
+      "example_en": "Nobody can laugh at this groaner."
+    },
+    {
+      "id": "g_humor_lacher",
+      "de": "der Lacher",
+      "en": "laugh",
+      "pos": "noun",
+      "example_de": "Der erste Lacher kam erst nach drei Sätzen.",
+      "example_en": "The first laugh only came after three sentences."
+    },
+    {
+      "id": "g_humor_ironie",
+      "de": "die Ironie",
+      "en": "irony",
+      "pos": "noun",
+      "example_de": "Die Ironie in seiner Stimme war nicht zu überhören.",
+      "example_en": "The irony in his voice was unmistakable."
+    },
+    {
+      "id": "g_humor_ironisch",
+      "de": "ironisch",
+      "en": "ironic",
+      "pos": "adjective",
+      "example_de": "Sie sagte ironisch: „Natürlich habe ich Zeit.“",
+      "example_en": "She said ironically: “Of course I have time.”"
+    },
+    {
+      "id": "g_humor_sarkasmus",
+      "de": "der Sarkasmus",
+      "en": "sarcasm",
+      "pos": "noun",
+      "example_de": "Sein Sarkasmus verletzt mehr, als er denkt.",
+      "example_en": "His sarcasm hurts more than he thinks."
+    },
+    {
+      "id": "g_humor_sarkastisch",
+      "de": "sarkastisch",
+      "en": "sarcastic",
+      "pos": "adjective",
+      "example_de": "Seine sarkastische Antwort brachte niemanden zum Lachen.",
+      "example_en": "His sarcastic answer made nobody laugh."
+    },
+    {
+      "id": "g_humor_satire",
+      "de": "die Satire",
+      "en": "satire",
+      "pos": "noun",
+      "example_de": "Die Satire überzeichnet die Politik, um sie zu kritisieren.",
+      "example_en": "Satire exaggerates politics in order to criticise it."
+    },
+    {
+      "id": "g_humor_satirisch",
+      "de": "satirisch",
+      "en": "satirical",
+      "pos": "adjective",
+      "example_de": "Der satirische Text wurde zuerst ernst genommen.",
+      "example_en": "The satirical text was taken seriously at first."
+    },
+    {
+      "id": "g_humor_uebertreibung",
+      "de": "die Übertreibung",
+      "en": "exaggeration",
+      "pos": "noun",
+      "example_de": "Die Übertreibung ist ein Grundwerkzeug der Komik.",
+      "example_en": "Exaggeration is a basic tool of comedy."
+    },
+    {
+      "id": "g_humor_untertreibung",
+      "de": "die Untertreibung",
+      "en": "understatement",
+      "pos": "noun",
+      "example_de": "„Ein bisschen windig“ bei einem Sturm ist eine Untertreibung.",
+      "example_en": "“A bit windy” in a storm is an understatement."
+    },
+    {
+      "id": "g_humor_anspielung",
+      "de": "die Anspielung",
+      "en": "allusion",
+      "pos": "noun",
+      "example_de": "Die Anspielung auf den letzten Streit verstand jeder im Saal.",
+      "example_en": "Everyone in the room understood the allusion to the last quarrel."
+    },
+    {
+      "id": "g_humor_zweideutigkeit",
+      "de": "die Zweideutigkeit",
+      "en": "ambiguity / double meaning",
+      "pos": "noun",
+      "example_de": "Die Zweideutigkeit des Satzes ist genau der Witz.",
+      "example_en": "The double meaning of the sentence is exactly the joke."
+    },
+    {
+      "id": "g_humor_missverstaendnis",
+      "de": "das Missverständnis",
+      "en": "misunderstanding",
+      "pos": "noun",
+      "example_de": "Ein Missverständnis ist der Kern vieler Situationskomödien.",
+      "example_en": "A misunderstanding is the core of many sitcoms."
+    },
+    {
+      "id": "g_humor_kalauer",
+      "de": "der Kalauer",
+      "en": "groaner / cheap pun",
+      "pos": "noun",
+      "example_de": "Der Kalauer war so flach, dass alle stöhnten.",
+      "example_en": "The groaner was so flat that everyone groaned."
+    },
+    {
+      "id": "g_humor_timing",
+      "de": "das Timing",
+      "en": "timing",
+      "pos": "noun",
+      "example_de": "Beim Erzählen eines Witzes ist Timing alles.",
+      "example_en": "When telling a joke, timing is everything."
+    },
+    {
+      "id": "g_humor_pause",
+      "de": "die Pause",
+      "en": "pause",
+      "pos": "noun",
+      "example_de": "Die Pause vor der Pointe entscheidet über den Lacher.",
+      "example_en": "The pause before the punchline decides whether there is a laugh."
+    },
+    {
+      "id": "g_humor_ueberraschung",
+      "de": "die Überraschung",
+      "en": "surprise",
+      "pos": "noun",
+      "example_de": "Die Überraschung ist das Herz jeder Pointe.",
+      "example_en": "Surprise is the heart of every punchline."
+    },
+    {
+      "id": "g_humor_erwartung",
+      "de": "die Erwartung",
+      "en": "expectation",
+      "pos": "noun",
+      "example_de": "Der Witz enttäuscht die Erwartung auf lustige Weise.",
+      "example_en": "The joke disappoints expectation in a funny way."
+    },
+    {
+      "id": "g_humor_inkongruenz",
+      "de": "die Inkongruenz",
+      "en": "incongruity",
+      "pos": "noun",
+      "example_de": "Die Inkongruenz zwischen Anspruch und Wirklichkeit erzeugt Komik.",
+      "example_en": "The incongruity between claim and reality produces comedy."
+    },
+    {
+      "id": "g_humor_tabubruch",
+      "de": "der Tabubruch",
+      "en": "taboo break",
+      "pos": "noun",
+      "example_de": "Nicht jeder Tabubruch ist ein guter Witz.",
+      "example_en": "Not every taboo break is a good joke."
+    },
+    {
+      "id": "g_humor_tabu",
+      "de": "tabu",
+      "en": "taboo",
+      "pos": "adjective",
+      "example_de": "Über manche Themen macht man keine Witze – sie sind tabu.",
+      "example_en": "One does not joke about some topics – they are taboo."
+    },
+    {
+      "id": "g_humor_galgenhumor",
+      "de": "der Galgenhumor",
+      "en": "gallows humour",
+      "pos": "noun",
+      "example_de": "Im Krankenhaus half den Pflegern oft nur Galgenhumor.",
+      "example_en": "In the hospital often only gallows humour helped the nurses."
+    },
+    {
+      "id": "g_humor_situationskomik",
+      "de": "die Situationskomik",
+      "en": "situational comedy",
+      "pos": "noun",
+      "example_de": "Die Situationskomik entstand, weil zwei Gäste denselben Mantel trugen.",
+      "example_en": "The situational comedy arose because two guests wore the same coat."
+    },
+    {
+      "id": "g_humor_selbstironie",
+      "de": "die Selbstironie",
+      "en": "self-deprecating humour",
+      "pos": "noun",
+      "example_de": "Seine Selbstironie macht ihn sympathisch.",
+      "example_en": "His self-deprecating humour makes him likeable."
+    },
+    {
+      "id": "g_humor_selbstironisch",
+      "de": "selbstironisch",
+      "en": "self-deprecating",
+      "pos": "adjective",
+      "example_de": "Sie erzählte selbstironisch von ihrem ersten misslungenen Auftritt.",
+      "example_en": "She told self-deprecatingly about her first failed performance."
+    },
+    {
+      "id": "g_humor_publikum",
+      "de": "das Publikum",
+      "en": "audience",
+      "pos": "noun",
+      "example_de": "Das Publikum lachte an der Stelle, an der es sollte.",
+      "example_en": "The audience laughed at the point where it should."
+    },
+    {
+      "id": "g_humor_reaktion",
+      "de": "die Reaktion",
+      "en": "reaction",
+      "pos": "noun",
+      "example_de": "Die Reaktion kam erst mit zwei Sekunden Verspätung.",
+      "example_en": "The reaction only came two seconds late."
+    },
+    {
+      "id": "g_humor_applaus",
+      "de": "der Applaus",
+      "en": "applause",
+      "pos": "noun",
+      "example_de": "Nach der Pointe gab es Applaus und Gelächter.",
+      "example_en": "After the punchline there was applause and laughter."
+    },
+    {
+      "id": "g_humor_geschmack",
+      "de": "der Geschmack",
+      "en": "taste",
+      "pos": "noun",
+      "example_de": "Über Geschmack lässt sich beim Humor streiten.",
+      "example_en": "Taste in humour is a matter of dispute."
+    },
+    {
+      "id": "g_humor_grenze",
+      "de": "die Grenze",
+      "en": "boundary / limit",
+      "pos": "noun",
+      "example_de": "Die Grenze des Humors liegt dort, wo Menschen verletzt werden.",
+      "example_en": "The boundary of humour lies where people are hurt."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1320,
+    "version": 1
+  }
+}

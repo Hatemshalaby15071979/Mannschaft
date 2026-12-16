@@ -160,21 +160,24 @@ def test_item_ids_are_unique_and_stable(tmp_path):
 
 
 def test_real_corpus_matches_the_measured_figures():
+    """Pins the real measured figures. Update when seed/corpus content changes."""
     items = build_corpus_items(CLIPS, DICTIONARY)
     bands = word_bands()
-    assert len(items) == 126
-    assert len({item["back"].lower() for item in items}) == 35
-    assert len({item["item_id"] for item in items}) == 126
+    assert len(items) == 226
+    assert len({item["back"].lower() for item in items}) == 63
+    assert len({item["item_id"] for item in items}) == 226
     assert Counter(bands[item["back"].lower()] for item in items) == {
-        "A1": 25,
-        "A2": 50,
-        "B1": 48,
+        "A1": 62,
+        "A2": 76,
+        "B1": 82,
+        "B2": 3,
         "C2": 3,
     }
     assert Counter(item["level"] for item in items) == {
-        "A1": 22,
-        "A2": 41,
-        "B1": 60,
+        "A1": 57,
+        "A2": 67,
+        "B1": 96,
+        "B2": 3,
         "C2": 3,
     }
     assert all("___" in item["front"] and "\n" in item["front"] for item in items)

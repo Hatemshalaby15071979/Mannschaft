@@ -1,0 +1,920 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A2-04",
+  "level": "A2",
+  "title": {
+    "de": "Wohnung suchen",
+    "en": "Looking for an apartment"
+  },
+  "minutes": 15,
+  "scene": {
+    "setting_de": "Anna sucht eine neue Wohnung. Sie liest Wohnungsanzeigen, telefoniert mit einem Makler und besichtigt die Wohnung.",
+    "setting_en": "Anna is looking for a new apartment. She reads apartment listings, calls an agent, and views the apartment.",
+    "register": "mixed",
+    "can_do_de": "Ich kann nach einer Wohnung suchen, Anzeigen verstehen, einen Termin für eine Besichtigung machen und einfache Fragen stellen.",
+    "can_do_en": "I can look for an apartment, understand listings, make a viewing appointment, and ask simple questions.",
+    "situation_tags": [
+      "apartment",
+      "housing",
+      "viewing",
+      "phone"
+    ],
+    "grammar_focus": [
+      "dativ-akkusativ",
+      "praesens-perfekt",
+      "trennbare-verben",
+      "modalverben",
+      "angabe-worte"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "makler",
+      "voice": "de_older_m",
+      "lang": "de"
+    },
+    {
+      "role": "mieter",
+      "voice": "de_older_f",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna sucht eine neue Wohnung. Sie liest eine Anzeige online.",
+      "pause_after_ms": 800,
+      "translation": "Anna is looking for a new apartment. She reads an online listing."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Zwei Zimmer, 45 Quadratmeter, Miete 850 Euro kalt.",
+      "pause_after_ms": 700,
+      "translation": "Two rooms, 45 square meters, rent 850 euros cold.",
+      "gloss": [
+        "g_zimmer",
+        "g_quadratmeter",
+        "g_kalt"
+      ]
+    },
+    {
+      "id": "s003",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Zwei Zimmer, 45 Quadratmeter.",
+      "pause_after_ms": 1200,
+      "translation": "Two rooms, 45 square meters.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s004",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Kalt bedeutet: ohne Nebenkosten. Warm bedeutet: mit Heizung und Warmwasser.",
+      "pause_after_ms": 800,
+      "translation": "Cold means: without service charges. Warm means: with heating and hot water.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s005",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich rufe den Makler an.",
+      "pause_after_ms": 600,
+      "translation": "I'll call the agent.",
+      "gloss": [
+        "g_makler",
+        "g_anrufen"
+      ]
+    },
+    {
+      "id": "s006",
+      "type": "line",
+      "speaker": "makler",
+      "text": "Guten Tag, Vermietung Schmidt. Wie kann ich helfen?",
+      "pause_after_ms": 700,
+      "translation": "Good day, Schmidt Rentals. How can I help?",
+      "gloss": [
+        "g_vermietung"
+      ]
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Guten Tag. Ich habe Ihre Anzeige gelesen. Ich bin interessiert.",
+      "pause_after_ms": 800,
+      "translation": "Good day. I read your listing. I am interested.",
+      "gloss": [
+        "g_interessiert"
+      ]
+    },
+    {
+      "id": "s008",
+      "type": "line",
+      "speaker": "makler",
+      "text": "Sehr gut. Die Wohnung hat zwei Zimmer und eine Küche.",
+      "pause_after_ms": 800,
+      "translation": "Very good. The apartment has two rooms and a kitchen."
+    },
+    {
+      "id": "s009",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gibt es ein Bad?",
+      "pause_after_ms": 500,
+      "translation": "Is there a bathroom?"
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "makler",
+      "text": "Ja, das Bad ist mit einer Dusche ausgestattet.",
+      "pause_after_ms": 800,
+      "translation": "Yes, the bathroom is equipped with a shower.",
+      "gloss": [
+        "g_dusche",
+        "g_ausgestattet"
+      ]
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ist ein Balkon dabei?",
+      "pause_after_ms": 600,
+      "translation": "Is a balcony included?",
+      "gloss": [
+        "g_balkon",
+        "g_dabei"
+      ]
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "makler",
+      "text": "Ja, es gibt einen kleinen Balkon in den Garten.",
+      "pause_after_ms": 800,
+      "translation": "Yes, there is a small balcony facing the garden."
+    },
+    {
+      "id": "s013",
+      "type": "echo",
+      "speaker": "makler",
+      "text": "einen kleinen Balkon in den Garten",
+      "pause_after_ms": 1200,
+      "translation": "a small balcony facing the garden",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s014",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Extras hat die Wohnung? Nennen Sie zwei.",
+      "pause_after_ms": 400,
+      "translation": "Which extras does the apartment have? Name two.",
+      "answers": [
+        "Bad und Balkon",
+        "Küche und Balkon",
+        "Dusche und Balkon",
+        "Bad und Küche"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wann kann ich die Wohnung besichtigen?",
+      "pause_after_ms": 700,
+      "translation": "When can I view the apartment?",
+      "gloss": [
+        "g_besichtigen"
+      ]
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "makler",
+      "text": "Wie wäre es am Samstag um 10 Uhr?",
+      "pause_after_ms": 700,
+      "translation": "How about Saturday at 10 o'clock?"
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das passt. Ich komme gern um 10 Uhr.",
+      "pause_after_ms": 700,
+      "translation": "That works. I'll gladly come at 10 o'clock."
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "makler",
+      "text": "Perfekt. Die Adresse ist in der Lindenstraße 12.",
+      "pause_after_ms": 700,
+      "translation": "Perfect. The address is Lindenstraße 12.",
+      "gloss": [
+        "g_adresse",
+        "g_lindenstrasse"
+      ]
+    },
+    {
+      "id": "s019",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Lindenstraße 12, am Samstag um 10 Uhr.",
+      "pause_after_ms": 1200,
+      "translation": "Lindenstraße 12, on Saturday at 10 o'clock.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s020",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wann und wo findet die Besichtigung statt?",
+      "pause_after_ms": 400,
+      "translation": "When and where does the viewing take place?",
+      "answers": [
+        "Samstag um 10 Uhr in der Lindenstraße 12",
+        "Samstag, Lindenstraße 12",
+        "10 Uhr"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s021",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Samstag: Anna trifft den Makler vor der Wohnung.",
+      "pause_after_ms": 700,
+      "translation": "Saturday: Anna meets the agent in front of the apartment."
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "makler",
+      "text": "Schön, dass Sie da sind. Kommen Sie rein.",
+      "pause_after_ms": 600,
+      "translation": "Nice that you're here. Come in."
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke. Die Wohnung wirkt sehr hell.",
+      "pause_after_ms": 700,
+      "translation": "Thanks. The apartment feels very bright."
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "makler",
+      "text": "Ja, das Wohnzimmer hat viel Tageslicht.",
+      "pause_after_ms": 800,
+      "translation": "Yes, the living room has lots of daylight.",
+      "gloss": [
+        "g_tageslicht"
+      ]
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und hier ist das Schlafzimmer?",
+      "pause_after_ms": 600,
+      "translation": "And this is the bedroom?"
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "makler",
+      "text": "Genau. Das Schlafzimmer ist etwas kleiner.",
+      "pause_after_ms": 700,
+      "translation": "Exactly. The bedroom is a little smaller."
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ist die Miete von 850 Euro kalt zutreffend?",
+      "pause_after_ms": 800,
+      "translation": "Is the cold rent of 850 euros correct?",
+      "gloss": [
+        "g_zutreffend"
+      ]
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "makler",
+      "text": "Nein, die Kaltmiete beträgt 800 Euro. Die Nebenkosten sind ca. 150 Euro.",
+      "pause_after_ms": 900,
+      "translation": "No, the cold rent is 800 euros. The service charges are about 150 euros.",
+      "gloss": [
+        "g_kaltmiete",
+        "g_nebenkosten",
+        "g_betragen"
+      ]
+    },
+    {
+      "id": "s029",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie hoch ist die Kaltmiete?",
+      "pause_after_ms": 400,
+      "translation": "How high is the cold rent?",
+      "answers": [
+        "800 Euro",
+        "800"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie hoch sind die Nebenkosten pro Monat?",
+      "pause_after_ms": 800,
+      "translation": "How high are the service charges per month?"
+    },
+    {
+      "id": "s031",
+      "type": "line",
+      "speaker": "makler",
+      "text": "Ungefähr 150 Euro, inklusive Heizung und Warmwasser.",
+      "pause_after_ms": 800,
+      "translation": "About 150 euros, including heating and hot water."
+    },
+    {
+      "id": "s032",
+      "type": "echo",
+      "speaker": "makler",
+      "text": "150 Euro, inklusive Heizung und Warmwasser.",
+      "pause_after_ms": 1200,
+      "translation": "150 euros, including heating and hot water.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s033",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Man rechteun: Kaltmiete + Nebenkosten = Warmmiete. 800 + 150 = 950 Euro.",
+      "pause_after_ms": 800,
+      "translation": "You calculate: cold rent + service charges = warm rent. 800 + 150 = 950 euros.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was gibt es außer dem Balkon noch?",
+      "pause_after_ms": 700,
+      "translation": "What else is there besides the balcony?"
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "makler",
+      "text": "Es gibt ein Kellerabteil und einen Stellplatz.",
+      "pause_after_ms": 800,
+      "translation": "There is a basement storage unit and a parking space.",
+      "gloss": [
+        "g_kellerabteil",
+        "g_stellplatz"
+      ]
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Können Sie mir den Keller zeigen?",
+      "pause_after_ms": 600,
+      "translation": "Can you show me the basement?"
+    },
+    {
+      "id": "s037",
+      "type": "line",
+      "speaker": "makler",
+      "text": "Ja, natürlich. Folgen Sie mir.",
+      "pause_after_ms": 600,
+      "translation": "Yes, of course. Follow me."
+    },
+    {
+      "id": "s038",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna und der Makler gehen in den Keller.",
+      "pause_after_ms": 700,
+      "translation": "Anna and the agent go down to the basement."
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das Kellerabteil ist klein, aber okay.",
+      "pause_after_ms": 700,
+      "translation": "The basement storage unit is small but okay."
+    },
+    {
+      "id": "s040",
+      "type": "line",
+      "speaker": "makler",
+      "text": "Es hat 4 Quadratmeter.",
+      "pause_after_ms": 600,
+      "translation": "It is 4 square meters."
+    },
+    {
+      "id": "s041",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie groß ist das Kellerabteil?",
+      "pause_after_ms": 400,
+      "translation": "How big is the basement storage unit?",
+      "answers": [
+        "4 Quadratmeter",
+        "4"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s042",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gibt es einen Aufzug im Haus?",
+      "pause_after_ms": 600,
+      "translation": "Is there an elevator in the building?",
+      "gloss": [
+        "g_aufzug"
+      ]
+    },
+    {
+      "id": "s043",
+      "type": "line",
+      "speaker": "makler",
+      "text": "Nein, das Haus hat drei Etagen.",
+      "pause_after_ms": 700,
+      "translation": "No, the building has three floors."
+    },
+    {
+      "id": "s044",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist für mich okay.",
+      "pause_after_ms": 500,
+      "translation": "That's okay for me."
+    },
+    {
+      "id": "s045",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Darf ich den Vermieter sprechen?",
+      "pause_after_ms": 700,
+      "translation": "May I speak with the landlord?",
+      "gloss": [
+        "g_vermieter"
+      ]
+    },
+    {
+      "id": "s046",
+      "type": "line",
+      "speaker": "makler",
+      "text": "Ja, hier ist Herr Müller.",
+      "pause_after_ms": 600,
+      "translation": "Yes, here is Mr. Müller."
+    },
+    {
+      "id": "s047",
+      "type": "line",
+      "speaker": "mieter",
+      "text": "Frau Nowak? Ich habe gehört, dass Sie interessiert sind.",
+      "pause_after_ms": 700,
+      "translation": "Mrs. Nowak? I've heard you are interested."
+    },
+    {
+      "id": "s048",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja. Wie viele Monate ist die Mindestmietzeit?",
+      "pause_after_ms": 800,
+      "translation": "Yes. How many months is the minimum lease term?",
+      "gloss": [
+        "g_mindestmietzeit"
+      ]
+    },
+    {
+      "id": "s049",
+      "type": "line",
+      "speaker": "mieter",
+      "text": "Die Mindestmietzeit beträgt ein Jahr.",
+      "pause_after_ms": 700,
+      "translation": "The minimum lease term is one year."
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Muss ich eine Kaution zahlen?",
+      "pause_after_ms": 600,
+      "translation": "Do I have to pay a deposit?",
+      "gloss": [
+        "g_kaution"
+      ]
+    },
+    {
+      "id": "s051",
+      "type": "line",
+      "speaker": "mieter",
+      "text": "Ja, zwei Monatsmieten als Kaution.",
+      "pause_after_ms": 700,
+      "translation": "Yes, two months' rent as deposit."
+    },
+    {
+      "id": "s052",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie hoch ist die Kaution?",
+      "pause_after_ms": 400,
+      "translation": "How high is the deposit?",
+      "answers": [
+        "zwei Monatsmieten",
+        "2 Monatsmieten"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s053",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Darf ich ein Haustier halten?",
+      "pause_after_ms": 600,
+      "translation": "Am I allowed to keep a pet?",
+      "gloss": [
+        "g_haustier"
+      ]
+    },
+    {
+      "id": "s054",
+      "type": "line",
+      "speaker": "mieter",
+      "text": "Ja, ein kleines Haustier ist erlaubt.",
+      "pause_after_ms": 700,
+      "translation": "Yes, a small pet is allowed.",
+      "gloss": [
+        "g_erlaubt"
+      ]
+    },
+    {
+      "id": "s055",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke. Ich überlege noch bis morgen Abend.",
+      "pause_after_ms": 800,
+      "translation": "Thanks. I'll think about it until tomorrow evening."
+    },
+    {
+      "id": "s056",
+      "type": "line",
+      "speaker": "mieter",
+      "text": "Klar. Geben Sie mir Bescheid.",
+      "pause_after_ms": 500,
+      "translation": "Sure. Let me know."
+    },
+    {
+      "id": "s057",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna ist jetzt in der Wohnung. Sie notiert alle Preise.",
+      "pause_after_ms": 700,
+      "translation": "Anna is now in the apartment. She writes down all the prices."
+    },
+    {
+      "id": "s058",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kaltmiete 800, Nebenkosten 150, Kaution zwei Monatsmieten.",
+      "pause_after_ms": 800,
+      "translation": "Cold rent 800, service charges 150, deposit two months' rent."
+    },
+    {
+      "id": "s059",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Kaltmiete 800, Nebenkosten 150.",
+      "pause_after_ms": 1200,
+      "translation": "Cold rent 800, service charges 150.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s060",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wie hoch sind die Nebenkosten?",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: How high are the service charges?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s061",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich muss zwei Monatsmieten als Kaution zahlen.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I have to pay two months' rent as deposit.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s062",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Mindestmietzeit beträgt ein Jahr.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: The minimum lease term is one year.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s063",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Do I have to pay a deposit?",
+      "pause_after_ms": 400,
+      "translation": "Say: Do I have to pay a deposit?",
+      "answers": [
+        "Muss ich eine Kaution zahlen"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s064",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bedeutet kalt?",
+      "pause_after_ms": 400,
+      "translation": "What does kalt mean?",
+      "answers": [
+        "ohne Nebenkosten",
+        "without service charges"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s065",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie nach einer Wohnung suchen und wichtige Fragen stellen.",
+      "pause_after_ms": 800,
+      "translation": "Well done. Now you can look for an apartment and ask important questions."
+    },
+    {
+      "id": "s066",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Wohnungsanzeigen verstehen, Besichtigungstermine machen und Mietfragen klären. Bis zum nächsten Mal!",
+      "pause_after_ms": 900,
+      "translation": "Today we learned: understanding apartment listings, making viewing appointments, and clarifying rent questions. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_zimmer",
+      "de": "das Zimmer",
+      "en": "room",
+      "pos": "noun",
+      "example_de": "Zwei Zimmer",
+      "example_en": "Two rooms"
+    },
+    {
+      "id": "g_quadratmeter",
+      "de": "Quadratmeter",
+      "en": "square meters",
+      "pos": "noun",
+      "example_de": "45 Quadratmeter",
+      "example_en": "45 square meters"
+    },
+    {
+      "id": "g_kalt",
+      "de": "kalt",
+      "en": "cold (rent without service charges)",
+      "pos": "adjective",
+      "example_de": "Miete 850 Euro kalt",
+      "example_en": "rent 850 euros cold"
+    },
+    {
+      "id": "g_makler",
+      "de": "der Makler",
+      "en": "real estate agent",
+      "pos": "noun",
+      "example_de": "Ich rufe den Makler an.",
+      "example_en": "I'll call the agent."
+    },
+    {
+      "id": "g_anrufen",
+      "de": "anrufen",
+      "en": "to call",
+      "pos": "verb",
+      "example_de": "Ich rufe den Makler an.",
+      "example_en": "I'll call the agent."
+    },
+    {
+      "id": "g_vermietung",
+      "de": "die Vermietung",
+      "en": "lettings/rentals",
+      "pos": "noun",
+      "example_de": "Vermietung Schmidt",
+      "example_en": "Schmidt Rentals"
+    },
+    {
+      "id": "g_interessiert",
+      "de": "interessiert",
+      "en": "interested",
+      "pos": "adjective",
+      "example_de": "Ich bin interessiert.",
+      "example_en": "I am interested."
+    },
+    {
+      "id": "g_dusche",
+      "de": "die Dusche",
+      "en": "shower",
+      "pos": "noun",
+      "example_de": "das Bad ist mit einer Dusche ausgestattet",
+      "example_en": "the bathroom is equipped with a shower"
+    },
+    {
+      "id": "g_ausgestattet",
+      "de": "ausgestattet sein",
+      "en": "to be equipped",
+      "pos": "verb",
+      "example_de": "mit einer Dusche ausgestattet",
+      "example_en": "equipped with a shower"
+    },
+    {
+      "id": "g_balkon",
+      "de": "der Balkon",
+      "en": "balcony",
+      "pos": "noun",
+      "example_de": "Ist ein Balkon dabei?",
+      "example_en": "Is a balcony included?"
+    },
+    {
+      "id": "g_dabei",
+      "de": "dabei",
+      "en": "included",
+      "pos": "adverb",
+      "example_de": "Ist ein Balkon dabei?",
+      "example_en": "Is a balcony included?"
+    },
+    {
+      "id": "g_besichtigen",
+      "de": "besichtigen",
+      "en": "to view (apartment)",
+      "pos": "verb",
+      "example_de": "Wann kann ich die Wohnung besichtigen?",
+      "example_en": "When can I view the apartment?"
+    },
+    {
+      "id": "g_adresse",
+      "de": "die Adresse",
+      "en": "address",
+      "pos": "noun",
+      "example_de": "Die Adresse ist in der Lindenstraße 12.",
+      "example_en": "The address is Lindenstraße 12."
+    },
+    {
+      "id": "g_lindenstrasse",
+      "de": "Lindenstraße",
+      "en": "Lindenstraße (street name)",
+      "pos": "name",
+      "example_de": "in der Lindenstraße 12",
+      "example_en": "at Lindenstraße 12"
+    },
+    {
+      "id": "g_tageslicht",
+      "de": "Tageslicht",
+      "en": "daylight",
+      "pos": "noun",
+      "example_de": "Das Wohnzimmer hat viel Tageslicht.",
+      "example_en": "The living room has lots of daylight."
+    },
+    {
+      "id": "g_zutreffend",
+      "de": "zutreffend",
+      "en": "correct/accurate",
+      "pos": "adjective",
+      "example_de": "Ist die Miete von 850 Euro kalt zutreffend?",
+      "example_en": "Is the cold rent of 850 euros correct?"
+    },
+    {
+      "id": "g_kaltmiete",
+      "de": "die Kaltmiete",
+      "en": "cold rent",
+      "pos": "noun",
+      "example_de": "Die Kaltmiete beträgt 800 Euro.",
+      "example_en": "The cold rent is 800 euros."
+    },
+    {
+      "id": "g_nebenkosten",
+      "de": "die Nebenkosten",
+      "en": "service charges",
+      "pos": "noun",
+      "example_de": "Die Nebenkosten sind ca. 150 Euro.",
+      "example_en": "The service charges are about 150 euros."
+    },
+    {
+      "id": "g_betragen",
+      "de": "betragen",
+      "en": "to amount to",
+      "pos": "verb",
+      "example_de": "Die Nebenkosten betragen 150 Euro.",
+      "example_en": "The service charges amount to 150 euros."
+    },
+    {
+      "id": "g_kellerabteil",
+      "de": "das Kellerabteil",
+      "en": "basement storage unit",
+      "pos": "noun",
+      "example_de": "ein Kellerabteil",
+      "example_en": "a basement storage unit"
+    },
+    {
+      "id": "g_stellplatz",
+      "de": "der Stellplatz",
+      "en": "parking space",
+      "pos": "noun",
+      "example_de": "einen Stellplatz",
+      "example_en": "a parking space"
+    },
+    {
+      "id": "g_aufzug",
+      "de": "der Aufzug",
+      "en": "elevator",
+      "pos": "noun",
+      "example_de": "Gibt es einen Aufzug im Haus?",
+      "example_en": "Is there an elevator in the building?"
+    },
+    {
+      "id": "g_vermieter",
+      "de": "der Vermieter",
+      "en": "landlord",
+      "pos": "noun",
+      "example_de": "Darf ich den Vermieter sprechen?",
+      "example_en": "May I speak with the landlord?"
+    },
+    {
+      "id": "g_mindestmietzeit",
+      "de": "die Mindestmietzeit",
+      "en": "minimum lease term",
+      "pos": "noun",
+      "example_de": "Wie viele Monate ist die Mindestmietzeit?",
+      "example_en": "How many months is the minimum lease term?"
+    },
+    {
+      "id": "g_kaution",
+      "de": "die Kaution",
+      "en": "deposit",
+      "pos": "noun",
+      "example_de": "Muss ich eine Kaution zahlen?",
+      "example_en": "Do I have to pay a deposit?"
+    },
+    {
+      "id": "g_haustier",
+      "de": "das Haustier",
+      "en": "pet",
+      "pos": "noun",
+      "example_de": "Darf ich ein Haustier halten?",
+      "example_en": "Am I allowed to keep a pet?"
+    },
+    {
+      "id": "g_erlaubt",
+      "de": "erlaubt",
+      "en": "allowed",
+      "pos": "adjective",
+      "example_de": "ein kleines Haustier ist erlaubt",
+      "example_en": "a small pet is allowed"
+    }
+  ]
+}

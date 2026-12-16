@@ -10,8 +10,9 @@ telemetry.
 
 | Version | Supported |
 | ------- | --------- |
-| 6.0.1   | Yes — the current release. |
-| 6.0.0   | Superseded by 6.0.1; no separate fixes. |
+| 6.2.0   | Yes — the current release (the 72-lesson library). |
+| 6.0.1   | Superseded by 6.2.0; no separate fixes. |
+| 6.0.0   | Superseded by 6.2.0; no separate fixes. |
 
 ## Design commitments that are security-relevant
 

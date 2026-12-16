@@ -1,0 +1,1853 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C2-08",
+  "level": "C2",
+  "title": {
+    "de": "Redekunst und Persuasion",
+    "en": "Oratory and persuasion"
+  },
+  "minutes": 22,
+  "scene": {
+    "setting_de": "Bonn, das Büro einer Bürgerinitiative vor einer öffentlichen Anhörung. Dr. Julia Brandt leitet die Initiative „Stadtgrün“, Karim El-Sayed schreibt die Reden, Nina Hartmann ist Freiwillige und soll erstmals öffentlich sprechen. Der skeptische Bürger Herr Albers hat sich angekündigt, um die Argumente zu prüfen. Geplant ist, einen Parkplatz in einen Stadtpark umzuwandeln.",
+    "setting_en": "Bonn, the office of a citizens' initiative ahead of a public hearing. Dr Julia Brandt leads the initiative “Stadtgrün”, Karim El-Sayed writes the speeches, Nina Hartmann is a volunteer who is to speak publicly for the first time. The sceptical citizen Mr Albers has announced himself to test the arguments. The plan is to turn a car park into a public park.",
+    "register": "rhetorical-strategic",
+    "can_do_de": "Ich kann eine Rede nach Aufbau, Botschaft und Zielgruppe planen, Argumente mit Belegen stützen, Anekdoten und Storytelling einsetzen, Gegenargumente fair entkräften und Fehlschlüsse erkennen.",
+    "can_do_en": "I can plan a speech according to structure, message and target group, support arguments with evidence, use anecdotes and storytelling, fairly rebut counterarguments and recognise fallacies.",
+    "situation_tags": [
+      "rhetoric",
+      "persuasion",
+      "debate",
+      "campaign"
+    ],
+    "grammar_focus": [
+      "konnektoren",
+      "konjunktiv-zwei",
+      "passiv",
+      "nominalisierung"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "julia",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "karim",
+      "voice": "de_older_m",
+      "lang": "de"
+    },
+    {
+      "role": "nina",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "albers",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Bonn, ein helles Büro mit Blick auf den Rhein. Auf einem Flipchart stehen drei Begriffe: Botschaft, Beleg, Publikum. Dr. Julia Brandt begrüßt die Freiwillige Nina, den Redenschreiber Karim und den Bürger Herrn Albers, der die Argumente prüfen will.",
+      "translation": "Bonn, a bright office overlooking the Rhine. On a flipchart stand three terms: message, evidence, audience. Dr Julia Brandt welcomes the volunteer Nina, the speechwriter Karim and the citizen Mr Albers, who wants to test the arguments.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_pers_botschaft",
+        "g_pers_beleg",
+        "g_pers_zuhoererschaft"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "julia",
+      "text": "Willkommen in der letzten Vorbereitung für die Anhörung. Nina wird für uns sprechen. Unser Ziel ist nicht, Menschen zu manipulieren, sondern sie zu überzeugen – mit Gründen und mit Glaubwürdigkeit.",
+      "translation": "Welcome to the final preparation for the hearing. Nina will speak for us. Our goal is not to manipulate people but to convince them – with reasons and with credibility.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pers_ueberzeugen",
+        "g_pers_glaubwuerdigkeit"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "albers",
+      "text": "Das sagen alle Kampagnen. Ich habe mir die Zahlen der Stadt angesehen und frage mich, ob ein Park wirklich wichtiger ist als Parkplätze für Pendler. Ich bin gespannt, ob Sie darauf eingehen.",
+      "translation": "All campaigns say that. I have looked at the city's figures and I wonder whether a park is really more important than parking spaces for commuters. I am curious whether you will address that.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_pers_skepsis"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "karim",
+      "text": "Sehr gut, Herr Albers – genau so ein Gegenargument brauchen wir. Eine Rede, die nur Zustimmung erwartet, überzeugt niemanden. Wir müssen die Einwände kennen und entkräften – ohne sie lächerlich zu machen.",
+      "translation": "Very good, Mr Albers – that is exactly the kind of counterargument we need. A speech that expects only agreement convinces nobody. We must know the objections and rebut them – without ridiculing them.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_pers_gegenargument",
+        "g_pers_entkraeften"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "nina",
+      "text": "Ich bin ehrlich gesagt nervös. Ich will überzeugend sein, aber ich habe Angst, dass ich wie eine Politikerin klinge, die nur Phrasen sagt.",
+      "translation": "Honestly I am nervous. I want to be persuasive, but I am afraid of sounding like a politician who only says empty phrases.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pers_persuasiv",
+        "g_pers_redekunst"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "julia",
+      "text": "Ihre Sorge ist berechtigt. Redekunst heißt nicht, schöner zu sprechen als man denkt. Redekunst heißt, klarer zu machen, was man zu sagen hat. Und Sie haben einen Vorteil: Sie sind keine Berufsrednerin.",
+      "translation": "Your concern is justified. Oratory does not mean speaking more beautifully than one thinks. Oratory means making clearer what one has to say. And you have an advantage: you are not a professional speaker.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_pers_redekunst",
+        "g_pers_ueberzeugungskraft"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "karim",
+      "text": "Bevor wir formulieren, fragen wir: Wer ist die Zielgruppe? Wer sitzt im Saal? Eltern, Geschäftsleute, Pendler, ältere Menschen, die Presse. Jede Gruppe hat andere Sorgen.",
+      "translation": "Before we formulate, we ask: who is the target group? Who sits in the room? Parents, businesspeople, commuters, older people, the press. Each group has different concerns.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_pers_zielgruppe"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "julia",
+      "text": "Und alle sollen am Ende verstehen, was wir wollen. Deshalb brauchen wir eine Kernaussage, die in einem Satz passt: Mehr Grün für alle, ohne dass die Innenstadt ihre Erreichbarkeit verliert.",
+      "translation": "And everyone should understand at the end what we want. That is why we need a key message that fits in one sentence: more green for everyone, without the city centre losing its accessibility.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_pers_kernaussage",
+        "g_pers_botschaft"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "karim",
+      "text": "Ein Satz ist gut, eine Botschaft ist besser. Die Kernaussage muss auch Ihr Schlusssatz sein. Dann erinnert sich die Zuhörerschaft an genau diesen Gedanken.",
+      "translation": "One sentence is good, a message is better. The key message must also be your closing sentence. Then the audience remembers exactly that thought.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pers_botschaft",
+        "g_pers_schluss",
+        "g_pers_zuhoererschaft"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Eine Rede planen: 1. Zielgruppe analysieren (Sorgen, Wissen, Erwartungen). 2. Kernaussage in einem Satz formulieren. 3. Aufbau: Aufhänger – These – drei Argumente mit Belegen – Gegenargumente entkräften – Appell. 4. Schlusssatz = Kernaussage. Persuasion heißt überzeugen mit Gründen, nicht überreden mit Druck.",
+      "translation": "Planning a speech: 1. analyse the target group (concerns, knowledge, expectations). 2. formulate the key message in one sentence. 3. structure: hook – thesis – three arguments with evidence – rebut counterarguments – appeal. 4. closing sentence = key message. Persuasion means convincing with reasons, not pressuring.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_pers_zielgruppe",
+        "g_pers_kernaussage",
+        "g_pers_persuasion"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Schritte der Redevorbereitung nennt Karim?",
+      "translation": "Which three steps of speech preparation does Karim name?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_pers_redekunst"
+      ],
+      "answers": [
+        "Zielgruppe analysieren, Kernaussage in einem Satz formulieren, Schlusssatz = Kernaussage"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s011"
+    },
+    {
+      "type": "echo",
+      "speaker": "julia",
+      "text": "Redekunst heißt, klarer zu machen, was man zu sagen hat.",
+      "translation": "Oratory means making clearer what one has to say.",
+      "pause_after_ms": 2100,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_pers_redekunst"
+      ],
+      "id": "s012"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Karim stellt eine Sanduhr auf den Tisch und zeigt auf den oberen Teil. Er erklärt, Domino-Effekt des Einstiegs, und schreibt zwei mögliche Eröffnungen an die Tafel. Nina soll wählen.",
+      "translation": "Karim puts an hourglass on the table and points to the upper part. He explains the domino effect of the opening and writes two possible openings on the board. Nina is to choose.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_pers_einstieg",
+        "g_pers_aufhaenger"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "karim",
+      "text": "Variante A: „Ich möchte Ihnen heute unser Projekt vorstellen.“ Variante B: „Stellen Sie sich vor, Sie schieben Ihr Kind im Kinderwagen durch eine Straße, die im Sommer 40 Grad heiß ist. Es gibt keinen Schatten.“ Welche weckt Aufmerksamkeit?",
+      "translation": "Version A: “Today I would like to present our project.” Version B: “Imagine pushing your child in a pram along a street that is 40 degrees hot in summer. There is no shade.” Which one attracts attention?",
+      "pause_after_ms": 1200,
+      "gloss": [
+        "g_pers_aufhaenger",
+        "g_pers_einstieg"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "nina",
+      "text": "Natürlich Variante B. Ich sehe das Bild sofort vor mir. Aber ist das nicht ein bisschen emotional? Wir wollen doch sachlich argumentieren.",
+      "translation": "Of course version B. I immediately see the image before me. But isn't that a little emotional? We want to argue factually, after all.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pers_emotion"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "karim",
+      "text": "Der Einstieg darf Bilder wecken. Die Argumente danach müssen sachlich sein. Ein Aufhänger ist die Tür, durch die das Publikum eintritt. Dann erst kommen These und Belege.",
+      "translation": "The opening may awaken images. The arguments afterwards must be factual. A hook is the door through which the audience enters. Only then come thesis and evidence.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pers_aufhaenger",
+        "g_pers_these",
+        "g_pers_beleg"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "julia",
+      "text": "Und dann brauchen wir drei starke Argumente. Kein Faktengewitter. Der Dreiklang bleibt im Gedächtnis: erstens Gesundheit und Kühlung, zweitens Aufenthaltsqualität für Familien, drittens ein sanfter Verkehrsplan für die Innenstadt.",
+      "translation": "And then we need three strong arguments. Not a barrage of facts. The triad stays in memory: first health and cooling, second quality of stay for families, third a gentle traffic plan for the city centre.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_pers_argument",
+        "g_pers_dreiklang"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "nina",
+      "text": "Und für jedes Argument ein Beleg? Eine Statistik oder ein Beispiel?",
+      "translation": "And for each argument evidence? A statistic or an example?",
+      "pause_after_ms": 750,
+      "gloss": [
+        "g_pers_beleg",
+        "g_pers_statistik",
+        "g_pers_beispiel"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "karim",
+      "text": "Am besten beides: zuerst die Zahl, dann das konkrete Beispiel. Die Statistik belegt, das Beispiel erklärt. Menschen erinnern sich länger an Geschichten als an Zahlen.",
+      "translation": "Best of both: first the number, then the concrete example. The statistic proves, the example explains. People remember stories longer than numbers.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pers_statistik",
+        "g_pers_beispiel",
+        "g_pers_geschichte",
+        "g_pers_storytelling"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "nina",
+      "text": "Ich könnte von meiner Nachbarin erzählen. Sie hat zwei kleine Kinder und im Sommer gibt es in ihrer Straße keinen schattigen Platz, wo sie spielen können. Das ist eine Anekdote, die fast jeder versteht.",
+      "translation": "I could tell about my neighbour. She has two small children and in summer there is no shady place in her street where they can play. That is an anecdote almost everyone understands.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_pers_anekdote",
+        "g_pers_storytelling"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "albers",
+      "text": "Das ist sympathisch, aber kein Beweis. Wenn Sie uns nur eine Geschichte erzählen, weiß ich nicht, wie viele Menschen betroffen sind und was der Park kostet.",
+      "translation": "That is likeable, but not a proof. If you only tell us a story, I do not know how many people are affected and what the park costs.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pers_beleg",
+        "g_pers_glaubwuerdigkeit"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "karim",
+      "text": "Das ist genau der Punkt. Die Anekdote wird mit einer Zahl verbunden: „Laut einer Studie fehlen in diesem Viertel 1.800 Quadratmeter öffentliche Grünfläche.“ Dann ist die Geschichte kein Ersatz für den Beleg, sondern seine Veranschaulichung.",
+      "translation": "That is exactly the point. The anecdote is combined with a number: “According to a study, this district lacks 1,800 square metres of public green space.” Then the story is not a substitute for the evidence but its illustration.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_pers_anekdote",
+        "g_pers_beleg",
+        "g_pers_statistik"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "julia",
+      "text": "Und wir müssen eine Schwäche offen nennen: Der Umbau kostet Geld und einige Parkplätze. Wer Nachteile verschweigt, verliert Glaubwürdigkeit. Wer sie ehrlich nennt und eine Lösung anbietet, gewinnt Vertrauen.",
+      "translation": "And we must name one weakness openly: the conversion costs money and some parking spaces. Whoever conceals disadvantages loses credibility. Whoever states them honestly and offers a solution gains trust.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_pers_glaubwuerdigkeit"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Aufbau und Wirkmittel: Überraschender Aufhänger (Frage, Bild, Zahl). These als Kernaussage. Drei Argumente (Dreiklang), jeweils mit Beleg (Statistik, Studie) und Beispiel/Anekdote. Schwächen offen nennen. Steigerung in der Argumentation, Wiederholung der Kernaussage am Schluss. Appell mit konkreter Handlungsaufforderung.",
+      "translation": "Structure and means: surprising hook (question, image, number). Thesis as key message. Three arguments (triad), each with evidence (statistic, study) and example/anecdote. Name weaknesses openly. Escalation in the argumentation, repetition of the key message at the end. Appeal with a concrete call to action.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_pers_aufhaenger",
+        "g_pers_dreiklang",
+        "g_pers_beleg",
+        "g_pers_anekdote",
+        "g_pers_handlungsaufforderung"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie soll Nina Anekdote und Statistik verbinden?",
+      "translation": "How is Nina to combine anecdote and statistic?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_pers_anekdote"
+      ],
+      "answers": [
+        "Erst die Zahl als Beleg, dann das konkrete Beispiel als Veranschaulichung – die Geschichte erzählt sie mit einer Zahl verbunden, z. B. 1.800 Quadratmeter fehlende Grünfläche"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s025"
+    },
+    {
+      "type": "echo",
+      "speaker": "karim",
+      "text": "Die Statistik belegt, das Beispiel erklärt.",
+      "translation": "The statistic proves, the example explains.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_pers_statistik",
+        "g_pers_beispiel"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Die Probe beginnt in einem größeren Nebenraum mit Stuhlreihen. Herr Albers spielt den kritischen Bürger. Karim stellt eine Stoppuhr auf, Julia setzt sich in die letzte Reihe und macht Notizen.",
+      "translation": "The rehearsal begins in a larger side room with rows of chairs. Mr Albers plays the critical citizen. Karim puts a stopwatch on the table, Julia sits in the last row and takes notes.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_pers_debatte"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "albers",
+      "text": "Sie sagen, der Park kühlt die Straße. Wie viel kühler wird es wirklich – und wer bezahlt die Pflege in zehn Jahren? Ich finde, die Rechnung fehlt.",
+      "translation": "You say the park cools the street. How much cooler does it really get – and who pays for maintenance in ten years? I think the calculation is missing.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pers_gegenargument"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "julia",
+      "text": "Sehr gute Fragen. Zuerst anerkennen: „Das sind berechtigte Fragen.“ Dann sachlich antworten: „Die Studie nennt zwei Grad Verbesserung an heißen Tagen. Die Pflege übernimmt ein Patenverein, dessen Beiträge wir heute vorlegen.“",
+      "translation": "Very good questions. First acknowledge: “These are legitimate questions.” Then answer factually: “The study cites two degrees improvement on hot days. Maintenance is taken over by a sponsorship association whose contributions we present today.”",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_pers_gegenargument",
+        "g_pers_begruendung",
+        "g_pers_beleg"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "karim",
+      "text": "Und dann die eigene Kernaussage wiederholen. Wer nur auf Einwände antwortet, verliert seine Botschaft. Die drei Schritte heißen: anerkennen, Antwort mit Beleg, These wiederholen.",
+      "translation": "And then repeat one's own key message. Whoever only reacts to objections loses their message. The three steps are: acknowledge, answer with evidence, repeat the thesis.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pers_these",
+        "g_pers_kernaussage",
+        "g_pers_beleg",
+        "g_pers_entkraeften"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "nina",
+      "text": "Und was, wenn jemand sagt: „Alle Anwohner sind dagegen“? Das ist eine Verallgemeinerung, oder? Wie reagiere ich am besten?",
+      "translation": "And what if someone says: “All residents are against it”? That is a generalisation, isn't it? How do I react best?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pers_verallgemeinerung"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "karim",
+      "text": "Ruhig bleiben und nachfragen: „Wie viele Anwohner genau? Wir haben eine Befragung, in der sich 62 Prozent dafür aussprechen.“ So entkräftest du die Verallgemeinerung mit einem Beleg, ohne den Sprecher anzugreifen.",
+      "translation": "Stay calm and ask: “How many residents exactly? We have a survey in which 62 percent support it.” In this way you rebut the generalisation with evidence without attacking the speaker.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_pers_verallgemeinerung",
+        "g_pers_entkraeften",
+        "g_pers_beleg"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "albers",
+      "text": "Und wenn ich behaupte: „Wer gegen den Park ist, ist gegen Familien“? Dann wäre das doch ein Strohmann, oder?",
+      "translation": "And if I claimed: “Whoever is against the park is against families”? Then that would be a straw man, wouldn't it?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_pers_strohmann"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "julia",
+      "text": "Genau. Ein Strohmann unterstellt dem Gegner eine absurde Position und widerlegt dann diese statt des echten Arguments. Das ist unfair, und das Publikum merkt es meistens.",
+      "translation": "Exactly. A straw man attributes an absurd position to the opponent and then refutes that instead of the real argument. That is unfair, and the audience usually notices.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pers_strohmann",
+        "g_pers_argument",
+        "g_pers_zuhoererschaft"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "karim",
+      "text": "Zwei weitere Fehlschlüsse kennen Sie aus Werbung und Wahlkampf. Erstens das Autoritätsargument: „Experten sagen, das sei gut“ – ohne Namen und Studie ist das leer. Zweitens der populäre Fehlschluss: Ursache und Wirkung werden verwechselt.",
+      "translation": "You know two further fallacies from advertising and election campaigns. First the appeal to authority: “Experts say it is good” – without names and a study it is empty. Second the popular fallacy: cause and effect are confused.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_pers_fehlschluss",
+        "g_pers_autoritaet",
+        "g_pers_statistik"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "nina",
+      "text": "Und die Übertreibung: „Wenn wir das nicht tun, stirbt die Innenstadt.“ Das klingt dramatisch, aber ich kann es nicht belegen. Also lieber konkret bleiben: „Ohne Schatten werden wir an heißen Tagen weniger Menschen in der Innenstadt sehen.“",
+      "translation": "And exaggeration: “If we do not do this, the city centre will die.” That sounds dramatic but I cannot prove it. Better to stay concrete: “Without shade we will see fewer people in the city centre on hot days.”",
+      "pause_after_ms": 1150,
+      "gloss": [
+        "g_pers_uebertreibung",
+        "g_pers_belegen"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "julia",
+      "text": "Und ein letzter Punkt: Emotion darf nie das Argument ersetzen. Ein Bild wie der Kinderwagen im Aufhänger ist erlaubt. Aber nach dem ersten Satz müssen Gründe folgen. Sonst wird aus Persuasion Manipulation.",
+      "translation": "And one last point: emotion must never replace the argument. An image like the pram in the hook is allowed. But after the first sentence reasons must follow. Otherwise persuasion becomes manipulation.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_pers_emotion",
+        "g_pers_persuasion",
+        "g_pers_argument"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "albers",
+      "text": "Das klingt vernünftig. Ich gebe zu, ich hatte mit leeren Parolen gerechnet. Wenn Sie auf meine Fragen eingehen, höre ich zu.",
+      "translation": "That sounds reasonable. I admit I had expected empty slogans. If you address my questions, I will listen.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_pers_skepsis"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Gegenargumente behandeln: anerkennen – mit Beleg antworten – eigene These wiederholen. Fehlschlüsse erkennen: Verallgemeinerung („alle wollen das“), Strohmann (absurde Gegenposition erfinden), Autoritätsargument („Experten sagen“ ohne Beleg), populärer Fehlschluss (Ursache/Wirkung verwechselt), Übertreibung. Fair bleiben: den Sprecher nicht angreifen.",
+      "translation": "Handling counterarguments: acknowledge – answer with evidence – repeat your own thesis. Recognising fallacies: generalisation (“everyone wants that”), straw man (inventing an absurd opposing position), appeal to authority (“experts say” without evidence), popular fallacy (confusing cause and effect), exaggeration. Stay fair: do not attack the speaker.",
+      "pause_after_ms": 1050,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_pers_gegenargument",
+        "g_pers_fehlschluss",
+        "g_pers_strohmann",
+        "g_pers_verallgemeinerung",
+        "g_pers_autoritaet",
+        "g_pers_uebertreibung"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Schritte helfen laut Karim beim Umgang mit Gegenargumenten?",
+      "translation": "Which three steps help, according to Karim, in dealing with counterarguments?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_pers_gegenargument"
+      ],
+      "answers": [
+        "Anerkennen, mit Beleg antworten, die eigene These wiederholen"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s040"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Erklären Sie drei Fehlschlüsse mit Beispiel.",
+      "translation": "Explain three fallacies with an example.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_pers_fehlschluss"
+      ],
+      "answers": [
+        "Verallgemeinerung („alle Anwohner sind dagegen“), Strohmann („wer dagegen ist, ist gegen Familien“), Autoritätsargument („Experten sagen“ ohne Beleg), Übertreibung („die Innenstadt stirbt“)"
+      ],
+      "answer_pause_ms": 5500,
+      "id": "s041"
+    },
+    {
+      "type": "echo",
+      "speaker": "julia",
+      "text": "Emotion darf nie das Argument ersetzen.",
+      "translation": "Emotion must never replace the argument.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_pers_emotion",
+        "g_pers_argument"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Jetzt probt Nina die ganze Rede zum ersten Mal. Sie steht auf, hält das Blatt zu nah vor die Augen und liest ab. Karim stoppt die Zeit. Julia bittet sie, den Text wegzulegen und nur mit drei Stichworten zu sprechen.",
+      "translation": "Now Nina rehearses the whole speech for the first time. She stands up, holds the sheet too close to her eyes and reads aloud. Karim stops the time. Julia asks her to put the text away and speak from just three keywords.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_pers_redekunst"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "nina",
+      "text": "Stellen Sie sich vor, Sie schieben Ihr Kind im Kinderwagen durch eine Straße, die im Sommer 40 Grad heiß ist. Es gibt keinen Schatten. Genau das will unsere Initiative ändern: Mehr Grün für alle, ohne dass die Innenstadt ihre Erreichbarkeit verliert.",
+      "translation": "Imagine pushing your child in a pram along a street that is 40 degrees hot in summer. There is no shade. That is precisely what our initiative wants to change: more green for everyone, without the city centre losing its accessibility.",
+      "pause_after_ms": 1250,
+      "gloss": [
+        "g_pers_aufhaenger",
+        "g_pers_kernaussage"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "nina",
+      "text": "Erstens: Hitze und Gesundheit. Die Studie der Universität nennt bis zu zwei Grad Kühlung an heißen Tagen. Zweitens: Familien brauchen Platz. In diesem Viertel fehlen 1.800 Quadratmeter Grünfläche. Meine Nachbarin mit zwei Kindern hat keinen schattigen Spielplatz.",
+      "translation": "First: heat and health. The university study cites up to two degrees of cooling on hot days. Second: families need space. This district lacks 1,800 square metres of green space. My neighbour with two children has no shady playground.",
+      "pause_after_ms": 1300,
+      "gloss": [
+        "g_pers_dreiklang",
+        "g_pers_statistik",
+        "g_pers_anekdote",
+        "g_pers_beleg"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "nina",
+      "text": "Drittens: ein sanfter Verkehrsplan. Von 120 Parkplätzen bleiben 90 erhalten, der Rest wird durch zwei neue Quartiersgaragen ersetzt. Und ja, der Umbau kostet Geld. Deshalb schlagen wir vor, Fördermittel zu beantragen.",
+      "translation": "Third: a gentle traffic plan. Of 120 parking spaces 90 remain, the rest replaced by two new neighbourhood garages. And yes, the conversion costs money. That is why we propose applying for funding.",
+      "pause_after_ms": 1250,
+      "gloss": [
+        "g_pers_argument",
+        "g_pers_steigerung",
+        "g_pers_begruendung"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "nina",
+      "text": "Wer heute hier ist, kann uns unterstützen: Unterschreiben Sie bis Freitag unsere Petition, oder kommen Sie am Samstag zur Pflanzaktion. Mehr Grün für alle, ohne dass die Innenstadt ihre Erreichbarkeit verliert. Vielen Dank.",
+      "translation": "Whoever is here today can support us: sign our petition by Friday or come to the planting action on Saturday. More green for everyone, without the city centre losing its accessibility. Thank you.",
+      "pause_after_ms": 1250,
+      "gloss": [
+        "g_pers_handlungsaufforderung",
+        "g_pers_appell",
+        "g_pers_schluss",
+        "g_pers_wiederholung"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "karim",
+      "text": "Das war sieben Minuten – und die Struktur steht. Der Aufhänger funktioniert, der Dreiklang ist klar, der Schluss wiederholt die Kernaussage. Jetzt arbeiten wir an der Wirkung: Tempo, Pausen und Blickkontakt.",
+      "translation": "That was seven minutes – and the structure works. The hook works, the triad is clear, the conclusion repeats the key message. Now we work on the delivery: pace, pauses and eye contact.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_pers_aufhaenger",
+        "g_pers_dreiklang",
+        "g_pers_kernaussage",
+        "g_pers_wiederholung",
+        "g_pers_schluss"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "julia",
+      "text": "Sprechen Sie langsamer bei den Zahlen. Machen Sie eine Pause nach „Es gibt keinen Schatten“. Und schauen Sie in den Saal, nicht auf Ihr Blatt. Der Blick auf die Zuhörerschaft schafft Vertrauen.",
+      "translation": "Speak more slowly with the numbers. Make a pause after “There is no shade.” And look into the room, not at your sheet. Looking at the audience creates trust.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pers_zuhoererschaft"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "nina",
+      "text": "Ich merke, dass ich bei der Statistik schneller werde, weil ich sie selbst langweilig finde. Aber für die Zuhörer ist sie neu. Ich sollte jede Zahl wie ein Beispiel behandeln.",
+      "translation": "I notice that I speed up at the statistic because I find it boring myself. But for the listeners it is new. I should treat every number like an example.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pers_statistik",
+        "g_pers_beispiel",
+        "g_pers_zuhoererschaft"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "albers",
+      "text": "Und wenn Sie eine rhetorische Frage stellen, lassen Sie den Leuten Zeit zum Nachdenken. „Wollen wir wirklich, dass Kinder auf heißen Beton spielen?“ – Da entsteht ein Bild, wenn Sie kurz schweigen.",
+      "translation": "And when you ask a rhetorical question, give people time to think. “Do we really want children playing on hot concrete?” – An image arises if you stay silent briefly.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_pers_frage"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "karim",
+      "text": "Perfekt. Eine rhetorische Frage ist eine Einladung zum Mitdenken, kein Verhör. Und die Steigerung am Schluss: Vom Kind im Kinderwagen zur ganzen Innenstadt – aber ohne Übertreibung, mit Belegen.",
+      "translation": "Perfect. A rhetorical question is an invitation to think along, not an interrogation. And the escalation at the end: from the child in the pram to the whole city centre – but without exaggeration, with evidence.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_pers_frage",
+        "g_pers_steigerung",
+        "g_pers_beleg",
+        "g_pers_uebertreibung"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "nina",
+      "text": "Ich fühle mich sicherer. Die drei Stichworte reichen: Schatten, Familien, Verkehrsplan. Und zum Schluss die Botschaft: Mehr Grün für alle.",
+      "translation": "I feel safer. The three keywords suffice: shade, families, traffic plan. And at the end the message: more green for everyone.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_pers_botschaft",
+        "g_pers_kernaussage"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wirkung beim Sprechen: langsam bei Zahlen und Kernaussagen, Pause nach wichtigen Sätzen, Blickkontakt zur Zuhörerschaft, rhetorische Frage mit Stille, Steigerung bis zum Schluss, Gestik unterstützend (nicht ablenkend). Der Schlusssatz wiederholt die Kernaussage und endet mit einem konkreten Appell.",
+      "translation": "Delivery when speaking: slowly with numbers and key messages, pause after important sentences, eye contact with the audience, rhetorical question with silence, escalation to the end, supporting gestures (not distracting). The closing sentence repeats the key message and ends with a concrete appeal.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_pers_steigerung",
+        "g_pers_frage",
+        "g_pers_appell",
+        "g_pers_kernaussage"
+      ],
+      "id": "s054"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Wirkmittel empfiehlt Julia für den Vortrag?",
+      "translation": "Which three delivery means does Julia recommend for the speech?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_pers_redekunst"
+      ],
+      "answers": [
+        "Langsamer sprechen bei Zahlen, Pause nach wichtigen Sätzen, Blickkontakt zu den Zuhörern statt aufs Blatt"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s055"
+    },
+    {
+      "type": "echo",
+      "speaker": "karim",
+      "text": "Der Schlusssatz wiederholt die Kernaussage und endet mit einem konkreten Appell.",
+      "translation": "The closing sentence repeats the key message and ends with a concrete appeal.",
+      "pause_after_ms": 2400,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_pers_schluss",
+        "g_pers_kernaussage",
+        "g_pers_appell"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Am Abend der Anhörung ist der Saal voll. Eltern mit Kinderwagen sitzen in der ersten Reihe, Geschäftsleute weiter hinten, in der Mitte die Presse. Nina steht am Rednerpult. Herr Albers sitzt in der dritten Reihe und beobachtet sie aufmerksam.",
+      "translation": "On the evening of the hearing the hall is full. Parents with prams sit in the front row, businesspeople further back, the press in the middle. Nina stands at the lectern. Mr Albers sits in the third row and watches her attentively.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_pers_zuhoererschaft",
+        "g_pers_debatte"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "nina",
+      "text": "Stellen Sie sich vor, Sie schieben Ihr Kind im Kinderwagen durch eine Straße, die im Sommer 40 Grad heiß ist. Es gibt keinen Schatten. – Genau das will unsere Initiative ändern: Mehr Grün für alle, ohne dass die Innenstadt ihre Erreichbarkeit verliert.",
+      "translation": "Imagine pushing your child in a pram along a street that is 40 degrees hot in summer. There is no shade. – That is precisely what our initiative wants to change: more green for everyone, without the city centre losing its accessibility.",
+      "pause_after_ms": 1300,
+      "gloss": [
+        "g_pers_aufhaenger",
+        "g_pers_kernaussage"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "nina",
+      "text": "Erstens: Gesundheit und Kühlung. Die Studie der Universität nennt bis zu zwei Grad an heißen Tagen. Zweitens: Familien brauchen Platz. In diesem Viertel fehlen 1.800 Quadratmeter Grünfläche. Drittens: 90 von 120 Parkplätzen bleiben, für den Rest bauen wir zwei Quartiersgaragen.",
+      "translation": "First: health and cooling. The university study cites up to two degrees on hot days. Second: families need space. This district lacks 1,800 square metres of green space. Third: 90 of 120 parking spaces remain, for the rest we build two neighbourhood garages.",
+      "pause_after_ms": 1350,
+      "gloss": [
+        "g_pers_dreiklang",
+        "g_pers_statistik",
+        "g_pers_beleg"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "albers",
+      "text": "Woher kommen die 1.800 Quadratmeter? Und ist die Kühlung nicht übertrieben?",
+      "translation": "Where do the 1,800 square metres come from? And isn't the cooling exaggerated?",
+      "pause_after_ms": 750,
+      "gloss": [
+        "g_pers_gegenargument",
+        "g_pers_uebertreibung"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "line",
+      "speaker": "nina",
+      "text": "Berechtigte Fragen, danke. Die Zahl stammt aus dem Grünflächenbericht der Stadt von letztem Jahr, die Kühlung aus einer Studie der Universität Bonn. Ich verstehe Ihre Skepsis. Und weil Vorsicht wichtig ist, steht beides in unserer Broschüre mit Quellenangabe.",
+      "translation": "Legitimate questions, thank you. The figure comes from the city's green space report last year, the cooling from a study by the University of Bonn. I understand your scepticism. And because caution matters, both are in our brochure with sources.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_pers_gegenargument",
+        "g_pers_begruendung",
+        "g_pers_beleg",
+        "g_pers_skepsis",
+        "g_pers_statistik"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "line",
+      "speaker": "albers",
+      "text": "Das ist mehr, als ich erwartet hatte. Ich bin nicht überzeugt in jedem Punkt – aber ich sehe, dass Sie ehrlich gearbeitet haben.",
+      "translation": "That is more than I had expected. I am not convinced on every point – but I see that you have worked honestly.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_pers_ueberzeugen",
+        "g_pers_glaubwuerdigkeit"
+      ],
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "nina",
+      "text": "Das genügt mir. Unsere Botschaft ist: Mehr Grün für alle, ohne dass die Innenstadt ihre Erreichbarkeit verliert. Wer mitmachen will, unterschreibt bis Freitag die Petition oder kommt am Samstag zur Pflanzaktion. Vielen Dank.",
+      "translation": "That is enough for me. Our message is: more green for everyone, without the city centre losing its accessibility. Whoever wants to join in signs the petition by Friday or comes to the planting action on Saturday. Thank you.",
+      "pause_after_ms": 1150,
+      "gloss": [
+        "g_pers_botschaft",
+        "g_pers_appell",
+        "g_pers_handlungsaufforderung",
+        "g_pers_schluss"
+      ],
+      "id": "s063"
+    },
+    {
+      "type": "line",
+      "speaker": "julia",
+      "text": "Das war eine starke Rede: klar aufgebaut, glaubwürdig, fair gegenüber Einwänden. Nina hat nicht nur gesprochen – sie hat zugehört. Und genau das ist der Unterschied zwischen Persuasion und Propaganda.",
+      "translation": "That was a strong speech: clearly structured, credible, fair towards objections. Nina did not only speak – she listened. And that is precisely the difference between persuasion and propaganda.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_pers_persuasion",
+        "g_pers_glaubwuerdigkeit",
+        "g_pers_gegenargument"
+      ],
+      "id": "s064"
+    },
+    {
+      "type": "line",
+      "speaker": "karim",
+      "text": "Und sie hat an die drei Regeln gedacht: keine Verallgemeinerung, kein Strohmann, keine Übertreibung. Wer fair argumentiert, wirkt stärker als jemand, der nur laut ist.",
+      "translation": "And she remembered the three rules: no generalisation, no straw man, no exaggeration. Whoever argues fairly comes across stronger than someone who is merely loud.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_pers_verallgemeinerung",
+        "g_pers_strohmann",
+        "g_pers_uebertreibung"
+      ],
+      "id": "s065"
+    },
+    {
+      "type": "line",
+      "speaker": "albers",
+      "text": "Und ich habe etwas gelernt: Eine gute Rede muss mich nicht besiegen. Sie muss mir zeigen, dass meine Frage gehört wurde. Das ist mir lieber als jeder Applaus.",
+      "translation": "And I have learned something: a good speech does not have to defeat me. It has to show me that my question was heard. I prefer that to any applause.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_pers_glaubwuerdigkeit",
+        "g_pers_zuhoererschaft"
+      ],
+      "id": "s066"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Redekunst und Persuasion: Persuasion, persuasiv, Redekunst, Überzeugungskraft, überzeugen, Zielgruppe, Botschaft, Kernaussage, Argument, Argumentation, These, Begründung, Beleg, belegen, Statistik, Beispiel, Anekdote, Geschichte, Storytelling, Appell, Handlungsaufforderung, Aufhänger, Einstieg, Schluss, Steigerung, Wiederholung, Dreiklang, rhetorische Frage, Übertreibung, Fehlschluss, Verallgemeinerung, Strohmann, Autoritätsargument, Emotion, Glaubwürdigkeit, Skepsis, Gegenargument, entkräften, Debatte, Zuhörerschaft.",
+      "translation": "Word field oratory and persuasion: persuasion, persuasive, oratory, persuasiveness, to convince, target group, message, key message, argument, argumentation, thesis, justification, evidence, to support, statistic, example, anecdote, story, storytelling, appeal, call to action, hook, opening, conclusion, escalation, repetition, triad, rhetorical question, exaggeration, fallacy, generalisation, straw man, appeal to authority, emotion, credibility, scepticism, counterargument, to rebut, debate, audience.",
+      "pause_after_ms": 1050,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_pers_persuasion",
+        "g_pers_redekunst"
+      ],
+      "id": "s067"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Die Anhörung endet mit langem Applaus und einer lebhaften Diskussion an den Tischen. Nina hat ihre Angst nicht verloren – aber sie hat gelernt, sie in Aufmerksamkeit zu verwandeln. Redekunst beginnt nicht beim Publikum, sondern bei der eigenen Ehrlichkeit.",
+      "translation": "The hearing ends with long applause and a lively discussion at the tables. Nina has not lost her fear – but she has learned to turn it into attentiveness. Oratory begins not with the audience but with one's own honesty.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_pers_redekunst",
+        "g_pers_zuhoererschaft"
+      ],
+      "id": "s068"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist der Unterschied zwischen Persuasion und Manipulation?",
+      "translation": "What is the difference between persuasion and manipulation?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_pers_persuasion"
+      ],
+      "answers": [
+        "Persuasion überzeugt mit Gründen, Belegen, Ehrlichkeit und fairem Umgang mit Einwänden; Manipulation arbeitet mit Druck, Angst, Fehlschlüssen oder Emotion ohne Argumente"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s069"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Regeln nennt Karim für faires Argumentieren?",
+      "translation": "Which three rules does Karim name for fair arguing?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_pers_argument"
+      ],
+      "answers": [
+        "Keine Verallgemeinerung, kein Strohmann, keine Übertreibung"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s070"
+    },
+    {
+      "type": "echo",
+      "speaker": "julia",
+      "text": "Persuasion hört zu, Propaganda nicht.",
+      "translation": "Persuasion listens, propaganda does not.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_pers_persuasion"
+      ],
+      "id": "s071"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Statistik belegt, das Beispiel erklärt.",
+      "translation": "Repeat: The statistic proves, the example explains.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s072"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Emotion darf nie das Argument ersetzen.",
+      "translation": "Repeat: Emotion must never replace the argument.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s073"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Mehr Grün für alle, ohne dass die Innenstadt ihre Erreichbarkeit verliert.",
+      "translation": "Repeat: More green for everyone, without the city centre losing its accessibility.",
+      "pause_after_ms": 2500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s074"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Der Schlusssatz wiederholt die Kernaussage.",
+      "translation": "Repeat: The closing sentence repeats the key message.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s075"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: One does not convince people by shouting them down.",
+      "translation": "Say: One does not convince people by shouting them down.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Man überzeugt Menschen nicht, indem man sie überschreit"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s076"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: A statistic without context can mislead.",
+      "translation": "Say: A statistic without context can mislead.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Eine Statistik ohne Kontext kann irreführen"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s077"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: A generalisation proves nothing.",
+      "translation": "Say: A generalisation proves nothing.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Eine Verallgemeinerung beweist nichts"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s078"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Credibility arises through honesty about disadvantages.",
+      "translation": "Say: Credibility arises through honesty about disadvantages.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Glaubwürdigkeit entsteht durch Ehrlichkeit über Nachteile"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Persuasion",
+      "translation": "persuasion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_persuasion"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "persuasiv",
+      "translation": "persuasive",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_persuasiv"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Redekunst",
+      "translation": "oratory",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_redekunst"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Überzeugungskraft",
+      "translation": "persuasiveness",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_ueberzeugungskraft"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "überzeugen",
+      "translation": "to convince",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_ueberzeugen"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Zielgruppe",
+      "translation": "target group",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_zielgruppe"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Botschaft",
+      "translation": "message",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_botschaft"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Kernaussage",
+      "translation": "key message",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_kernaussage"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Argument",
+      "translation": "argument",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_argument"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Argumentation",
+      "translation": "argumentation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_argumentation"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die These",
+      "translation": "thesis",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_these"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Begründung",
+      "translation": "justification / reasoning",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_begruendung"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Beleg",
+      "translation": "evidence",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_beleg"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "belegen",
+      "translation": "to support / to evidence",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_belegen"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Statistik",
+      "translation": "statistic",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_statistik"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Beispiel",
+      "translation": "example",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_beispiel"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Anekdote",
+      "translation": "anecdote",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_anekdote"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Geschichte",
+      "translation": "story",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_geschichte"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Storytelling",
+      "translation": "storytelling",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_storytelling"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Appell",
+      "translation": "appeal",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_appell"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Handlungsaufforderung",
+      "translation": "call to action",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_handlungsaufforderung"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Aufhänger",
+      "translation": "hook",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_aufhaenger"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Einstieg",
+      "translation": "opening",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_einstieg"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Schluss",
+      "translation": "conclusion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_schluss"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Steigerung",
+      "translation": "escalation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_steigerung"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Wiederholung",
+      "translation": "repetition",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_wiederholung"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Dreiklang",
+      "translation": "triad / tricolon",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_dreiklang"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die rhetorische Frage",
+      "translation": "rhetorical question",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_frage"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Übertreibung",
+      "translation": "exaggeration",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_uebertreibung"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Fehlschluss",
+      "translation": "fallacy",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_fehlschluss"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verallgemeinerung",
+      "translation": "generalisation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_verallgemeinerung"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Strohmann",
+      "translation": "straw man",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_strohmann"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Autoritätsargument",
+      "translation": "appeal to authority",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_autoritaet"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Emotion",
+      "translation": "emotion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_emotion"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Glaubwürdigkeit",
+      "translation": "credibility",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_glaubwuerdigkeit"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Skepsis",
+      "translation": "scepticism",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_skepsis"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Gegenargument",
+      "translation": "counterargument",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_gegenargument"
+      ],
+      "id": "s116"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "entkräften",
+      "translation": "to rebut / to refute",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_entkraeften"
+      ],
+      "id": "s117"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Debatte",
+      "translation": "debate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_debatte"
+      ],
+      "id": "s118"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Zuhörerschaft",
+      "translation": "audience",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pers_zuhoererschaft"
+      ],
+      "id": "s119"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie eine Rede planen, Argumente mit Belegen stützen, Anekdoten einsetzen, Gegenargumente fair entkräften und Fehlschlüsse erkennen.",
+      "translation": "Well done. Now you can plan a speech, support arguments with evidence, use anecdotes, fairly rebut counterarguments and recognise fallacies.",
+      "pause_after_ms": 900,
+      "id": "s120"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: eine Rede für eine Zielgruppe zu planen, Kernaussage und Aufbau zu strukturieren, Argumente mit Statistik und Anekdote zu verbinden, Gegenargumente in drei Schritten zu entkräften, Fehlschlüsse zu erkennen und eine Rede wirkungsvoll vorzutragen. Bis zum nächsten Mal!",
+      "translation": "Today we learned: to plan a speech for a target group, to structure key message and outline, to combine arguments with statistic and anecdote, to rebut counterarguments in three steps, to recognise fallacies and to deliver a speech effectively. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s121"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_pers_persuasion",
+      "de": "die Persuasion",
+      "en": "persuasion",
+      "pos": "noun",
+      "example_de": "Persuasion ist die Kunst, Menschen für eine Sache zu gewinnen.",
+      "example_en": "Persuasion is the art of winning people over to a cause."
+    },
+    {
+      "id": "g_pers_persuasiv",
+      "de": "persuasiv",
+      "en": "persuasive",
+      "pos": "adjective",
+      "example_de": "Seine Rede war persuasiv, aber ehrlich.",
+      "example_en": "His speech was persuasive but honest."
+    },
+    {
+      "id": "g_pers_redekunst",
+      "de": "die Redekunst",
+      "en": "oratory",
+      "pos": "noun",
+      "example_de": "Redekunst braucht Argumente, nicht nur einen schönen Ton.",
+      "example_en": "Oratory needs arguments, not just a pleasant tone."
+    },
+    {
+      "id": "g_pers_ueberzeugungskraft",
+      "de": "die Überzeugungskraft",
+      "en": "persuasiveness",
+      "pos": "noun",
+      "example_de": "Die Überzeugungskraft einer Rede hängt auch von Belegen ab.",
+      "example_en": "A speech's persuasiveness also depends on evidence."
+    },
+    {
+      "id": "g_pers_ueberzeugen",
+      "de": "überzeugen",
+      "en": "to convince",
+      "pos": "verb",
+      "example_de": "Man überzeugt Menschen nicht, indem man sie überschreit.",
+      "example_en": "One does not convince people by shouting them down."
+    },
+    {
+      "id": "g_pers_zielgruppe",
+      "de": "die Zielgruppe",
+      "en": "target group",
+      "pos": "noun",
+      "example_de": "Die Zielgruppe sind hier vor allem junge Familien.",
+      "example_en": "The target group here is mainly young families."
+    },
+    {
+      "id": "g_pers_botschaft",
+      "de": "die Botschaft",
+      "en": "message",
+      "pos": "noun",
+      "example_de": "Die Botschaft muss in einem Satz vermittelbar sein.",
+      "example_en": "The message must be conveyable in one sentence."
+    },
+    {
+      "id": "g_pers_kernaussage",
+      "de": "die Kernaussage",
+      "en": "key message",
+      "pos": "noun",
+      "example_de": "Die Kernaussage Ihrer Rede lautet: Mehr Grün für alle.",
+      "example_en": "The key message of your speech is: more green for everyone."
+    },
+    {
+      "id": "g_pers_argument",
+      "de": "das Argument",
+      "en": "argument",
+      "pos": "noun",
+      "example_de": "Ein gutes Argument nennt Grund und Beleg.",
+      "example_en": "A good argument gives a reason and evidence."
+    },
+    {
+      "id": "g_pers_argumentation",
+      "de": "die Argumentation",
+      "en": "argumentation",
+      "pos": "noun",
+      "example_de": "Die Argumentation wirkte lückenhaft.",
+      "example_en": "The argumentation seemed incomplete."
+    },
+    {
+      "id": "g_pers_these",
+      "de": "die These",
+      "en": "thesis",
+      "pos": "noun",
+      "example_de": "Die These steht am Anfang und wird am Ende wiederholt.",
+      "example_en": "The thesis stands at the beginning and is repeated at the end."
+    },
+    {
+      "id": "g_pers_begruendung",
+      "de": "die Begründung",
+      "en": "justification / reasoning",
+      "pos": "noun",
+      "example_de": "Ohne Begründung bleibt die Behauptung leer.",
+      "example_en": "Without justification the claim remains empty."
+    },
+    {
+      "id": "g_pers_beleg",
+      "de": "der Beleg",
+      "en": "evidence",
+      "pos": "noun",
+      "example_de": "Für die Behauptung fehlte jeder Beleg.",
+      "example_en": "There was no evidence at all for the claim."
+    },
+    {
+      "id": "g_pers_belegen",
+      "de": "belegen",
+      "en": "to support / to evidence",
+      "pos": "verb",
+      "example_de": "Sie belegte ihre Aussage mit einer Studie.",
+      "example_en": "She supported her statement with a study."
+    },
+    {
+      "id": "g_pers_statistik",
+      "de": "die Statistik",
+      "en": "statistic",
+      "pos": "noun",
+      "example_de": "Eine Statistik ohne Kontext kann irreführen.",
+      "example_en": "A statistic without context can mislead."
+    },
+    {
+      "id": "g_pers_beispiel",
+      "de": "das Beispiel",
+      "en": "example",
+      "pos": "noun",
+      "example_de": "Ein konkretes Beispiel macht die Zahl verständlich.",
+      "example_en": "A concrete example makes the number comprehensible."
+    },
+    {
+      "id": "g_pers_anekdote",
+      "de": "die Anekdote",
+      "en": "anecdote",
+      "pos": "noun",
+      "example_de": "Die Anekdote über ihre Nachbarin öffnete den Zuhörern die Augen.",
+      "example_en": "The anecdote about her neighbour opened the listeners' eyes."
+    },
+    {
+      "id": "g_pers_geschichte",
+      "de": "die Geschichte",
+      "en": "story",
+      "pos": "noun",
+      "example_de": "Menschen erinnern sich länger an Geschichten als an Zahlen.",
+      "example_en": "People remember stories longer than numbers."
+    },
+    {
+      "id": "g_pers_storytelling",
+      "de": "das Storytelling",
+      "en": "storytelling",
+      "pos": "noun",
+      "example_de": "Gutes Storytelling verbindet ein Beispiel mit einer Botschaft.",
+      "example_en": "Good storytelling connects an example with a message."
+    },
+    {
+      "id": "g_pers_appell",
+      "de": "der Appell",
+      "en": "appeal",
+      "pos": "noun",
+      "example_de": "Der Appell am Ende der Rede war klar und konkret.",
+      "example_en": "The appeal at the end of the speech was clear and concrete."
+    },
+    {
+      "id": "g_pers_handlungsaufforderung",
+      "de": "die Handlungsaufforderung",
+      "en": "call to action",
+      "pos": "noun",
+      "example_de": "Die Handlungsaufforderung sollte sagen, was genau zu tun ist.",
+      "example_en": "The call to action should say exactly what is to be done."
+    },
+    {
+      "id": "g_pers_aufhaenger",
+      "de": "der Aufhänger",
+      "en": "hook",
+      "pos": "noun",
+      "example_de": "Der Aufhänger war eine überraschende Frage.",
+      "example_en": "The hook was a surprising question."
+    },
+    {
+      "id": "g_pers_einstieg",
+      "de": "der Einstieg",
+      "en": "opening",
+      "pos": "noun",
+      "example_de": "Ein guter Einstieg weckt Neugier und schafft Nähe.",
+      "example_en": "A good opening arouses curiosity and creates closeness."
+    },
+    {
+      "id": "g_pers_schluss",
+      "de": "der Schluss",
+      "en": "conclusion",
+      "pos": "noun",
+      "example_de": "Der Schluss bleibt als letzter Eindruck im Gedächtnis.",
+      "example_en": "The conclusion remains in memory as the last impression."
+    },
+    {
+      "id": "g_pers_steigerung",
+      "de": "die Steigerung",
+      "en": "escalation",
+      "pos": "noun",
+      "example_de": "Die Steigerung der Beispiele führte zum Höhepunkt.",
+      "example_en": "The escalation of the examples led to the climax."
+    },
+    {
+      "id": "g_pers_wiederholung",
+      "de": "die Wiederholung",
+      "en": "repetition",
+      "pos": "noun",
+      "example_de": "Die Wiederholung der Kernaussage prägt sich ein.",
+      "example_en": "The repetition of the key message sticks in the mind."
+    },
+    {
+      "id": "g_pers_dreiklang",
+      "de": "der Dreiklang",
+      "en": "triad / tricolon",
+      "pos": "noun",
+      "example_de": "Der Dreiklang aus drei Argumenten blieb im Ohr.",
+      "example_en": "The triad of three arguments remained in the ear."
+    },
+    {
+      "id": "g_pers_frage",
+      "de": "die rhetorische Frage",
+      "en": "rhetorical question",
+      "pos": "noun",
+      "example_de": "Die rhetorische Frage öffnete die Diskussion.",
+      "example_en": "The rhetorical question opened the discussion."
+    },
+    {
+      "id": "g_pers_uebertreibung",
+      "de": "die Übertreibung",
+      "en": "exaggeration",
+      "pos": "noun",
+      "example_de": "Eine Übertreibung darf nie die Wahrheit ersetzen.",
+      "example_en": "An exaggeration must never replace the truth."
+    },
+    {
+      "id": "g_pers_fehlschluss",
+      "de": "der Fehlschluss",
+      "en": "fallacy",
+      "pos": "noun",
+      "example_de": "Der populäre Fehlschluss verwechselt Ursache und Wirkung.",
+      "example_en": "The popular fallacy confuses cause and effect."
+    },
+    {
+      "id": "g_pers_verallgemeinerung",
+      "de": "die Verallgemeinerung",
+      "en": "generalisation",
+      "pos": "noun",
+      "example_de": "Eine Verallgemeinerung wie „alle wollen das“ beweist nichts.",
+      "example_en": "A generalisation like “everyone wants that” proves nothing."
+    },
+    {
+      "id": "g_pers_strohmann",
+      "de": "der Strohmann",
+      "en": "straw man",
+      "pos": "noun",
+      "example_de": "Er griff einen Strohmann an, statt das echte Argument zu widerlegen.",
+      "example_en": "He attacked a straw man instead of refuting the real argument."
+    },
+    {
+      "id": "g_pers_autoritaet",
+      "de": "das Autoritätsargument",
+      "en": "appeal to authority",
+      "pos": "noun",
+      "example_de": "Ein Autoritätsargument ersetzt keine eigene Begründung.",
+      "example_en": "An appeal to authority does not replace one's own reasoning."
+    },
+    {
+      "id": "g_pers_emotion",
+      "de": "die Emotion",
+      "en": "emotion",
+      "pos": "noun",
+      "example_de": "Emotionen dürfen die Argumente unterstützen, nicht ersetzen.",
+      "example_en": "Emotions may support the arguments, not replace them."
+    },
+    {
+      "id": "g_pers_glaubwuerdigkeit",
+      "de": "die Glaubwürdigkeit",
+      "en": "credibility",
+      "pos": "noun",
+      "example_de": "Glaubwürdigkeit entsteht durch Ehrlichkeit über Nachteile.",
+      "example_en": "Credibility arises through honesty about disadvantages."
+    },
+    {
+      "id": "g_pers_skepsis",
+      "de": "die Skepsis",
+      "en": "scepticism",
+      "pos": "noun",
+      "example_de": "Skepsis im Publikum ist ein Zeichen von Aufmerksamkeit.",
+      "example_en": "Scepticism in the audience is a sign of attention."
+    },
+    {
+      "id": "g_pers_gegenargument",
+      "de": "das Gegenargument",
+      "en": "counterargument",
+      "pos": "noun",
+      "example_de": "Sie nahm das Gegenargument ernst und antwortete sachlich.",
+      "example_en": "She took the counterargument seriously and answered factually."
+    },
+    {
+      "id": "g_pers_entkraeften",
+      "de": "entkräften",
+      "en": "to rebut / to refute",
+      "pos": "verb",
+      "example_de": "Mit zwei Sätzen konnte sie den Einwand entkräften.",
+      "example_en": "With two sentences she could refute the objection."
+    },
+    {
+      "id": "g_pers_debatte",
+      "de": "die Debatte",
+      "en": "debate",
+      "pos": "noun",
+      "example_de": "Eine faire Debatte braucht klare Regeln.",
+      "example_en": "A fair debate needs clear rules."
+    },
+    {
+      "id": "g_pers_zuhoererschaft",
+      "de": "die Zuhörerschaft",
+      "en": "audience",
+      "pos": "noun",
+      "example_de": "Die Zuhörerschaft reagierte zuerst zurückhaltend.",
+      "example_en": "The audience reacted cautiously at first."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1320,
+    "version": 1
+  }
+}

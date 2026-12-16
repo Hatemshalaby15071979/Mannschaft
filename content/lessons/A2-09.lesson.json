@@ -1,0 +1,652 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A2-09",
+  "level": "A2",
+  "title": {
+    "de": "Termine und Dienstleistungen",
+    "en": "Appointments and services"
+  },
+  "minutes": 14,
+  "scene": {
+    "setting_de": "Anna möchte einen Friseurtermin machen, eine Steuerberatung buchen und einen Waschsalon nutzen.",
+    "setting_en": "Anna wants to make a hairdresser appointment, book a tax consultation, and use a laundry service.",
+    "register": "formal",
+    "can_do_de": "Ich kann Termine machen, stornieren, um Änderungen bitten und nach Servicekosten fragen.",
+    "can_do_en": "I can make, cancel, and change appointments, and ask about service fees.",
+    "situation_tags": [
+      "appointment",
+      "services",
+      "phone",
+      "planning"
+    ],
+    "grammar_focus": [
+      "termin-worte",
+      "modalverben",
+      "höfliche-sprache",
+      "praezise-zeiten"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "friseur",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "steuer",
+      "voice": "de_older_m",
+      "lang": "de"
+    },
+    {
+      "role": "waschsalon",
+      "voice": "de_older_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna hat heute drei Termine: Friseur, Steuerberatung und Waschsalon.",
+      "pause_after_ms": 800,
+      "translation": "Anna has three appointments today: hairdresser, tax consultation, and laundry."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Zuerst gehe ich zum Friseur.",
+      "pause_after_ms": 600,
+      "translation": "First I'm going to the hairdresser."
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "friseur",
+      "text": "Guten Tag, Friseur Müller. Wie kann ich Ihnen helfen?",
+      "pause_after_ms": 700,
+      "translation": "Good day, Hairdresser Müller. How can I help you?"
+    },
+    {
+      "id": "s004",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Guten Tag. Ich hätte gern einen Termin nächste Woche.",
+      "pause_after_ms": 800,
+      "translation": "Good day. I would like an appointment next week."
+    },
+    {
+      "id": "s005",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich hätte gern einen Termin nächste Woche.",
+      "pause_after_ms": 1200,
+      "translation": "I would like an appointment next week.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s006",
+      "type": "line",
+      "speaker": "friseur",
+      "text": "Welcher Tag passt Ihnen?",
+      "pause_after_ms": 600,
+      "translation": "Which day suits you?"
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Am Mittwoch oder Donnerstag.",
+      "pause_after_ms": 600,
+      "translation": "On Wednesday or Thursday."
+    },
+    {
+      "id": "s008",
+      "type": "line",
+      "speaker": "friseur",
+      "text": "Mittwoch habe ich um 14 Uhr frei.",
+      "pause_after_ms": 700,
+      "translation": "I have Wednesday at 2 o'clock free."
+    },
+    {
+      "id": "s009",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Perfekt, ich komme um 14 Uhr.",
+      "pause_after_ms": 600,
+      "translation": "Perfect, I'll come at 2 o'clock."
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "friseur",
+      "text": "Ich halte den Termin für Sie fest.",
+      "pause_after_ms": 600,
+      "translation": "I'll hold the appointment for you."
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Muss ich vorher anrufen, wenn ich zu spät komme?",
+      "pause_after_ms": 700,
+      "translation": "Do I have to call in advance if I'm late?"
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "friseur",
+      "text": "Ja, bitte rufen Sie uns an, wenn Sie später kommen.",
+      "pause_after_ms": 800,
+      "translation": "Yes, please call us if you come later."
+    },
+    {
+      "id": "s013",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was muss Anna tun, wenn sie später kommt?",
+      "pause_after_ms": 400,
+      "translation": "What must Anna do if she comes later?",
+      "answers": [
+        "anrufen",
+        "telefonieren",
+        "Sie müssen anrufen"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann ich den Termin auch stornieren?",
+      "pause_after_ms": 600,
+      "translation": "Can I also cancel the appointment?"
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "friseur",
+      "text": "Ja, aber bitte mindestens 24 Stunden vorher.",
+      "pause_after_ms": 800,
+      "translation": "Yes, but at least 24 hours in advance."
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Verstehe. Was kostet das Haare schneiden?",
+      "pause_after_ms": 700,
+      "translation": "I understand. How much does a haircut cost?"
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "friseur",
+      "text": "Das Schneiden kostet 35 Euro.",
+      "pause_after_ms": 700,
+      "translation": "The haircut costs 35 euros."
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Muss ich die Kaution zahlen?",
+      "pause_after_ms": 600,
+      "translation": "Do I have to pay a deposit?"
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "friseur",
+      "text": "Nein, es gibt keine Kaution bei uns.",
+      "pause_after_ms": 700,
+      "translation": "No, we don't have a deposit."
+    },
+    {
+      "id": "s020",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Danach ruft Anna ihre Steuerberaterin an.",
+      "pause_after_ms": 700,
+      "translation": "After that Anna calls her tax advisor."
+    },
+    {
+      "id": "s021",
+      "type": "line",
+      "speaker": "steuer",
+      "text": "Guten Tag, Steuerkanzlei Weber. Wie kann ich helfen?",
+      "pause_after_ms": 700,
+      "translation": "Good day, Weber Tax Office. How can I help?"
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Guten Tag. Ich möchte eine Steuerberatung buchen.",
+      "pause_after_ms": 800,
+      "translation": "Good day. I want to book a tax consultation."
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "steuer",
+      "text": "Sehr gut. Wann sind Sie verfügbar?",
+      "pause_after_ms": 600,
+      "translation": "Very good. When are you available?"
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Am Freitag nachmittag um 16 Uhr.",
+      "pause_after_ms": 700,
+      "translation": "On Friday afternoon at 4 o'clock."
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "steuer",
+      "text": "Das passt. Ich bestätige Ihnen den Termin per E-Mail.",
+      "pause_after_ms": 800,
+      "translation": "That works. I'll confirm the appointment to you by email."
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Muss ich Unterlagen mitbringen?",
+      "pause_after_ms": 600,
+      "translation": "Do I have to bring documents?"
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "steuer",
+      "text": "Ja, bringen Sie bitte Ihre Gehaltsabrechnung und Quittungen mit.",
+      "pause_after_ms": 800,
+      "translation": "Yes, please bring your pay slips and receipts."
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann ich auch meine Rechnungen per Post schicken?",
+      "pause_after_ms": 600,
+      "translation": "Can I also mail my invoices?"
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "steuer",
+      "text": "Nein, für die Beratung müssen die Unterlagen im Büro sein.",
+      "pause_after_ms": 800,
+      "translation": "No, the documents must be in the office for the consultation."
+    },
+    {
+      "id": "s030",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Unterlagen soll Anna mitbringen? Nennen Sie zwei.",
+      "pause_after_ms": 400,
+      "translation": "Which documents should Anna bring? Name two.",
+      "answers": [
+        "Gehaltsabrechnung und Quittungen",
+        "Löhne und Quittungen",
+        "Gehaltsabrechnung"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s031",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie lange dauert die Beratung ungefähr?",
+      "pause_after_ms": 700,
+      "translation": "How long does the consultation last approximately?"
+    },
+    {
+      "id": "s032",
+      "type": "line",
+      "speaker": "steuer",
+      "text": "In der Regel etwa 45 Minuten.",
+      "pause_after_ms": 700,
+      "translation": "As a rule about 45 minutes."
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und was kostet die Beratung?",
+      "pause_after_ms": 600,
+      "translation": "And how much does the consultation cost?"
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "steuer",
+      "text": "Die erste Beratung kostet 80 Euro.",
+      "pause_after_ms": 700,
+      "translation": "The first consultation costs 80 euros."
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Zahlt die Steuerbehörde die Hälfte?",
+      "pause_after_ms": 600,
+      "translation": "Does the tax office pay half?"
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "steuer",
+      "text": "Ja, bei dieser Beratung zahlt das Amt 50 Prozent.",
+      "pause_after_ms": 800,
+      "translation": "Yes, for this consultation the office pays 50 percent."
+    },
+    {
+      "id": "s037",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann zahle ich nur 40 Euro?",
+      "pause_after_ms": 600,
+      "translation": "Then I only pay 40 euros?"
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "steuer",
+      "text": "Genau, Sie zahlen 40 Euro.",
+      "pause_after_ms": 600,
+      "translation": "Exactly, you pay 40 euros."
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann ich den Termin online buchen?",
+      "pause_after_ms": 600,
+      "translation": "Can I book the appointment online?"
+    },
+    {
+      "id": "s040",
+      "type": "line",
+      "speaker": "steuer",
+      "text": "Ja, Sie können über unser Portal buchen.",
+      "pause_after_ms": 700,
+      "translation": "Yes, you can book through our portal."
+    },
+    {
+      "id": "s041",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Möchte ich per Telefon stornieren, wenn es nötig ist?",
+      "pause_after_ms": 700,
+      "translation": "Would I like to cancel by phone if necessary?"
+    },
+    {
+      "id": "s042",
+      "type": "line",
+      "speaker": "steuer",
+      "text": "Rufen Sie bitte an, dann können wir den Termin verschieben.",
+      "pause_after_ms": 800,
+      "translation": "Please call, then we can reschedule the appointment."
+    },
+    {
+      "id": "s043",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Zum Schluss fährt Anna zum Waschsalon.",
+      "pause_after_ms": 700,
+      "translation": "Finally Anna drives to the laundry."
+    },
+    {
+      "id": "s044",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Hallo, ich hätte gern einen Waschplatz für eine Stunde.",
+      "pause_after_ms": 800,
+      "translation": "Hello, I would like a washing space for one hour."
+    },
+    {
+      "id": "s045",
+      "type": "line",
+      "speaker": "waschsalon",
+      "text": "Ja, wir haben Platz. Es kostet 2 Euro pro Waschmaschine.",
+      "pause_after_ms": 800,
+      "translation": "Yes, we have space. It costs 2 euros per washing machine."
+    },
+    {
+      "id": "s046",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann ich Wäscheservice nutzen?",
+      "pause_after_ms": 600,
+      "translation": "Can I use the laundry service?"
+    },
+    {
+      "id": "s047",
+      "type": "line",
+      "speaker": "waschsalon",
+      "text": "Ja, der Service kostet 15 Euro für ein mittleres Programm.",
+      "pause_after_ms": 800,
+      "translation": "Yes, the service costs 15 euros for a medium program."
+    },
+    {
+      "id": "s048",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gut, ich nehme den Wäscheservice.",
+      "pause_after_ms": 600,
+      "translation": "Good, I'll take the laundry service."
+    },
+    {
+      "id": "s049",
+      "type": "line",
+      "speaker": "waschsalon",
+      "text": "Können Sie die Wäsche vor 19 Uhr abholen?",
+      "pause_after_ms": 700,
+      "translation": "Can you pick up the laundry before 7 o'clock?"
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ich hole die Wäsche um 18 Uhr ab.",
+      "pause_after_ms": 700,
+      "translation": "Yes, I'll pick up the laundry at 6 o'clock."
+    },
+    {
+      "id": "s051",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich hätte gern einen Termin nächste Woche.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I would like an appointment next week.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s052",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich möchte den Termin stornieren.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I would like to cancel the appointment.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s053",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich brauche eine Terminbestätigung per E-Mail.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I need an appointment confirmation by email.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s054",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: I want to reschedule my appointment.",
+      "pause_after_ms": 400,
+      "translation": "Say: I want to reschedule my appointment.",
+      "answers": [
+        "Ich möchte meinen Termin verschieben"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s055",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie Termine machen, stornieren und Servicekosten klären.",
+      "pause_after_ms": 800,
+      "translation": "Well done. Now you can make, cancel appointments, and clarify service fees."
+    },
+    {
+      "id": "s056",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Termine vereinbaren, stornieren und verschieben, Servicefragen klären. Bis zum nächsten Mal!",
+      "pause_after_ms": 900,
+      "translation": "Today we learned: making, canceling, and rescheduling appointments, and clarifying service questions. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_friseur",
+      "de": "der Friseur",
+      "en": "hairdresser",
+      "pos": "noun",
+      "example_de": "zum Friseur gehen",
+      "example_en": "go to the hairdresser"
+    },
+    {
+      "id": "g_termin",
+      "de": "der Termin",
+      "en": "appointment",
+      "pos": "noun",
+      "example_de": "Ich hätte gern einen Termin.",
+      "example_en": "I would like an appointment."
+    },
+    {
+      "id": "g_stornieren",
+      "de": "stornieren",
+      "en": "to cancel",
+      "pos": "verb",
+      "example_de": "den Termin stornieren",
+      "example_en": "cancel the appointment"
+    },
+    {
+      "id": "g_verschieben",
+      "de": "verschieben",
+      "en": "to reschedule",
+      "pos": "verb",
+      "example_de": "den Termin verschieben",
+      "example_en": "reschedule the appointment"
+    },
+    {
+      "id": "g_bestatigen",
+      "de": "bestätigen",
+      "en": "to confirm",
+      "pos": "verb",
+      "example_de": "Ich bestätige den Termin.",
+      "example_en": "I confirm the appointment."
+    },
+    {
+      "id": "g_steuerberatung",
+      "de": "die Steuerberatung",
+      "en": "tax consultation",
+      "pos": "noun",
+      "example_de": "eine Steuerberatung buchen",
+      "example_en": "book a tax consultation"
+    },
+    {
+      "id": "g_gehaltsabrechnung",
+      "de": "die Gehaltsabrechnung",
+      "en": "pay slip",
+      "pos": "noun",
+      "example_de": "die Gehaltsabrechnung mitbringen",
+      "example_en": "bring the pay slip"
+    },
+    {
+      "id": "g_quittung",
+      "de": "die Quittung",
+      "en": "receipt",
+      "pos": "noun",
+      "example_de": "Quittungen mitbringen",
+      "example_en": "bring receipts"
+    },
+    {
+      "id": "g_rechnung",
+      "de": "die Rechnung",
+      "en": "invoice",
+      "pos": "noun",
+      "example_de": "Rechnungen per Post schicken",
+      "example_en": "mail invoices"
+    },
+    {
+      "id": "g_waschsalon",
+      "de": "der Waschsalon",
+      "en": "laundry (self-service)",
+      "pos": "noun",
+      "example_de": "zum Waschsalon fahren",
+      "example_en": "go to the laundry"
+    },
+    {
+      "id": "g_wasche",
+      "de": "die Wäsche",
+      "en": "laundry",
+      "pos": "noun",
+      "example_de": "die Wäsche abholen",
+      "example_en": "pick up the laundry"
+    },
+    {
+      "id": "g_abholen",
+      "de": "abholen",
+      "en": "to pick up",
+      "pos": "verb",
+      "example_de": "die Wäsche abholen",
+      "example_en": "pick up the laundry"
+    },
+    {
+      "id": "g_buchung",
+      "de": "die Buchung",
+      "en": "booking",
+      "pos": "noun",
+      "example_de": "eine Buchung per Telefon",
+      "example_en": "a phone booking"
+    },
+    {
+      "id": "g_portal",
+      "de": "das Portal",
+      "en": "portal",
+      "pos": "noun",
+      "example_de": "über das Portal buchen",
+      "example_en": "book through the portal"
+    },
+    {
+      "id": "g_programm",
+      "de": "das Programm",
+      "en": "(laundry) program",
+      "pos": "noun",
+      "example_de": "ein mittleres Programm",
+      "example_en": "a medium program"
+    }
+  ]
+}

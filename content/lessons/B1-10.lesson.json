@@ -1,0 +1,1058 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B1-10",
+  "level": "B1",
+  "title": {
+    "de": "Konflikt am Arbeitsplatz",
+    "en": "Conflict at work"
+  },
+  "minutes": 18,
+  "scene": {
+    "setting_de": "Anna und Tom sprechen über einen Konflikt im Team: Eine Aufgabe wurde doppelt bearbeitet, und die Stimmung ist angespannt. Sie suchen eine Lösung.",
+    "setting_en": "Anna and Tom talk about a conflict in the team: a task was done twice and the mood is tense. They look for a solution.",
+    "register": "neutral",
+    "can_do_de": "Ich kann einen Konflikt sachlich schildern, Vorwürfe vermeiden, Verständnis zeigen und eine gemeinsame Lösung vorschlagen.",
+    "can_do_en": "I can describe a conflict objectively, avoid accusations, show understanding and propose a joint solution.",
+    "situation_tags": [
+      "conflict",
+      "work",
+      "team",
+      "mediation"
+    ],
+    "grammar_focus": [
+      "obwohl-trotzdem",
+      "kausale-konnektoren",
+      "indirekte-fragen",
+      "hoefliche-bitten"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Im Team von Anna und Tom ist ein Konflikt entstanden. Eine Aufgabe wurde doppelt bearbeitet, und zwei Kollegen sind verärgert.",
+      "pause_after_ms": 900,
+      "translation": "A conflict has arisen in Anna and Tom's team. A task was done twice, and two colleagues are annoyed."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Hast du mitbekommen, was zwischen Lisa und Markus passiert ist?",
+      "pause_after_ms": 800,
+      "translation": "Did you hear what happened between Lisa and Markus?"
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nur die Hälfte. Was ist denn genau vorgefallen?",
+      "pause_after_ms": 800,
+      "translation": "Only half of it. What exactly happened?"
+    },
+    {
+      "id": "s004",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Beide haben denselben Bericht geschrieben. Jeder dachte, er sei für die Aufgabe zuständig.",
+      "pause_after_ms": 1000,
+      "translation": "Both wrote the same report. Each thought he was responsible for the task."
+    },
+    {
+      "id": "s005",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie konnte das passieren? War die Aufgabe nicht klar verteilt?",
+      "pause_after_ms": 800,
+      "translation": "How could that happen? Wasn't the task clearly assigned?"
+    },
+    {
+      "id": "s006",
+      "type": "line",
+      "speaker": "tom",
+      "text": "In der Besprechung am Montag wurde sie nur mündlich besprochen.",
+      "pause_after_ms": 800,
+      "translation": "It was only discussed verbally in the Monday meeting."
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann fehlte eine schriftliche Bestätigung.",
+      "pause_after_ms": 700,
+      "translation": "Then a written confirmation was missing."
+    },
+    {
+      "id": "s008",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Wie konnte das passieren?",
+      "pause_after_ms": 1000,
+      "translation": "How could that happen?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s009",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Aufgabe wurde doppelt bearbeitet?",
+      "pause_after_ms": 400,
+      "translation": "Which task was done twice?",
+      "answers": [
+        "ein Bericht",
+        "der Bericht"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Markus hat sich beschwert, weil er die Arbeit umsonst gemacht hat.",
+      "pause_after_ms": 800,
+      "translation": "Markus complained because he did the work for nothing."
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich verstehe seinen Ärger. Trotzdem hätte er ruhiger reagieren können.",
+      "pause_after_ms": 900,
+      "translation": "I understand his anger. Nevertheless he could have reacted more calmly."
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Stimmt. Er hat Lisa vor dem ganzen Team kritisiert.",
+      "pause_after_ms": 800,
+      "translation": "True. He criticised Lisa in front of the whole team."
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das war nicht fair. Obwohl er sachlich recht hatte.",
+      "pause_after_ms": 800,
+      "translation": "That wasn't fair. Although he was objectively right."
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Lisa ist seitdem sehr verunsichert. Sie traut sich kaum noch, etwas zu sagen.",
+      "pause_after_ms": 900,
+      "translation": "Lisa has been very insecure since then. She hardly dares to say anything anymore."
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das darf nicht so bleiben. Wir sollten beide Gespräche führen.",
+      "pause_after_ms": 800,
+      "translation": "That must not stay like this. We should have conversations with both of them."
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Meinst du getrennt oder zusammen?",
+      "pause_after_ms": 700,
+      "translation": "Do you mean separately or together?"
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Erst getrennt, dann gemeinsam. So können wir beide Seiten hören.",
+      "pause_after_ms": 900,
+      "translation": "First separately, then together. That way we can hear both sides."
+    },
+    {
+      "id": "s018",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie sollte das Gespräch zuerst geführt werden?",
+      "pause_after_ms": 400,
+      "translation": "How should the conversation be held first?",
+      "answers": [
+        "getrennt",
+        "erst getrennt, dann gemeinsam"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s019",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Sachlich bleiben: Ich habe den Eindruck, dass... Mir ist aufgefallen, dass... Könntest du mir erklären, warum...? Das war nicht fair. Ich verstehe deinen Ärger.",
+      "pause_after_ms": 1000,
+      "translation": "Stay objective: I have the impression that... I noticed that... Could you explain to me why...? That wasn't fair. I understand your anger.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s020",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was sagst du zuerst zu Lisa?",
+      "pause_after_ms": 600,
+      "translation": "What do you say to Lisa first?"
+    },
+    {
+      "id": "s021",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich frage sie, ob sie sich gehört fühlt und was sie braucht.",
+      "pause_after_ms": 800,
+      "translation": "I ask her whether she feels heard and what she needs."
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und bei Markus?",
+      "pause_after_ms": 500,
+      "translation": "And with Markus?"
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich spreche ihn darauf an, dass sein Ton das Team belastet hat.",
+      "pause_after_ms": 800,
+      "translation": "I address the fact that his tone weighed on the team."
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Obwohl seine Kritik inhaltlich berechtigt war.",
+      "pause_after_ms": 700,
+      "translation": "Although his criticism was justified in content."
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Genau deshalb trenne ich zwischen Sache und Ton.",
+      "pause_after_ms": 800,
+      "translation": "Exactly for that reason I separate the issue from the tone."
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist ein guter Ansatz.",
+      "pause_after_ms": 600,
+      "translation": "That is a good approach."
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Hast du auch eine Idee, wie wir das künftig verhindern?",
+      "pause_after_ms": 800,
+      "translation": "Do you also have an idea how we can prevent this in future?"
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Aufgaben sollten immer schriftlich festgehalten werden.",
+      "pause_after_ms": 800,
+      "translation": "Tasks should always be recorded in writing."
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und wer ist verantwortlich?",
+      "pause_after_ms": 600,
+      "translation": "And who is responsible?"
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Jede Aufgabe braucht genau eine verantwortliche Person.",
+      "pause_after_ms": 800,
+      "translation": "Every task needs exactly one responsible person."
+    },
+    {
+      "id": "s031",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das werden wir in der nächsten Besprechung festlegen.",
+      "pause_after_ms": 800,
+      "translation": "We will set that out in the next meeting."
+    },
+    {
+      "id": "s032",
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Jede Aufgabe braucht eine verantwortliche Person.",
+      "pause_after_ms": 1400,
+      "translation": "Every task needs a responsible person.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s033",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie will das Team doppelte Arbeit künftig verhindern?",
+      "pause_after_ms": 400,
+      "translation": "How does the team want to prevent duplicate work in future?",
+      "answers": [
+        "Aufgaben schriftlich festhalten und eine verantwortliche Person benennen",
+        "schriftlich festhalten"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wie spreche ich Markus am besten an?",
+      "pause_after_ms": 700,
+      "translation": "How do I best approach Markus?"
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ohne Vorwurf. Beschreibe erst, was passiert ist, und dann, wie es gewirkt hat.",
+      "pause_after_ms": 1000,
+      "translation": "Without accusation. First describe what happened and then how it came across."
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Also: Du hast Lisa vor dem Team kritisiert, und das hat sie verunsichert.",
+      "pause_after_ms": 900,
+      "translation": "So: you criticised Lisa in front of the team, and that made her insecure."
+    },
+    {
+      "id": "s037",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Genau. Und dann fragst du, wie er es besser machen könnte.",
+      "pause_after_ms": 800,
+      "translation": "Exactly. And then you ask how he could do it better."
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und wenn er abwehrend reagiert?",
+      "pause_after_ms": 700,
+      "translation": "And if he reacts defensively?"
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann bleibst du ruhig und wiederholst dein Anliegen.",
+      "pause_after_ms": 800,
+      "translation": "Then you stay calm and repeat your concern."
+    },
+    {
+      "id": "s040",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was ist, wenn er sauer wird?",
+      "pause_after_ms": 600,
+      "translation": "What if he gets angry?"
+    },
+    {
+      "id": "s041",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann schlage ein Pause vor und setzt das Gespräch später fort.",
+      "pause_after_ms": 900,
+      "translation": "Then suggest a break and continue the conversation later."
+    },
+    {
+      "id": "s042",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das klingt machbar.",
+      "pause_after_ms": 600,
+      "translation": "That sounds doable."
+    },
+    {
+      "id": "s043",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wichtig ist, dass wir nicht über die Personen urteilen, sondern über die Situation sprechen.",
+      "pause_after_ms": 1000,
+      "translation": "It is important that we don't judge the people but talk about the situation."
+    },
+    {
+      "id": "s044",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Also keine Schuldzuweisungen.",
+      "pause_after_ms": 700,
+      "translation": "So no assigning blame."
+    },
+    {
+      "id": "s045",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Genau. Wir suchen eine Lösung, nicht einen Schuldigen.",
+      "pause_after_ms": 800,
+      "translation": "Exactly. We are looking for a solution, not a culprit."
+    },
+    {
+      "id": "s046",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist wichtiger als ein Schuldiger?",
+      "pause_after_ms": 400,
+      "translation": "What is more important than a culprit?",
+      "answers": [
+        "eine Lösung",
+        "die Lösung"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s047",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Sollen wir die Teamleitung informieren?",
+      "pause_after_ms": 700,
+      "translation": "Should we inform the team management?"
+    },
+    {
+      "id": "s048",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, aber erst, wenn wir beide Seiten gesprochen haben.",
+      "pause_after_ms": 800,
+      "translation": "Yes, but only after we have spoken to both sides."
+    },
+    {
+      "id": "s049",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und was schreiben wir in das Protokoll?",
+      "pause_after_ms": 700,
+      "translation": "And what do we write in the minutes?"
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Den Sachverhalt, die Vereinbarung und die nächsten Schritte.",
+      "pause_after_ms": 800,
+      "translation": "The facts, the agreement and the next steps."
+    },
+    {
+      "id": "s051",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Soll die Vereinbarung von allen unterschrieben werden?",
+      "pause_after_ms": 700,
+      "translation": "Should the agreement be signed by everyone?"
+    },
+    {
+      "id": "s052",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das wäre sinnvoll. Dann fühlt sich niemand übergangen.",
+      "pause_after_ms": 800,
+      "translation": "That would be sensible. Then nobody feels left out."
+    },
+    {
+      "id": "s053",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und wie formulieren wir die Vereinbarung?",
+      "pause_after_ms": 700,
+      "translation": "And how do we formulate the agreement?"
+    },
+    {
+      "id": "s054",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kurz und konkret: Aufgaben werden schriftlich verteilt und von einer Person bestätigt.",
+      "pause_after_ms": 1000,
+      "translation": "Short and concrete: tasks are assigned in writing and confirmed by one person."
+    },
+    {
+      "id": "s055",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Aufgaben werden schriftlich verteilt und bestätigt.",
+      "pause_after_ms": 1400,
+      "translation": "Tasks are assigned in writing and confirmed.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s056",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was ist mit dem Bericht, der doppelt geschrieben wurde?",
+      "pause_after_ms": 700,
+      "translation": "What about the report that was written twice?"
+    },
+    {
+      "id": "s057",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wir entscheiden, welche Version wir nutzen. Die andere wird archiviert.",
+      "pause_after_ms": 900,
+      "translation": "We decide which version we use. The other is archived."
+    },
+    {
+      "id": "s058",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und die verlorene Zeit?",
+      "pause_after_ms": 600,
+      "translation": "And the lost time?"
+    },
+    {
+      "id": "s059",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die lässt sich nicht ändern. Aber wir lernen daraus.",
+      "pause_after_ms": 800,
+      "translation": "That can't be changed. But we learn from it."
+    },
+    {
+      "id": "s060",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich finde, wir sollten das im Team kurz ansprechen.",
+      "pause_after_ms": 800,
+      "translation": "I think we should briefly address this in the team."
+    },
+    {
+      "id": "s061",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, in der nächsten Besprechung unter dem Punkt Zusammenarbeit.",
+      "pause_after_ms": 800,
+      "translation": "Yes, in the next meeting under the item cooperation."
+    },
+    {
+      "id": "s062",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wäre es hilfreich, eine Regel für Rückfragen zu haben?",
+      "pause_after_ms": 700,
+      "translation": "Would it be helpful to have a rule for questions?"
+    },
+    {
+      "id": "s063",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Zum Beispiel: Bei Unklarheiten fragt man vor Beginn der Arbeit nach.",
+      "pause_after_ms": 900,
+      "translation": "For example: in case of ambiguity, ask before starting the work."
+    },
+    {
+      "id": "s064",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist einfach und wirksam.",
+      "pause_after_ms": 600,
+      "translation": "That is simple and effective."
+    },
+    {
+      "id": "s065",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und es verhindert, dass jemand umsonst arbeitet.",
+      "pause_after_ms": 800,
+      "translation": "And it prevents someone from working for nothing."
+    },
+    {
+      "id": "s066",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Regel schlägt Anna für Unklarheiten vor?",
+      "pause_after_ms": 400,
+      "translation": "Which rule does Anna propose for ambiguities?",
+      "answers": [
+        "vor Beginn der Arbeit nachfragen",
+        "vorher nachfragen"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s067",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Hattest du selbst schon einmal einen Konflikt mit einem Kollegen?",
+      "pause_after_ms": 800,
+      "translation": "Have you ever had a conflict with a colleague yourself?"
+    },
+    {
+      "id": "s068",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, einmal. Und ich habe daraus gelernt, früher zu sprechen.",
+      "pause_after_ms": 800,
+      "translation": "Yes, once. And I learned to speak up earlier."
+    },
+    {
+      "id": "s069",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist oft das Schwierigste.",
+      "pause_after_ms": 600,
+      "translation": "That is often the hardest part."
+    },
+    {
+      "id": "s070",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ohne Ansprache wächst der Ärger. Deshalb ist ein kurzes Gespräch besser als langes Schweigen.",
+      "pause_after_ms": 1000,
+      "translation": "Without addressing it, the anger grows. That's why a short conversation is better than long silence."
+    },
+    {
+      "id": "s071",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und wenn der andere nicht reden will?",
+      "pause_after_ms": 700,
+      "translation": "And if the other person doesn't want to talk?"
+    },
+    {
+      "id": "s072",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann holt man sich Unterstützung von der Teamleitung oder der Personalabteilung.",
+      "pause_after_ms": 900,
+      "translation": "Then you get support from the team management or the HR department."
+    },
+    {
+      "id": "s073",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gibt es bei uns eine Anlaufstelle für solche Fälle?",
+      "pause_after_ms": 700,
+      "translation": "Is there a contact point with us for such cases?"
+    },
+    {
+      "id": "s074",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, die Personalabteilung und ein externer Mediator.",
+      "pause_after_ms": 800,
+      "translation": "Yes, the HR department and an external mediator."
+    },
+    {
+      "id": "s075",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ein kurzes Gespräch ist besser als langes Schweigen.",
+      "pause_after_ms": 1400,
+      "translation": "A short conversation is better than long silence.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s076",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und der Mediator ist neutral?",
+      "pause_after_ms": 600,
+      "translation": "And the mediator is neutral?"
+    },
+    {
+      "id": "s077",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Genau. Er hilft beiden Seiten, eine gemeinsame Lösung zu finden.",
+      "pause_after_ms": 800,
+      "translation": "Exactly. He helps both sides find a joint solution."
+    },
+    {
+      "id": "s078",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Sollten wir ihm den Fall übergeben?",
+      "pause_after_ms": 700,
+      "translation": "Should we hand the case over to him?"
+    },
+    {
+      "id": "s079",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Erst wenn unsere Gespräche nicht gelingen.",
+      "pause_after_ms": 700,
+      "translation": "Only if our conversations don't succeed."
+    },
+    {
+      "id": "s080",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Dann hoffen wir, dass Markus und Lisa offen sind.",
+      "pause_after_ms": 700,
+      "translation": "Then let's hope Markus and Lisa are open."
+    },
+    {
+      "id": "s081",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich bin zuversichtlich. Beide wollen das Team nicht belasten.",
+      "pause_after_ms": 800,
+      "translation": "I am confident. Both don't want to burden the team."
+    },
+    {
+      "id": "s082",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gut. Dann spreche ich zuerst mit Markus.",
+      "pause_after_ms": 700,
+      "translation": "Good. Then I'll speak with Markus first."
+    },
+    {
+      "id": "s083",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Perfekt. Und ich spreche mit Lisa. Wir vergleichen danach unsere Notizen.",
+      "pause_after_ms": 900,
+      "translation": "Perfect. And I'll speak with Lisa. Afterwards we compare our notes."
+    },
+    {
+      "id": "s084",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was, wenn die Schilderungen sich widersprechen?",
+      "pause_after_ms": 700,
+      "translation": "What if the accounts contradict each other?"
+    },
+    {
+      "id": "s085",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann beschreiben wir beide Perspektiven, ohne eine als falsch zu bezeichnen.",
+      "pause_after_ms": 900,
+      "translation": "Then we describe both perspectives without calling one wrong."
+    },
+    {
+      "id": "s086",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und suchen einen Kompromiss.",
+      "pause_after_ms": 600,
+      "translation": "And look for a compromise."
+    },
+    {
+      "id": "s087",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Genau. Ziel ist ein respektvoller Umgang im Team.",
+      "pause_after_ms": 800,
+      "translation": "Exactly. The goal is respectful interaction in the team."
+    },
+    {
+      "id": "s088",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich verstehe deinen Ärger, trotzdem war der Ton nicht fair.",
+      "pause_after_ms": 1600,
+      "translation": "Repeat: I understand your anger, nevertheless the tone was not fair.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s089",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Aufgaben sollten immer schriftlich festgehalten werden.",
+      "pause_after_ms": 1400,
+      "translation": "Repeat: Tasks should always be recorded in writing.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s090",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wir suchen eine Lösung, nicht einen Schuldigen.",
+      "pause_after_ms": 1400,
+      "translation": "Repeat: We are looking for a solution, not a culprit.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s091",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Könntest du mir erklären, warum das passiert ist?",
+      "pause_after_ms": 1400,
+      "translation": "Repeat: Could you explain to me why that happened?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s092",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie höflich: Could you explain to me why the task was assigned twice?",
+      "pause_after_ms": 400,
+      "translation": "Say politely: Could you explain to me why the task was assigned twice?",
+      "answers": [
+        "Könntest du mir erklären, warum die Aufgabe doppelt verteilt wurde"
+      ],
+      "answer_pause_ms": 4500
+    },
+    {
+      "id": "s093",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Although he was right, he criticised her in front of the team.",
+      "pause_after_ms": 400,
+      "translation": "Say: Although he was right, he criticised her in front of the team.",
+      "answers": [
+        "Obwohl er recht hatte, hat er sie vor dem Team kritisiert"
+      ],
+      "answer_pause_ms": 4000
+    },
+    {
+      "id": "s094",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist das Ziel des Gesprächs?",
+      "pause_after_ms": 400,
+      "translation": "What is the goal of the conversation?",
+      "answers": [
+        "eine gemeinsame Lösung und respektvoller Umgang",
+        "eine Lösung"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s095",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna und Tom haben einen Plan für den Konflikt. Sie sprechen ruhig und sachlich mit beiden Kollegen.",
+      "pause_after_ms": 800,
+      "translation": "Anna and Tom have a plan for the conflict. They speak calmly and objectively with both colleagues."
+    },
+    {
+      "id": "s096",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie Konflikte sachlich schildern, Verständnis zeigen und Lösungen vorschlagen.",
+      "pause_after_ms": 900,
+      "translation": "Well done. Now you can describe conflicts objectively, show understanding and propose solutions."
+    },
+    {
+      "id": "s097",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: einen Konflikt sachlich schildern, Vorwürfe vermeiden, indirekte Fragen stellen und mit obwohl und trotzdem argumentieren. Bis zum nächsten Mal!",
+      "pause_after_ms": 1000,
+      "translation": "Today we learned: describing a conflict objectively, avoiding accusations, asking indirect questions and arguing with although and nevertheless. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_konflikt",
+      "de": "der Konflikt",
+      "en": "conflict",
+      "pos": "noun",
+      "example_de": "einen Konflikt lösen",
+      "example_en": "solve a conflict"
+    },
+    {
+      "id": "g_vorfall",
+      "de": "der Vorfall",
+      "en": "incident",
+      "pos": "noun",
+      "example_de": "Was ist vorgefallen?",
+      "example_en": "What happened?"
+    },
+    {
+      "id": "g_vorwurf",
+      "de": "der Vorwurf",
+      "en": "accusation",
+      "pos": "noun",
+      "example_de": "Vorwürfe vermeiden",
+      "example_en": "avoid accusations"
+    },
+    {
+      "id": "g_verunsichert",
+      "de": "verunsichert",
+      "en": "insecure",
+      "pos": "adjective",
+      "example_de": "Lisa ist verunsichert.",
+      "example_en": "Lisa is insecure."
+    },
+    {
+      "id": "g_beschweren",
+      "de": "sich beschweren",
+      "en": "to complain",
+      "pos": "verb",
+      "example_de": "sich beim Chef beschweren",
+      "example_en": "complain to the boss"
+    },
+    {
+      "id": "g_veraergert",
+      "de": "verärgert",
+      "en": "annoyed",
+      "pos": "adjective",
+      "example_de": "ein Kollege ist verärgert",
+      "example_en": "a colleague is annoyed"
+    },
+    {
+      "id": "g_sachlich",
+      "de": "sachlich",
+      "en": "objective",
+      "pos": "adjective",
+      "example_de": "sachlich bleiben",
+      "example_en": "stay objective"
+    },
+    {
+      "id": "g_schuldzuweisung",
+      "de": "die Schuldzuweisung",
+      "en": "blaming",
+      "pos": "noun",
+      "example_de": "keine Schuldzuweisungen",
+      "example_en": "no assigning blame"
+    },
+    {
+      "id": "g_schuldige",
+      "de": "der Schuldige",
+      "en": "culprit",
+      "pos": "noun",
+      "example_de": "einen Schuldigen suchen",
+      "example_en": "look for a culprit"
+    },
+    {
+      "id": "g_loesung",
+      "de": "die Lösung",
+      "en": "solution",
+      "pos": "noun",
+      "example_de": "eine gemeinsame Lösung finden",
+      "example_en": "find a joint solution"
+    },
+    {
+      "id": "g_vereinbarung",
+      "de": "die Vereinbarung",
+      "en": "agreement",
+      "pos": "noun",
+      "example_de": "eine Vereinbarung unterschreiben",
+      "example_en": "sign an agreement"
+    },
+    {
+      "id": "g_protokoll",
+      "de": "das Protokoll",
+      "en": "minutes",
+      "pos": "noun",
+      "example_de": "in das Protokoll schreiben",
+      "example_en": "write in the minutes"
+    },
+    {
+      "id": "g_sachverhalt",
+      "de": "der Sachverhalt",
+      "en": "facts",
+      "pos": "noun",
+      "example_de": "den Sachverhalt schildern",
+      "example_en": "describe the facts"
+    },
+    {
+      "id": "g_ansprechen",
+      "de": "ansprechen",
+      "en": "to address",
+      "pos": "verb",
+      "example_de": "jemanden auf etwas ansprechen",
+      "example_en": "address someone about something"
+    },
+    {
+      "id": "g_abwehrend",
+      "de": "abwehrend",
+      "en": "defensive",
+      "pos": "adjective",
+      "example_de": "abwehrend reagieren",
+      "example_en": "react defensively"
+    },
+    {
+      "id": "g_belasten",
+      "de": "belasten",
+      "en": "to burden",
+      "pos": "verb",
+      "example_de": "das Team belasten",
+      "example_en": "burden the team"
+    },
+    {
+      "id": "g_mediator",
+      "de": "der Mediator",
+      "en": "mediator",
+      "pos": "noun",
+      "example_de": "ein externer Mediator",
+      "example_en": "an external mediator"
+    },
+    {
+      "id": "g_neutral",
+      "de": "neutral",
+      "en": "neutral",
+      "pos": "adjective",
+      "example_de": "Der Mediator ist neutral.",
+      "example_en": "The mediator is neutral."
+    },
+    {
+      "id": "g_zuversichtlich",
+      "de": "zuversichtlich",
+      "en": "confident",
+      "pos": "adjective",
+      "example_de": "Ich bin zuversichtlich.",
+      "example_en": "I am confident."
+    },
+    {
+      "id": "g_perspektive",
+      "de": "die Perspektive",
+      "en": "perspective",
+      "pos": "noun",
+      "example_de": "beide Perspektiven beschreiben",
+      "example_en": "describe both perspectives"
+    },
+    {
+      "id": "g_umgang",
+      "de": "der Umgang",
+      "en": "interaction",
+      "pos": "noun",
+      "example_de": "ein respektvoller Umgang",
+      "example_en": "respectful interaction"
+    },
+    {
+      "id": "g_uebergehen",
+      "de": "übergehen",
+      "en": "to pass over",
+      "pos": "verb",
+      "example_de": "niemand fühlt sich übergangen",
+      "example_en": "nobody feels left out"
+    }
+  ]
+}

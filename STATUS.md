@@ -13,12 +13,16 @@
 is **overridden by explicit owner instruction** (2026-12-14). M10 (scale to 72)
 and M11 (release) are **resumed**. New lessons are being authored beyond the 12
 pilots following the full §9.1 depth contract (55–141 segments per lesson).
-**18 of 72 lessons are authored** (the 12 pilots plus A1-03, A2-03, B1-03, B2-03, C1-03 and C2-03).
-**Audio: 18 of 18 rendered.** All eighteen lessons have `content/audio/<id>/` (the 12
-pilots restored 2026-12-14 from the byte-identical sibling checkout; the six `-03`
-lessons rendered 2026-12-15 via VoiceStudio: 527 segments, drift −6…+3 ms,
-−16.22…−17.17 LUFS, `script_hash` matches every current lesson JSON). `/api/health`
-reports `rendered: 18`; `/api/audio/<id>` returns 200/206 for all eighteen.
+**72 of 72 lessons are authored** (A1 complete 01-12; A2 complete 01-12; B1 complete 01-12; B2 complete 01-12; C1 complete 01-12; C2 complete 01-12).
+**Audio: 72 of 72 rendered.** Every lesson has `content/audio/<id>/`
+(manifest + timeline + `lesson.mp3` + `lesson.srt` + per-line wavs). The 12 pilots
+were restored 2026-12-14 from the byte-identical sibling checkout, the six `-03`
+lessons rendered 2026-12-15, and the remaining 54 lessons rendered 2026-12-16 in a
+two-worker VoiceStudio batch (03:29–05:59, zero failures, 2 parallel because the
+local GPU pool has 2 workers). Verification pass: all 72 manifests have a
+`script_hash` equal to the current lesson JSON and a line count equal to the
+manifest `segments` (`OK 72 BAD 0`). `/api/health` reports `rendered: 72`;
+`/api/audio/<id>` returns 200/206 for all seventy-two.
 Gitlink: Mannschaft is now a submodule in the root portfolio repo
 (`Hatemshalaby15071979`). The LICENSE decision is **resolved** (MIT, added
 2026-12-10; `pyproject.toml` now carries `license = {file = "LICENSE"}`).
@@ -67,18 +71,109 @@ picks; `#/clip/<id>` keeps the YouTube embed online, shows the selected clip's l
 transcript with a `Vorlesen` button (`speechSynthesis` de-DE), and when the browser
 is offline swaps the iframe for an explicit offline card (no downloaded or re-hosted
 media). Service-worker cache `v16`.
-The P2 tier is now **DONE**. Audio for all 18 lessons is **DONE** (2026-12-15). Next:
-the remaining 54 lessons toward 72 (M10), then the M11 release tag.
+The P2 tier is now **DONE**. **All 72 lessons authored and audio rendered**
+(2026-12-16), and **M11 is released as `v6.2.0`** (2026-12-16).
 
 The UI was redesigned on 2026-11-21 in the **Specimen** system (Hallmark v2.0.0,
 app scope): paper, Bodoni over Geist, hairlines, self-hosted fonts. The system
 lives in `src/v5/client/css/{tokens,base,specimen}.css` and is **not locked**
 (no `design.md`); say "lock the system" if later work should share it.
 
-Re-verify at any time with: `make check` (340 tests), `make validate`,
+Re-verify at any time with: `make check` (395 tests), `make validate`,
 `make dist-check`, `make serve-bg` + `/api/health`.
 
 ---
+
+
+## M10 curriculum map (72 lessons) — clear resume path
+
+**Goal:** 72 lessons total (12 per CEFR level). **Done:** 72. **Remaining:** 0.
+**Rule:** each lesson must satisfy §9.1 full depth (>=55 segments for A1/A2, >=90 for B1+, 15+ glossary entries, 3+ checks, echoes/drills, recap) and pass `make validate --all`. After authoring a batch: regenerate derived artifacts, run `make check`, update STATUS/AGENTS/CHANGELOG, commit.
+
+| ID | Title (DE) | Title (EN) | Status |
+|---|---|---|---|
+| A1-01 | Begrüßung und Vorstellung | Greetings and introductions | DONE |
+| A1-02 | Im Café | At the café | DONE |
+| A1-03 | Familie und Freunde | Family and friends | DONE |
+| A1-04 | Zahlen, Uhrzeit und Termine | Numbers, time and appointments | DONE (2026-12-16, audio rendered) |
+| A1-05 | Einkaufen im Supermarkt | Shopping at the supermarket | DONE (2026-12-16, audio rendered) |
+| A1-06 | Zu Hause: Zimmer und Möbel | At home: rooms and furniture | DONE (2026-12-16, audio rendered) |
+| A1-07 | Mein Tag: Tagesablauf | My day: daily routine | DONE (2026-12-16, audio rendered) |
+| A1-08 | Essen und Trinken | Food and drink | DONE (2026-12-16, audio rendered) |
+| A1-09 | Wetter und Jahreszeiten | Weather and seasons | DONE (2026-12-16, audio rendered) |
+| A1-10 | Körper und Gesundheit | Body and health | DONE (2026-12-16, audio rendered) |
+| A1-11 | In der Stadt: Wegbeschreibung | In the city: directions | DONE (2026-12-16, audio rendered) |
+| A1-12 | Reise und Wiederholung | Travel and review | DONE (2026-12-16, audio rendered) |
+| A2-01 | Beim Bäcker | At the bakery | DONE |
+| A2-02 | Anmeldung im Bürgeramt | Registering at the citizens' office | DONE |
+| A2-03 | Wochenende planen | Planning the weekend | DONE |
+| A2-04 | Wohnung suchen | Looking for an apartment | DONE (2026-12-16, audio rendered) |
+| A2-05 | Arbeit und Beruf | Work and job | DONE (2026-12-16, audio rendered) |
+| A2-06 | Hobbys und Freizeit | Hobbies and free time | DONE (2026-12-16, audio rendered) |
+| A2-07 | Im Hotel | At the hotel | DONE (2026-12-16, audio rendered) |
+| A2-08 | Kleidung kaufen | Buying clothes | DONE (2026-12-16, audio rendered) |
+| A2-09 | Termine und Dienstleistungen | Appointments and services | DONE (2026-12-16, audio rendered) |
+| A2-10 | Einladung und Feier | Invitation and celebration | DONE (2026-12-16, audio rendered) |
+| A2-11 | Am Telefon und online | On the phone and online | DONE (2026-12-16, audio rendered) |
+| A2-12 | Pläne und Wiederholung | Plans and review | DONE (2026-12-16, audio rendered) |
+| B1-01 | Daily Standup | Daily standup | DONE |
+| B1-02 | Das Bewerbungsgespräch | The job interview | DONE |
+| B1-03 | Beim Arzt | At the doctor's | DONE |
+| B1-04 | Beschwerde und Reklamation | Complaint and return | DONE (2026-12-16, audio rendered) |
+| B1-05 | Meinung sagen und diskutieren | Stating opinions and discussing | DONE (2026-12-16, audio rendered) |
+| B1-06 | Nachrichten verstehen | Understanding the news | DONE (2026-12-16, audio rendered) |
+| B1-07 | Versicherung und Vertrag | Insurance and contracts | DONE (2026-12-16, audio rendered) |
+| B1-08 | Umzug organisieren | Organizing a move | DONE (2026-12-16, audio rendered) |
+| B1-09 | Elternabend in der Schule | Parent evening at school | DONE (2026-12-16, audio rendered) |
+| B1-10 | Konflikt am Arbeitsplatz | Conflict at work | DONE (2026-12-16, audio rendered) |
+| B1-11 | Umwelt und Alltag | Environment and everyday life | DONE (2026-12-16, audio rendered) |
+| B1-12 | Vergangenheit und Wiederholung | Past tense and review | DONE (2026-12-16, audio rendered) |
+| B2-01 | Projektstatus im Meeting | Project status meeting | DONE |
+| B2-02 | Gehaltsverhandlung | Salary negotiation | DONE |
+| B2-03 | Die Wohnungsbesichtigung | The flat viewing | DONE |
+| B2-04 | Präsentation halten | Giving a presentation | DONE (2026-12-16, audio rendered) |
+| B2-05 | Kundenbeschwerde professionell | Handling a customer complaint | DONE (2026-12-16, audio rendered) |
+| B2-06 | Bewerbung und Lebenslauf | Application and CV | DONE (2026-12-16, audio rendered) |
+| B2-07 | Wissenschaft und Studium | Science and studies | DONE (2026-12-16, audio rendered) |
+| B2-08 | Technik und Datenschutz | Technology and data privacy | DONE (2026-12-16, audio rendered) |
+| B2-09 | Kultur und Gesellschaft | Culture and society | DONE (2026-12-16, audio rendered) |
+| B2-10 | Mediation und Kompromiss | Mediation and compromise | DONE (2026-12-16, audio rendered) |
+| B2-11 | Bericht und Protokoll | Report and minutes | DONE (2026-12-16, audio rendered) |
+| B2-12 | Argumentation und Wiederholung | Argumentation and review | DONE (2026-12-16, audio rendered) |
+| C1-01 | Strategie-Trade-offs | Strategy trade-offs | DONE |
+| C1-02 | Lieferantenverhandlung | Supplier negotiation | DONE |
+| C1-03 | Die Übersetzerin | The translator | DONE |
+| C1-04 | Führung und Verantwortung | Leadership and responsibility | DONE (2026-12-16, audio rendered) |
+| C1-05 | Ethik in der Technologie | Ethics in technology | DONE (2026-12-16, audio rendered) |
+| C1-06 | Wissenschaftliche Diskussion | Academic discussion | DONE (2026-12-16, audio rendered) |
+| C1-07 | Medienkritik | Media criticism | DONE (2026-12-16, audio rendered) |
+| C1-08 | Interkulturelle Kommunikation | Intercultural communication | DONE (2026-12-16, audio rendered) |
+| C1-09 | Politik und Gesellschaft | Politics and society | DONE (2026-12-16, audio rendered) |
+| C1-10 | Literatur und Sprache | Literature and language | DONE (2026-12-16, audio rendered) |
+| C1-11 | Wirtschaft und Globalisierung | Economy and globalisation | DONE (2026-12-16, audio rendered) |
+| C1-12 | Rhetorik und Wiederholung | Rhetoric and repetition | DONE (2026-12-16, audio rendered) |
+| C2-01 | Ironie und Untertreibung | Irony and understatement | DONE |
+| C2-02 | Literarischer Dialog | Literary dialogue | DONE |
+| C2-03 | Über das Schweigen | On silence | DONE |
+| C2-04 | Nuancen der Höflichkeit | Nuances of politeness | DONE (2026-12-16, audio rendered) |
+| C2-05 | Philosophie im Alltag | Philosophy in everyday life | DONE (2026-12-16, audio rendered) |
+| C2-06 | Sprachkritik und Stil | Language criticism and style | DONE (2026-12-16, audio rendered) |
+| C2-07 | Ambiguität und Mehrdeutigkeit | Ambiguity and multiple meaning | DONE (2026-12-16, audio rendered) |
+| C2-08 | Redekunst und Persuasion | Oratory and persuasion | DONE (2026-12-16, audio rendered) |
+| C2-09 | Übersetzen und Unübersetzbares | Translation and the untranslatable | DONE (2026-12-16, audio rendered) |
+| C2-10 | Humor und Wortspiel | Humour and wordplay | DONE (2026-12-16, audio rendered) |
+| C2-11 | Essayistische Reflexion | Essayistic reflection | DONE (2026-12-16, audio rendered) |
+| C2-12 | Meisterschaft und Wiederholung | Mastery and review | DONE (2026-12-16, audio rendered) |
+
+**Per-lesson authoring checklist (do for each lesson):**
+1. Create `content/lessons/<ID>.lesson.json` with full §9.1 depth (scene, cast, segments: line/echo/check/note/drill/recap; glossary refs exist; translations on lines; no forbidden markup in text).
+2. `make validate --all` passes (0 errors, 0 warnings).
+3. Regenerate derived artifacts: `PYTHONPATH=src .venv/bin/python -m v5 cards` (or the project command), dictionary seed, lesson_media.json — use the same commands the repo uses (see Makefile/tools).
+4. `make check` passes.
+5. Update this table (TODO→DONE), update counts in STATUS/AGENTS/CHANGELOG.
+6. Commit. (Render audio when VoiceStudio available: `make render <ID>`; then confirm manifest script_hash matches.)
+
+**Audio/render note:** Rendering requires VoiceStudio at 127.0.0.1:3900 with the configured profiles. Render new lessons in batches: `PYTHONPATH=src .venv/bin/python -m v5 render <ID>`. After render, verify timeline/manifest/hash and update STATUS audio counts.
 
 ## V6 — additive architecture (2026-11-21)
 
@@ -134,10 +229,10 @@ advisory — objective waveform-distinctness passed 6/6.
 | M7 | Server | DONE | 135 tests (36 server + 5 pipeline). 16 routes on 127.0.0.1:8766; `Range: bytes=0-99` → **206**, `Content-Range: bytes 0-99/2048`, body exactly 100 bytes; suffix range → tail; `bytes=99999-` → **416**; `/api/health` reports VoiceStudio down (`[Errno 111] Connection refused`) without hanging; `assert_loopback` refuses `0.0.0.0`/LAN; live `make serve` returned A2-01 + honest health; commit `e6d4f97` |
 | M8 | Client | DONE | 152 tests (16 asset + 2 Playwright smoke). 8 screens; service worker with byte-range slicing (206/416 verified against HTTP semantics); position restored from `/api/progress` after reload; offline after first play; keyboard-only usable; commit `27a746d` |
 | M9 | Pilot 12 lessons | DONE | `095c14c` — 12 lessons (2 per level) at full §9.1 depth: A1 55, A2 70, B1 92–98, B2 125, C1 100–141, C2 132 segs. `make validate --all` → **12 lessons, 0 errors, 0 warnings**; `ruff` clean; `pytest` 186 passed. All 12 re-rendered at full depth (~5.5 h sequential CPU): every lesson has `lines/`==segs==timeline entries, drift ≤ 7 ms (spec ±50), output −16.42…−16.50 LUFS, SRT cues present, and manifest `script_hash` matches current JSON (no stale audio). |
-| M10 | Scale to 72 | IN PROGRESS | 2026-12-14 owner override: M10/M11 resumed. 72 lessons (~54 more) with quality-stall risk at #20 acknowledged. **18/72 authored** — six lessons beyond the 12 pilots at full §9.1 depth: A1-03, A2-03, B1-03 (96 segs), B2-03 (105 segs), C1-03 (95 segs) and C2-03 (121 segs), each with 40 glossary entries. Derived artifacts regenerated for all 18: 18 card decks (10 cards each), 789-entry dictionary seed, 18-entry media manifest. `make validate --all` → 18 lessons 0 errors/0 warnings; `make check` → 240 passed. |
-| M11 | Release v6.x | IN PROGRESS | Depends on M10's 72 lessons; resumed per owner override. Will tag on completion of full lesson set. |
+| M10 | Scale to 72 | DONE | Owner override resumed and completed. **72/72 authored and validated** (0 remaining). **A1, A2, B1, B2, C1 and C2 complete (72/72).** `make validate --all` → 72 lessons 0/0; artifacts regenerated (72 decks, 2034 dict, 72 media); corpus snapshot 226 (63 distinct backs). **Audio rendered for all 72** (2026-12-16 batch, manifests verified `OK 72 BAD 0`). Next: M11 release tag. |
+| M11 | Release v6.x | DONE | **Released as `v6.2.0`** (annotated tag on `main`). Ships the 72-lesson A1–C2 library, 72/72 rendered audio, the duplicate-merge seed fix, a 395-test suite, and the M10/M11 docs sync. Gates green before tagging: `make check` 395 passed / 0 failed, `make validate --all` 72 lessons 0/0, `make dist-check` OK, `check_root_docs` OK, live `/api/health` → `rendered: 72`. |
 | M12 | The learning loop | DONE | `src/v5/server/study.py` owns the learner's study state in `user/study.sqlite`: SM-2 scheduling, the error log and the daily plan. Deck derived from the lessons — 1,242 cards (789 words + 453 dictation lines from the 12 rendered lessons); a reworded line keeps its schedule. New endpoints `/api/study/{plan,summary,due,grade,add,error,dictation,errors}`. New screen `#/session` (Wiederholung), a plan panel on Heute, self-grading of lesson checks in the player, and a "Zum Wiederholungsdeck" button in the Wörterbuch. The Lesson Script v1 contract stays frozen — dictation is derived from existing `line` segments. `make check` → **267 passed** (26 new tests + 1 browser test driving `#/session`); `make validate --all` → 18 lessons 0/0; `make dist-check` OK. |
-| M13 | Corpus comprehension bank | DONE | `src/v5/corpus/bank.py` derives **126** cloze exercises from the 790 mined clips, `config/de_bands.json` and `content/dictionary/seed.json`: 35 distinct gap words, band spread A1 25 / A2 50 / B1 48 / B2 0 / C1 0 / C2 3; policy coverage floor 0.3, ceiling tolerance 1, dictionary-known gap at position ≥ 1, no repeated adjacent bigram, repetition cap 6. New deck kind `corpus`, `/api/study/corpus` scoring reusing `score_dictation`, answer hidden before the attempt, corpus card in `#/session`; sessions interleave kinds. Fresh deck **1,368 cards** (789 recall + 453 dictation + 126 corpus). `make check` → **283 passed** (16 new tests incl. a corpus browser test); `make validate --all` 18/0/0; `make dist-check` OK. |
+| M13 | Corpus comprehension bank | DONE | `src/v5/corpus/bank.py` derives **126** cloze exercises from the 790 mined clips, `config/de_bands.json` and `content/dictionary/seed.json`: 35 distinct gap words, band spread A1 25 / A2 50 / B1 48 / B2 0 / C1 0 / C2 3; policy coverage floor 0.3, ceiling tolerance 1, dictionary-known gap at position ≥ 1, no repeated adjacent bigram, repetition cap 6. New deck kind `corpus`, `/api/study/corpus` scoring reusing `score_dictation`, answer hidden before the attempt, corpus card in `#/session`; sessions interleave kinds. Fresh deck **2,008 cards** (999 recall + 807 dictation + 202 corpus) as of 27 lessons. `make check` → **283 passed** (16 new tests incl. a corpus browser test); `make validate --all` 18/0/0; `make dist-check` OK. |
 | M14 | Placement test | DONE | `src/v5/server/placement.py` builds **18** deterministic multiple-choice vocabulary questions (3 per CEFR level A1–C2) from the 18 lessons' glossaries, with same-POS distractors and no answer leak in `GET /api/study/placement`; `POST /api/study/placement` grades server-side, recommends the first level below 2/3 (C2 when all pass), and stores the result in `user/study.sqlite` (`placement_result`). The plan picks the first unstarted lesson at/above the placed level. New screen `#/placement` (Einstufung) in the shell and service-worker precache (cache `v11`). `make check` → **295 passed** (12 new tests incl. a browser test); `make validate --all` 18/0/0; `make dist-check` OK. |
 | M15 | Shadowing | DONE | New screen `#/shadow/<id>` (`src/v5/client/js/screens/shadow.js`): one line at a time with rendered audio (or `speechSynthesis` de-DE fallback), browser `SpeechRecognition` (de-DE) when available scored by `/api/study/dictation`, deliberate error-log logging (`kind: shadow`), and a self-assessment fallback with an honest privacy note. Linked from the lesson page; service-worker cache `v12`. `make check` → **298 passed** (3 new browser tests with mocked recognition and fallback); `make validate --all` 18/0/0; `make dist-check` OK. |
 | M16 | Skill matrix | DONE | `src/v5/server/skills.py` builds the skill × CEFR matrix from recorded reviews and shadowing attempts: dictation → Hören + Schreiben, corpus cloze → Lesen + Schreiben, recall/word → Lesen, shadowing → Sprechen. `GET /api/study/skills` returns levels A1–C2, four skills, cells `{attempts, correct, rate}` with `rate: null` when empty; `POST /api/study/shadow` scores via `score_dictation` and records every attempt in `skill_event`; `study_item.level` is seeded from the lesson level (corpus: sentence ceiling band) with an automatic `ALTER TABLE` migration for old databases. New screen `#/skills` (Fertigkeiten), sidebar link, service-worker cache `v13`. `make check` → **311 passed** (13 new tests incl. a browser test); `make validate --all` 18/0/0; `make dist-check` OK. |
@@ -250,3 +345,6 @@ advisory — objective waveform-distinctness passed 6/6.
 | 2026-12-15 | M18 | **Writing practice (P2).** `src/v5/server/writing.py` runs six deterministic local rules (length, sentence start, sentence end, noun capitalisation, spacing, lesson glossary) on the learner's own text — no model, no network; `POST /api/writing/check` returns every check; new `#/writing/<id>` screen (Schreiben) with prompt, glossary chips, localStorage draft and per-rule result; linked from lesson page and sidebar. Cache `v15`. `make check` → 335 passed; `make validate --all` 18/0/0; `make dist-check` OK. |
 | 2026-12-15 | M19 | **Offline corpus clips (P2).** `clip_transcripts` in `bank.py` maps `clip_id` → transcript; `/api/media/{lesson_id}` carries `transcripts` for primary + alternates; `#/clip/<id>` shows the local transcript with `Vorlesen` (de-DE speech) and swaps the YouTube iframe for an explicit offline card when offline. No media downloaded or re-hosted. Cache `v16`. `make check` → 340 passed; `make validate --all` 18/0/0; `make dist-check` OK. |
 | 2026-12-15 | M20 | **Audio for the six `-03` lessons.** Rendered A1-03, A2-03, B1-03, B2-03, C1-03 and C2-03 via `make render` (VoiceStudio 127.0.0.1:3900, rocm): 527 segments, drift −6…+3 ms, −16.22…−17.17 LUFS, `script_hash` matches, timeline ids equal segment ids. `/api/health` → 18/18 rendered; `/api/audio/<id>` 200/206 for all six. Audio git-ignored (372 MB); full zip 304.19 MiB. `make check` → 340 passed; `make validate --all` 18/0/0; `make dist-check` OK. |
+| 2026-12-16 | M10 | **Scale to 72 — complete.** Authored the 54 lessons beyond the 18-lesson pilot tranche across six batches (A1, A2, B1, B2, C1, C2, twelve per level). `make validate --all` → 72 lessons 0/0; artifacts regenerated (72 decks, 2,034-entry dictionary seed, 72 media entries); corpus bank grew 126 → 226 cloze (63 gap words). |
+| 2026-12-16 | — | **Dictionary seed duplicate-merge fix.** A sparse first mention (`der Zug`, A1-12, no plural) no longer erases structural facts a later lesson supplies (`die Züge`, A2-03). Later duplicates now fill a missing `plural`/`article`; the first lesson keeps the wording and `source_lesson`. Pinned by `tests/test_v6.py::test_seed_fills_missing_structural_facts_from_a_later_lesson`. |
+| 2026-12-16 | M11 | **Release `v6.2.0`.** Annotated tag on `main` after all gates were green: `make check` 395 passed / 0 failed, `make validate --all` 72 lessons 0/0, `make dist-check` OK, `check_root_docs` OK, live `/api/health` → `rendered: 72`. Ships the 72-lesson library and 72/72 rendered audio. |

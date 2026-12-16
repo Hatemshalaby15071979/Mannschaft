@@ -1,0 +1,885 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A1-08",
+  "level": "A1",
+  "title": {
+    "de": "Essen und Trinken",
+    "en": "Food and drink"
+  },
+  "minutes": 12,
+  "scene": {
+    "setting_de": "Anna und Tom sind im Restaurant. Sie lesen die Speisekarte und bestellen Essen und Getränke.",
+    "setting_en": "Anna and Tom are at a restaurant. They read the menu and order food and drinks.",
+    "register": "informal",
+    "can_do_de": "Ich kann Essen und Getränke bestellen, nach der Karte fragen und sagen was ich mag.",
+    "can_do_en": "I can order food and drinks, ask for the menu, and say what I like.",
+    "situation_tags": [
+      "restaurant",
+      "food",
+      "drink",
+      "ordering"
+    ],
+    "grammar_focus": [
+      "moegen",
+      "moechte",
+      "akkusativ-essen",
+      "ja-nein-fragen",
+      "gern"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    },
+    {
+      "role": "kellner",
+      "voice": "de_older_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna und Tom sitzen im Restaurant. Ein Kellner kommt an den Tisch.",
+      "pause_after_ms": 800,
+      "translation": "Anna and Tom sit in the restaurant. A waiter comes to the table."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "kellner",
+      "text": "Guten Abend! Hier ist die Speisekarte.",
+      "pause_after_ms": 700,
+      "translation": "Good evening! Here is the menu.",
+      "gloss": [
+        "g_speisekarte"
+      ]
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke schön.",
+      "pause_after_ms": 400,
+      "translation": "Thank you."
+    },
+    {
+      "id": "s004",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich habe Hunger. Was nimmst du?",
+      "pause_after_ms": 700,
+      "translation": "I'm hungry. What are you having?",
+      "gloss": [
+        "g_hunger",
+        "g_nimmst"
+      ]
+    },
+    {
+      "id": "s005",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich weiß noch nicht. Ich lese zuerst die Karte.",
+      "pause_after_ms": 800,
+      "translation": "I don't know yet. I'll read the menu first.",
+      "gloss": [
+        "g_weiss_nicht",
+        "g_lesen"
+      ]
+    },
+    {
+      "id": "s006",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich lese zuerst die Karte.",
+      "pause_after_ms": 1200,
+      "translation": "I'll read the menu first.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s007",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was macht Anna zuerst?",
+      "pause_after_ms": 400,
+      "translation": "What does Anna do first?",
+      "answers": [
+        "die Karte lesen",
+        "sie liest die Karte",
+        "lesen"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s008",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich möchte eine Suppe und ein Schnitzel.",
+      "pause_after_ms": 800,
+      "translation": "I would like a soup and a schnitzel.",
+      "gloss": [
+        "g_suppe",
+        "g_schnitzel"
+      ]
+    },
+    {
+      "id": "s009",
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Eine Suppe und ein Schnitzel, bitte.",
+      "pause_after_ms": 1200,
+      "translation": "A soup and a schnitzel, please.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich mag kein Fleisch. Ich nehme den Salat.",
+      "pause_after_ms": 800,
+      "translation": "I don't like meat. I'll take the salad.",
+      "gloss": [
+        "g_mag",
+        "g_fleisch",
+        "g_salat"
+      ]
+    },
+    {
+      "id": "s011",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Mag ist von mögen: ich mag, du magst, er mag. Magst du Fisch? Nein, ich mag keinen Fisch.",
+      "pause_after_ms": 800,
+      "translation": "Mag comes from mögen: I like. Do you like fish? No, I don't like fish.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s012",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum nimmt Anna den Salat?",
+      "pause_after_ms": 400,
+      "translation": "Why does Anna take the salad?",
+      "answers": [
+        "sie mag kein Fleisch",
+        "kein Fleisch",
+        "mag kein Fleisch"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Magst du Fisch?",
+      "pause_after_ms": 500,
+      "translation": "Do you like fish?",
+      "gloss": [
+        "g_fisch"
+      ]
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, Fisch mag ich. Aber heute möchte ich Salat.",
+      "pause_after_ms": 800,
+      "translation": "Yes, I like fish. But today I would like salad."
+    },
+    {
+      "id": "s015",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Heute möchte ich Salat.",
+      "pause_after_ms": 1200,
+      "translation": "Today I would like salad.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "kellner",
+      "text": "Möchten Sie schon bestellen?",
+      "pause_after_ms": 600,
+      "translation": "Would you like to order already?",
+      "gloss": [
+        "g_bestellen"
+      ]
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja, bitte. Ich nehme die Suppe und das Schnitzel.",
+      "pause_after_ms": 800,
+      "translation": "Yes, please. I'll take the soup and the schnitzel."
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und ich nehme einen gemischten Salat.",
+      "pause_after_ms": 700,
+      "translation": "And I'll take a mixed salad.",
+      "gloss": [
+        "g_gemischt"
+      ]
+    },
+    {
+      "id": "s019",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Einen gemischten Salat, bitte.",
+      "pause_after_ms": 1200,
+      "translation": "A mixed salad, please.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s020",
+      "type": "line",
+      "speaker": "kellner",
+      "text": "Möchten Sie etwas trinken?",
+      "pause_after_ms": 600,
+      "translation": "Would you like something to drink?",
+      "gloss": [
+        "g_etwas_trinken"
+      ]
+    },
+    {
+      "id": "s021",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich hätte gern ein Bier, bitte.",
+      "pause_after_ms": 700,
+      "translation": "I would like a beer, please.",
+      "gloss": [
+        "g_bier"
+      ]
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Für mich bitte ein Wasser ohne Kohlensäure.",
+      "pause_after_ms": 800,
+      "translation": "For me a water without gas, please.",
+      "gloss": [
+        "g_wasser",
+        "g_ohne_kohlensaeure"
+      ]
+    },
+    {
+      "id": "s023",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ein Wasser ohne Kohlensäure, bitte.",
+      "pause_after_ms": 1200,
+      "translation": "A water without gas, please.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s024",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was trinkt Anna?",
+      "pause_after_ms": 400,
+      "translation": "What does Anna drink?",
+      "answers": [
+        "Wasser",
+        "ein Wasser",
+        "Wasser ohne Kohlensäure"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "kellner",
+      "text": "Sehr gern. Kommt sofort.",
+      "pause_after_ms": 600,
+      "translation": "Very gladly. Coming right up.",
+      "gloss": [
+        "g_kommt_sofort"
+      ]
+    },
+    {
+      "id": "s026",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Der Kellner bringt das Essen. Es riecht gut.",
+      "pause_after_ms": 700,
+      "translation": "The waiter brings the food. It smells good."
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Guten Appetit!",
+      "pause_after_ms": 500,
+      "translation": "Enjoy your meal!",
+      "gloss": [
+        "g_guten_appetit"
+      ]
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke, gleichfalls!",
+      "pause_after_ms": 500,
+      "translation": "Thanks, likewise!"
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Schmeckt der Salat?",
+      "pause_after_ms": 600,
+      "translation": "Does the salad taste good?",
+      "gloss": [
+        "g_schmeckt"
+      ]
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, er schmeckt sehr gut. Und dein Schnitzel?",
+      "pause_after_ms": 700,
+      "translation": "Yes, it tastes very good. And your schnitzel?"
+    },
+    {
+      "id": "s031",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Auch sehr gut. Die Suppe war auch lecker.",
+      "pause_after_ms": 800,
+      "translation": "Also very good. The soup was also tasty.",
+      "gloss": [
+        "g_lecker"
+      ]
+    },
+    {
+      "id": "s032",
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Die Suppe war sehr lecker.",
+      "pause_after_ms": 1200,
+      "translation": "The soup was very tasty.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s033",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie schmeckt das Essen?",
+      "pause_after_ms": 400,
+      "translation": "How does the food taste?",
+      "answers": [
+        "gut",
+        "sehr gut",
+        "lecker"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Möchtest du noch Nachtisch?",
+      "pause_after_ms": 600,
+      "translation": "Would you like dessert?",
+      "gloss": [
+        "g_nachtisch"
+      ]
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja, ich möchte ein Eis.",
+      "pause_after_ms": 600,
+      "translation": "Yes, I would like an ice cream.",
+      "gloss": [
+        "g_eis"
+      ]
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich nehme einen Kuchen.",
+      "pause_after_ms": 600,
+      "translation": "I'll take a cake.",
+      "gloss": [
+        "g_kuchen"
+      ]
+    },
+    {
+      "id": "s037",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich nehme einen Kuchen.",
+      "pause_after_ms": 1200,
+      "translation": "I'll take a cake.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s038",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Im Restaurant sagt man: Ich möchte... oder Ich nehme... Für die Rechnung: Die Rechnung, bitte.",
+      "pause_after_ms": 800,
+      "translation": "In a restaurant you say: I would like... or I'll take... For the bill: The bill, please.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Herr Ober, die Rechnung bitte!",
+      "pause_after_ms": 600,
+      "translation": "Waiter, the bill please!",
+      "gloss": [
+        "g_rechnung"
+      ]
+    },
+    {
+      "id": "s040",
+      "type": "line",
+      "speaker": "kellner",
+      "text": "Zusammen oder getrennt?",
+      "pause_after_ms": 600,
+      "translation": "Together or separate?",
+      "gloss": [
+        "g_getrennt"
+      ]
+    },
+    {
+      "id": "s041",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Getrennt, bitte.",
+      "pause_after_ms": 500,
+      "translation": "Separate, please."
+    },
+    {
+      "id": "s042",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Getrennt, bitte.",
+      "pause_after_ms": 1200,
+      "translation": "Separate, please.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s043",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie möchte Anna bezahlen?",
+      "pause_after_ms": 400,
+      "translation": "How does Anna want to pay?",
+      "answers": [
+        "getrennt",
+        "separat"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s044",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich möchte einen gemischten Salat.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I would like a mixed salad.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s045",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ein Wasser ohne Kohlensäure, bitte.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: A water without gas, please.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s046",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Rechnung, bitte.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: The bill, please.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s047",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Getrennt, bitte.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: Separate, please.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s048",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: I would like a mixed salad.",
+      "pause_after_ms": 400,
+      "translation": "Say: I would like a mixed salad.",
+      "answers": [
+        "Ich möchte einen gemischten Salat"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s049",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was sagen Sie, wenn Sie bezahlen wollen?",
+      "pause_after_ms": 400,
+      "translation": "What do you say when you want to pay?",
+      "answers": [
+        "Die Rechnung bitte",
+        "Die Rechnung, bitte"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie im Restaurant bestellen.",
+      "pause_after_ms": 800,
+      "translation": "Well done. Now you can order in a restaurant."
+    },
+    {
+      "id": "s051",
+      "type": "line",
+      "speaker": "kellner",
+      "text": "Möchten Sie auch einen Kaffee?",
+      "translation": "Would you also like a coffee?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_kaffee"
+      ]
+    },
+    {
+      "id": "s052",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, gern. Einen Kaffee mit Milch, bitte.",
+      "translation": "Yes, gladly. A coffee with milk, please.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_milch"
+      ]
+    },
+    {
+      "id": "s053",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Einen Kaffee mit Milch, bitte.",
+      "translation": "A coffee with milk, please.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s054",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Für mich einen Tee, bitte.",
+      "translation": "For me a tea, please.",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_tee"
+      ]
+    },
+    {
+      "id": "s055",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bestellt Anna zum Schluss?",
+      "translation": "What does Anna order at the end?",
+      "pause_after_ms": 400,
+      "answers": [
+        "einen Kaffee",
+        "Kaffee mit Milch",
+        "Kaffee"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s056",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Essen bestellen, Getränke nennen, sagen was schmeckt und die Rechnung bitten. Bis zum nächsten Mal!",
+      "pause_after_ms": 900,
+      "translation": "Today we learned: ordering food, naming drinks, saying what tastes good, and asking for the bill. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_speisekarte",
+      "de": "die Speisekarte",
+      "en": "menu",
+      "pos": "noun",
+      "example_de": "Hier ist die Speisekarte.",
+      "example_en": "Here is the menu."
+    },
+    {
+      "id": "g_hunger",
+      "de": "der Hunger",
+      "en": "hunger",
+      "pos": "noun",
+      "example_de": "Ich habe Hunger.",
+      "example_en": "I'm hungry."
+    },
+    {
+      "id": "g_nimmst",
+      "de": "nehmen",
+      "en": "to take/have",
+      "pos": "verb",
+      "example_de": "Was nimmst du?",
+      "example_en": "What are you having?"
+    },
+    {
+      "id": "g_weiss_nicht",
+      "de": "Ich weiß nicht.",
+      "en": "I don't know.",
+      "pos": "phrase",
+      "example_de": "Ich weiß noch nicht.",
+      "example_en": "I don't know yet."
+    },
+    {
+      "id": "g_lesen",
+      "de": "lesen",
+      "en": "to read",
+      "pos": "verb",
+      "example_de": "Ich lese zuerst die Karte.",
+      "example_en": "I'll read the menu first."
+    },
+    {
+      "id": "g_suppe",
+      "de": "die Suppe",
+      "en": "soup",
+      "pos": "noun",
+      "example_de": "Ich möchte eine Suppe.",
+      "example_en": "I would like a soup."
+    },
+    {
+      "id": "g_schnitzel",
+      "de": "das Schnitzel",
+      "en": "schnitzel",
+      "pos": "noun",
+      "example_de": "und ein Schnitzel.",
+      "example_en": "and a schnitzel."
+    },
+    {
+      "id": "g_mag",
+      "de": "mögen",
+      "en": "to like",
+      "pos": "verb",
+      "example_de": "Ich mag kein Fleisch.",
+      "example_en": "I don't like meat."
+    },
+    {
+      "id": "g_fleisch",
+      "de": "das Fleisch",
+      "en": "meat",
+      "pos": "noun",
+      "example_de": "Ich mag kein Fleisch.",
+      "example_en": "I don't like meat."
+    },
+    {
+      "id": "g_salat",
+      "de": "der Salat",
+      "en": "salad",
+      "pos": "noun",
+      "example_de": "Ich nehme den Salat.",
+      "example_en": "I'll take the salad."
+    },
+    {
+      "id": "g_fisch",
+      "de": "der Fisch",
+      "en": "fish",
+      "pos": "noun",
+      "example_de": "Magst du Fisch?",
+      "example_en": "Do you like fish?"
+    },
+    {
+      "id": "g_bestellen",
+      "de": "bestellen",
+      "en": "to order",
+      "pos": "verb",
+      "example_de": "Möchten Sie schon bestellen?",
+      "example_en": "Would you like to order already?"
+    },
+    {
+      "id": "g_gemischt",
+      "de": "gemischt",
+      "en": "mixed",
+      "pos": "adjective",
+      "example_de": "einen gemischten Salat",
+      "example_en": "a mixed salad"
+    },
+    {
+      "id": "g_etwas_trinken",
+      "de": "etwas trinken",
+      "en": "something to drink",
+      "pos": "phrase",
+      "example_de": "Möchten Sie etwas trinken?",
+      "example_en": "Would you like something to drink?"
+    },
+    {
+      "id": "g_bier",
+      "de": "das Bier",
+      "en": "beer",
+      "pos": "noun",
+      "example_de": "ein Bier, bitte.",
+      "example_en": "a beer, please."
+    },
+    {
+      "id": "g_wasser",
+      "de": "das Wasser",
+      "en": "water",
+      "pos": "noun",
+      "example_de": "ein Wasser ohne Kohlensäure",
+      "example_en": "a water without gas"
+    },
+    {
+      "id": "g_ohne_kohlensaeure",
+      "de": "ohne Kohlensäure",
+      "en": "without gas/still",
+      "pos": "phrase",
+      "example_de": "ein Wasser ohne Kohlensäure",
+      "example_en": "a water without gas"
+    },
+    {
+      "id": "g_kommt_sofort",
+      "de": "Kommt sofort.",
+      "en": "Coming right up.",
+      "pos": "phrase",
+      "example_de": "Kommt sofort.",
+      "example_en": "Coming right up."
+    },
+    {
+      "id": "g_guten_appetit",
+      "de": "Guten Appetit!",
+      "en": "Enjoy your meal!",
+      "pos": "phrase",
+      "example_de": "Guten Appetit!",
+      "example_en": "Enjoy your meal!"
+    },
+    {
+      "id": "g_schmeckt",
+      "de": "schmecken",
+      "en": "to taste",
+      "pos": "verb",
+      "example_de": "Schmeckt der Salat?",
+      "example_en": "Does the salad taste good?"
+    },
+    {
+      "id": "g_lecker",
+      "de": "lecker",
+      "en": "tasty/delicious",
+      "pos": "adjective",
+      "example_de": "Die Suppe war auch lecker.",
+      "example_en": "The soup was also tasty."
+    },
+    {
+      "id": "g_nachtisch",
+      "de": "der Nachtisch",
+      "en": "dessert",
+      "pos": "noun",
+      "example_de": "Möchtest du noch Nachtisch?",
+      "example_en": "Would you like dessert?"
+    },
+    {
+      "id": "g_eis",
+      "de": "das Eis",
+      "en": "ice cream",
+      "pos": "noun",
+      "example_de": "Ich möchte ein Eis.",
+      "example_en": "I would like an ice cream."
+    },
+    {
+      "id": "g_kuchen",
+      "de": "der Kuchen",
+      "en": "cake",
+      "pos": "noun",
+      "example_de": "Ich nehme einen Kuchen.",
+      "example_en": "I'll take a cake."
+    },
+    {
+      "id": "g_rechnung",
+      "de": "die Rechnung",
+      "en": "bill/check",
+      "pos": "noun",
+      "example_de": "Die Rechnung, bitte!",
+      "example_en": "The bill, please!"
+    },
+    {
+      "id": "g_getrennt",
+      "de": "getrennt",
+      "en": "separate",
+      "pos": "adjective",
+      "example_de": "Getrennt, bitte.",
+      "example_en": "Separate, please."
+    },
+    {
+      "id": "g_kaffee",
+      "de": "der Kaffee",
+      "en": "coffee",
+      "pos": "noun",
+      "example_de": "Möchten Sie auch einen Kaffee?",
+      "example_en": "Would you also like a coffee?"
+    },
+    {
+      "id": "g_milch",
+      "de": "die Milch",
+      "en": "milk",
+      "pos": "noun",
+      "example_de": "Einen Kaffee mit Milch.",
+      "example_en": "A coffee with milk."
+    },
+    {
+      "id": "g_tee",
+      "de": "der Tee",
+      "en": "tea",
+      "pos": "noun",
+      "example_de": "Für mich einen Tee, bitte.",
+      "example_en": "For me a tea, please."
+    }
+  ]
+}

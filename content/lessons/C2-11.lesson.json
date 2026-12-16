@@ -1,0 +1,1833 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C2-11",
+  "level": "C2",
+  "title": {
+    "de": "Essayistische Reflexion",
+    "en": "Essayistic reflection"
+  },
+  "minutes": 22,
+  "scene": {
+    "setting_de": "Wien, ein hoher Raum mit Bücherwänden und einem langen Tisch. Auf dem Tisch liegen Manuskripte, Randnotizen und drei Tassen Kaffee. Prof. Dr. Hannah Weiss leitet den Schreibworkshop „Der Essay – Versuch über das Denken“. Neben ihr sitzen Tim, Journalist, Aylin, Philosophiestudentin, und Konrad, Lektor eines kleinen Verlags. An der Wandtafel steht: „These – Einwand – Differenzierung – offene Wendung“.",
+    "setting_en": "Vienna, a high-ceilinged room with bookshelves and a long table. Manuscripts, marginal notes and three cups of coffee lie on the table. Prof Dr Hannah Weiss leads the writing workshop “The essay – an attempt at thinking”. Beside her sit Tim, journalist, Aylin, philosophy student, and Konrad, editor at a small publishing house. On the blackboard is written: “Thesis – objection – differentiation – open turn”.",
+    "register": "reflective-essayistic",
+    "can_do_de": "Ich kann die Merkmale des Essays erklären, These und Einwand gegeneinander abwägen, Abschweifungen und Intertextualität als Stilmittel reflektieren, den Schreibprozess von der Rohfassung bis zur Verdichtung beschreiben und selbst einen kurzen essayistischen Abschnitt nachvollziehbar verfassen.",
+    "can_do_en": "I can explain the features of the essay, weigh thesis against objection, reflect on digressions and intertextuality as stylistic devices, describe the writing process from first draft to condensation and write a short essayistic passage myself in a comprehensible way.",
+    "situation_tags": [
+      "literature",
+      "essay",
+      "writing",
+      "reflection"
+    ],
+    "grammar_focus": [
+      "konnektoren",
+      "konjunktiv-zwei",
+      "nominalisierung",
+      "passiv"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_m",
+      "lang": "de"
+    },
+    {
+      "role": "hannah",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "tim",
+      "voice": "de_young_m",
+      "lang": "de"
+    },
+    {
+      "role": "aylin",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "konrad",
+      "voice": "de_older_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Wien, ein hoher Raum mit Bücherwänden und einem langen Tisch. Auf dem Tisch liegen Manuskripte, Randnotizen und drei Tassen Kaffee. Prof. Dr. Hannah Weiss leitet den Workshop „Der Essay – Versuch über das Denken“. An der Tafel steht: „These – Einwand – Differenzierung – offene Wendung“.",
+      "translation": "Vienna, a high-ceilinged room with bookshelves and a long table. Manuscripts, marginal notes and three cups of coffee lie on the table. Prof Dr Hannah Weiss leads the workshop “The essay – an attempt at thinking”. On the board it says: “Thesis – objection – differentiation – open turn”.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_essay_essay",
+        "g_essay_reflexion"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "hannah",
+      "text": "Herzlich willkommen. Warum schreibt man einen Essay und nicht einfach einen Artikel? Weil das Wort „Essay“ von „essai“ kommt: Versuch. Ein Essay ist ein Denkversuch, kein fertiges Ergebnis.",
+      "translation": "Welcome. Why write an essay and not simply an article? Because the word “essay” comes from “essai”: attempt. An essay is a thinking attempt, not a finished result.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_essay_essay",
+        "g_essay_versuch",
+        "g_essay_essayistisch"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "tim",
+      "text": "Als Journalist soll ich schnell eine Meinung haben. Ein Essay ist das Gegenteil: Ich gehe mit einer Frage los und weiß am Ende vielleicht mehr – aber selten die ganze Antwort.",
+      "translation": "As a journalist I am supposed to have an opinion quickly. An essay is the opposite: I set out with a question and perhaps know more at the end – but rarely the whole answer.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_essay",
+        "g_essay_fragend"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "aylin",
+      "text": "Für mich ist der Essay eine Form, in der das Denken sichtbar wird. Man sieht nicht nur das Ergebnis, sondern den Gedankengang: Umwege, Zweifel, Korrekturen.",
+      "translation": "For me the essay is a form in which thinking becomes visible. One sees not only the result but the train of thought: detours, doubts, corrections.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_form",
+        "g_essay_gedankengang",
+        "g_essay_selbstzweifel"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "konrad",
+      "text": "Und genau das ist das Risiko. Wer den Gedankengang zeigt, wirkt verletzlich. Ein Essay lebt von der offenen Form – aber Offenheit ist kein Freibrief für Beliebigkeit.",
+      "translation": "And that is precisely the risk. Whoever shows the train of thought seems vulnerable. An essay lives from the open form – but openness is no licence for arbitrariness.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_gedankengang",
+        "g_essay_offen",
+        "g_essay_form"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "hannah",
+      "text": "Merken wir uns das: subjektiv, aber nachvollziehbar. Der Essay spricht oft im „Ich“, doch das „Ich“ ist kein Selbstgespräch, sondern eine Einladung an die Leserschaft, mitzudenken.",
+      "translation": "Let us remember that: subjective, but comprehensible. The essay often speaks in the “I”, yet the “I” is not a monologue but an invitation to the readership to think along.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_essay_subjektiv",
+        "g_essay_nachvollziehbar",
+        "g_essay_leserschaft"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Der Essay ist ein Versuch: Er zeigt den Gedankengang statt nur ein Ergebnis. Merkmale: offene Form, subjektive Perspektive (oft „Ich“), Selbstzweifel und Umwege erlaubt, aber nachvollziehbar für die Leserschaft. Montaigne machte das „essai“ zur Gattung.",
+      "translation": "The essay is an attempt: it shows the train of thought instead of only a result. Features: open form, subjective perspective (often “I”), self-doubt and detours allowed but comprehensible to the readership. Montaigne made the “essai” a genre.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_essay_essay",
+        "g_essay_versuch",
+        "g_essay_gedankengang",
+        "g_essay_offen",
+        "g_essay_subjektiv",
+        "g_essay_nachvollziehbar"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bedeutet das Wort „Essay“ und was unterscheidet den Essay von einem Meinungsartikel?",
+      "translation": "What does the word “essay” mean and what distinguishes the essay from an opinion piece?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_essay_essay"
+      ],
+      "answers": [
+        "„essai“ = Versuch; der Essay zeigt den Gedankengang mit Umwegen und Zweifeln und bleibt offen, statt schnell eine fertige Meinung zu liefern"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s008"
+    },
+    {
+      "type": "echo",
+      "speaker": "hannah",
+      "text": "Ein Essay ist ein Denkversuch, kein fertiges Ergebnis.",
+      "translation": "An essay is a thinking attempt, not a finished result.",
+      "pause_after_ms": 2000,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_essay_essay",
+        "g_essay_versuch"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Hannah schreibt vier Schritte an die Tafel. Tim liest sie laut vor. Aylin ergänzt, dass ein Essay nicht mit einer fertigen These beginnt, sondern mit einem Staunen oder einer Beobachtung.",
+      "translation": "Hannah writes four steps on the board. Tim reads them aloud. Aylin adds that an essay does not begin with a finished thesis but with wonder or an observation.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_essay_these",
+        "g_essay_reflexion"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "line",
+      "speaker": "hannah",
+      "text": "Der erste Schritt ist die These: eine Behauptung, die etwas aufs Spiel setzt. Der zweite ist der Einwand: der stärkste Gegengrund, nicht der schwächste.",
+      "translation": "The first step is the thesis: a claim that puts something at stake. The second is the objection: the strongest counter-reason, not the weakest.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_these",
+        "g_essay_einwand"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "line",
+      "speaker": "tim",
+      "text": "Und der dritte Schritt ist die Widerlegung? Das kenne ich aus der Debatte: These, Gegenargument, Schluss.",
+      "translation": "And the third step is the refutation? I know that from debate: thesis, counterargument, conclusion.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_essay_widerlegung",
+        "g_essay_einwand",
+        "g_essay_schluss"
+      ],
+      "id": "s012"
+    },
+    {
+      "type": "line",
+      "speaker": "hannah",
+      "text": "Nicht ganz. Im Essay folgt oft die Differenzierung: Ich gebe dem Einwand teilweise recht und schärfe meine These. Manchmal entsteht daraus eine Antithese oder eine neue Hypothese.",
+      "translation": "Not quite. In the essay often follows differentiation: I concede the objection in part and sharpen my thesis. Sometimes an antithesis or a new hypothesis arises from this.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_essay_differenzierung",
+        "g_essay_einwand",
+        "g_essay_these",
+        "g_essay_antithese",
+        "g_essay_hypothese"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "aylin",
+      "text": "Und die Relativierung ist kein Rückzug. Wenn ich am Ende sage, was ich nicht weiß, wirkt die These nicht schwächer – sie wirkt ehrlicher.",
+      "translation": "And relativisation is not a retreat. If at the end I say what I do not know, the thesis does not seem weaker – it seems more honest.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_relativierung",
+        "g_essay_these"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "konrad",
+      "text": "Ein guter Essay argumentiert also nicht, um zu siegen, sondern um ein Problem zu erhellen. Das Argument ist ein Werkzeug, kein Endpunkt.",
+      "translation": "So a good essay argues not in order to win but to illuminate a problem. The argument is a tool, not a finishing point.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_argument",
+        "g_essay_these"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "tim",
+      "text": "Ich merke, dass ich beim Schreiben oft eine Hypothese habe und so tue, als wäre sie schon bewiesen. Der Essay zwingt mich, den Weg dorthin zu zeigen.",
+      "translation": "I notice that when writing I often have a hypothesis and act as if it were already proven. The essay forces me to show the way there.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_hypothese",
+        "g_essay_essay"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Argumentieren im Essay: These aufstellen – starken Einwand suchen – differenzieren oder relativieren – neue Hypothese oder offene Frage. Die Antithese kann den Text vorantreiben, die Widerlegung ist weniger typisch als die Differenzierung. Der Essay will ein Problem erhellen, nicht siegen.",
+      "translation": "Arguing in the essay: set up a thesis – seek the strong objection – differentiate or relativise – new hypothesis or open question. The antithesis can drive the text forward; refutation is less typical than differentiation. The essay wants to illuminate a problem, not win.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_essay_these",
+        "g_essay_einwand",
+        "g_essay_differenzierung",
+        "g_essay_relativierung",
+        "g_essay_hypothese",
+        "g_essay_argument"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum ist die Differenzierung im Essay typischer als die Widerlegung?",
+      "translation": "Why is differentiation more typical of the essay than refutation?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_essay_differenzierung"
+      ],
+      "answers": [
+        "Weil der Essay ein Problem erhellen will statt zu siegen: Er gibt dem Einwand teilweise recht und schärft dabei die eigene These"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s018"
+    },
+    {
+      "type": "echo",
+      "speaker": "aylin",
+      "text": "Die Relativierung ist kein Rückzug – sie wirkt ehrlicher.",
+      "translation": "Relativisation is not a retreat – it seems more honest.",
+      "pause_after_ms": 2000,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_essay_relativierung"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Aylin liest einen kurzen Abschnitt aus ihrem Entwurf vor. Er beginnt mit einem Aphorismus über die Zeit und führt über eine Kindheitserinnerung zu einem Paradox. Die anderen hören aufmerksam zu und machen Notizen.",
+      "translation": "Aylin reads a short passage from her draft. It begins with an aphorism about time and leads via a childhood memory to a paradox. The others listen attentively and take notes.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_essay_aphorismus",
+        "g_essay_paradox"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "aylin",
+      "text": "„Zeit ist das Einzige, das uns allen gleichzeitig fehlt.“ Dieser Satz steht am Anfang. Dann erzähle ich von meiner Großmutter und dem Satz: „Warte nicht, bis du Zeit hast.“",
+      "translation": "“Time is the only thing that we all lack at the same time.” This sentence stands at the beginning. Then I tell about my grandmother and the sentence: “Do not wait until you have time.”",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_essay_aphorismus",
+        "g_essay_zitat"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "hannah",
+      "text": "Der Anfang ist genau richtig. Ein Aphorismus weckt Aufmerksamkeit, aber er darf nicht allein bleiben. Deine Kindheitserinnerung ist der Beleg, der paradoxe Gedanke am Ende die Zuspitzung.",
+      "translation": "The opening is exactly right. An aphorism awakens attention, but must not remain alone. Your childhood memory is the evidence, the paradoxical thought at the end the sharpening.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_essay_aphorismus",
+        "g_essay_paradox",
+        "g_essay_argument"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "konrad",
+      "text": "Mir fällt auf, wie sie abschweift: von der Uhr zur Pause, von der Pause zum Warten. Das ist eine Abschweifung – aber sie kehrt zurück. Der rote Faden bleibt sichtbar.",
+      "translation": "I notice how she digresses: from the clock to the pause, from the pause to waiting. That is a digression – but it returns. The common thread remains visible.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_essay_abschweifung",
+        "g_essay_roter_faden"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "aylin",
+      "text": "Ich hatte Angst, das wirkt ungeordnet. Aber ich wollte nicht jeden Gedanken wegstreichen, nur weil er zuerst nicht zum Thema passt.",
+      "translation": "I was afraid that seemed disorganised. But I did not want to cut out every thought just because it did not fit the topic at first.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_abschweifung",
+        "g_essay_streichung"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "hannah",
+      "text": "Entscheidend ist die Verknüpfung. Eine Abschweifung braucht einen Übergang und eine Rückkehr. Die Kohärenz entsteht nicht dadurch, dass alles linear bleibt, sondern dass man die Verbindung erklärt.",
+      "translation": "Linking is decisive. A digression needs a transition and a return. Coherence does not arise from everything remaining linear but from explaining the connection.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_essay_verknuepfung",
+        "g_essay_abschweifung",
+        "g_essay_uebergang",
+        "g_essay_kohaerenz"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "tim",
+      "text": "Darf ich auch etwas ausprobieren? Ich habe einen Satz, in dem ich eine Parenthese einbaue – einen eingeschobenen Gedanken mit Gedankenstrichen.",
+      "translation": "May I try something too? I have a sentence in which I build in a parenthesis – an inserted thought with dashes.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_essay_parenthese"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "line",
+      "speaker": "tim",
+      "text": "„Der Essay – und das überrascht vielleicht – ist die ehrlichste Form der Meinungsäußerung.“ Klingt das nicht zu selbstsicher?",
+      "translation": "“The essay – and this may surprise – is the most honest form of expressing an opinion.” Does that not sound too self-assured?",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_parenthese",
+        "g_essay_essay",
+        "g_essay_anspruch"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "hannah",
+      "text": "Die Parenthese ist ein gutes Mittel, um eine Stimme hörbar zu machen. Der Ton ist selbstbewusst, und das darf er sein – solange der Text den Zweifel nicht verschweigt.",
+      "translation": "The parenthesis is a good means of making a voice audible. The tone is self-confident, and it may be – as long as the text does not conceal the doubt.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_parenthese",
+        "g_essay_selbstzweifel"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "konrad",
+      "text": "Und das Paradox am Ende ist der Wendepunkt. Die Wendung überrascht, aber sie folgt aus dem Text. Ein Essay endet oft mit einer neuen Frage, nicht mit einem Ausrufezeichen.",
+      "translation": "And the paradox at the end is the turning point. The turn surprises, but follows from the text. An essay often ends with a new question, not with an exclamation mark.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_paradox",
+        "g_essay_wendung",
+        "g_essay_schluss",
+        "g_essay_fragend"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Stilmittel des Essays: Aphorismus als Aufhänger, Zitat und Anspielung als Belege, Paradox als Zuspitzung, Parenthese als hörbare Stimme, Abschweifung mit Übergang und Rückkehr. Der rote Faden und die Kohärenz müssen nachvollziehbar bleiben: Nicht Linearität, sondern erklärte Verknüpfung schafft Zusammenhang. Der Schluss kann eine Wendung oder offene Frage sein.",
+      "translation": "Stylistic devices of the essay: aphorism as a hook, quotation and allusion as evidence, paradox as sharpening, parenthesis as an audible voice, digression with transition and return. The common thread and coherence must remain comprehensible: not linearity but explained linking creates connection. The ending can be a turn or an open question.",
+      "pause_after_ms": 1050,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_essay_aphorismus",
+        "g_essay_paradox",
+        "g_essay_parenthese",
+        "g_essay_abschweifung",
+        "g_essay_roter_faden",
+        "g_essay_wendung"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Stilmittel nennt die Runde für einen Essay, und welche Funktion hat die Abschweifung?",
+      "translation": "Which three stylistic devices does the group name for an essay, and what function does the digression have?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_essay_abschweifung"
+      ],
+      "answers": [
+        "Aphorismus, Paradox, Parenthese (auch Zitat/Anspielung); die Abschweifung öffnet den Gedankenraum, braucht aber Übergang und Rückkehr zum roten Faden"
+      ],
+      "answer_pause_ms": 5500,
+      "id": "s031"
+    },
+    {
+      "type": "echo",
+      "speaker": "hannah",
+      "text": "Nicht Linearität schafft Zusammenhang, sondern die erklärte Verknüpfung.",
+      "translation": "Not linearity creates connection, but explained linking.",
+      "pause_after_ms": 2200,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_essay_verknuepfung",
+        "g_essay_kohaerenz"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Konrad legt ein altes Buch auf den Tisch. Es ist eine Ausgabe der „Essais“ von Montaigne. Er schlägt eine Seite auf und zeigt auf eine Anspielung auf die Antike.",
+      "translation": "Konrad puts an old book on the table. It is an edition of Montaigne's “Essais”. He opens a page and points to an allusion to antiquity.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_essay_essay",
+        "g_essay_anspielung",
+        "g_essay_intertextualitaet"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "konrad",
+      "text": "Montaigne schrieb im 16. Jahrhundert über sich selbst – und zitierte dabei die halbe Antike. Der Essay lebt bis heute von der Intertextualität: Er wiederholt nicht, er antwortet.",
+      "translation": "Montaigne wrote about himself in the 16th century – and quoted half of antiquity in doing so. The essay lives on intertextuality to this day: it does not repeat, it answers.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_essay_intertextualitaet",
+        "g_essay_zitat",
+        "g_essay_essay"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "hannah",
+      "text": "Ein Zitat ist mehr als eine Fußnote. Es ist ein Gesprächspartner. Wer zitiert, muss sagen, warum die Stimme für das eigene Denken wichtig ist.",
+      "translation": "A quotation is more than a footnote. It is a conversation partner. Whoever quotes must say why the voice matters for their own thinking.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_zitat",
+        "g_essay_intertextualitaet"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "tim",
+      "text": "Und was ist mit der Anspielung? Ich habe einmal auf einen Film angespielt, den nur die Hälfte der Leser kennt. Dann fühlt sich der Rest ausgeschlossen.",
+      "translation": "And what about allusion? I once alluded to a film that only half the readers knew. Then the rest feels excluded.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_anspielung",
+        "g_essay_leserschaft"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "aylin",
+      "text": "Oder man nutzt sie bewusst. Eine Anspielung öffnet eine zweite Ebene: Wer sie kennt, liest den Text reicher. Wer nicht, versteht ihn trotzdem.",
+      "translation": "Or one uses it deliberately. An allusion opens a second level: whoever knows it reads the text more richly. Whoever does not still understands it.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_anspielung"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "konrad",
+      "text": "Es gibt viele Formen: literarischer, wissenschaftlicher, politischer Essay. Der politische Essay ist der schwierigste, weil er zur Polemik neigen und Abstumpfung provozieren kann.",
+      "translation": "There are many forms: literary, scholarly, political essay. The political essay is the most difficult because it tends towards polemic and can provoke bluntness.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_essay",
+        "g_essay_form"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "hannah",
+      "text": "Der wissenschaftliche Essay dagegen darf spekulativ sein, aber er muss seine Quellen nennen. Der Anspruch ist nicht Wahrheit, sondern Redlichkeit: offen zeigen, woher der Gedanke kommt.",
+      "translation": "The scholarly essay, by contrast, may be speculative but must name its sources. The claim is not truth but honesty: openly show where the thought comes from.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_essay",
+        "g_essay_anspruch",
+        "g_essay_reflexion"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "tim",
+      "text": "Also ist der Essay ein Gegenentwurf zur schnellen Kolumne: langsamer, zweifelnder, aber auch anspruchsvoller für den Leser.",
+      "translation": "So the essay is a counter-design to the quick column: slower, more doubting, but also more demanding for the reader.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_essay_essay",
+        "g_essay_selbstzweifel",
+        "g_essay_leserschaft",
+        "g_essay_anspruch"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Intertextualität: Zitat als Gesprächspartner, Anspielung als zweite Ebene – beide müssen für die Leserschaft nachvollziehbar bleiben. Formen: literarischer, wissenschaftlicher, politischer Essay. Anspruch des Essays ist nicht endgültige Wahrheit, sondern Redlichkeit und offengelegte Quellen.",
+      "translation": "Intertextuality: quotation as conversation partner, allusion as a second level – both must remain comprehensible to the readership. Forms: literary, scholarly, political essay. The essay's claim is not final truth but honesty and disclosed sources.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_essay_intertextualitaet",
+        "g_essay_zitat",
+        "g_essay_anspielung",
+        "g_essay_anspruch",
+        "g_essay_leserschaft"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist der „Anspruch“ des Essays nach Hannah, und welche drei Formen werden genannt?",
+      "translation": "What is the “claim” of the essay according to Hannah, and which three forms are named?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_essay_anspruch"
+      ],
+      "answers": [
+        "Nicht endgültige Wahrheit, sondern Redlichkeit und offengelegte Quellen; literarischer, wissenschaftlicher und politischer Essay"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s042"
+    },
+    {
+      "type": "echo",
+      "speaker": "konrad",
+      "text": "Der Essay wiederholt nicht, er antwortet.",
+      "translation": "The essay does not repeat, it answers.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_essay_essay",
+        "g_essay_intertextualitaet"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Hannah verteilt leere Blätter. Aufgabe: einen Absatz in fünf Minuten schreiben, dann laut vorlesen. Tim schreibt schnell, Aylin langsam. Konrad beobachtet sie und lächelt.",
+      "translation": "Hannah hands out blank sheets. Task: write one paragraph in five minutes, then read it aloud. Tim writes quickly, Aylin slowly. Konrad watches them and smiles.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_essay_rohfassung"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "hannah",
+      "text": "Fünf Minuten für die Rohfassung. Denken Sie daran: Der erste Satz darf schief sein. Die Rohfassung ist ein Denkprotokoll, kein fertiger Text.",
+      "translation": "Five minutes for the first draft. Remember: the first sentence may be crooked. The first draft is a record of thinking, not a finished text.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_rohfassung",
+        "g_essay_essay"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "tim",
+      "text": "Ich schreibe einfach alles auf, was mir einfällt. Später streiche ich die Hälfte. Ist das nicht Zeitverschwendung?",
+      "translation": "I simply write down everything that comes to mind. Later I will cut half of it. Is that not a waste of time?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_essay_rohfassung",
+        "g_essay_streichung"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "hannah",
+      "text": "Nein, im Gegenteil. Schreiben ist Denken. Sie können einen Gedanken erst beurteilen, wenn er auf dem Papier steht. Die Überarbeitung ist der eigentliche Essay.",
+      "translation": "No, on the contrary. Writing is thinking. You can only judge a thought once it is on paper. Revision is the actual essay.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_ueberarbeitung",
+        "g_essay_essay",
+        "g_essay_reflexion"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "aylin",
+      "text": "Ich streiche sehr viel. Jede Streichung macht den Text dichter, aber sie kostet auch etwas: Man verabschiedet sich von einem Nebenweg.",
+      "translation": "I cut a great deal. Every deletion makes the text denser, but it also costs something: one says goodbye to a side path.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_streichung",
+        "g_essay_verdichtung"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "konrad",
+      "text": "Das nennt man Verdichtung. Nicht weniger sagen, sondern mehr mit weniger Worten. Ein guter Essay ist nicht lang, er ist genau.",
+      "translation": "That is called condensation. Not saying less, but more with fewer words. A good essay is not long, it is precise.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_essay_verdichtung",
+        "g_essay_essay"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "hannah",
+      "text": "Und der Selbstzweifel bleibt ein Werkzeug. Wenn Sie beim Überarbeiten das Gefühl haben, der Text könnte auch anders lauten, schreiben Sie die Gegenfassung in eine Parenthese.",
+      "translation": "And self-doubt remains a tool. If during revision you feel the text could also read differently, write the counter-version in a parenthesis.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_selbstzweifel",
+        "g_essay_ueberarbeitung",
+        "g_essay_parenthese"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "tim",
+      "text": "Dann entsteht die offene Form fast von selbst. Der Text gibt keine endgültige Antwort, sondern zeigt eine Bewegung.",
+      "translation": "Then the open form almost arises by itself. The text gives no final answer but shows a movement.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_essay_offen",
+        "g_essay_form"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "konrad",
+      "text": "Aber Vorsicht: Offenheit ist kein Vorwand für Unentschiedenheit. Der Text muss eine Haltung haben, auch wenn er fragt.",
+      "translation": "But caution: openness is no excuse for indecision. The text must have a stance even when it questions.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_essay_offen",
+        "g_essay_fragend",
+        "g_essay_anspruch"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Schreibprozess: Rohfassung als Denkprotokoll – Überarbeitung als eigentliche Arbeit – Streichung und Verdichtung – Gegenfassung in der Parenthese – offene Form mit klarer Haltung. Schreiben ist Denken; der Text muss eine Haltung haben, auch wenn er fragt.",
+      "translation": "Writing process: first draft as a record of thinking – revision as the real work – deletion and condensation – counter-version in the parenthesis – open form with a clear stance. Writing is thinking; the text must have a stance even when it questions.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_essay_rohfassung",
+        "g_essay_ueberarbeitung",
+        "g_essay_streichung",
+        "g_essay_verdichtung",
+        "g_essay_parenthese"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was meint Konrad mit „Verdichtung“, und warum ist Offenheit kein Vorwand für Unentschiedenheit?",
+      "translation": "What does Konrad mean by “condensation”, and why is openness no excuse for indecision?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_essay_verdichtung"
+      ],
+      "answers": [
+        "Mehr mit weniger Worten sagen; der Text braucht trotz offener Form und fragender Haltung eine klare Position"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s054"
+    },
+    {
+      "type": "echo",
+      "speaker": "hannah",
+      "text": "Schreiben ist Denken – die Überarbeitung ist der eigentliche Essay.",
+      "translation": "Writing is thinking – revision is the actual essay.",
+      "pause_after_ms": 2200,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_essay_ueberarbeitung",
+        "g_essay_essay"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Fünf Minuten sind vorbei. Aylin liest ihren Absatz vor, Tim seinen. Konrad und Hannah geben kurzes Feedback. Am Ende bittet Hannah alle, einen Satz zu nennen, den sie behalten möchten.",
+      "translation": "Five minutes are up. Aylin reads her paragraph, Tim his. Konrad and Hannah give brief feedback. Finally Hannah asks everyone to name one sentence they would like to keep.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_essay_rohfassung"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "line",
+      "speaker": "aylin",
+      "text": "„Wer die Uhr fragt, bekommt eine Zahl. Wer die Zeit fragt, bekommt eine Geschichte.“ Ich habe den Satz beim Schreiben gefunden, nicht vorher gedacht.",
+      "translation": "“Whoever asks the clock gets a number. Whoever asks time gets a story.” I found the sentence while writing, did not think it beforehand.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_aphorismus",
+        "g_essay_reflektieren"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "tim",
+      "text": "Mein Absatz beginnt mit einer Behauptung und endet mit einer Frage. Ich merke, dass ich den Einwand zuerst zu schwach gemacht habe – der stärkere wäre interessanter.",
+      "translation": "My paragraph begins with a claim and ends with a question. I notice that I made the objection too weak at first – the stronger one would be more interesting.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_these",
+        "g_essay_einwand",
+        "g_essay_fragend"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "konrad",
+      "text": "Genau das ist essayistisches Denken. Sie haben nicht Ihre Meinung wiederholt, sondern einen Gedanken weitergedreht. Der rote Faden ist noch dünn, aber er ist da.",
+      "translation": "That is precisely essayistic thinking. You did not repeat your opinion but turned a thought further. The common thread is still thin, but it is there.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_essayistisch",
+        "g_essay_roter_faden",
+        "g_essay_reflexion"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "hannah",
+      "text": "Aylin, deine Anspielung auf die Uhr und die Zeit ist elegant. Aber prüfe, ob die Leserschaft den Sprung mitgeht. Ein Übergangssatz würde helfen.",
+      "translation": "Aylin, your allusion to the clock and time is elegant. But check whether the readership follows the leap. A transition sentence would help.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_anspielung",
+        "g_essay_leserschaft",
+        "g_essay_uebergang"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "line",
+      "speaker": "aylin",
+      "text": "Danke. Ich habe noch einen Selbstzweifel: Ist der Schluss zu offen? Soll ich nicht doch eine klare These stehen lassen?",
+      "translation": "Thank you. I still have a self-doubt: is the ending too open? Should I not leave a clear thesis after all?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_essay_selbstzweifel",
+        "g_essay_schluss",
+        "g_essay_offen",
+        "g_essay_these"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "line",
+      "speaker": "hannah",
+      "text": "Deine These steht schon im Bild von Uhr und Zeit. Der Schluss darf offen bleiben, wenn die Haltung klar ist. Eine offene Frage ist keine leere Frage.",
+      "translation": "Your thesis is already in the image of clock and time. The ending may remain open if the stance is clear. An open question is not an empty question.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_essay_these",
+        "g_essay_schluss",
+        "g_essay_offen",
+        "g_essay_fragend"
+      ],
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "konrad",
+      "text": "Und die Leserschaft? Sie will nicht belehrt werden, sie will mitdenken. Ein Essay ist ein Angebot zum Gespräch, nicht eine Predigt.",
+      "translation": "And the readership? It does not want to be lectured, it wants to think along. An essay is an offer of conversation, not a sermon.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_essay_leserschaft",
+        "g_essay_essay"
+      ],
+      "id": "s063"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Essayistische Reflexion: Essay, Versuch, essayistisch, Reflexion, reflektieren, Gedankengang, These, Antithese, Hypothese, Argument, Einwand, Widerlegung, Differenzierung, Relativierung, assoziieren, Abschweifung, Parenthese, Aphorismus, Paradox, Zitat, Anspielung, Intertextualität, roter Faden, Kohärenz, Übergang, Verknüpfung, Überarbeitung, Rohfassung, Streichung, Verdichtung, Form, offen, fragend, Selbstzweifel, subjektiv, nachvollziehbar, Anspruch, Leserschaft, Wendung, Schluss.",
+      "translation": "Word field essayistic reflection: essay, attempt, essayistic, reflection, to reflect, train of thought, thesis, antithesis, hypothesis, argument, objection, refutation, differentiation, relativisation, to associate, digression, parenthesis, aphorism, paradox, quotation, allusion, intertextuality, common thread, coherence, transition, linking, revision, first draft, deletion, condensation, form, open, questioning, self-doubt, subjective, comprehensible, claim, readership, turn, ending.",
+      "pause_after_ms": 1050,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_essay_essay",
+        "g_essay_reflexion"
+      ],
+      "id": "s064"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Der Workshop endet mit einem letzten Kaffee und dem Versprechen, die Entwürfe bis Freitag zu schicken. Draußen fällt Regen auf die Dächer. Auf dem Tisch bleibt Aylins Zettel liegen, mit einem Satz, der noch nicht fertig ist – und genau deshalb weitergeschrieben wird.",
+      "translation": "The workshop ends with a last coffee and the promise to send the drafts by Friday. Outside rain falls on the roofs. Aylin's sheet stays on the table, with a sentence that is not yet finished – and for that very reason will be written on.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_essay_essay",
+        "g_essay_rohfassung",
+        "g_essay_reflexion"
+      ],
+      "id": "s065"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum darf ein Essay nach Hannah offen enden, und was unterscheidet eine offene Frage von einer leeren Frage?",
+      "translation": "Why may an essay end openly according to Hannah, and what distinguishes an open question from an empty one?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_essay_offen"
+      ],
+      "answers": [
+        "Weil die Haltung des Textes klar sein muss; eine offene Frage folgt aus dem Gedankengang und hat eine These, eine leere Frage hat keine Position"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s066"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist „Intertextualität“ und wie soll man mit Anspielungen umgehen?",
+      "translation": "What is “intertextuality” and how should one handle allusions?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_essay_intertextualitaet"
+      ],
+      "answers": [
+        "Bezüge auf andere Texte durch Zitat und Anspielung; Zitate als Gesprächspartner erklären, Anspielungen so wählen, dass die Leserschaft folgen kann oder der Text auch ohne sie verständlich bleibt"
+      ],
+      "answer_pause_ms": 5500,
+      "id": "s067"
+    },
+    {
+      "type": "echo",
+      "speaker": "hannah",
+      "text": "Ein Essay ist ein Angebot zum Gespräch, nicht eine Predigt.",
+      "translation": "An essay is an offer of conversation, not a sermon.",
+      "pause_after_ms": 2000,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_essay_essay"
+      ],
+      "id": "s068"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ein Essay ist ein Denkversuch, kein fertiges Ergebnis.",
+      "translation": "Repeat: An essay is a thinking attempt, not a finished result.",
+      "pause_after_ms": 2100,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s069"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Relativierung ist kein Rückzug.",
+      "translation": "Repeat: Relativisation is not a retreat.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s070"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Nicht Linearität schafft Zusammenhang, sondern die erklärte Verknüpfung.",
+      "translation": "Repeat: Not linearity creates connection, but explained linking.",
+      "pause_after_ms": 2400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s071"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Schreiben ist Denken.",
+      "translation": "Repeat: Writing is thinking.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s072"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The essay shows the train of thought, including detours and doubts.",
+      "translation": "Say: The essay shows the train of thought, including detours and doubts.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Der Essay zeigt den Gedankengang, samt Umwegen und Zweifeln"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s073"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: A digression needs a transition and a return.",
+      "translation": "Say: A digression needs a transition and a return.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Eine Abschweifung braucht einen Übergang und eine Rückkehr"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s074"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The quotation is more than a footnote; it is a conversation partner.",
+      "translation": "Say: The quotation is more than a footnote; it is a conversation partner.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Das Zitat ist mehr als eine Fußnote; es ist ein Gesprächspartner"
+      ],
+      "answer_pause_ms": 5000,
+      "id": "s075"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Every deletion makes the text denser.",
+      "translation": "Say: Every deletion makes the text denser.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Jede Streichung macht den Text dichter"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s076"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Essay",
+      "translation": "essay",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_essay"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Versuch",
+      "translation": "attempt",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_versuch"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "essayistisch",
+      "translation": "essayistic",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_essayistisch"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Reflexion",
+      "translation": "reflection",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_reflexion"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "reflektieren",
+      "translation": "to reflect",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_reflektieren"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Gedankengang",
+      "translation": "train of thought",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_gedankengang"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die These",
+      "translation": "thesis",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_these"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Antithese",
+      "translation": "antithesis",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_antithese"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Hypothese",
+      "translation": "hypothesis",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_hypothese"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Argument",
+      "translation": "argument",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_argument"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Einwand",
+      "translation": "objection",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_einwand"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Widerlegung",
+      "translation": "refutation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_widerlegung"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Differenzierung",
+      "translation": "differentiation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_differenzierung"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Relativierung",
+      "translation": "relativisation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_relativierung"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "assoziieren",
+      "translation": "to associate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_assoziieren"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Abschweifung",
+      "translation": "digression",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_abschweifung"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Parenthese",
+      "translation": "parenthesis",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_parenthese"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Aphorismus",
+      "translation": "aphorism",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_aphorismus"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Paradox",
+      "translation": "paradox",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_paradox"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Zitat",
+      "translation": "quotation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_zitat"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Anspielung",
+      "translation": "allusion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_anspielung"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Intertextualität",
+      "translation": "intertextuality",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_intertextualitaet"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der rote Faden",
+      "translation": "common thread",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_roter_faden"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Kohärenz",
+      "translation": "coherence",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_kohaerenz"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Übergang",
+      "translation": "transition",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_uebergang"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verknüpfung",
+      "translation": "linking",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_verknuepfung"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Überarbeitung",
+      "translation": "revision",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_ueberarbeitung"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Rohfassung",
+      "translation": "first draft",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_rohfassung"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Streichung",
+      "translation": "deletion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_streichung"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verdichtung",
+      "translation": "condensation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_verdichtung"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Form",
+      "translation": "form",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_form"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "offen",
+      "translation": "open",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_offen"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "fragend",
+      "translation": "questioning",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_fragend"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Selbstzweifel",
+      "translation": "self-doubt",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_selbstzweifel"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "subjektiv",
+      "translation": "subjective",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_subjektiv"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "nachvollziehbar",
+      "translation": "comprehensible / traceable",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_nachvollziehbar"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Anspruch",
+      "translation": "claim / standard",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_anspruch"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Leserschaft",
+      "translation": "readership",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_leserschaft"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Wendung",
+      "translation": "turn",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_wendung"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Schluss",
+      "translation": "ending / conclusion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_essay_schluss"
+      ],
+      "id": "s116"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie die Merkmale des Essays erklären, These und Einwand abwägen, Stilmittel und Intertextualität reflektieren und einen eigenen essayistischen Absatz nachvollziehbar überarbeiten.",
+      "translation": "Well done. Now you can explain the features of the essay, weigh thesis and objection, reflect on stylistic devices and intertextuality and revise your own essayistic paragraph comprehensibly.",
+      "pause_after_ms": 900,
+      "id": "s117"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: den Essay als Denkversuch zu verstehen, mit These, Einwand, Differenzierung und offener Wendung zu arbeiten, Aphorismus, Paradox, Parenthese und Abschweifung als Stilmittel zu nutzen, Intertextualität und Formen des Essays zu unterscheiden, den Schreibprozess von der Rohfassung bis zur Verdichtung zu beschreiben und die Grenze zwischen Offenheit und Beliebigkeit zu ziehen. Bis zum nächsten Mal!",
+      "translation": "Today we learned: to understand the essay as a thinking attempt, to work with thesis, objection, differentiation and open turn, to use aphorism, paradox, parenthesis and digression as stylistic devices, to distinguish intertextuality and forms of the essay, to describe the writing process from first draft to condensation and to draw the line between openness and arbitrariness. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s118"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_essay_essay",
+      "de": "der Essay",
+      "en": "essay",
+      "pos": "noun",
+      "example_de": "Ein Essay ist ein Versuch, keine fertige Wahrheit.",
+      "example_en": "An essay is an attempt, not a finished truth."
+    },
+    {
+      "id": "g_essay_versuch",
+      "de": "der Versuch",
+      "en": "attempt",
+      "pos": "noun",
+      "example_de": "Der Titel kündigt den Versuch an, das Denken zu zeigen.",
+      "example_en": "The title announces the attempt to show thinking."
+    },
+    {
+      "id": "g_essay_essayistisch",
+      "de": "essayistisch",
+      "en": "essayistic",
+      "pos": "adjective",
+      "example_de": "Sie schrieb einen essayistischen Text über die Zeit.",
+      "example_en": "She wrote an essayistic text about time."
+    },
+    {
+      "id": "g_essay_reflexion",
+      "de": "die Reflexion",
+      "en": "reflection",
+      "pos": "noun",
+      "example_de": "Der Essay lebt von der Reflexion über das eigene Denken.",
+      "example_en": "The essay lives on reflection about its own thinking."
+    },
+    {
+      "id": "g_essay_reflektieren",
+      "de": "reflektieren",
+      "en": "to reflect",
+      "pos": "verb",
+      "example_de": "Er reflektiert die Wirkung seiner Worte.",
+      "example_en": "He reflects on the effect of his words."
+    },
+    {
+      "id": "g_essay_gedankengang",
+      "de": "der Gedankengang",
+      "en": "train of thought",
+      "pos": "noun",
+      "example_de": "Der Leser soll dem Gedankengang folgen können.",
+      "example_en": "The reader should be able to follow the train of thought."
+    },
+    {
+      "id": "g_essay_these",
+      "de": "die These",
+      "en": "thesis",
+      "pos": "noun",
+      "example_de": "Die These wird gleich im ersten Absatz genannt.",
+      "example_en": "The thesis is named immediately in the first paragraph."
+    },
+    {
+      "id": "g_essay_antithese",
+      "de": "die Antithese",
+      "en": "antithesis",
+      "pos": "noun",
+      "example_de": "Die Antithese setzt der These eine Gegenposition entgegen.",
+      "example_en": "The antithesis sets a counter-position against the thesis."
+    },
+    {
+      "id": "g_essay_hypothese",
+      "de": "die Hypothese",
+      "en": "hypothesis",
+      "pos": "noun",
+      "example_de": "Er prüft die Hypothese an einem ungewöhnlichen Beispiel.",
+      "example_en": "He tests the hypothesis with an unusual example."
+    },
+    {
+      "id": "g_essay_argument",
+      "de": "das Argument",
+      "en": "argument",
+      "pos": "noun",
+      "example_de": "Ein gutes Argument trägt auch ohne laute Worte.",
+      "example_en": "A good argument carries even without loud words."
+    },
+    {
+      "id": "g_essay_einwand",
+      "de": "der Einwand",
+      "en": "objection",
+      "pos": "noun",
+      "example_de": "Der Einwand kommt vom eigenen Zweifel.",
+      "example_en": "The objection comes from the writer's own doubt."
+    },
+    {
+      "id": "g_essay_widerlegung",
+      "de": "die Widerlegung",
+      "en": "refutation",
+      "pos": "noun",
+      "example_de": "Statt einer Widerlegung wählt sie die Differenzierung.",
+      "example_en": "Instead of a refutation she chooses differentiation."
+    },
+    {
+      "id": "g_essay_differenzierung",
+      "de": "die Differenzierung",
+      "en": "differentiation",
+      "pos": "noun",
+      "example_de": "Die Differenzierung schärft den Blick auf die Sache.",
+      "example_en": "Differentiation sharpens the view of the matter."
+    },
+    {
+      "id": "g_essay_relativierung",
+      "de": "die Relativierung",
+      "en": "relativisation",
+      "pos": "noun",
+      "example_de": "Die Relativierung der These schwächt den Text nicht.",
+      "example_en": "The relativisation of the thesis does not weaken the text."
+    },
+    {
+      "id": "g_essay_assoziieren",
+      "de": "assoziieren",
+      "en": "to associate",
+      "pos": "verb",
+      "example_de": "Sie assoziiert den Begriff mit einer Kindheitserinnerung.",
+      "example_en": "She associates the concept with a childhood memory."
+    },
+    {
+      "id": "g_essay_abschweifung",
+      "de": "die Abschweifung",
+      "en": "digression",
+      "pos": "noun",
+      "example_de": "Die Abschweifung kehrt am Ende zum Thema zurück.",
+      "example_en": "The digression returns to the topic at the end."
+    },
+    {
+      "id": "g_essay_parenthese",
+      "de": "die Parenthese",
+      "en": "parenthesis",
+      "pos": "noun",
+      "example_de": "Die Parenthese schiebt einen Gedanken in den Satz ein.",
+      "example_en": "The parenthesis inserts a thought into the sentence."
+    },
+    {
+      "id": "g_essay_aphorismus",
+      "de": "der Aphorismus",
+      "en": "aphorism",
+      "pos": "noun",
+      "example_de": "Der Aphorismus am Anfang weckt sofort Aufmerksamkeit.",
+      "example_en": "The aphorism at the start immediately awakens attention."
+    },
+    {
+      "id": "g_essay_paradox",
+      "de": "das Paradox",
+      "en": "paradox",
+      "pos": "noun",
+      "example_de": "Das Paradox bringt den Leser zum Innehalten.",
+      "example_en": "The paradox makes the reader pause."
+    },
+    {
+      "id": "g_essay_zitat",
+      "de": "das Zitat",
+      "en": "quotation",
+      "pos": "noun",
+      "example_de": "Das Zitat stammt von Montaigne.",
+      "example_en": "The quotation is from Montaigne."
+    },
+    {
+      "id": "g_essay_anspielung",
+      "de": "die Anspielung",
+      "en": "allusion",
+      "pos": "noun",
+      "example_de": "Die Anspielung auf einen Film lockert den Text auf.",
+      "example_en": "The allusion to a film loosens up the text."
+    },
+    {
+      "id": "g_essay_intertextualitaet",
+      "de": "die Intertextualität",
+      "en": "intertextuality",
+      "pos": "noun",
+      "example_de": "Intertextualität entsteht durch Zitate und Anspielungen.",
+      "example_en": "Intertextuality arises through quotations and allusions."
+    },
+    {
+      "id": "g_essay_roter_faden",
+      "de": "der rote Faden",
+      "en": "common thread",
+      "pos": "noun",
+      "example_de": "Der rote Faden hält die Abschweifungen zusammen.",
+      "example_en": "The common thread holds the digressions together."
+    },
+    {
+      "id": "g_essay_kohaerenz",
+      "de": "die Kohärenz",
+      "en": "coherence",
+      "pos": "noun",
+      "example_de": "Kohärenz bedeutet nicht, dass jeder Schritt geplant war.",
+      "example_en": "Coherence does not mean every step was planned."
+    },
+    {
+      "id": "g_essay_uebergang",
+      "de": "der Übergang",
+      "en": "transition",
+      "pos": "noun",
+      "example_de": "Der Übergang zum nächsten Absatz wirkt überstürzt.",
+      "example_en": "The transition to the next paragraph feels rushed."
+    },
+    {
+      "id": "g_essay_verknuepfung",
+      "de": "die Verknüpfung",
+      "en": "linking",
+      "pos": "noun",
+      "example_de": "Die Verknüpfung von Bild und Argument gelingt ihr gut.",
+      "example_en": "Her linking of image and argument works well."
+    },
+    {
+      "id": "g_essay_ueberarbeitung",
+      "de": "die Überarbeitung",
+      "en": "revision",
+      "pos": "noun",
+      "example_de": "In der Überarbeitung strich er jeden zweiten Satz.",
+      "example_en": "In revision he cut every second sentence."
+    },
+    {
+      "id": "g_essay_rohfassung",
+      "de": "die Rohfassung",
+      "en": "first draft",
+      "pos": "noun",
+      "example_de": "Die Rohfassung entsteht in einem Zug.",
+      "example_en": "The first draft is written in one go."
+    },
+    {
+      "id": "g_essay_streichung",
+      "de": "die Streichung",
+      "en": "deletion",
+      "pos": "noun",
+      "example_de": "Jede Streichung macht den Text dichter.",
+      "example_en": "Every deletion makes the text denser."
+    },
+    {
+      "id": "g_essay_verdichtung",
+      "de": "die Verdichtung",
+      "en": "condensation",
+      "pos": "noun",
+      "example_de": "Die Verdichtung ist schwerer als das erste Schreiben.",
+      "example_en": "Condensation is harder than the first writing."
+    },
+    {
+      "id": "g_essay_form",
+      "de": "die Form",
+      "en": "form",
+      "pos": "noun",
+      "example_de": "Die Form des Essays bleibt offen.",
+      "example_en": "The form of the essay remains open."
+    },
+    {
+      "id": "g_essay_offen",
+      "de": "offen",
+      "en": "open",
+      "pos": "adjective",
+      "example_de": "Der Schluss bleibt bewusst offen.",
+      "example_en": "The ending deliberately remains open."
+    },
+    {
+      "id": "g_essay_fragend",
+      "de": "fragend",
+      "en": "questioning",
+      "pos": "adjective",
+      "example_de": "Er nähert sich dem Thema fragend.",
+      "example_en": "He approaches the topic in a questioning way."
+    },
+    {
+      "id": "g_essay_selbstzweifel",
+      "de": "der Selbstzweifel",
+      "en": "self-doubt",
+      "pos": "noun",
+      "example_de": "Der Selbstzweifel ist im Essay erlaubt und produktiv.",
+      "example_en": "Self-doubt is permitted and productive in the essay."
+    },
+    {
+      "id": "g_essay_subjektiv",
+      "de": "subjektiv",
+      "en": "subjective",
+      "pos": "adjective",
+      "example_de": "Der Blick ist subjektiv, aber er bleibt nachvollziehbar.",
+      "example_en": "The view is subjective, but it remains comprehensible."
+    },
+    {
+      "id": "g_essay_nachvollziehbar",
+      "de": "nachvollziehbar",
+      "en": "comprehensible / traceable",
+      "pos": "adjective",
+      "example_de": "Ihre Überlegungen sind für den Leser nachvollziehbar.",
+      "example_en": "Her considerations are comprehensible to the reader."
+    },
+    {
+      "id": "g_essay_anspruch",
+      "de": "der Anspruch",
+      "en": "claim / standard",
+      "pos": "noun",
+      "example_de": "Der Essay erhebt keinen Anspruch auf endgültige Wahrheit.",
+      "example_en": "The essay makes no claim to final truth."
+    },
+    {
+      "id": "g_essay_leserschaft",
+      "de": "die Leserschaft",
+      "en": "readership",
+      "pos": "noun",
+      "example_de": "Das „Ich“ spricht die Leserschaft direkt an.",
+      "example_en": "The “I” addresses the readership directly."
+    },
+    {
+      "id": "g_essay_wendung",
+      "de": "die Wendung",
+      "en": "turn",
+      "pos": "noun",
+      "example_de": "Am Ende nimmt der Text eine überraschende Wendung.",
+      "example_en": "At the end the text takes a surprising turn."
+    },
+    {
+      "id": "g_essay_schluss",
+      "de": "der Schluss",
+      "en": "ending / conclusion",
+      "pos": "noun",
+      "example_de": "Der Schluss stellt eine neue Frage statt einer Antwort.",
+      "example_en": "The ending poses a new question instead of an answer."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1320,
+    "version": 1
+  }
+}

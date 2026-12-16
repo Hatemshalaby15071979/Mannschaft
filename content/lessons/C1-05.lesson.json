@@ -1,0 +1,1975 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C1-05",
+  "level": "C1",
+  "title": {
+    "de": "Ethik in der Technologie",
+    "en": "Ethics in technology"
+  },
+  "minutes": 22,
+  "scene": {
+    "setting_de": "Bei Nordlicht Media in Berlin entwickelt ein Team ein KI-gestütztes Empfehlungssystem namens „Pulse“. Anna Berger leitet das Projekt. Dr. Yusuf Demir, Datenschutz- und Ethikbeauftragter, prüft das Vorhaben kritisch. Lukas Sommer ist Datenwissenschaftler, Prof. Dr. Katrin Weber berät als externe Ethikerin. In zwei Sitzungen ringen sie um Transparenz, Fairness und Verantwortung.",
+    "setting_en": "At Nordlicht Media in Berlin a team is developing an AI-supported recommendation system called “Pulse”. Anna Berger leads the project. Dr Yusuf Demir, data protection and ethics officer, scrutinises the venture critically. Lukas Sommer is a data scientist, Prof. Dr Katrin Weber advises as an external ethicist. In two meetings they wrestle with transparency, fairness and responsibility.",
+    "register": "professional-ethical",
+    "can_do_de": "Ich kann ethische Fragen der Technologie diskutieren, Nutzen und Risiken abwägen, Datenschutz und Fairness begründen und eine verbindliche Leitlinie formulieren.",
+    "can_do_en": "I can discuss ethical questions of technology, weigh up benefits and risks, justify data protection and fairness and formulate a binding guideline.",
+    "situation_tags": [
+      "technology",
+      "ethics",
+      "data-protection",
+      "meeting"
+    ],
+    "grammar_focus": [
+      "nominalisierung",
+      "passiv",
+      "konjunktiv-zwei",
+      "konnektoren"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "demir",
+      "voice": "de_older_m",
+      "lang": "de"
+    },
+    {
+      "role": "lukas",
+      "voice": "de_young_m",
+      "lang": "de"
+    },
+    {
+      "role": "weber",
+      "voice": "de_older_f",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Berlin, ein Konferenzraum bei Nordlicht Media. Auf dem Tisch liegen Ausdrucke mit Diagrammen. Anna Berger leitet das Projekt „Pulse“, ein Empfehlungssystem für Nachrichten und Videos. Dr. Yusuf Demir hat die Unterlagen bereits gelesen und macht sich Notizen.",
+      "translation": "Berlin, a conference room at Nordlicht Media. Printouts with diagrams lie on the table. Anna Berger leads the project “Pulse”, a recommendation system for news and videos. Dr Yusuf Demir has already read the documents and is taking notes.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_algorithmus",
+        "g_eth_ethik"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Frau Berger, bevor wir Pulse freigeben, muss ich eine unbequeme Frage stellen: Was passiert, wenn unser System Menschen beeinflusst, ohne dass sie es merken?",
+      "translation": "Ms Berger, before we release Pulse, I have to ask an uncomfortable question: what happens if our system influences people without them noticing?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_algorithmus",
+        "g_eth_manipulation"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Pulse schlägt Inhalte vor. Wir haben die Empfehlungen verbessert, und die Verweildauer ist um dreißig Prozent gestiegen.",
+      "translation": "Pulse suggests content. We have improved the recommendations, and dwell time has risen by thirty percent.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_daten"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Genau das beunruhigt mich. Ein Algorithmus, der Engagement maximiert, kann Menschen in eine Blase ziehen. Wer entscheidet dann noch, was sie sehen?",
+      "translation": "That is exactly what worries me. An algorithm that maximises engagement can pull people into a bubble. Who decides then what they see?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_algorithmus",
+        "g_eth_entscheiden"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Technisch gesehen lernen wir aus Klicks und Verweildauer. Das Modell verstärkt Muster, die viele Nutzer zeigen.",
+      "translation": "Technically, we learn from clicks and dwell time. The model reinforces patterns that many users show.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_daten",
+        "g_eth_algorithmus"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Und wenn diese Muster voreingenommen sind? Dann reproduziert der Algorithmus Vorurteile, ohne dass jemand es will.",
+      "translation": "And what if these patterns are biased? Then the algorithm reproduces prejudices without anyone intending it.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_voreingenommen",
+        "g_eth_verzerrung"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Ich würde noch einen Schritt weitergehen. Wir müssen nicht nur fragen, ob das System diskriminiert, sondern wem es dient.",
+      "translation": "I would go one step further. We must not only ask whether the system discriminates, but whom it serves.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_diskriminierung"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Entschuldigung, wir sind ein Medienunternehmen. Unsere Nutzer wollen relevante Inhalte, und wir müssen wirtschaftlich arbeiten.",
+      "translation": "Excuse me, we are a media company. Our users want relevant content, and we have to work economically.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_nutzen"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Das bestreitet niemand. Aber der Nutzen für die Nutzer muss belegt werden, nicht nur behauptet. Und der Schaden für die Gesellschaft ist bisher nicht geprüft.",
+      "translation": "Nobody denies that. But the benefit for users must be proven, not merely claimed. And the harm to society has not been examined so far.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_eth_nutzen",
+        "g_eth_schaden"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Mir geht es um Transparenz. Ein Nutzer muss nachvollziehen können, warum er einen Artikel vorgeschlagen bekommt. Und das Modell muss erklärbar sein.",
+      "translation": "I care about transparency. A user must be able to understand why they are recommended an article. And the model must be explainable.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_eth_transparenz",
+        "g_eth_nachvollziehbar",
+        "g_eth_erklaerbar"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Unsere aktuelle Version ist ein neuronales Netz. Die einzelnen Gewichte lassen sich nicht einfach in Sätze übersetzen.",
+      "translation": "Our current version is a neural network. The individual weights cannot simply be translated into sentences.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_erklaerbar"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Dann haben wir ein Problem. Ein System, das keiner erklären kann, darf nicht über Menschen entscheiden.",
+      "translation": "Then we have a problem. A system that nobody can explain must not decide about people.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_erklaerbar",
+        "g_eth_entscheiden"
+      ],
+      "id": "s012"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Ethische Grundbegriffe: Ethik fragt nach dem richtigen Handeln, Moral beschreibt gelebte Werte. Bei KI-Systemen prüft man besonders Transparenz, Nachvollziehbarkeit, Fairness und Autonomie der Nutzer.",
+      "translation": "Basic ethical terms: ethics asks about right action, morality describes lived values. With AI systems one examines in particular transparency, traceability, fairness and the autonomy of users.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_eth_ethik",
+        "g_eth_moral",
+        "g_eth_autonomie"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Frage stellt Dr. Demir, bevor Pulse freigegeben wird?",
+      "translation": "Which question does Dr Demir ask before Pulse is released?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_eth_manipulation"
+      ],
+      "answers": [
+        "Was passiert, wenn das System Menschen beeinflusst, ohne dass sie es merken?",
+        "ob Nutzer manipuliert werden, ohne es zu merken"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s014"
+    },
+    {
+      "type": "echo",
+      "speaker": "demir",
+      "text": "Ein System, das keiner erklären kann, darf nicht über Menschen entscheiden.",
+      "translation": "A system that nobody can explain must not decide about people.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_eth_erklaerbar"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Am Nachmittag prüft das Team die Trainingsdaten. Lukas hat eine Analyse mitgebracht, die zeigt, dass bestimmte Gruppen im Datensatz kaum vorkommen. Prof. Weber setzt sich neben ihn und sieht sich die Auswertung an.",
+      "translation": "In the afternoon the team examines the training data. Lukas has brought an analysis showing that certain groups barely appear in the dataset. Prof Weber sits down next to him and looks at the evaluation.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_daten",
+        "g_eth_diskriminierung"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Schauen Sie hier: In den Daten sind ältere Menschen unterrepräsentiert. Das Modell lernt daher kaum, welche Inhalte für sie relevant sind.",
+      "translation": "Look here: older people are under-represented in the data. The model therefore hardly learns which content is relevant for them.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_daten",
+        "g_eth_verzerrung"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Das ist eine klassische Verzerrung. Sie führt zu indirekter Diskriminierung, auch wenn niemand eine solche Absicht hatte.",
+      "translation": "That is a classic distortion. It leads to indirect discrimination, even if nobody had such an intention.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_verzerrung",
+        "g_eth_diskriminierung"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Wir könnten die Daten neu gewichten oder zusätzliche Quellen einbeziehen.",
+      "translation": "We could reweight the data or include additional sources.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_daten"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Und wie wollen Sie Fairness messen? Es genügt nicht, ein gutes Gefühl zu haben.",
+      "translation": "And how do you intend to measure fairness? It is not enough to have a good feeling.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_fairness"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Wir können die Trefferquoten für verschiedene Gruppen vergleichen und Abweichungen dokumentieren.",
+      "translation": "We can compare hit rates for different groups and document deviations.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_fairness"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Wichtig ist, dass Fairness nicht nur ein technisches Maß ist. Es geht auch um Sichtbarkeit und um die Frage, wer gehört wird.",
+      "translation": "What matters is that fairness is not only a technical measure. It is also about visibility and the question of who gets heard.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_eth_fairness"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und was ist mit dem Datenschutz? Wir speichern doch nur anonyme Klickdaten.",
+      "translation": "And what about data protection? We only store anonymised click data, after all.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_datenschutz",
+        "g_eth_daten"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Sind sie wirklich anonym? Aus Uhrzeit, Gerät und Standort lassen sich Nutzer oft wiedererkennen. Außerdem fehlt die Einwilligung für die neue Verwendung.",
+      "translation": "Are they really anonymous? From time, device and location users can often be re-identified. Besides, consent for the new use is missing.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_eth_einwilligung",
+        "g_eth_datenschutz",
+        "g_eth_privatsphaere"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Nutzer haben doch bei der Registrierung zugestimmt, dass wir ihre Daten nutzen.",
+      "translation": "But the users agreed at registration that we may use their data.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_einwilligung",
+        "g_eth_daten"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Zu allgemeinen Zwecken, ja. Aber nicht für ein System, das ihr Verhalten vorhersagt und beeinflusst. Eine Einwilligung muss informiert und spezifisch sein.",
+      "translation": "For general purposes, yes. But not for a system that predicts and influences their behaviour. Consent must be informed and specific.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_eth_einwilligung",
+        "g_eth_manipulation"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Hinzu kommt die Autonomie. Wenn Nutzer nicht erkennen, dass ihre Vorschläge gesteuert werden, können sie auch nicht frei entscheiden.",
+      "translation": "Added to this is autonomy. If users do not recognise that their suggestions are steered, they cannot decide freely either.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_eth_autonomie",
+        "g_eth_entscheiden"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Man könnte eine Kennzeichnung einbauen: „Diese Empfehlung wurde automatisch erstellt.“",
+      "translation": "One could build in a label: “This recommendation was generated automatically.”",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_transparenz"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Das wäre ein Anfang. Aber eine Kennzeichnung allein verhindert keinen Missbrauch der Daten.",
+      "translation": "That would be a start. But a label alone does not prevent misuse of the data.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_missbrauch",
+        "g_eth_daten"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "RED-mittel: Datenschutz heißt nicht nur Anonymität. Prüfen Sie immer Zweckbindung, Einwilligung, Datenminimierung und die Möglichkeit der Wiedererkennung.",
+      "translation": "Data protection does not mean anonymity alone. Always check purpose limitation, consent, data minimisation and the possibility of re-identification.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_eth_datenschutz",
+        "g_eth_einwilligung"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum ist die Einwilligung der Nutzer laut Dr. Demir nicht ausreichend?",
+      "translation": "Why is the users' consent not sufficient according to Dr Demir?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_eth_einwilligung"
+      ],
+      "answers": [
+        "weil sie zu allgemein ist und nicht für ein System gilt, das Verhalten vorhersagt und beeinflusst",
+        "die Einwilligung muss informiert und spezifisch sein"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich merke, dass wir zu schnell unterwegs waren. Aber wir können das Projekt nicht einfach stoppen. Welche Schritte schlagen Sie vor?",
+      "translation": "I notice we were moving too fast. But we cannot simply stop the project. What steps do you suggest?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_entscheidung"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Beginnen wir mit einer Folgenabschätzung. Wir bewerten systematisch Nutzen und Risiken für einzelne Gruppen und für die Gesellschaft.",
+      "translation": "Let us begin with an impact assessment. We systematically evaluate benefits and risks for individual groups and for society.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_eth_folgenabschaetzung",
+        "g_eth_nutzen",
+        "g_eth_risiko"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Und wir brauchen eine Güterabwägung: Wie viel wirtschaftlicher Nutzen rechtfertigt welches Risiko?",
+      "translation": "And we need a balancing of goods: how much economic benefit justifies which risk?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_gueterabwaegung",
+        "g_eth_rechtfertigen",
+        "g_eth_nutzen"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das klingt nach einem Zielkonflikt. Zwischen Reichweite und Privatsphäre, zwischen Gewinn und Verantwortung.",
+      "translation": "That sounds like a conflict of objectives. Between reach and privacy, between profit and responsibility.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_zielkonflikt",
+        "g_eth_privatsphaere",
+        "g_eth_verantwortung"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Genau. Es gibt selten eine perfekte Lösung. Aber eine Entscheidung muss begründet und öffentlich nachvollziehbar sein.",
+      "translation": "Exactly. There is rarely a perfect solution. But a decision must be justified and publicly traceable.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_eth_entscheidung",
+        "g_eth_nachvollziehbar"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Die Sorgfalt im Umgang mit personenbezogenen Daten ist nicht verhandelbar. Wir brauchen Leitlinien für alle KI-Projekte.",
+      "translation": "Diligence in handling personal data is not negotiable. We need guidelines for all AI projects.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_sorgfalt",
+        "g_eth_leitlinie",
+        "g_eth_ki"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und wer kontrolliert die Einhaltung? Wir können uns nicht selbst benoten.",
+      "translation": "And who monitors compliance? We cannot grade ourselves.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_kontrolle"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Dafür wäre ein unabhängiges Gremium sinnvoll, ein Ethikrat mit externen Mitgliedern. Er prüft Projekte, bevor sie online gehen.",
+      "translation": "An independent committee would make sense for that, an ethics council with external members. It reviews projects before they go online.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_eth_gremium",
+        "g_eth_ethikrat",
+        "g_eth_kontrolle"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Und die Aufsicht muss dokumentiert werden. Jede Entscheidung braucht eine Begründung und eine verantwortliche Person.",
+      "translation": "And oversight must be documented. Every decision needs a justification and a responsible person.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_aufsicht",
+        "g_eth_entscheidung",
+        "g_eth_verantwortlich"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das wäre ein Richtlinienrahmen: ethische Richtlinien, ein Ethikrat und eine Folgenabschätzung vor jedem Pilotprojekt.",
+      "translation": "That would be a policy framework: ethical guidelines, an ethics council and an impact assessment before every pilot project.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_eth_richtlinie",
+        "g_eth_ethikrat",
+        "g_eth_folgenabschaetzung"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Und eine Leitlinie für den Umgang mit Daten. Sie sollte auch regeln, wer haftet, wenn ein Schaden entsteht.",
+      "translation": "And a guiding principle for handling data. It should also regulate who is liable if harm occurs.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_leitlinie",
+        "g_eth_schaden",
+        "g_eth_daten"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Redemittel der Abwägung: Einerseits … andererseits … – Zwar …, aber … – Abzuwägen ist zwischen … – Unter der Bedingung, dass … – Aus ethischer Sicht überwiegt …",
+      "translation": "Phrases for weighing up: on the one hand … on the other hand … – Although …, … – The trade-off is between … – On condition that … – From an ethical perspective … outweighs …",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_eth_abwaegen",
+        "g_eth_gueterabwaegung"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche zwei Gremien oder Instrumente schlägt Prof. Weber vor?",
+      "translation": "Which two bodies or instruments does Prof Weber propose?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_eth_ethikrat"
+      ],
+      "answers": [
+        "eine Folgenabschätzung und einen unabhängigen Ethikrat"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s044"
+    },
+    {
+      "type": "echo",
+      "speaker": "weber",
+      "text": "Eine Entscheidung muss begründet und öffentlich nachvollziehbar sein.",
+      "translation": "A decision must be justified and publicly traceable.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_eth_nachvollziehbar"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Zwei Wochen später. Anna hat einen Vorschlag für die Geschäftsführung erarbeitet. Das Team sitzt erneut zusammen, dieses Mal mit einem klaren Papier auf dem Tisch: ein Pilot mit engen Grenzen.",
+      "translation": "Two weeks later. Anna has drafted a proposal for management. The team sits together again, this time with a clear paper on the table: a pilot with narrow limits.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_entscheidung"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Mein Vorschlag: Wir starten Pulse zunächst nur mit einem freiwilligen Pilot. Nutzer können die Personalisierung abschalten, und jede Empfehlung wird gekennzeichnet.",
+      "translation": "My proposal: we launch Pulse first only as a voluntary pilot. Users can switch off personalisation, and every recommendation is labelled.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_eth_transparenz",
+        "g_eth_autonomie"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Ist die Kennzeichnung für alle verständlich? Nicht nur ein kleiner Link im Kleingedruckten.",
+      "translation": "Is the label understandable for everyone? Not just a small link in the fine print.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_transparenz"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nein, ein klarer Hinweis direkt neben der Empfehlung, in einfacher Sprache.",
+      "translation": "No, a clear notice directly next to the recommendation, in plain language.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_transparenz"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Und die Daten? Für den Pilot nutzen wir nur Daten von Nutzern, die ausdrücklich eingewilligt haben.",
+      "translation": "And the data? For the pilot we use only data from users who have explicitly consented.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_daten",
+        "g_eth_einwilligung"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Gut. Wir müssen außerdem verhindern, dass das Modell unbemerkt weiterlernt und sich die Ziele verschieben.",
+      "translation": "Good. We must also prevent the model from continuing to learn unnoticed and the objectives shifting.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_algorithmus"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Wir prüfen das Modell monatlich auf Verzerrungen und dokumentieren die Ergebnisse im Ethikbericht.",
+      "translation": "We check the model monthly for distortions and document the results in the ethics report.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_verzerrung"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Und die wirtschaftlichen Ziele? Ein Pilot, der nur Gewinn misst, ist kein ethischer Pilot.",
+      "translation": "And the economic goals? A pilot that measures only profit is not an ethical pilot.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_nutzen"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich schlage vier Kennzahlen vor: Nutzerzufriedenheit, Vielfalt der Inhalte, Fairness zwischen Gruppen und Wirtschaftlichkeit. Alle vier werden gleich ernst genommen.",
+      "translation": "I propose four indicators: user satisfaction, diversity of content, fairness between groups and economic viability. All four are taken equally seriously.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_eth_fairness",
+        "g_eth_nutzen"
+      ],
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Dann muss aber auch klar sein, wer die Verantwortung trägt, wenn eine Kennzahl nicht erreicht wird.",
+      "translation": "But then it must also be clear who bears responsibility if an indicator is not met.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_verantwortung",
+        "g_eth_verantwortlich"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich trage die Verantwortung für das Projekt. Berichte gehen an den Ethikrat und an die Geschäftsführung.",
+      "translation": "I bear responsibility for the project. Reports go to the ethics council and to management.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_verantwortung",
+        "g_eth_ethikrat"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Das nenne ich Rechenschaft. Wichtig ist, dass der Rat auch stoppen kann. Sonst ist er nur Beratung ohne Zähne.",
+      "translation": "That is what I call accountability. What matters is that the council can also stop the project. Otherwise it is only advice without teeth.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_eth_rechenschaft",
+        "g_eth_ethikrat"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Und die Aufsicht über den Rat? Er sollte extern besetzt sein und seine Sitzungen protokollieren.",
+      "translation": "And oversight of the council? It should be externally staffed and minute its meetings.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_aufsicht",
+        "g_eth_ethikrat"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Einverstanden. Ich schreibe eine Richtlinie, die genau das festhält. Wir können sie nächste Woche veröffentlichen.",
+      "translation": "Agreed. I will write a guideline that sets this out precisely. We can publish it next week.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_richtlinie"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Bevor veröffentlicht wird, möchte ich sie prüfen. Und wir benötigen eine klare Einwilligung für jede neue Datenquelle.",
+      "translation": "Before anything is published I want to review it. And we need clear consent for every new data source.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_einwilligung",
+        "g_eth_daten"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Dann haben wir einen Zielkonflikt nicht gelöst, sondern nur gerahmt. Das ist ehrlich, und es ist viel wert.",
+      "translation": "Then we have not solved a conflict of objectives but only framed it. That is honest, and it is worth a lot.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_zielkonflikt"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche vier Kennzahlen schlägt Anna für den Pilot vor?",
+      "translation": "Which four indicators does Anna propose for the pilot?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_eth_fairness"
+      ],
+      "answers": [
+        "Nutzerzufriedenheit, Vielfalt der Inhalte, Fairness zwischen Gruppen und Wirtschaftlichkeit"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s062"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bedeutet Rechenschaft in diesem Gespräch?",
+      "translation": "What does accountability mean in this conversation?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_eth_rechenschaft"
+      ],
+      "answers": [
+        "eine klare verantwortliche Person, Berichte an den Ethikrat und die Möglichkeit, das Projekt zu stoppen",
+        "Verantwortung übernehmen und Bericht erstatten"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s063"
+    },
+    {
+      "type": "echo",
+      "speaker": "weber",
+      "text": "Sonst ist er nur Beratung ohne Zähne.",
+      "translation": "Otherwise it is only advice without teeth.",
+      "pause_after_ms": 1300,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s064"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Sechs Wochen später. Der Pilot läuft drei Monate, die ersten Zahlen liegen vor. Lukas und Anna präsentieren dem Ethikrat die Ergebnisse. Prof. Weber fragt, was das Team gelernt hat.",
+      "translation": "Six weeks later. The pilot is running for three months, the first figures are available. Lukas and Anna present the results to the ethics council. Prof Weber asks what the team has learned.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_ethikrat"
+      ],
+      "id": "s065"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Die Vielfalt der Inhalte ist gestiegen, die Verweildauer leicht gesunken. Die Nutzerzufriedenheit ist stabil.",
+      "translation": "The diversity of content has risen, dwell time has fallen slightly. User satisfaction is stable.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_nutzen"
+      ],
+      "id": "s066"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Interessant ist: Die Nutzer, die die Personalisierung abgeschaltet haben, verbringen sogar weniger Zeit auf der Seite. Aber sie sind zufriedener.",
+      "translation": "Interestingly: the users who switched off personalisation actually spend less time on the site. But they are more satisfied.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_eth_autonomie"
+      ],
+      "id": "s067"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Das zeigt, wie eng der Nutzen an das Ziel gebunden ist. Die Verweildauer allein ist kein guter Maßstab für Wohlbefinden.",
+      "translation": "That shows how closely benefit is tied to the objective. Dwell time alone is not a good measure of well-being.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_nutzen"
+      ],
+      "id": "s068"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Und die Fairness-Prüfung?",
+      "translation": "And the fairness check?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_eth_fairness"
+      ],
+      "id": "s069"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Bei älteren Nutzern blieb die Trefferquote zehn Prozent unter dem Durchschnitt. Wir haben die Gewichtung angepasst und beobachten weiter.",
+      "translation": "For older users the hit rate remained ten percent below average. We adjusted the weighting and are continuing to monitor it.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_eth_fairness",
+        "g_eth_voreingenommen"
+      ],
+      "id": "s070"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Ist die Anpassung dokumentiert und nachvollziehbar?",
+      "translation": "Is the adjustment documented and traceable?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_eth_nachvollziehbar"
+      ],
+      "id": "s071"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Ja, im Ethikbericht. Jede Änderung am Modell ist dort begründet.",
+      "translation": "Yes, in the ethics report. Every change to the model is justified there.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_nachvollziehbar"
+      ],
+      "id": "s072"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wir haben außerdem einen Missbrauch entdeckt: Ein Partner hat Daten für Werbezwecke weitergegeben. Wir haben den Vertrag sofort gekündigt.",
+      "translation": "We also discovered misuse: a partner passed data on for advertising purposes. We terminated the contract immediately.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eth_missbrauch",
+        "g_eth_daten"
+      ],
+      "id": "s073"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Das war richtig. Aber solche Fälle zeigen, dass Datenschutz nicht mit einer Unterschrift endet.",
+      "translation": "That was right. But such cases show that data protection does not end with a signature.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_datenschutz"
+      ],
+      "id": "s074"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Und der Schaden? Haben wir geprüft, ob betroffene Nutzer informiert wurden?",
+      "translation": "And the harm? Have we checked whether affected users were informed?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_schaden"
+      ],
+      "id": "s075"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, wir haben alle Betroffenen informiert und entschuldigt. Die Aufsichtsbehörde ist ebenfalls unterrichtet.",
+      "translation": "Yes, we informed all those affected and apologised. The supervisory authority has also been notified.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_aufsicht"
+      ],
+      "id": "s076"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Dann haben Sie nicht nur Regeln, sondern auch Haltung gezeigt. Ein System ist nicht moralisch, aber die Menschen, die es bauen, sind es.",
+      "translation": "Then you have shown not only rules but also attitude. A system is not moral, but the people who build it are.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_eth_moral"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe gelernt, dass Technik nie neutral ist. Jede Empfehlung ist eine Entscheidung, und jede Entscheidung braucht Verantwortung.",
+      "translation": "I learned that technology is never neutral. Every recommendation is a decision, and every decision needs responsibility.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_eth_verantwortung",
+        "g_eth_entscheidung"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "line",
+      "speaker": "lukas",
+      "text": "Und dass man Sorgfalt nicht nachträglich nachrüsten kann. Sie muss am Anfang stehen.",
+      "translation": "And that you cannot retrofit diligence afterwards. It has to be there at the beginning.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_sorgfalt"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "line",
+      "speaker": "demir",
+      "text": "Dann halten wir fest: Die Leitlinie gilt für alle Projekte, der Ethikrat prüft vor dem Start, und die Einwilligung wird nie als Formalie behandelt.",
+      "translation": "Then we record: the guiding principle applies to all projects, the ethics council reviews before launch, and consent is never treated as a formality.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_eth_leitlinie",
+        "g_eth_ethikrat",
+        "g_eth_einwilligung"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Rechenschaft heißt auch, über Fehler offen zu sprechen. Das haben Sie heute getan.",
+      "translation": "Accountability also means speaking openly about mistakes. You did that today.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_eth_rechenschaft"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche zwei Lehren ziehen Anna und Lukas am Ende?",
+      "translation": "Which two lessons do Anna and Lukas draw at the end?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_eth_verantwortung"
+      ],
+      "answers": [
+        "Technik ist nie neutral, und Sorgfalt muss am Anfang stehen",
+        "jede Empfehlung ist eine Entscheidung; Sorgfalt nicht nachrüstbar"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s082"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Jede Empfehlung ist eine Entscheidung, und jede Entscheidung braucht Verantwortung.",
+      "translation": "Every recommendation is a decision, and every decision needs responsibility.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_eth_verantwortung"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Ethik und KI: Ethik, Moral, Verantwortung, Autonomie, Transparenz, Nachvollziehbarkeit, Fairness, Verzerrung, Diskriminierung, Einwilligung, Privatsphäre, Missbrauch, Folgenabschätzung, Güterabwägung, Ethikrat, Leitlinie, Rechenschaft.",
+      "translation": "Word field ethics and AI: ethics, morality, responsibility, autonomy, transparency, traceability, fairness, distortion, discrimination, consent, privacy, misuse, impact assessment, balancing of goods, ethics council, guideline, accountability.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_eth_ethik"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Anna und ihr Team haben gelernt, dass ethische Technik nicht bedeutet, keine Fehler zu machen, sondern Verantwortung zu übernehmen, transparent zu handeln und die Menschen zu fragen, deren Daten man nutzt.",
+      "translation": "Anna and her team have learned that ethical technology does not mean making no mistakes but taking responsibility, acting transparently and asking the people whose data one uses.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_eth_verantwortung",
+        "g_eth_transparenz"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei ethische Prüffragen für ein KI-Projekt.",
+      "translation": "Name three ethical test questions for an AI project.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_eth_ethik"
+      ],
+      "answers": [
+        "Wem nützt es? Wer könnte geschädigt werden? Ist es transparent und nachvollziehbar? Haben die Nutzer eingewilligt?"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s086"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wir müssen Nutzen und Risiken sorgfältig abwägen.",
+      "translation": "Repeat: We must carefully weigh up benefit and risk.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s087"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ein System, das keiner erklären kann, darf nicht über Menschen entscheiden.",
+      "translation": "Repeat: A system that nobody can explain must not decide about people.",
+      "pause_after_ms": 2000,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s088"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ohne Einwilligung dürfen wir die Daten nicht verwenden.",
+      "translation": "Repeat: Without consent we may not use the data.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s089"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Rechenschaft heißt auch, über Fehler offen zu sprechen.",
+      "translation": "Repeat: Accountability also means speaking openly about mistakes.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s090"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Every recommendation is a decision.",
+      "translation": "Say: Every recommendation is a decision.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Jede Empfehlung ist eine Entscheidung"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s091"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: We must not manipulate users.",
+      "translation": "Say: We must not manipulate users.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Wir dürfen Nutzer nicht manipulieren"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s092"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: We are responsible for the consequences.",
+      "translation": "Say: We are responsible for the consequences.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Wir sind für die Folgen verantwortlich"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s093"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The decision must be traceable.",
+      "translation": "Say: The decision must be traceable.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Entscheidung muss nachvollziehbar sein"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Ethik",
+      "translation": "the ethics",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_ethik"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Moral",
+      "translation": "the morality",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_moral"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verantwortung",
+      "translation": "the responsibility",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_verantwortung"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Algorithmus",
+      "translation": "the algorithm",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_algorithmus"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die künstliche Intelligenz",
+      "translation": "the artificial intelligence",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_ki"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Daten",
+      "translation": "the data",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_daten"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Datenschutz",
+      "translation": "the data protection",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_datenschutz"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Einwilligung",
+      "translation": "the consent",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_einwilligung"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Transparenz",
+      "translation": "the transparency",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_transparenz"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "nachvollziehbar",
+      "translation": "traceable",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_nachvollziehbar"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "erklärbar",
+      "translation": "explainable",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_erklaerbar"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "voreingenommen",
+      "translation": "biased",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_voreingenommen"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verzerrung",
+      "translation": "the distortion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_verzerrung"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Diskriminierung",
+      "translation": "the discrimination",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_diskriminierung"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Fairness",
+      "translation": "the fairness",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_fairness"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Manipulation",
+      "translation": "the manipulation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_manipulation"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "manipulieren",
+      "translation": "to manipulate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_manipulieren"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Autonomie",
+      "translation": "the autonomy",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_autonomie"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Privatsphäre",
+      "translation": "the privacy",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_privatsphaere"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Missbrauch",
+      "translation": "the misuse",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_missbrauch"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "abwägen",
+      "translation": "to weigh up",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_abwaegen"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Güterabwägung",
+      "translation": "the balancing of goods",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_gueterabwaegung"
+      ],
+      "id": "s116"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Folgenabschätzung",
+      "translation": "the impact assessment",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_folgenabschaetzung"
+      ],
+      "id": "s117"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Risiko",
+      "translation": "the risk",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_risiko"
+      ],
+      "id": "s118"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Schaden",
+      "translation": "the harm",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_schaden"
+      ],
+      "id": "s119"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Nutzen",
+      "translation": "the benefit",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_nutzen"
+      ],
+      "id": "s120"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "rechtfertigen",
+      "translation": "to justify",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_rechtfertigen"
+      ],
+      "id": "s121"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "verantwortlich",
+      "translation": "responsible",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_verantwortlich"
+      ],
+      "id": "s122"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Rechenschaft",
+      "translation": "the accountability",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_rechenschaft"
+      ],
+      "id": "s123"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Kontrolle",
+      "translation": "the control",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_kontrolle"
+      ],
+      "id": "s124"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Aufsicht",
+      "translation": "the oversight",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_aufsicht"
+      ],
+      "id": "s125"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Gremium",
+      "translation": "the committee",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_gremium"
+      ],
+      "id": "s126"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Ethikrat",
+      "translation": "the ethics council",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_ethikrat"
+      ],
+      "id": "s127"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Richtlinie",
+      "translation": "the guideline",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_richtlinie"
+      ],
+      "id": "s128"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Leitlinie",
+      "translation": "the guiding principle",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_leitlinie"
+      ],
+      "id": "s129"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Entscheidung",
+      "translation": "the decision",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_entscheidung"
+      ],
+      "id": "s130"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "entscheiden",
+      "translation": "to decide",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_entscheiden"
+      ],
+      "id": "s131"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Zielkonflikt",
+      "translation": "the conflict of objectives",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_zielkonflikt"
+      ],
+      "id": "s132"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "abhängig",
+      "translation": "dependent",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_abhaengig"
+      ],
+      "id": "s133"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Sorgfalt",
+      "translation": "the diligence",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eth_sorgfalt"
+      ],
+      "id": "s134"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie ethische Fragen der Technologie diskutieren, Nutzen und Risiken abwägen und eine verbindliche Leitlinie begründen.",
+      "translation": "Well done. Now you can discuss ethical questions of technology, weigh up benefits and risks and justify a binding guideline.",
+      "pause_after_ms": 900,
+      "id": "s135"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: die ethische Prüfung eines KI-Systems, die Bedeutung von Transparenz und Einwilligung, den Umgang mit Verzerrungen und Fairness sowie die Rolle von Ethikrat und Rechenschaft. Bis zum nächsten Mal!",
+      "translation": "Today we learned: the ethical review of an AI system, the importance of transparency and consent, dealing with distortions and fairness as well as the role of an ethics council and accountability. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s136"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_eth_ethik",
+      "de": "die Ethik",
+      "en": "the ethics",
+      "pos": "noun",
+      "example_de": "Die Ethik fragt, was wir tun sollen.",
+      "example_en": "Ethics asks what we ought to do."
+    },
+    {
+      "id": "g_eth_moral",
+      "de": "die Moral",
+      "en": "the morality",
+      "pos": "noun",
+      "example_de": "Moral ist das gelebte Wertesystem einer Gesellschaft.",
+      "example_en": "Morality is the lived value system of a society."
+    },
+    {
+      "id": "g_eth_verantwortung",
+      "de": "die Verantwortung",
+      "en": "the responsibility",
+      "pos": "noun",
+      "example_de": "Wer Technik entwickelt, trägt Verantwortung.",
+      "example_en": "Whoever develops technology bears responsibility."
+    },
+    {
+      "id": "g_eth_algorithmus",
+      "de": "der Algorithmus",
+      "en": "the algorithm",
+      "pos": "noun",
+      "example_de": "Der Algorithmus wählt die Inhalte aus.",
+      "example_en": "The algorithm selects the content."
+    },
+    {
+      "id": "g_eth_ki",
+      "de": "die künstliche Intelligenz",
+      "en": "the artificial intelligence",
+      "pos": "noun",
+      "example_de": "Künstliche Intelligenz kann Texte und Bilder erzeugen.",
+      "example_en": "Artificial intelligence can create texts and images."
+    },
+    {
+      "id": "g_eth_daten",
+      "de": "die Daten",
+      "en": "the data",
+      "pos": "noun",
+      "example_de": "Die Daten stammen aus dem Nutzerverhalten.",
+      "example_en": "The data comes from user behaviour."
+    },
+    {
+      "id": "g_eth_datenschutz",
+      "de": "der Datenschutz",
+      "en": "the data protection",
+      "pos": "noun",
+      "example_de": "Datenschutz schützt die persönlichen Informationen.",
+      "example_en": "Data protection safeguards personal information."
+    },
+    {
+      "id": "g_eth_einwilligung",
+      "de": "die Einwilligung",
+      "en": "the consent",
+      "pos": "noun",
+      "example_de": "Ohne Einwilligung dürfen wir die Daten nicht verwenden.",
+      "example_en": "Without consent we may not use the data."
+    },
+    {
+      "id": "g_eth_transparenz",
+      "de": "die Transparenz",
+      "en": "the transparency",
+      "pos": "noun",
+      "example_de": "Transparenz schafft Vertrauen bei den Nutzern.",
+      "example_en": "Transparency creates trust among users."
+    },
+    {
+      "id": "g_eth_nachvollziehbar",
+      "de": "nachvollziehbar",
+      "en": "traceable",
+      "pos": "adjective",
+      "example_de": "Die Entscheidung des Systems muss nachvollziehbar sein.",
+      "example_en": "The system's decision must be traceable."
+    },
+    {
+      "id": "g_eth_erklaerbar",
+      "de": "erklärbar",
+      "en": "explainable",
+      "pos": "adjective",
+      "example_de": "Ein erklärbares Modell lässt sich überprüfen.",
+      "example_en": "An explainable model can be reviewed."
+    },
+    {
+      "id": "g_eth_voreingenommen",
+      "de": "voreingenommen",
+      "en": "biased",
+      "pos": "adjective",
+      "example_de": "Ein voreingenommener Algorithmus bevorzugt bestimmte Gruppen.",
+      "example_en": "A biased algorithm favours certain groups."
+    },
+    {
+      "id": "g_eth_verzerrung",
+      "de": "die Verzerrung",
+      "en": "the distortion",
+      "pos": "noun",
+      "example_de": "Verzerrungen entstehen durch einseitige Trainingsdaten.",
+      "example_en": "Distortions arise from one-sided training data."
+    },
+    {
+      "id": "g_eth_diskriminierung",
+      "de": "die Diskriminierung",
+      "en": "the discrimination",
+      "pos": "noun",
+      "example_de": "Diskriminierung durch Software ist oft unsichtbar.",
+      "example_en": "Discrimination by software is often invisible."
+    },
+    {
+      "id": "g_eth_fairness",
+      "de": "die Fairness",
+      "en": "the fairness",
+      "pos": "noun",
+      "example_de": "Fairness muss man messbar machen.",
+      "example_en": "Fairness has to be made measurable."
+    },
+    {
+      "id": "g_eth_manipulation",
+      "de": "die Manipulation",
+      "en": "the manipulation",
+      "pos": "noun",
+      "example_de": "Personalisierte Werbung kann zur Manipulation werden.",
+      "example_en": "Personalised advertising can become manipulation."
+    },
+    {
+      "id": "g_eth_manipulieren",
+      "de": "manipulieren",
+      "en": "to manipulate",
+      "pos": "verb",
+      "example_de": "Das System darf Nutzer nicht manipulieren.",
+      "example_en": "The system must not manipulate users."
+    },
+    {
+      "id": "g_eth_autonomie",
+      "de": "die Autonomie",
+      "en": "the autonomy",
+      "pos": "noun",
+      "example_de": "Die Autonomie der Nutzer muss erhalten bleiben.",
+      "example_en": "The autonomy of users must be preserved."
+    },
+    {
+      "id": "g_eth_privatsphaere",
+      "de": "die Privatsphäre",
+      "en": "the privacy",
+      "pos": "noun",
+      "example_de": "Die Privatsphäre ist ein hohes Gut.",
+      "example_en": "Privacy is a precious good."
+    },
+    {
+      "id": "g_eth_missbrauch",
+      "de": "der Missbrauch",
+      "en": "the misuse",
+      "pos": "noun",
+      "example_de": "Missbrauch von Daten muss bestraft werden.",
+      "example_en": "Misuse of data must be punished."
+    },
+    {
+      "id": "g_eth_abwaegen",
+      "de": "abwägen",
+      "en": "to weigh up",
+      "pos": "verb",
+      "example_de": "Wir müssen Nutzen und Risiken sorgfältig abwägen.",
+      "example_en": "We must carefully weigh up benefit and risk."
+    },
+    {
+      "id": "g_eth_gueterabwaegung",
+      "de": "die Güterabwägung",
+      "en": "the balancing of goods",
+      "pos": "noun",
+      "example_de": "Die Güterabwägung ist Teil der Ethik.",
+      "example_en": "The balancing of goods is part of ethics."
+    },
+    {
+      "id": "g_eth_folgenabschaetzung",
+      "de": "die Folgenabschätzung",
+      "en": "the impact assessment",
+      "pos": "noun",
+      "example_de": "Vor dem Start ist eine Folgenabschätzung nötig.",
+      "example_en": "Before the launch an impact assessment is necessary."
+    },
+    {
+      "id": "g_eth_risiko",
+      "de": "das Risiko",
+      "en": "the risk",
+      "pos": "noun",
+      "example_de": "Das Risiko für Minderheiten ist zu hoch.",
+      "example_en": "The risk for minorities is too high."
+    },
+    {
+      "id": "g_eth_schaden",
+      "de": "der Schaden",
+      "en": "the harm",
+      "pos": "noun",
+      "example_de": "Der Schaden für das Vertrauen wäre groß.",
+      "example_en": "The harm to trust would be great."
+    },
+    {
+      "id": "g_eth_nutzen",
+      "de": "der Nutzen",
+      "en": "the benefit",
+      "pos": "noun",
+      "example_de": "Der Nutzen für die Nutzer muss belegt werden.",
+      "example_en": "The benefit for users must be proven."
+    },
+    {
+      "id": "g_eth_rechtfertigen",
+      "de": "rechtfertigen",
+      "en": "to justify",
+      "pos": "verb",
+      "example_de": "Ein hoher Gewinn rechtfertigt keinen Schaden.",
+      "example_en": "High profit does not justify harm."
+    },
+    {
+      "id": "g_eth_verantwortlich",
+      "de": "verantwortlich",
+      "en": "responsible",
+      "pos": "adjective",
+      "example_de": "Wir sind für die Folgen verantwortlich.",
+      "example_en": "We are responsible for the consequences."
+    },
+    {
+      "id": "g_eth_rechenschaft",
+      "de": "die Rechenschaft",
+      "en": "the accountability",
+      "pos": "noun",
+      "example_de": "Das Unternehmen legt öffentlich Rechenschaft ab.",
+      "example_en": "The company gives a public account."
+    },
+    {
+      "id": "g_eth_kontrolle",
+      "de": "die Kontrolle",
+      "en": "the control",
+      "pos": "noun",
+      "example_de": "Ohne Kontrolle bleibt Ethik ein Lippenbekenntnis.",
+      "example_en": "Without control ethics remains lip service."
+    },
+    {
+      "id": "g_eth_aufsicht",
+      "de": "die Aufsicht",
+      "en": "the oversight",
+      "pos": "noun",
+      "example_de": "Eine unabhängige Aufsicht prüft das System.",
+      "example_en": "Independent oversight reviews the system."
+    },
+    {
+      "id": "g_eth_gremium",
+      "de": "das Gremium",
+      "en": "the committee",
+      "pos": "noun",
+      "example_de": "Das Gremium berät über ethische Fragen.",
+      "example_en": "The committee advises on ethical questions."
+    },
+    {
+      "id": "g_eth_ethikrat",
+      "de": "der Ethikrat",
+      "en": "the ethics council",
+      "pos": "noun",
+      "example_de": "Der Ethikrat tagt viermal im Jahr.",
+      "example_en": "The ethics council meets four times a year."
+    },
+    {
+      "id": "g_eth_richtlinie",
+      "de": "die Richtlinie",
+      "en": "the guideline",
+      "pos": "noun",
+      "example_de": "Die Richtlinie regelt den Umgang mit Daten.",
+      "example_en": "The guideline regulates the handling of data."
+    },
+    {
+      "id": "g_eth_leitlinie",
+      "de": "die Leitlinie",
+      "en": "the guiding principle",
+      "pos": "noun",
+      "example_de": "Die Leitlinie gilt für alle Projekte.",
+      "example_en": "The guiding principle applies to all projects."
+    },
+    {
+      "id": "g_eth_entscheidung",
+      "de": "die Entscheidung",
+      "en": "the decision",
+      "pos": "noun",
+      "example_de": "Die Entscheidung fiel nach langer Diskussion.",
+      "example_en": "The decision was made after a long discussion."
+    },
+    {
+      "id": "g_eth_entscheiden",
+      "de": "entscheiden",
+      "en": "to decide",
+      "pos": "verb",
+      "example_de": "Das Team muss heute entscheiden.",
+      "example_en": "The team has to decide today."
+    },
+    {
+      "id": "g_eth_zielkonflikt",
+      "de": "der Zielkonflikt",
+      "en": "the conflict of objectives",
+      "pos": "noun",
+      "example_de": "Zwischen Umsatz und Privatsphäre besteht ein Zielkonflikt.",
+      "example_en": "There is a conflict of objectives between revenue and privacy."
+    },
+    {
+      "id": "g_eth_abhaengig",
+      "de": "abhängig",
+      "en": "dependent",
+      "pos": "adjective",
+      "example_de": "Die Empfehlungen sind von den Daten abhängig.",
+      "example_en": "The recommendations are dependent on the data."
+    },
+    {
+      "id": "g_eth_sorgfalt",
+      "de": "die Sorgfalt",
+      "en": "the diligence",
+      "pos": "noun",
+      "example_de": "Bei personenbezogenen Daten ist Sorgfalt Pflicht.",
+      "example_en": "With personal data, diligence is obligatory."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1320,
+    "version": 1
+  }
+}

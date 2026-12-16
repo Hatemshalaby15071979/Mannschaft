@@ -1,0 +1,698 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A2-05",
+  "level": "A2",
+  "title": {
+    "de": "Arbeit und Beruf",
+    "en": "Work and job"
+  },
+  "minutes": 15,
+  "scene": {
+    "setting_de": "Anna erzählt Tom von ihrer neuen Stelle. Sie sprechen über Aufgaben, Arbeitszeit und Weiterbildung.",
+    "setting_en": "Anna tells Tom about her new job. They talk about tasks, working hours, and further training.",
+    "register": "informal",
+    "can_do_de": "Ich kann über meine Arbeit sprechen, Aufgaben beschreiben, Arbeitszeiten nennen und einfache Wünsche am Arbeitsplatz äußern.",
+    "can_do_en": "I can talk about my work, describe tasks, state working hours, and express simple workplace wishes.",
+    "situation_tags": [
+      "work",
+      "job",
+      "tasks",
+      "training"
+    ],
+    "grammar_focus": [
+      "akativ-dativ",
+      "modalverben-muessen-konnen",
+      "passiv-einfach",
+      "temporaladverbien"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna hat eine neue Stelle. Tom fragt sie dazu.",
+      "pause_after_ms": 800,
+      "translation": "Anna has a new job. Tom asks her about it."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Anna, erzähl mir von deiner neuen Stelle!",
+      "pause_after_ms": 700,
+      "translation": "Anna, tell me about your new job!",
+      "gloss": [
+        "g_stelle"
+      ]
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke! Ich bin jetzt im Kundenservice.",
+      "pause_after_ms": 800,
+      "translation": "You're welcome! I am now in customer service.",
+      "gloss": [
+        "g_kundenservice"
+      ]
+    },
+    {
+      "id": "s004",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich bin jetzt im Kundenservice.",
+      "pause_after_ms": 1200,
+      "translation": "I am now in customer service.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s005",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was machst du dort?",
+      "pause_after_ms": 600,
+      "translation": "What do you do there?"
+    },
+    {
+      "id": "s006",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich berate Kunden am Telefon und per E-Mail.",
+      "pause_after_ms": 800,
+      "translation": "I advise customers on the phone and by email.",
+      "gloss": [
+        "g_beraten",
+        "g_per_email"
+      ]
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Außerdem beantworte ich Anfragen.",
+      "pause_after_ms": 800,
+      "translation": "Besides that, I answer inquiries.",
+      "gloss": [
+        "g_anfrage",
+        "g_ausserdem"
+      ]
+    },
+    {
+      "id": "s008",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich beantworte Anfragen.",
+      "pause_after_ms": 1200,
+      "translation": "I answer inquiries.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s009",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was macht Anna in ihrem Job? Nennen Sie zwei Aufgaben.",
+      "pause_after_ms": 400,
+      "translation": "What does Anna do in her job? Name two tasks.",
+      "answers": [
+        "Kunden beraten und Anfragen beantworten",
+        "anfragen beantworten",
+        "kunden beraten",
+        "telefonieren"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wie viel Zeit hast du pro Woche?",
+      "pause_after_ms": 600,
+      "translation": "How much time do you have per week?"
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich arbeite 40 Stunden pro Woche.",
+      "pause_after_ms": 700,
+      "translation": "I work 40 hours per week.",
+      "gloss": [
+        "g_arbeit",
+        "g_stunden_pro_woche"
+      ]
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gleitzeit oder feste Arbeitszeit?",
+      "pause_after_ms": 600,
+      "translation": "Flexible hours or fixed working hours?"
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gleitzeit. Ich kann zwischen acht und zehn Uhr anfangen.",
+      "pause_after_ms": 800,
+      "translation": "Flexible hours. I can start between eight and ten o'clock."
+    },
+    {
+      "id": "s014",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich kann zwischen acht und zehn Uhr anfangen.",
+      "pause_after_ms": 1200,
+      "translation": "I can start between eight and ten o'clock.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s015",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wann kann Anna anfangen?",
+      "pause_after_ms": 400,
+      "translation": "When can Anna start?",
+      "answers": [
+        "zwischen acht und zehn",
+        "8-10 Uhr",
+        "zwischen 8 und 10"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und wie ist der Urlaub?",
+      "pause_after_ms": 600,
+      "translation": "And how is the vacation?"
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe dreißig Tage pro Jahr.",
+      "pause_after_ms": 700,
+      "translation": "I have thirty days per year."
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist viel! Wie geht's dir dort?",
+      "pause_after_ms": 600,
+      "translation": "That's a lot! How is it there?"
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich muss viel am Telefon sein. Das ist manchmal anstrengend.",
+      "pause_after_ms": 900,
+      "translation": "I have to be on the phone a lot. That is sometimes exhausting.",
+      "gloss": [
+        "g_muss",
+        "g_ansprechend"
+      ]
+    },
+    {
+      "id": "s020",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Das ist manchmal anstrengend.",
+      "pause_after_ms": 1200,
+      "translation": "That is sometimes exhausting.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s021",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Modalverben: ich muss, ich kann, ich darf, ich soll, ich möchte. Ich muss am Telefon bleiben.",
+      "pause_after_ms": 800,
+      "translation": "Modal verbs: I must, I can, I may, I should, I would like. I have to stay on the phone.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gibt es Pausen?",
+      "pause_after_ms": 500,
+      "translation": "Are there breaks?"
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ich habe zwei Pausen pro Tag. Eine ist 20 Minuten, die andere 30 Minuten.",
+      "pause_after_ms": 900,
+      "translation": "Yes, I have two breaks per day. One is 20 minutes, the other 30 minutes."
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das klingt fair.",
+      "pause_after_ms": 500,
+      "translation": "That sounds fair."
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Am Anfang war ich unsicher. Jetzt bin ich besser im Teamwork.",
+      "pause_after_ms": 900,
+      "translation": "At the beginning I was unsure. Now I am better at teamwork."
+    },
+    {
+      "id": "s026",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Jetzt bin ich besser im Teamwork.",
+      "pause_after_ms": 1200,
+      "translation": "Now I am better at teamwork.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was fällt dir schwer?",
+      "pause_after_ms": 600,
+      "translation": "What is hard for you?"
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Schwere Fragen zu verstehen. Manchmal spreche ich mit Kunden, die nicht freundlich sind.",
+      "pause_after_ms": 900,
+      "translation": "Understanding difficult questions. Sometimes I talk to customers who are not friendly."
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist zähe Arbeit. Wie löst ihr das?",
+      "pause_after_ms": 700,
+      "translation": "That's tough work. How do you handle that?"
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wir hören aktiv zu und bieten Lösungen an.",
+      "pause_after_ms": 800,
+      "translation": "We listen actively and offer solutions."
+    },
+    {
+      "id": "s031",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie reagiert Anna bei schwierigen Kunden?",
+      "pause_after_ms": 400,
+      "translation": "How does Anna react with difficult customers?",
+      "answers": [
+        "hört aktiv zu und bietet Lösungen an",
+        "aktiv zuhören",
+        "lösungen anbieten"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s032",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Bist du mit deiner Bezahlung zufrieden?",
+      "pause_after_ms": 600,
+      "translation": "Are you satisfied with your pay?"
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das Gehalt ist okay, aber ich wünsche mir mehr Urlaub.",
+      "pause_after_ms": 800,
+      "translation": "The salary is okay, but I would like more vacation."
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Hast du Überstunden?",
+      "pause_after_ms": 500,
+      "translation": "Do you have overtime?"
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, manchmal. Dafür erhalte ich Zeitguthaben.",
+      "pause_after_ms": 800,
+      "translation": "Yes, sometimes. For that I receive time credit."
+    },
+    {
+      "id": "s036",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Dafür erhalte ich Zeitguthaben.",
+      "pause_after_ms": 1200,
+      "translation": "For that I receive time credit.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s037",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Gehalt und Urlaub: das Gehalt, der Lohn, das Gehalt, Überstunden, Freizeitausgleich. Ich wünsche mir...",
+      "pause_after_ms": 800,
+      "translation": "Salary and vacation: the salary, the wage, the salary, overtime, time off in lieu. I would like...",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Planst du eine Weiterbildung?",
+      "pause_after_ms": 600,
+      "translation": "Are you planning further training?"
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ich möchte einen Kurs für Projektmanagement machen.",
+      "pause_after_ms": 800,
+      "translation": "Yes, I would like to take a project management course."
+    },
+    {
+      "id": "s040",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Bleibt dafür Zeit?",
+      "pause_after_ms": 500,
+      "translation": "Is there time for that?"
+    },
+    {
+      "id": "s041",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das Unternehmen bezahlt 50 Prozent der Kosten.",
+      "pause_after_ms": 800,
+      "translation": "The company pays 50 percent of the costs."
+    },
+    {
+      "id": "s042",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist gut für dich!",
+      "pause_after_ms": 500,
+      "translation": "That's good for you!"
+    },
+    {
+      "id": "s043",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was machst du in deinem Job?",
+      "pause_after_ms": 600,
+      "translation": "What do you do in your job?"
+    },
+    {
+      "id": "s044",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich bin IT-Support-Mitarbeiter. Ich löse technische Probleme.",
+      "pause_after_ms": 800,
+      "translation": "I am an IT support employee. I solve technical problems."
+    },
+    {
+      "id": "s045",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Klingt spannend.",
+      "pause_after_ms": 400,
+      "translation": "Sounds exciting."
+    },
+    {
+      "id": "s046",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich arbeite 40 Stunden pro Woche.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I work 40 hours per week.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s047",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich habe dreißig Tage Urlaub.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I have thirty days vacation.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s048",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Das Unternehmen bezahlt die Hälfte der Kosten.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: The company pays half of the costs.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s049",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: I work 40 hours a week.",
+      "pause_after_ms": 400,
+      "translation": "Say: I work 40 hours a week.",
+      "answers": [
+        "Ich arbeite 40 Stunden pro Woche"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s050",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie drücken Sie einen Wunsch aus? Beispiel: mehr Urlaub.",
+      "pause_after_ms": 400,
+      "translation": "How do you express a wish? Example: more vacation.",
+      "answers": [
+        "Ich wünsche mir mehr Urlaub",
+        "Ich möchte mehr Urlaub"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s051",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna und Tom vergleichen ihre Jobs. Beide haben Vor- und Nachteile.",
+      "pause_after_ms": 700,
+      "translation": "Anna and Tom compare their jobs. Both have advantages and disadvantages."
+    },
+    {
+      "id": "s052",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie über Ihre Arbeit und Wünsche am Arbeitsplatz sprechen.",
+      "pause_after_ms": 800,
+      "translation": "Well done. Now you can talk about your work and wishes at the workplace."
+    },
+    {
+      "id": "s053",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Aufgaben beschreiben, Arbeitszeiten nennen, Wünsche äußern und über Weiterbildung sprechen. Bis zum nächsten Mal!",
+      "pause_after_ms": 900,
+      "translation": "Today we learned: describing tasks, stating working hours, expressing wishes, and talking about further training. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_stelle",
+      "de": "die Stelle",
+      "en": "job/position",
+      "pos": "noun",
+      "example_de": "eine neue Stelle",
+      "example_en": "a new job"
+    },
+    {
+      "id": "g_kundenservice",
+      "de": "der Kundenservice",
+      "en": "customer service",
+      "pos": "noun",
+      "example_de": "im Kundenservice",
+      "example_en": "in customer service"
+    },
+    {
+      "id": "g_beraten",
+      "de": "beraten",
+      "en": "to advise",
+      "pos": "verb",
+      "example_de": "Ich berate Kunden am Telefon.",
+      "example_en": "I advise customers on the phone."
+    },
+    {
+      "id": "g_per_email",
+      "de": "per E-Mail",
+      "en": "by email",
+      "pos": "phrase",
+      "example_de": "per E-Mail",
+      "example_en": "by email"
+    },
+    {
+      "id": "g_anfrage",
+      "de": "die Anfrage",
+      "en": "inquiry",
+      "pos": "noun",
+      "example_de": "Anfragen beantworten",
+      "example_en": "answer inquiries"
+    },
+    {
+      "id": "g_ausserdem",
+      "de": "außerdem",
+      "en": "besides that/also",
+      "pos": "adverb",
+      "example_de": "Außerdem beantworte ich Anfragen.",
+      "example_en": "Besides that, I answer inquiries."
+    },
+    {
+      "id": "g_stunden_pro_woche",
+      "de": "Stunden pro Woche",
+      "en": "hours per week",
+      "pos": "phrase",
+      "example_de": "40 Stunden pro Woche",
+      "example_en": "40 hours per week"
+    },
+    {
+      "id": "g_muss",
+      "de": "müssen",
+      "en": "to have to",
+      "pos": "verb",
+      "example_de": "Ich muss viel am Telefon sein.",
+      "example_en": "I have to be on the phone a lot."
+    },
+    {
+      "id": "g_ansprechend",
+      "de": "anstrengend",
+      "en": "exhausting/tiring",
+      "pos": "adjective",
+      "example_de": "Das ist manchmal anstrengend.",
+      "example_en": "That is sometimes exhausting."
+    },
+    {
+      "id": "g_gleitzet",
+      "de": "Gleitzeit",
+      "en": "flexible hours",
+      "pos": "noun",
+      "example_de": "Gleitzeit",
+      "example_en": "flexible hours"
+    },
+    {
+      "id": "g_urlaub",
+      "de": "der Urlaub",
+      "en": "vacation",
+      "pos": "noun",
+      "example_de": "dreißig Tage Urlaub",
+      "example_en": "thirty days vacation"
+    },
+    {
+      "id": "g_arbeit",
+      "de": "die Arbeit",
+      "en": "work",
+      "pos": "noun",
+      "example_de": "die Arbeit",
+      "example_en": "the work"
+    },
+    {
+      "id": "g_beruf",
+      "de": "der Beruf",
+      "en": "profession",
+      "pos": "noun",
+      "example_de": "Beruf",
+      "example_en": "profession"
+    },
+    {
+      "id": "g_arbeitnehmer",
+      "de": "der Arbeitnehmer",
+      "en": "employee",
+      "pos": "noun",
+      "example_de": "ein Arbeitnehmer",
+      "example_en": "an employee"
+    },
+    {
+      "id": "g_zeitguthaben",
+      "de": "das Zeitguthaben",
+      "en": "time credit",
+      "pos": "noun",
+      "example_de": "Ich erhalte Zeitguthaben.",
+      "example_en": "I receive time credit."
+    },
+    {
+      "id": "g_weiterbildung",
+      "de": "die Weiterbildung",
+      "en": "further training",
+      "pos": "noun",
+      "example_de": "eine Weiterbildung",
+      "example_en": "further training"
+    },
+    {
+      "id": "g_projektmanagement",
+      "de": "das Projektmanagement",
+      "en": "project management",
+      "pos": "noun",
+      "example_de": "Kurs für Projektmanagement",
+      "example_en": "project management course"
+    },
+    {
+      "id": "g_it_support",
+      "de": "IT-Support",
+      "en": "IT support",
+      "pos": "noun",
+      "example_de": "IT-Support-Mitarbeiter",
+      "example_en": "IT support employee"
+    },
+    {
+      "id": "g_technisch",
+      "de": "technisch",
+      "en": "technical",
+      "pos": "adjective",
+      "example_de": "technische Probleme lösen",
+      "example_en": "solve technical problems"
+    }
+  ]
+}

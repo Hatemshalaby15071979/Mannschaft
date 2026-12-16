@@ -181,6 +181,46 @@ def test_seed_is_deduplicated_and_attributed():
         assert entry.source_lesson in entry.sources
 
 
+def test_seed_fills_missing_structural_facts_from_a_later_lesson(tmp_path):
+    """A sparse duplicate must not erase a plural a later lesson supplies."""
+    (tmp_path / "A1-01.lesson.json").write_text(
+        json.dumps(
+            {
+                "id": "A1-01",
+                "glossary": [{"id": "g1", "de": "der Zug", "en": "train", "pos": "noun"}],
+            }
+        ),
+        encoding="utf-8",
+    )
+    (tmp_path / "A2-03.lesson.json").write_text(
+        json.dumps(
+            {
+                "id": "A2-03",
+                "glossary": [
+                    {
+                        "id": "g2",
+                        "de": "der Zug",
+                        "en": "the train",
+                        "pos": "noun",
+                        "article": "der",
+                        "plural": "die Züge",
+                    }
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    seed = build_seed(tmp_path, today="2026-12-16")
+
+    assert len(seed.entries) == 1
+    entry = seed.entries[0]
+    assert entry.source_lesson == "A1-01"
+    assert entry.sources == ["A1-01", "A2-03"]
+    assert entry.plural == "die Züge"
+    assert entry.article == "der"
+
+
 def test_seed_on_disk_is_current():
     seed = build_seed()
     stored = json.loads((CONTENT / "dictionary" / "seed.json").read_text(encoding="utf-8"))

@@ -3,6 +3,12 @@
 De-duplication key: the German headword, case-folded and stripped. The first
 lesson to use a word owns ``source_lesson``; every lesson that uses it is kept
 in ``sources`` so the attribution is complete rather than merely present.
+
+The first lesson also owns the wording, but not the structural facts: an early
+lesson may list a bare headword (``der Zug`` with no plural) while a later
+lesson glosses the same word properly (``die Züge``). Whichever lesson states
+``plural`` or ``article`` fills that gap, so a sparse duplicate never erases
+what another lesson knows.
 """
 
 from __future__ import annotations
@@ -34,11 +40,23 @@ def build_seed(lessons_dir: Path = LESSONS_DIR, *, today: str | None = None) -> 
             if not key:
                 continue
             if key in entries:
-                if lesson_id not in entries[key].sources:
-                    entries[key].sources.append(lesson_id)
+                entry = entries[key]
+                if lesson_id not in entry.sources:
+                    entry.sources.append(lesson_id)
+                # Later lessons may state facts the first mention left out.
+                if entry.plural is None and raw.get("plural"):
+                    entry.plural = raw["plural"]
+                if entry.article is None and raw.get("article"):
+                    entry.article = raw["article"]
                 continue
+            de = raw["de"].strip()
+            article = raw.get("article")
+            if not article:
+                head = de.split()[0].lower() if de.split() else ""
+                if head in ("der", "die", "das"):
+                    article = head
             entries[key] = SeedEntry(
-                de=raw["de"].strip(),
+                de=de,
                 en=raw.get("en", "").strip(),
                 pos=(raw.get("pos") or "").strip(),
                 note_de=raw.get("note_de"),
@@ -46,7 +64,7 @@ def build_seed(lessons_dir: Path = LESSONS_DIR, *, today: str | None = None) -> 
                 example_de=raw.get("example_de"),
                 example_en=raw.get("example_en"),
                 plural=raw.get("plural"),
-                article=raw.get("article"),
+                article=article,
                 source_lesson=lesson_id,
                 sources=[lesson_id],
             )

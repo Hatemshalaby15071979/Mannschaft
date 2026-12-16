@@ -1,0 +1,524 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A2-12",
+  "level": "A2",
+  "title": {
+    "de": "Pläne und Wiederholung",
+    "en": "Plans and review"
+  },
+  "minutes": 14,
+  "scene": {
+    "setting_de": "Anna und Tom planen ihre nächsten Ferien und wiederholen die wichtigsten A2-Themen.",
+    "setting_en": "Anna and Tom plan their next vacation and review the most important A2 topics.",
+    "register": "informal",
+    "can_do_de": "Ich kann Pläne für die Zukunft machen und die wichtigsten A2-Themen wiederholen.",
+    "can_do_en": "I can make plans for the future and review the most important A2 topics.",
+    "situation_tags": [
+      "plans",
+      "review",
+      "vacation",
+      "future"
+    ],
+    "grammar_focus": [
+      "wiederholung-a2",
+      "futur-einfach",
+      "modalverben-wuensche",
+      "temporalangaben"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna und Tom planen ihre nächsten Ferien in den Sommerferien.",
+      "pause_after_ms": 800,
+      "translation": "Anna and Tom are planning their next vacation during the summer holidays."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wo möchtest du im Sommer hin?",
+      "pause_after_ms": 600,
+      "translation": "Where would you like to go in the summer?"
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich möchte gern ans Meer fahren.",
+      "pause_after_ms": 700,
+      "translation": "I would like to go to the sea."
+    },
+    {
+      "id": "s004",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und ich will in die Berge wandern.",
+      "pause_after_ms": 700,
+      "translation": "And I want to hike in the mountains."
+    },
+    {
+      "id": "s005",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das klingt toll. Wann machen wir die Pläne?",
+      "pause_after_ms": 600,
+      "translation": "That sounds great. When do we make the plans?"
+    },
+    {
+      "id": "s006",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Diese Woche. Am Sonntag schreiben wir eine Liste.",
+      "pause_after_ms": 800,
+      "translation": "This week. On Sunday we'll write a list."
+    },
+    {
+      "id": "s007",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Am Sonntag schreiben wir eine Liste.",
+      "pause_after_ms": 1200,
+      "translation": "On Sunday we'll write a list.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s008",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was nehmen wir für die Reise mit?",
+      "pause_after_ms": 600,
+      "translation": "What do we take for the trip?"
+    },
+    {
+      "id": "s009",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kleidung, Bücher, Sonnencreme und eine Kamera.",
+      "pause_after_ms": 800,
+      "translation": "Clothes, books, sunscreen, and a camera."
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Vergiss nicht den Regenschirm!",
+      "pause_after_ms": 600,
+      "translation": "Don't forget the umbrella!"
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Klar, den packe ich auch ein.",
+      "pause_after_ms": 600,
+      "translation": "Sure, I'll pack that too."
+    },
+    {
+      "id": "s012",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was nimmt Anna für die Reise mit? Nennen Sie zwei Dinge.",
+      "pause_after_ms": 400,
+      "translation": "What does Anna take for the trip? Name two things.",
+      "answers": [
+        "Kleidung und Bücher",
+        "Kamera und Sonnencreme"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wie lange bleiben wir?",
+      "pause_after_ms": 500,
+      "translation": "How long are we staying?"
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Zehn Tage. Das reicht für uns.",
+      "pause_after_ms": 700,
+      "translation": "Ten days. That's enough for us."
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und die Unterbringung?",
+      "pause_after_ms": 500,
+      "translation": "And the accommodation?"
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich möchte ein Apartment mieten.",
+      "pause_after_ms": 700,
+      "translation": "I'd like to rent an apartment."
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gut. Gibt es ein Schwimmbad?",
+      "pause_after_ms": 600,
+      "translation": "Good. Is there a swimming pool?"
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, das Apartment hat ein Schwimmbad im Garten.",
+      "pause_after_ms": 800,
+      "translation": "Yes, the apartment has a swimming pool in the garden."
+    },
+    {
+      "id": "s019",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Das Apartment hat ein Schwimmbad.",
+      "pause_after_ms": 1200,
+      "translation": "The apartment has a swimming pool.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s020",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was hat das Apartment?",
+      "pause_after_ms": 400,
+      "translation": "What does the apartment have?",
+      "answers": [
+        "ein Schwimmbad",
+        "Schwimmbad"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s021",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wann fahren wir los?",
+      "pause_after_ms": 500,
+      "translation": "When do we leave?"
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Am Freitag früh. Der Zug fährt um 7:30.",
+      "pause_after_ms": 800,
+      "translation": "On Friday morning. The train leaves at 7:30."
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Dann stehen wir früh auf. Gute Entscheidung.",
+      "pause_after_ms": 700,
+      "translation": "Then we get up early. Good decision."
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was möchten wir in den Bergen sehen?",
+      "pause_after_ms": 700,
+      "translation": "What do we want to see in the mountains?"
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wir möchten einen See besuchen und ein Museum anschauen.",
+      "pause_after_ms": 900,
+      "translation": "We want to visit a lake and look at a museum."
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und wir möchten lokale Spezialitäten probieren.",
+      "pause_after_ms": 800,
+      "translation": "And we want to try local specialties."
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Klingt lecker!",
+      "pause_after_ms": 400,
+      "translation": "Sounds delicious!"
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie organisieren wir die Termine?",
+      "pause_after_ms": 600,
+      "translation": "How do we organize the appointments?"
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich schreibe eine E-Mail an das Apartment und frage nach dem Preis.",
+      "pause_after_ms": 900,
+      "translation": "I'll write an email to the apartment and ask about the price."
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gut, und ich bestelle die Zugtickets online.",
+      "pause_after_ms": 800,
+      "translation": "Good, and I'll book the train tickets online."
+    },
+    {
+      "id": "s031",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Soll ich die Koffer schon am Donnerstag packen?",
+      "pause_after_ms": 800,
+      "translation": "Should I pack the suitcases as early as Thursday?"
+    },
+    {
+      "id": "s032",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, so sind wir am Freitag ruhig.",
+      "pause_after_ms": 700,
+      "translation": "Yes, that way we're calm on Friday."
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Perfekt. Ich rufe morgen das Apartment an.",
+      "pause_after_ms": 700,
+      "translation": "Perfect. I'll call the apartment tomorrow."
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke. Dann sehen wir uns am Freitag!",
+      "pause_after_ms": 600,
+      "translation": "Thanks. Then see you on Friday!"
+    },
+    {
+      "id": "s035",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wiederholung A2: Wohnung, Arbeit, Hobbys, Hotel, Kleidung, Termine, Telefon, Einladung, Reise.",
+      "pause_after_ms": 800,
+      "translation": "A2 review: apartment, work, hobbies, hotel, clothes, appointments, phone, invitation, travel.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s036",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich möchte gern ans Meer fahren.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I would like to go to the sea.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s037",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Am Sonntag schreiben wir eine Liste.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: On Sunday we'll write a list.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s038",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich bestelle die Zugtickets online.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I'll book the train tickets online.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s039",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: I would like to rent an apartment.",
+      "pause_after_ms": 400,
+      "translation": "Say: I would like to rent an apartment.",
+      "answers": [
+        "Ich möchte ein Apartment mieten"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s040",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie Pläne machen und A2-Themen wiederholen.",
+      "pause_after_ms": 800,
+      "translation": "Well done. Now you can make plans and review A2 topics."
+    },
+    {
+      "id": "s041",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Das war die A2-Wiederholung. Gut gemacht! Machen Sie weiter mit B1.",
+      "pause_after_ms": 900,
+      "translation": "That was the A2 review. Well done! Continue with B1."
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_meer",
+      "de": "das Meer",
+      "en": "the sea",
+      "pos": "noun",
+      "example_de": "ans Meer fahren",
+      "example_en": "go to the sea"
+    },
+    {
+      "id": "g_berge",
+      "de": "die Berge (Pl.)",
+      "en": "the mountains",
+      "pos": "noun",
+      "example_de": "in die Berge wandern",
+      "example_en": "hike in the mountains"
+    },
+    {
+      "id": "g_liste",
+      "de": "die Liste",
+      "en": "list",
+      "pos": "noun",
+      "example_de": "eine Liste schreiben",
+      "example_en": "write a list"
+    },
+    {
+      "id": "g_sonnencreme",
+      "de": "die Sonnencreme",
+      "en": "sunscreen",
+      "pos": "noun",
+      "example_de": "Sonnencreme mitnehmen",
+      "example_en": "take sunscreen"
+    },
+    {
+      "id": "g_kamera",
+      "de": "die Kamera",
+      "en": "camera",
+      "pos": "noun",
+      "example_de": "eine Kamera mitnehmen",
+      "example_en": "take a camera"
+    },
+    {
+      "id": "g_regenschirm",
+      "de": "der Regenschirm",
+      "en": "umbrella",
+      "pos": "noun",
+      "example_de": "den Regenschirm nicht vergessen",
+      "example_en": "don't forget the umbrella"
+    },
+    {
+      "id": "g_apartment",
+      "de": "das Apartment",
+      "en": "apartment",
+      "pos": "noun",
+      "example_de": "ein Apartment mieten",
+      "example_en": "rent an apartment"
+    },
+    {
+      "id": "g_schwimmbad",
+      "de": "das Schwimmbad",
+      "en": "swimming pool",
+      "pos": "noun",
+      "example_de": "ein Schwimmbad im Garten",
+      "example_en": "a swimming pool in the garden"
+    },
+    {
+      "id": "g_zug",
+      "de": "der Zug",
+      "en": "train",
+      "pos": "noun",
+      "example_de": "Der Zug fährt um 7:30.",
+      "example_en": "The train leaves at 7:30."
+    },
+    {
+      "id": "g_see",
+      "de": "der See",
+      "en": "lake",
+      "pos": "noun",
+      "example_de": "einen See besuchen",
+      "example_en": "visit a lake"
+    },
+    {
+      "id": "g_museum",
+      "de": "das Museum",
+      "en": "museum",
+      "pos": "noun",
+      "example_de": "ein Museum anschauen",
+      "example_en": "look at a museum"
+    },
+    {
+      "id": "g_spezialitaet",
+      "de": "die Spezialität",
+      "en": "specialty",
+      "pos": "noun",
+      "example_de": "lokale Spezialitäten probieren",
+      "example_en": "try local specialties"
+    },
+    {
+      "id": "g_zugticket",
+      "de": "das Zugticket",
+      "en": "train ticket",
+      "pos": "noun",
+      "example_de": "die Zugtickets online bestellen",
+      "example_en": "book train tickets online"
+    },
+    {
+      "id": "g_koffer",
+      "de": "der Koffer",
+      "en": "suitcase",
+      "pos": "noun",
+      "example_de": "die Koffer packen",
+      "example_en": "pack the suitcases"
+    },
+    {
+      "id": "g_ferien",
+      "de": "die Ferien",
+      "en": "holidays/vacation",
+      "pos": "noun",
+      "example_de": "in den Sommerferien",
+      "example_en": "during the summer holidays"
+    }
+  ]
+}

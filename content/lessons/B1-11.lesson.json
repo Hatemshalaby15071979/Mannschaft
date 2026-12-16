@@ -1,0 +1,1088 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B1-11",
+  "level": "B1",
+  "title": {
+    "de": "Umwelt und Alltag",
+    "en": "Environment and everyday life"
+  },
+  "minutes": 18,
+  "scene": {
+    "setting_de": "Anna und Tom sprechen darüber, wie sie im Alltag Energie sparen, Müll trennen und nachhaltiger einkaufen können. Sie vergleichen Gewohnheiten und planen Veränderungen.",
+    "setting_en": "Anna and Tom talk about how they can save energy, separate waste and shop more sustainably in everyday life. They compare habits and plan changes.",
+    "register": "neutral",
+    "can_do_de": "Ich kann über Umwelt im Alltag sprechen, Vergleiche anstellen, Absichten mit wollen und werden ausdrücken und Tipps geben.",
+    "can_do_en": "I can talk about the environment in everyday life, make comparisons, express intentions with want and will, and give tips.",
+    "situation_tags": [
+      "environment",
+      "everyday",
+      "comparison",
+      "advice"
+    ],
+    "grammar_focus": [
+      "komparativ-superlativ",
+      "um-zu-saetze",
+      "sollte-empfehlungen",
+      "futur"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna und Tom sitzen in der Küche. Auf dem Tisch liegen die Stromrechnung und ein Prospekt über Mülltrennung.",
+      "pause_after_ms": 800,
+      "translation": "Anna and Tom sit in the kitchen. The electricity bill and a leaflet about waste separation lie on the table."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Schau mal, die Stromrechnung ist wieder gestiegen.",
+      "pause_after_ms": 700,
+      "translation": "Look, the electricity bill has gone up again."
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist ärgerlich. Wir sollten mehr Energie sparen.",
+      "pause_after_ms": 800,
+      "translation": "That's annoying. We should save more energy."
+    },
+    {
+      "id": "s004",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was verbraucht bei dir zu Hause am meisten Strom?",
+      "pause_after_ms": 800,
+      "translation": "What uses the most electricity in your home?"
+    },
+    {
+      "id": "s005",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Am meisten verbraucht der alte Kühlschrank. Er ist zwanzig Jahre alt.",
+      "pause_after_ms": 900,
+      "translation": "The old fridge uses the most. It is twenty years old."
+    },
+    {
+      "id": "s006",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ein neuer Kühlschrank wäre effizienter. Aber er kostet Geld.",
+      "pause_after_ms": 900,
+      "translation": "A new fridge would be more efficient. But it costs money."
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Stimmt. Trotzdem lohnt sich ein neues Gerät auf lange Sicht.",
+      "pause_after_ms": 800,
+      "translation": "True. Nevertheless a new device pays off in the long run."
+    },
+    {
+      "id": "s008",
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Am meisten verbraucht der alte Kühlschrank.",
+      "pause_after_ms": 1200,
+      "translation": "The old fridge uses the most.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s009",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welches Gerät verbraucht bei Tom am meisten Strom?",
+      "pause_after_ms": 400,
+      "translation": "Which device uses the most electricity at Tom's place?",
+      "answers": [
+        "der alte Kühlschrank",
+        "Kühlschrank"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was machst du noch, um Strom zu sparen?",
+      "pause_after_ms": 700,
+      "translation": "What else do you do to save electricity?"
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich schalte die Geräte ganz aus und nutze LED-Lampen.",
+      "pause_after_ms": 800,
+      "translation": "I switch devices off completely and use LED lamps."
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Bei mir laufen die Geräte oft im Standby. Das ist ein Fehler, oder?",
+      "pause_after_ms": 900,
+      "translation": "At my place the devices often run on standby. That's a mistake, isn't it?"
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja, Standby verbraucht mehr Strom, als man denkt.",
+      "pause_after_ms": 800,
+      "translation": "Yes, standby uses more electricity than you think."
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich werde ab jetzt eine Steckdosenleiste mit Schalter benutzen.",
+      "pause_after_ms": 800,
+      "translation": "From now on I'll use a power strip with a switch."
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist eine einfache und günstige Lösung.",
+      "pause_after_ms": 700,
+      "translation": "That is a simple and inexpensive solution."
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie ist es mit dem Heizen?",
+      "pause_after_ms": 600,
+      "translation": "How about heating?"
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich heize nicht höher als zwanzig Grad. Und nachts drehe ich die Heizung herunter.",
+      "pause_after_ms": 900,
+      "translation": "I don't heat above twenty degrees. And at night I turn the heating down."
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Beim Lüften war ich bisher auch nicht besonders sparsam.",
+      "pause_after_ms": 800,
+      "translation": "I haven't been particularly economical with ventilation so far either."
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Am besten lüftet man kurz und kräftig, statt das Fenster lange zu kippen.",
+      "pause_after_ms": 900,
+      "translation": "It's best to ventilate briefly and vigorously instead of tilting the window for a long time."
+    },
+    {
+      "id": "s020",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Also lieber drei Mal kurz als einmal lang.",
+      "pause_after_ms": 700,
+      "translation": "So better three short times than one long time."
+    },
+    {
+      "id": "s021",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie lüftet man am besten?",
+      "pause_after_ms": 400,
+      "translation": "How do you ventilate best?",
+      "answers": [
+        "kurz und kräftig",
+        "kurz"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s022",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Tipps geben: Man sollte... Am besten... Es lohnt sich, ... zu ... Statt ... lieber ... Ich empfehle, ... zu ...",
+      "pause_after_ms": 1000,
+      "translation": "Giving tips: One should... It's best to... It's worth... to... Instead of... rather... I recommend... to...",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Nun zum Müll. Trennst du deinen Müll?",
+      "pause_after_ms": 700,
+      "translation": "Now to the rubbish. Do you separate your waste?"
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ehrlich gesagt nur teilweise. Ich bin mir bei manchen Sachen unsicher.",
+      "pause_after_ms": 800,
+      "translation": "Honestly only partly. I'm unsure about some things."
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das geht vielen so. Papier, Verpackung und Restmüll sind die wichtigsten Kategorien.",
+      "pause_after_ms": 1000,
+      "translation": "Many people feel that way. Paper, packaging and residual waste are the most important categories."
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wohin kommen Joghurtbecher?",
+      "pause_after_ms": 600,
+      "translation": "Where do yoghurt pots go?"
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Die gehören in die gelbe Tonne. Aber vorher solltest du sie ausspülen.",
+      "pause_after_ms": 800,
+      "translation": "They go in the yellow bin. But you should rinse them first."
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und Glas?",
+      "pause_after_ms": 500,
+      "translation": "And glass?"
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Glas wird nach Farben getrennt: weiß, braun und grün.",
+      "pause_after_ms": 800,
+      "translation": "Glass is separated by colour: white, brown and green."
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was passiert mit Batterien und Elektrogeräten?",
+      "pause_after_ms": 700,
+      "translation": "What happens with batteries and electrical appliances?"
+    },
+    {
+      "id": "s031",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Die dürfen nicht in den Hausmüll. Sie kommen in den Sondermüll oder zur Sammelstelle.",
+      "pause_after_ms": 1000,
+      "translation": "They must not go in household waste. They go to hazardous waste or to a collection point."
+    },
+    {
+      "id": "s032",
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Glas wird nach Farben getrennt.",
+      "pause_after_ms": 1200,
+      "translation": "Glass is separated by colour.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s033",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wohin kommen Batterien?",
+      "pause_after_ms": 400,
+      "translation": "Where do batteries go?",
+      "answers": [
+        "in den Sondermüll oder zur Sammelstelle",
+        "Sondermüll"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe bisher die Batterien immer im Schrank gesammelt.",
+      "pause_after_ms": 800,
+      "translation": "So far I've always collected the batteries in the cupboard."
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist besser als im Hausmüll. Aber bald solltest du sie abgeben.",
+      "pause_after_ms": 900,
+      "translation": "That is better than in household waste. But soon you should hand them in."
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was ist mit dem Kompost?",
+      "pause_after_ms": 600,
+      "translation": "What about the compost?"
+    },
+    {
+      "id": "s037",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Küchenabfälle wie Obstschalen und Kaffeesatz können auf den Kompost.",
+      "pause_after_ms": 900,
+      "translation": "Kitchen scraps like fruit peels and coffee grounds can go on the compost."
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das spart auch Müllgebühren.",
+      "pause_after_ms": 700,
+      "translation": "That also saves waste charges."
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja, und der Kompost ist gut für die Pflanzen.",
+      "pause_after_ms": 700,
+      "translation": "Yes, and the compost is good for the plants."
+    },
+    {
+      "id": "s040",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Jetzt zum Einkaufen. Wie kaufst du nachhaltig ein?",
+      "pause_after_ms": 700,
+      "translation": "Now to shopping. How do you shop sustainably?"
+    },
+    {
+      "id": "s041",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich kaufe saisonales Obst und Gemüse aus der Region. Das ist frischer und umweltfreundlicher.",
+      "pause_after_ms": 1000,
+      "translation": "I buy seasonal fruit and vegetables from the region. That is fresher and more environmentally friendly."
+    },
+    {
+      "id": "s042",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und was ist mit Verpackungen?",
+      "pause_after_ms": 600,
+      "translation": "And what about packaging?"
+    },
+    {
+      "id": "s043",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich nehme einen Stoffbeutel mit und kaufe möglichst unverpackte Ware.",
+      "pause_after_ms": 800,
+      "translation": "I bring a cloth bag and buy unpackaged goods where possible."
+    },
+    {
+      "id": "s044",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Bei Bio-Produkten bin ich mir nicht sicher, ob sie sich lohnen.",
+      "pause_after_ms": 800,
+      "translation": "With organic products I'm not sure whether they are worth it."
+    },
+    {
+      "id": "s045",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Sie sind oft teurer, aber für die Umwelt besser.",
+      "pause_after_ms": 800,
+      "translation": "They are often more expensive, but better for the environment."
+    },
+    {
+      "id": "s046",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann kaufe ich lieber weniger, aber bewusster.",
+      "pause_after_ms": 800,
+      "translation": "Then I'd rather buy less but more consciously."
+    },
+    {
+      "id": "s047",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist eine gute Einstellung.",
+      "pause_after_ms": 600,
+      "translation": "That is a good attitude."
+    },
+    {
+      "id": "s048",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Worauf achtet Tom beim Einkaufen?",
+      "pause_after_ms": 400,
+      "translation": "What does Tom pay attention to when shopping?",
+      "answers": [
+        "saisonale Produkte aus der Region und wenig Verpackung",
+        "saisonal und regional"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s049",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie kommst du eigentlich zur Arbeit?",
+      "pause_after_ms": 700,
+      "translation": "How do you actually get to work?"
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich fahre mit dem Fahrrad, wenn das Wetter es zulässt. Sonst nehme ich die Bahn.",
+      "pause_after_ms": 900,
+      "translation": "I ride my bike when the weather allows. Otherwise I take the train."
+    },
+    {
+      "id": "s051",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie lange brauchst du mit dem Rad?",
+      "pause_after_ms": 600,
+      "translation": "How long do you take by bike?"
+    },
+    {
+      "id": "s052",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Zwanzig Minuten. Mit dem Auto wäre ich genauso lange unterwegs, aber ich müsste parken.",
+      "pause_after_ms": 900,
+      "translation": "Twenty minutes. By car I'd be on the road just as long, but I'd have to park."
+    },
+    {
+      "id": "s053",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und das Rad ist umweltfreundlicher.",
+      "pause_after_ms": 700,
+      "translation": "And the bike is more environmentally friendly."
+    },
+    {
+      "id": "s054",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Genau. Und es ist gesünder als das Auto.",
+      "pause_after_ms": 700,
+      "translation": "Exactly. And it is healthier than the car."
+    },
+    {
+      "id": "s055",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich versuche, öfter zu Fuß zu gehen.",
+      "pause_after_ms": 600,
+      "translation": "I try to walk more often."
+    },
+    {
+      "id": "s056",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Jeder kleine Schritt zählt.",
+      "pause_after_ms": 600,
+      "translation": "Every small step counts."
+    },
+    {
+      "id": "s057",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Jeder kleine Schritt zählt.",
+      "pause_after_ms": 1000,
+      "translation": "Every small step counts.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s058",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was hältst du von Mehrwegflaschen?",
+      "pause_after_ms": 700,
+      "translation": "What do you think of reusable bottles?"
+    },
+    {
+      "id": "s059",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Mehrweg ist besser als Einweg, weil die Flaschen mehrfach benutzt werden.",
+      "pause_after_ms": 900,
+      "translation": "Reusable is better than single-use because the bottles are used several times."
+    },
+    {
+      "id": "s060",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Beim Pfand lohnt es sich, die Flaschen zurückzugeben.",
+      "pause_after_ms": 800,
+      "translation": "With the deposit it pays off to return the bottles."
+    },
+    {
+      "id": "s061",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja, und man bekommt das Geld zurück.",
+      "pause_after_ms": 700,
+      "translation": "Yes, and you get the money back."
+    },
+    {
+      "id": "s062",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe gelesen, dass ein Haushalt im Schnitt mehrere hundert Euro im Jahr sparen kann.",
+      "pause_after_ms": 1000,
+      "translation": "I read that a household can save several hundred euros a year on average."
+    },
+    {
+      "id": "s063",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist erstaunlich viel.",
+      "pause_after_ms": 600,
+      "translation": "That is surprisingly a lot."
+    },
+    {
+      "id": "s064",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Welche Maßnahme findest du am wirksamsten?",
+      "pause_after_ms": 700,
+      "translation": "Which measure do you find most effective?"
+    },
+    {
+      "id": "s065",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Am wirksamsten ist wahrscheinlich, weniger zu fliegen und weniger Fleisch zu essen.",
+      "pause_after_ms": 900,
+      "translation": "The most effective is probably flying less and eating less meat."
+    },
+    {
+      "id": "s066",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Fleisch essen wir ohnehin nur zweimal pro Woche.",
+      "pause_after_ms": 700,
+      "translation": "We only eat meat twice a week anyway."
+    },
+    {
+      "id": "s067",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist schon mal gut.",
+      "pause_after_ms": 600,
+      "translation": "That's a good start."
+    },
+    {
+      "id": "s068",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was wirst du in diesem Jahr anders machen?",
+      "pause_after_ms": 700,
+      "translation": "What will you do differently this year?"
+    },
+    {
+      "id": "s069",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich werde mein Auto verkaufen und ein Abo für den Nahverkehr nutzen.",
+      "pause_after_ms": 900,
+      "translation": "I will sell my car and use a public transport pass."
+    },
+    {
+      "id": "s070",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Überlegst du das ernsthaft?",
+      "pause_after_ms": 600,
+      "translation": "Are you seriously considering that?"
+    },
+    {
+      "id": "s071",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja. In der Stadt brauche ich das Auto kaum noch.",
+      "pause_after_ms": 800,
+      "translation": "Yes. In the city I hardly need the car anymore."
+    },
+    {
+      "id": "s072",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das spart Geld und schont die Umwelt.",
+      "pause_after_ms": 800,
+      "translation": "That saves money and protects the environment."
+    },
+    {
+      "id": "s073",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und ich werde mehr gebrauchte Möbel kaufen statt neuer.",
+      "pause_after_ms": 800,
+      "translation": "And I will buy more used furniture instead of new."
+    },
+    {
+      "id": "s074",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Second-Hand ist oft günstiger und nachhaltiger.",
+      "pause_after_ms": 800,
+      "translation": "Second-hand is often cheaper and more sustainable."
+    },
+    {
+      "id": "s075",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Man muss nur genau prüfen, ob die Qualität stimmt.",
+      "pause_after_ms": 800,
+      "translation": "You just have to check carefully whether the quality is right."
+    },
+    {
+      "id": "s076",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was wird Tom in diesem Jahr ändern?",
+      "pause_after_ms": 400,
+      "translation": "What will Tom change this year?",
+      "answers": [
+        "das Auto verkaufen und Nahverkehr nutzen",
+        "das Auto verkaufen"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s077",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie können wir andere im Haus motivieren?",
+      "pause_after_ms": 700,
+      "translation": "How can we motivate others in the building?"
+    },
+    {
+      "id": "s078",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wir könnten eine Infotafel im Flur aufhängen.",
+      "pause_after_ms": 700,
+      "translation": "We could put up an information board in the hallway."
+    },
+    {
+      "id": "s079",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und einen Termin für eine Sammelaktion organisieren.",
+      "pause_after_ms": 700,
+      "translation": "And organise a date for a collection campaign."
+    },
+    {
+      "id": "s080",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Vielleicht mit dem Nachbarschaftsverein zusammen.",
+      "pause_after_ms": 700,
+      "translation": "Perhaps together with the neighbourhood association."
+    },
+    {
+      "id": "s081",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das wäre eine gute Gelegenheit, alte Geräte abzugeben.",
+      "pause_after_ms": 800,
+      "translation": "That would be a good opportunity to hand in old devices."
+    },
+    {
+      "id": "s082",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und Kinder könnten beim Mülltrennen helfen.",
+      "pause_after_ms": 700,
+      "translation": "And children could help with waste separation."
+    },
+    {
+      "id": "s083",
+      "type": "line",
+      "speaker": "anna",
+      "text": "So lernt man es von klein auf.",
+      "pause_after_ms": 700,
+      "translation": "That way you learn it from an early age."
+    },
+    {
+      "id": "s084",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gemeinsam ist es außerdem motivierender.",
+      "pause_after_ms": 700,
+      "translation": "Together it is also more motivating."
+    },
+    {
+      "id": "s085",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich schreibe heute Abend eine Nachricht an die Hausverwaltung.",
+      "pause_after_ms": 800,
+      "translation": "Tonight I'll write a message to the property management."
+    },
+    {
+      "id": "s086",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und ich frage, ob wir einen Gemeinschaftsgarten anlegen dürfen.",
+      "pause_after_ms": 800,
+      "translation": "And I'll ask whether we may create a community garden."
+    },
+    {
+      "id": "s087",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ein Gemeinschaftsgarten wäre richtig schön.",
+      "pause_after_ms": 700,
+      "translation": "A community garden would be really nice."
+    },
+    {
+      "id": "s088",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und er würde das Miteinander stärken.",
+      "pause_after_ms": 700,
+      "translation": "And it would strengthen the community."
+    },
+    {
+      "id": "s089",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann hätten wir zwei Ziele erreicht: Umwelt und Nachbarschaft.",
+      "pause_after_ms": 800,
+      "translation": "Then we would have reached two goals: environment and neighbourhood."
+    },
+    {
+      "id": "s090",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Genau. Kleine Schritte, große Wirkung.",
+      "pause_after_ms": 700,
+      "translation": "Exactly. Small steps, big effect."
+    },
+    {
+      "id": "s091",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Am meisten verbraucht der alte Kühlschrank.",
+      "pause_after_ms": 1400,
+      "translation": "Repeat: The old fridge uses the most.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s092",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Man sollte kurz und kräftig lüften, statt das Fenster zu kippen.",
+      "pause_after_ms": 1800,
+      "translation": "Repeat: One should ventilate briefly and vigorously instead of tilting the window.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s093",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Mehrweg ist besser als Einweg.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: Reusable is better than single-use.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s094",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich werde mein Auto verkaufen und den Nahverkehr nutzen.",
+      "pause_after_ms": 1600,
+      "translation": "Repeat: I will sell my car and use public transport.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s095",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Glass is separated by colour.",
+      "pause_after_ms": 400,
+      "translation": "Say: Glass is separated by colour.",
+      "answers": [
+        "Glas wird nach Farben getrennt"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s096",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: A new fridge would be more efficient.",
+      "pause_after_ms": 400,
+      "translation": "Say: A new fridge would be more efficient.",
+      "answers": [
+        "Ein neuer Kühlschrank wäre effizienter"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s097",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche zwei Ziele möchten Anna und Tom erreichen?",
+      "pause_after_ms": 400,
+      "translation": "Which two goals do Anna and Tom want to reach?",
+      "answers": [
+        "Umwelt und Nachbarschaft",
+        "Umweltschutz und Gemeinschaft"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s098",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna und Tom haben viele Ideen für einen umweltfreundlicheren Alltag gesammelt.",
+      "pause_after_ms": 800,
+      "translation": "Anna and Tom have collected many ideas for a more environmentally friendly everyday life."
+    },
+    {
+      "id": "s099",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie über Umwelt sprechen, Vergleiche anstellen, Tipps geben und Absichten ausdrücken.",
+      "pause_after_ms": 900,
+      "translation": "Well done. Now you can talk about the environment, make comparisons, give tips and express intentions."
+    },
+    {
+      "id": "s100",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Strom sparen, Müll trennen, nachhaltig einkaufen und mit Komparativ und Superlativ vergleichen. Bis zum nächsten Mal!",
+      "pause_after_ms": 1000,
+      "translation": "Today we learned: saving electricity, separating waste, shopping sustainably and comparing with comparative and superlative. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_umwelt",
+      "de": "die Umwelt",
+      "en": "environment",
+      "pos": "noun",
+      "example_de": "die Umwelt schonen",
+      "example_en": "protect the environment"
+    },
+    {
+      "id": "g_energie",
+      "de": "die Energie",
+      "en": "energy",
+      "pos": "noun",
+      "example_de": "Energie sparen",
+      "example_en": "save energy"
+    },
+    {
+      "id": "g_stromrechnung",
+      "de": "die Stromrechnung",
+      "en": "electricity bill",
+      "pos": "noun",
+      "example_de": "die Stromrechnung steigt",
+      "example_en": "the electricity bill rises"
+    },
+    {
+      "id": "g_verbrauchen",
+      "de": "verbrauchen",
+      "en": "to consume",
+      "pos": "verb",
+      "example_de": "Strom verbrauchen",
+      "example_en": "consume electricity"
+    },
+    {
+      "id": "g_standby",
+      "de": "das Standby",
+      "en": "standby",
+      "pos": "noun",
+      "example_de": "Geräte im Standby",
+      "example_en": "devices on standby"
+    },
+    {
+      "id": "g_steckdose",
+      "de": "die Steckdosenleiste",
+      "en": "power strip",
+      "pos": "noun",
+      "example_de": "eine Steckdosenleiste mit Schalter",
+      "example_en": "a power strip with a switch"
+    },
+    {
+      "id": "g_heizen",
+      "de": "heizen",
+      "en": "to heat",
+      "pos": "verb",
+      "example_de": "nicht höher als zwanzig Grad heizen",
+      "example_en": "not heat above twenty degrees"
+    },
+    {
+      "id": "g_lueften",
+      "de": "lüften",
+      "en": "to ventilate",
+      "pos": "verb",
+      "example_de": "kurz und kräftig lüften",
+      "example_en": "ventilate briefly and vigorously"
+    },
+    {
+      "id": "g_muelltrennung",
+      "de": "die Mülltrennung",
+      "en": "waste separation",
+      "pos": "noun",
+      "example_de": "Müll trennen",
+      "example_en": "separate waste"
+    },
+    {
+      "id": "g_verpackung",
+      "de": "die Verpackung",
+      "en": "packaging",
+      "pos": "noun",
+      "example_de": "wenig Verpackung",
+      "example_en": "little packaging"
+    },
+    {
+      "id": "g_restmuell",
+      "de": "der Restmüll",
+      "en": "residual waste",
+      "pos": "noun",
+      "example_de": "in den Restmüll kommen",
+      "example_en": "go in residual waste"
+    },
+    {
+      "id": "g_sondermuell",
+      "de": "der Sondermüll",
+      "en": "hazardous waste",
+      "pos": "noun",
+      "example_de": "Batterien in den Sondermüll",
+      "example_en": "batteries in hazardous waste"
+    },
+    {
+      "id": "g_sammelstelle",
+      "de": "die Sammelstelle",
+      "en": "collection point",
+      "pos": "noun",
+      "example_de": "zur Sammelstelle bringen",
+      "example_en": "bring to the collection point"
+    },
+    {
+      "id": "g_kompost",
+      "de": "der Kompost",
+      "en": "compost",
+      "pos": "noun",
+      "example_de": "auf den Kompost kommen",
+      "example_en": "go on the compost"
+    },
+    {
+      "id": "g_saisonal",
+      "de": "saisonal",
+      "en": "seasonal",
+      "pos": "adjective",
+      "example_de": "saisonales Obst",
+      "example_en": "seasonal fruit"
+    },
+    {
+      "id": "g_nachhaltig",
+      "de": "nachhaltig",
+      "en": "sustainable",
+      "pos": "adjective",
+      "example_de": "nachhaltig einkaufen",
+      "example_en": "shop sustainably"
+    },
+    {
+      "id": "g_umweltfreundlich",
+      "de": "umweltfreundlich",
+      "en": "environmentally friendly",
+      "pos": "adjective",
+      "example_de": "umweltfreundlicher fahren",
+      "example_en": "travel more environmentally friendly"
+    },
+    {
+      "id": "g_mehrweg",
+      "de": "die Mehrwegflasche",
+      "en": "reusable bottle",
+      "pos": "noun",
+      "example_de": "Mehrweg ist besser als Einweg",
+      "example_en": "reusable is better than single-use"
+    },
+    {
+      "id": "g_pfand",
+      "de": "das Pfand",
+      "en": "deposit",
+      "pos": "noun",
+      "example_de": "beim Pfand Geld zurückbekommen",
+      "example_en": "get money back on the deposit"
+    },
+    {
+      "id": "g_nahverkehr",
+      "de": "der Nahverkehr",
+      "en": "public transport",
+      "pos": "noun",
+      "example_de": "den Nahverkehr nutzen",
+      "example_en": "use public transport"
+    },
+    {
+      "id": "g_gebraucht",
+      "de": "gebraucht",
+      "en": "used / second-hand",
+      "pos": "adjective",
+      "example_de": "gebrauchte Möbel kaufen",
+      "example_en": "buy used furniture"
+    },
+    {
+      "id": "g_gemeinschaft",
+      "de": "die Gemeinschaft",
+      "en": "community",
+      "pos": "noun",
+      "example_de": "das Miteinander stärken",
+      "example_en": "strengthen the community"
+    },
+    {
+      "id": "g_wirksam",
+      "de": "wirksam",
+      "en": "effective",
+      "pos": "adjective",
+      "example_de": "die wirksamste Maßnahme",
+      "example_en": "the most effective measure"
+    }
+  ]
+}

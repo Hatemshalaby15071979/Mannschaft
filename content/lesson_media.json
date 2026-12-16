@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-14",
+  "generated": "2026-12-16",
   "lessons": {
     "A1-01": {
       "primary": {
@@ -65,6 +65,285 @@
       }
     },
     "A1-03": {
+      "primary": {
+        "video_id": "0q8ceeaEI68",
+        "start_s": 29.2,
+        "end_s": 89.9,
+        "clip_id": "eg:0q8ceeaEI68:29.2-89.9",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "5LsSHezUUKQ",
+          "start_s": 245.6,
+          "end_s": 294.3,
+          "clip_id": "eg:5LsSHezUUKQ:245.6-294.3",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "0q8ceeaEI68",
+          "start_s": 190.6,
+          "end_s": 242.4,
+          "clip_id": "eg:0q8ceeaEI68:190.6-242.4",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "A1-04": {
+      "primary": {
+        "video_id": "0q8ceeaEI68",
+        "start_s": 29.2,
+        "end_s": 89.9,
+        "clip_id": "eg:0q8ceeaEI68:29.2-89.9",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "5LsSHezUUKQ",
+          "start_s": 245.6,
+          "end_s": 294.3,
+          "clip_id": "eg:5LsSHezUUKQ:245.6-294.3",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "0q8ceeaEI68",
+          "start_s": 190.6,
+          "end_s": 242.4,
+          "clip_id": "eg:0q8ceeaEI68:190.6-242.4",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "A1-05": {
+      "primary": {
+        "video_id": "0q8ceeaEI68",
+        "start_s": 29.2,
+        "end_s": 89.9,
+        "clip_id": "eg:0q8ceeaEI68:29.2-89.9",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "5LsSHezUUKQ",
+          "start_s": 245.6,
+          "end_s": 294.3,
+          "clip_id": "eg:5LsSHezUUKQ:245.6-294.3",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "D91icSuPYQ4",
+          "start_s": 568.8,
+          "end_s": 629.1,
+          "clip_id": "eg:D91icSuPYQ4:568.8-629.1",
+          "reason": "Kein Clip auf A1; A2 mit passender Situation (Abstand 1)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "A1-06": {
+      "primary": {
+        "video_id": "0q8ceeaEI68",
+        "start_s": 29.2,
+        "end_s": 89.9,
+        "clip_id": "eg:0q8ceeaEI68:29.2-89.9",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "5LsSHezUUKQ",
+          "start_s": 245.6,
+          "end_s": 294.3,
+          "clip_id": "eg:5LsSHezUUKQ:245.6-294.3",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "0q8ceeaEI68",
+          "start_s": 190.6,
+          "end_s": 242.4,
+          "clip_id": "eg:0q8ceeaEI68:190.6-242.4",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "A1-07": {
+      "primary": {
+        "video_id": "0q8ceeaEI68",
+        "start_s": 29.2,
+        "end_s": 89.9,
+        "clip_id": "eg:0q8ceeaEI68:29.2-89.9",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "5LsSHezUUKQ",
+          "start_s": 245.6,
+          "end_s": 294.3,
+          "clip_id": "eg:5LsSHezUUKQ:245.6-294.3",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "8kX2jsUnZck",
+          "start_s": 448.3,
+          "end_s": 523.5,
+          "clip_id": "eg:8kX2jsUnZck:448.3-523.5",
+          "reason": "Kein Clip auf A1; A2 mit passender Situation (Abstand 1)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "A1-08": {
+      "primary": {
+        "video_id": "0q8ceeaEI68",
+        "start_s": 29.2,
+        "end_s": 89.9,
+        "clip_id": "eg:0q8ceeaEI68:29.2-89.9",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "5LsSHezUUKQ",
+          "start_s": 245.6,
+          "end_s": 294.3,
+          "clip_id": "eg:5LsSHezUUKQ:245.6-294.3",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "D91icSuPYQ4",
+          "start_s": 568.8,
+          "end_s": 629.1,
+          "clip_id": "eg:D91icSuPYQ4:568.8-629.1",
+          "reason": "Kein Clip auf A1; A2 mit passender Situation (Abstand 1)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "A1-09": {
+      "primary": {
+        "video_id": "0q8ceeaEI68",
+        "start_s": 29.2,
+        "end_s": 89.9,
+        "clip_id": "eg:0q8ceeaEI68:29.2-89.9",
+        "reason": "Gleiches Niveau; Situation passt (school)."
+      },
+      "alternates": [
+        {
+          "video_id": "5LsSHezUUKQ",
+          "start_s": 245.6,
+          "end_s": 294.3,
+          "clip_id": "eg:5LsSHezUUKQ:245.6-294.3",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "8kX2jsUnZck",
+          "start_s": 448.3,
+          "end_s": 523.5,
+          "clip_id": "eg:8kX2jsUnZck:448.3-523.5",
+          "reason": "Kein Clip auf A1; A2 mit passender Situation (Abstand 1)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": true,
+        "grammar_overlap": 0
+      }
+    },
+    "A1-10": {
+      "primary": {
+        "video_id": "0q8ceeaEI68",
+        "start_s": 29.2,
+        "end_s": 89.9,
+        "clip_id": "eg:0q8ceeaEI68:29.2-89.9",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "5LsSHezUUKQ",
+          "start_s": 245.6,
+          "end_s": 294.3,
+          "clip_id": "eg:5LsSHezUUKQ:245.6-294.3",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "0q8ceeaEI68",
+          "start_s": 190.6,
+          "end_s": 242.4,
+          "clip_id": "eg:0q8ceeaEI68:190.6-242.4",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "A1-11": {
+      "primary": {
+        "video_id": "0q8ceeaEI68",
+        "start_s": 29.2,
+        "end_s": 89.9,
+        "clip_id": "eg:0q8ceeaEI68:29.2-89.9",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "5LsSHezUUKQ",
+          "start_s": 245.6,
+          "end_s": 294.3,
+          "clip_id": "eg:5LsSHezUUKQ:245.6-294.3",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "0q8ceeaEI68",
+          "start_s": 190.6,
+          "end_s": 242.4,
+          "clip_id": "eg:0q8ceeaEI68:190.6-242.4",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "A1-12": {
       "primary": {
         "video_id": "0q8ceeaEI68",
         "start_s": 29.2,
@@ -188,6 +467,285 @@
         "grammar_overlap": 0
       }
     },
+    "A2-04": {
+      "primary": {
+        "video_id": "3KZnAVWL5IQ",
+        "start_s": 429.3,
+        "end_s": 494.0,
+        "clip_id": "eg:3KZnAVWL5IQ:429.3-494.0",
+        "reason": "Gleiches Niveau; Situation passt (housing)."
+      },
+      "alternates": [
+        {
+          "video_id": "3KZnAVWL5IQ",
+          "start_s": 10.2,
+          "end_s": 70.3,
+          "clip_id": "eg:3KZnAVWL5IQ:10.2-70.3",
+          "reason": "Gleiches Niveau; Situation passt (housing)."
+        },
+        {
+          "video_id": "3KZnAVWL5IQ",
+          "start_s": 654.6,
+          "end_s": 720.0,
+          "clip_id": "eg:3KZnAVWL5IQ:654.6-720.0",
+          "reason": "Gleiches Niveau; Situation passt (housing)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": true,
+        "grammar_overlap": 0
+      }
+    },
+    "A2-05": {
+      "primary": {
+        "video_id": "8kX2jsUnZck",
+        "start_s": 448.3,
+        "end_s": 523.5,
+        "clip_id": "eg:8kX2jsUnZck:448.3-523.5",
+        "reason": "Gleiches Niveau; Situation passt (work)."
+      },
+      "alternates": [
+        {
+          "video_id": "3KZnAVWL5IQ",
+          "start_s": 359.9,
+          "end_s": 420.0,
+          "clip_id": "eg:3KZnAVWL5IQ:359.9-420.0",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        },
+        {
+          "video_id": "3KZnAVWL5IQ",
+          "start_s": 565.9,
+          "end_s": 627.3,
+          "clip_id": "eg:3KZnAVWL5IQ:565.9-627.3",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": true,
+        "grammar_overlap": 0
+      }
+    },
+    "A2-06": {
+      "primary": {
+        "video_id": "8kX2jsUnZck",
+        "start_s": 448.3,
+        "end_s": 523.5,
+        "clip_id": "eg:8kX2jsUnZck:448.3-523.5",
+        "reason": "Gleiches Niveau; Situation passt (work)."
+      },
+      "alternates": [
+        {
+          "video_id": "3KZnAVWL5IQ",
+          "start_s": 359.9,
+          "end_s": 420.0,
+          "clip_id": "eg:3KZnAVWL5IQ:359.9-420.0",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        },
+        {
+          "video_id": "3KZnAVWL5IQ",
+          "start_s": 565.9,
+          "end_s": 627.3,
+          "clip_id": "eg:3KZnAVWL5IQ:565.9-627.3",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": true,
+        "grammar_overlap": 0
+      }
+    },
+    "A2-07": {
+      "primary": {
+        "video_id": "8kX2jsUnZck",
+        "start_s": 448.3,
+        "end_s": 523.5,
+        "clip_id": "eg:8kX2jsUnZck:448.3-523.5",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "8kX2jsUnZck",
+          "start_s": 0.1,
+          "end_s": 67.2,
+          "clip_id": "eg:8kX2jsUnZck:0.1-67.2",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "92Mcmx5gVus",
+          "start_s": 947.8,
+          "end_s": 1008.1,
+          "clip_id": "eg:92Mcmx5gVus:947.8-1008.1",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "A2-08": {
+      "primary": {
+        "video_id": "8kX2jsUnZck",
+        "start_s": 448.3,
+        "end_s": 523.5,
+        "clip_id": "eg:8kX2jsUnZck:448.3-523.5",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "8kX2jsUnZck",
+          "start_s": 0.1,
+          "end_s": 67.2,
+          "clip_id": "eg:8kX2jsUnZck:0.1-67.2",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "92Mcmx5gVus",
+          "start_s": 947.8,
+          "end_s": 1008.1,
+          "clip_id": "eg:92Mcmx5gVus:947.8-1008.1",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "A2-09": {
+      "primary": {
+        "video_id": "8kX2jsUnZck",
+        "start_s": 448.3,
+        "end_s": 523.5,
+        "clip_id": "eg:8kX2jsUnZck:448.3-523.5",
+        "reason": "Gleiches Niveau; Situation passt (work)."
+      },
+      "alternates": [
+        {
+          "video_id": "3KZnAVWL5IQ",
+          "start_s": 359.9,
+          "end_s": 420.0,
+          "clip_id": "eg:3KZnAVWL5IQ:359.9-420.0",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        },
+        {
+          "video_id": "3KZnAVWL5IQ",
+          "start_s": 565.9,
+          "end_s": 627.3,
+          "clip_id": "eg:3KZnAVWL5IQ:565.9-627.3",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": true,
+        "grammar_overlap": 0
+      }
+    },
+    "A2-10": {
+      "primary": {
+        "video_id": "8kX2jsUnZck",
+        "start_s": 448.3,
+        "end_s": 523.5,
+        "clip_id": "eg:8kX2jsUnZck:448.3-523.5",
+        "reason": "Gleiches Niveau; Situation passt (work)."
+      },
+      "alternates": [
+        {
+          "video_id": "3KZnAVWL5IQ",
+          "start_s": 359.9,
+          "end_s": 420.0,
+          "clip_id": "eg:3KZnAVWL5IQ:359.9-420.0",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        },
+        {
+          "video_id": "3KZnAVWL5IQ",
+          "start_s": 565.9,
+          "end_s": 627.3,
+          "clip_id": "eg:3KZnAVWL5IQ:565.9-627.3",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": true,
+        "grammar_overlap": 0
+      }
+    },
+    "A2-11": {
+      "primary": {
+        "video_id": "8kX2jsUnZck",
+        "start_s": 448.3,
+        "end_s": 523.5,
+        "clip_id": "eg:8kX2jsUnZck:448.3-523.5",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "8kX2jsUnZck",
+          "start_s": 0.1,
+          "end_s": 67.2,
+          "clip_id": "eg:8kX2jsUnZck:0.1-67.2",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "92Mcmx5gVus",
+          "start_s": 947.8,
+          "end_s": 1008.1,
+          "clip_id": "eg:92Mcmx5gVus:947.8-1008.1",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "A2-12": {
+      "primary": {
+        "video_id": "8kX2jsUnZck",
+        "start_s": 448.3,
+        "end_s": 523.5,
+        "clip_id": "eg:8kX2jsUnZck:448.3-523.5",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "8kX2jsUnZck",
+          "start_s": 0.1,
+          "end_s": 67.2,
+          "clip_id": "eg:8kX2jsUnZck:0.1-67.2",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "92Mcmx5gVus",
+          "start_s": 947.8,
+          "end_s": 1008.1,
+          "clip_id": "eg:92Mcmx5gVus:947.8-1008.1",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
     "B1-01": {
       "primary": {
         "video_id": "BK_dy3YX-uA",
@@ -251,6 +809,285 @@
       }
     },
     "B1-03": {
+      "primary": {
+        "video_id": "AOdzkAWMU4E",
+        "start_s": 15.3,
+        "end_s": 76.8,
+        "clip_id": "eg:AOdzkAWMU4E:15.3-76.8",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "BK_dy3YX-uA",
+          "start_s": 62.5,
+          "end_s": 130.4,
+          "clip_id": "eg:BK_dy3YX-uA:62.5-130.4",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "AOdzkAWMU4E",
+          "start_s": 449.6,
+          "end_s": 510.2,
+          "clip_id": "eg:AOdzkAWMU4E:449.6-510.2",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "B1-04": {
+      "primary": {
+        "video_id": "BK_dy3YX-uA",
+        "start_s": 62.5,
+        "end_s": 130.4,
+        "clip_id": "eg:BK_dy3YX-uA:62.5-130.4",
+        "reason": "Gleiches Niveau; Situation passt (work)."
+      },
+      "alternates": [
+        {
+          "video_id": "0uzP0OghZz0",
+          "start_s": 759.7,
+          "end_s": 821.8,
+          "clip_id": "eg:0uzP0OghZz0:759.7-821.8",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        },
+        {
+          "video_id": "20cw8FH6me0",
+          "start_s": 781.8,
+          "end_s": 841.8,
+          "clip_id": "eg:20cw8FH6me0:781.8-841.8",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": true,
+        "grammar_overlap": 0
+      }
+    },
+    "B1-05": {
+      "primary": {
+        "video_id": "BK_dy3YX-uA",
+        "start_s": 62.5,
+        "end_s": 130.4,
+        "clip_id": "eg:BK_dy3YX-uA:62.5-130.4",
+        "reason": "Gleiches Niveau; Situation passt (work)."
+      },
+      "alternates": [
+        {
+          "video_id": "0uzP0OghZz0",
+          "start_s": 759.7,
+          "end_s": 821.8,
+          "clip_id": "eg:0uzP0OghZz0:759.7-821.8",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        },
+        {
+          "video_id": "20cw8FH6me0",
+          "start_s": 781.8,
+          "end_s": 841.8,
+          "clip_id": "eg:20cw8FH6me0:781.8-841.8",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": true,
+        "grammar_overlap": 0
+      }
+    },
+    "B1-06": {
+      "primary": {
+        "video_id": "AOdzkAWMU4E",
+        "start_s": 15.3,
+        "end_s": 76.8,
+        "clip_id": "eg:AOdzkAWMU4E:15.3-76.8",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "BK_dy3YX-uA",
+          "start_s": 62.5,
+          "end_s": 130.4,
+          "clip_id": "eg:BK_dy3YX-uA:62.5-130.4",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "AOdzkAWMU4E",
+          "start_s": 449.6,
+          "end_s": 510.2,
+          "clip_id": "eg:AOdzkAWMU4E:449.6-510.2",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "B1-07": {
+      "primary": {
+        "video_id": "AOdzkAWMU4E",
+        "start_s": 15.3,
+        "end_s": 76.8,
+        "clip_id": "eg:AOdzkAWMU4E:15.3-76.8",
+        "reason": "Gleiches Niveau; Situation passt (housing)."
+      },
+      "alternates": [
+        {
+          "video_id": "AOdzkAWMU4E",
+          "start_s": 449.6,
+          "end_s": 510.2,
+          "clip_id": "eg:AOdzkAWMU4E:449.6-510.2",
+          "reason": "Gleiches Niveau; Situation passt (housing)."
+        },
+        {
+          "video_id": "AOdzkAWMU4E",
+          "start_s": 198.2,
+          "end_s": 262.0,
+          "clip_id": "eg:AOdzkAWMU4E:198.2-262.0",
+          "reason": "Gleiches Niveau; Situation passt (housing)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": true,
+        "grammar_overlap": 0
+      }
+    },
+    "B1-08": {
+      "primary": {
+        "video_id": "AOdzkAWMU4E",
+        "start_s": 15.3,
+        "end_s": 76.8,
+        "clip_id": "eg:AOdzkAWMU4E:15.3-76.8",
+        "reason": "Gleiches Niveau; Situation passt (housing)."
+      },
+      "alternates": [
+        {
+          "video_id": "BK_dy3YX-uA",
+          "start_s": 62.5,
+          "end_s": 130.4,
+          "clip_id": "eg:BK_dy3YX-uA:62.5-130.4",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        },
+        {
+          "video_id": "AOdzkAWMU4E",
+          "start_s": 449.6,
+          "end_s": 510.2,
+          "clip_id": "eg:AOdzkAWMU4E:449.6-510.2",
+          "reason": "Gleiches Niveau; Situation passt (housing)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": true,
+        "grammar_overlap": 0
+      }
+    },
+    "B1-09": {
+      "primary": {
+        "video_id": "AOdzkAWMU4E",
+        "start_s": 15.3,
+        "end_s": 76.8,
+        "clip_id": "eg:AOdzkAWMU4E:15.3-76.8",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "BK_dy3YX-uA",
+          "start_s": 62.5,
+          "end_s": 130.4,
+          "clip_id": "eg:BK_dy3YX-uA:62.5-130.4",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "AOdzkAWMU4E",
+          "start_s": 449.6,
+          "end_s": 510.2,
+          "clip_id": "eg:AOdzkAWMU4E:449.6-510.2",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "B1-10": {
+      "primary": {
+        "video_id": "BK_dy3YX-uA",
+        "start_s": 62.5,
+        "end_s": 130.4,
+        "clip_id": "eg:BK_dy3YX-uA:62.5-130.4",
+        "reason": "Gleiches Niveau; Situation passt (work)."
+      },
+      "alternates": [
+        {
+          "video_id": "0uzP0OghZz0",
+          "start_s": 759.7,
+          "end_s": 821.8,
+          "clip_id": "eg:0uzP0OghZz0:759.7-821.8",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        },
+        {
+          "video_id": "20cw8FH6me0",
+          "start_s": 781.8,
+          "end_s": 841.8,
+          "clip_id": "eg:20cw8FH6me0:781.8-841.8",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": true,
+        "grammar_overlap": 0
+      }
+    },
+    "B1-11": {
+      "primary": {
+        "video_id": "AOdzkAWMU4E",
+        "start_s": 15.3,
+        "end_s": 76.8,
+        "clip_id": "eg:AOdzkAWMU4E:15.3-76.8",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "BK_dy3YX-uA",
+          "start_s": 62.5,
+          "end_s": 130.4,
+          "clip_id": "eg:BK_dy3YX-uA:62.5-130.4",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "AOdzkAWMU4E",
+          "start_s": 449.6,
+          "end_s": 510.2,
+          "clip_id": "eg:AOdzkAWMU4E:449.6-510.2",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "B1-12": {
       "primary": {
         "video_id": "AOdzkAWMU4E",
         "start_s": 15.3,
@@ -374,6 +1211,285 @@
         "grammar_overlap": 0
       }
     },
+    "B2-04": {
+      "primary": {
+        "video_id": "2d7pzRIK0RM",
+        "start_s": 797.8,
+        "end_s": 863.1,
+        "clip_id": "eg:2d7pzRIK0RM:797.8-863.1",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "0dSkaKYNz2Q",
+          "start_s": 1228.8,
+          "end_s": 1295.1,
+          "clip_id": "eg:0dSkaKYNz2Q:1228.8-1295.1",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "-WjydesqGOw",
+          "start_s": 675.5,
+          "end_s": 737.8,
+          "clip_id": "eg:-WjydesqGOw:675.5-737.8",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "B2-05": {
+      "primary": {
+        "video_id": "2jg3DR3vthU",
+        "start_s": 629.8,
+        "end_s": 696.9,
+        "clip_id": "eg:2jg3DR3vthU:629.8-696.9",
+        "reason": "Gleiches Niveau; Situation passt (work)."
+      },
+      "alternates": [
+        {
+          "video_id": "AcHxQ72ETx8",
+          "start_s": 885.1,
+          "end_s": 949.8,
+          "clip_id": "eg:AcHxQ72ETx8:885.1-949.8",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        },
+        {
+          "video_id": "AcHxQ72ETx8",
+          "start_s": 1109.0,
+          "end_s": 1153.5,
+          "clip_id": "eg:AcHxQ72ETx8:1109.0-1153.5",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": true,
+        "grammar_overlap": 0
+      }
+    },
+    "B2-06": {
+      "primary": {
+        "video_id": "2jg3DR3vthU",
+        "start_s": 629.8,
+        "end_s": 696.9,
+        "clip_id": "eg:2jg3DR3vthU:629.8-696.9",
+        "reason": "Gleiches Niveau; Situation passt (work)."
+      },
+      "alternates": [
+        {
+          "video_id": "AcHxQ72ETx8",
+          "start_s": 885.1,
+          "end_s": 949.8,
+          "clip_id": "eg:AcHxQ72ETx8:885.1-949.8",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        },
+        {
+          "video_id": "AcHxQ72ETx8",
+          "start_s": 1109.0,
+          "end_s": 1153.5,
+          "clip_id": "eg:AcHxQ72ETx8:1109.0-1153.5",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": true,
+        "grammar_overlap": 0
+      }
+    },
+    "B2-07": {
+      "primary": {
+        "video_id": "2d7pzRIK0RM",
+        "start_s": 797.8,
+        "end_s": 863.1,
+        "clip_id": "eg:2d7pzRIK0RM:797.8-863.1",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "0dSkaKYNz2Q",
+          "start_s": 1228.8,
+          "end_s": 1295.1,
+          "clip_id": "eg:0dSkaKYNz2Q:1228.8-1295.1",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "-WjydesqGOw",
+          "start_s": 675.5,
+          "end_s": 737.8,
+          "clip_id": "eg:-WjydesqGOw:675.5-737.8",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "B2-08": {
+      "primary": {
+        "video_id": "2d7pzRIK0RM",
+        "start_s": 797.8,
+        "end_s": 863.1,
+        "clip_id": "eg:2d7pzRIK0RM:797.8-863.1",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "0dSkaKYNz2Q",
+          "start_s": 1228.8,
+          "end_s": 1295.1,
+          "clip_id": "eg:0dSkaKYNz2Q:1228.8-1295.1",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "-WjydesqGOw",
+          "start_s": 675.5,
+          "end_s": 737.8,
+          "clip_id": "eg:-WjydesqGOw:675.5-737.8",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "B2-09": {
+      "primary": {
+        "video_id": "2jg3DR3vthU",
+        "start_s": 990.5,
+        "end_s": 1061.6,
+        "clip_id": "eg:2jg3DR3vthU:990.5-1061.6",
+        "reason": "Gleiches Niveau; Situation passt (leisure)."
+      },
+      "alternates": [
+        {
+          "video_id": "-4o4S6M6QcE",
+          "start_s": 989.2,
+          "end_s": 1059.0,
+          "clip_id": "eg:-4o4S6M6QcE:989.2-1059.0",
+          "reason": "Gleiches Niveau; Situation passt (leisure)."
+        },
+        {
+          "video_id": "-4o4S6M6QcE",
+          "start_s": 481.3,
+          "end_s": 545.4,
+          "clip_id": "eg:-4o4S6M6QcE:481.3-545.4",
+          "reason": "Gleiches Niveau; Situation passt (leisure)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": true,
+        "grammar_overlap": 0
+      }
+    },
+    "B2-10": {
+      "primary": {
+        "video_id": "2jg3DR3vthU",
+        "start_s": 629.8,
+        "end_s": 696.9,
+        "clip_id": "eg:2jg3DR3vthU:629.8-696.9",
+        "reason": "Gleiches Niveau; Situation passt (work)."
+      },
+      "alternates": [
+        {
+          "video_id": "AcHxQ72ETx8",
+          "start_s": 885.1,
+          "end_s": 949.8,
+          "clip_id": "eg:AcHxQ72ETx8:885.1-949.8",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        },
+        {
+          "video_id": "AcHxQ72ETx8",
+          "start_s": 1109.0,
+          "end_s": 1153.5,
+          "clip_id": "eg:AcHxQ72ETx8:1109.0-1153.5",
+          "reason": "Gleiches Niveau; Situation passt (work)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": true,
+        "grammar_overlap": 0
+      }
+    },
+    "B2-11": {
+      "primary": {
+        "video_id": "2d7pzRIK0RM",
+        "start_s": 797.8,
+        "end_s": 863.1,
+        "clip_id": "eg:2d7pzRIK0RM:797.8-863.1",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "0dSkaKYNz2Q",
+          "start_s": 1228.8,
+          "end_s": 1295.1,
+          "clip_id": "eg:0dSkaKYNz2Q:1228.8-1295.1",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "-WjydesqGOw",
+          "start_s": 675.5,
+          "end_s": 737.8,
+          "clip_id": "eg:-WjydesqGOw:675.5-737.8",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "B2-12": {
+      "primary": {
+        "video_id": "2d7pzRIK0RM",
+        "start_s": 797.8,
+        "end_s": 863.1,
+        "clip_id": "eg:2d7pzRIK0RM:797.8-863.1",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "0dSkaKYNz2Q",
+          "start_s": 1228.8,
+          "end_s": 1295.1,
+          "clip_id": "eg:0dSkaKYNz2Q:1228.8-1295.1",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "-WjydesqGOw",
+          "start_s": 675.5,
+          "end_s": 737.8,
+          "clip_id": "eg:-WjydesqGOw:675.5-737.8",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
     "C1-01": {
       "primary": {
         "video_id": "2aUt0QjU5ZI",
@@ -467,6 +1583,285 @@
         "grammar_overlap": 0
       }
     },
+    "C1-04": {
+      "primary": {
+        "video_id": "2aUt0QjU5ZI",
+        "start_s": 447.2,
+        "end_s": 508.0,
+        "clip_id": "eg:2aUt0QjU5ZI:447.2-508.0",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 688.3,
+          "end_s": 749.3,
+          "clip_id": "eg:2aUt0QjU5ZI:688.3-749.3",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 309.5,
+          "end_s": 370.4,
+          "clip_id": "eg:2aUt0QjU5ZI:309.5-370.4",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "C1-05": {
+      "primary": {
+        "video_id": "2aUt0QjU5ZI",
+        "start_s": 447.2,
+        "end_s": 508.0,
+        "clip_id": "eg:2aUt0QjU5ZI:447.2-508.0",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 688.3,
+          "end_s": 749.3,
+          "clip_id": "eg:2aUt0QjU5ZI:688.3-749.3",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 309.5,
+          "end_s": 370.4,
+          "clip_id": "eg:2aUt0QjU5ZI:309.5-370.4",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "C1-06": {
+      "primary": {
+        "video_id": "2aUt0QjU5ZI",
+        "start_s": 447.2,
+        "end_s": 508.0,
+        "clip_id": "eg:2aUt0QjU5ZI:447.2-508.0",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 688.3,
+          "end_s": 749.3,
+          "clip_id": "eg:2aUt0QjU5ZI:688.3-749.3",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 309.5,
+          "end_s": 370.4,
+          "clip_id": "eg:2aUt0QjU5ZI:309.5-370.4",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "C1-07": {
+      "primary": {
+        "video_id": "2aUt0QjU5ZI",
+        "start_s": 447.2,
+        "end_s": 508.0,
+        "clip_id": "eg:2aUt0QjU5ZI:447.2-508.0",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 688.3,
+          "end_s": 749.3,
+          "clip_id": "eg:2aUt0QjU5ZI:688.3-749.3",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 309.5,
+          "end_s": 370.4,
+          "clip_id": "eg:2aUt0QjU5ZI:309.5-370.4",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "C1-08": {
+      "primary": {
+        "video_id": "2aUt0QjU5ZI",
+        "start_s": 447.2,
+        "end_s": 508.0,
+        "clip_id": "eg:2aUt0QjU5ZI:447.2-508.0",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 688.3,
+          "end_s": 749.3,
+          "clip_id": "eg:2aUt0QjU5ZI:688.3-749.3",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 309.5,
+          "end_s": 370.4,
+          "clip_id": "eg:2aUt0QjU5ZI:309.5-370.4",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "C1-09": {
+      "primary": {
+        "video_id": "2aUt0QjU5ZI",
+        "start_s": 447.2,
+        "end_s": 508.0,
+        "clip_id": "eg:2aUt0QjU5ZI:447.2-508.0",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 688.3,
+          "end_s": 749.3,
+          "clip_id": "eg:2aUt0QjU5ZI:688.3-749.3",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 309.5,
+          "end_s": 370.4,
+          "clip_id": "eg:2aUt0QjU5ZI:309.5-370.4",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "C1-10": {
+      "primary": {
+        "video_id": "2aUt0QjU5ZI",
+        "start_s": 447.2,
+        "end_s": 508.0,
+        "clip_id": "eg:2aUt0QjU5ZI:447.2-508.0",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 688.3,
+          "end_s": 749.3,
+          "clip_id": "eg:2aUt0QjU5ZI:688.3-749.3",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 309.5,
+          "end_s": 370.4,
+          "clip_id": "eg:2aUt0QjU5ZI:309.5-370.4",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "C1-11": {
+      "primary": {
+        "video_id": "2aUt0QjU5ZI",
+        "start_s": 447.2,
+        "end_s": 508.0,
+        "clip_id": "eg:2aUt0QjU5ZI:447.2-508.0",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 688.3,
+          "end_s": 749.3,
+          "clip_id": "eg:2aUt0QjU5ZI:688.3-749.3",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 309.5,
+          "end_s": 370.4,
+          "clip_id": "eg:2aUt0QjU5ZI:309.5-370.4",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "C1-12": {
+      "primary": {
+        "video_id": "2aUt0QjU5ZI",
+        "start_s": 447.2,
+        "end_s": 508.0,
+        "clip_id": "eg:2aUt0QjU5ZI:447.2-508.0",
+        "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+      },
+      "alternates": [
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 688.3,
+          "end_s": 749.3,
+          "clip_id": "eg:2aUt0QjU5ZI:688.3-749.3",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        },
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 309.5,
+          "end_s": 370.4,
+          "clip_id": "eg:2aUt0QjU5ZI:309.5-370.4",
+          "reason": "Gleiches Niveau; kein Situations-Tag am Clip."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 0,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
     "C2-01": {
       "primary": {
         "video_id": "2aUt0QjU5ZI",
@@ -530,6 +1925,285 @@
       }
     },
     "C2-03": {
+      "primary": {
+        "video_id": "2aUt0QjU5ZI",
+        "start_s": 447.2,
+        "end_s": 508.0,
+        "clip_id": "eg:2aUt0QjU5ZI:447.2-508.0",
+        "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+      },
+      "alternates": [
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 688.3,
+          "end_s": 749.3,
+          "clip_id": "eg:2aUt0QjU5ZI:688.3-749.3",
+          "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+        },
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 309.5,
+          "end_s": 370.4,
+          "clip_id": "eg:2aUt0QjU5ZI:309.5-370.4",
+          "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 1,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "C2-04": {
+      "primary": {
+        "video_id": "2aUt0QjU5ZI",
+        "start_s": 447.2,
+        "end_s": 508.0,
+        "clip_id": "eg:2aUt0QjU5ZI:447.2-508.0",
+        "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+      },
+      "alternates": [
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 688.3,
+          "end_s": 749.3,
+          "clip_id": "eg:2aUt0QjU5ZI:688.3-749.3",
+          "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+        },
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 309.5,
+          "end_s": 370.4,
+          "clip_id": "eg:2aUt0QjU5ZI:309.5-370.4",
+          "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 1,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "C2-05": {
+      "primary": {
+        "video_id": "2aUt0QjU5ZI",
+        "start_s": 447.2,
+        "end_s": 508.0,
+        "clip_id": "eg:2aUt0QjU5ZI:447.2-508.0",
+        "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+      },
+      "alternates": [
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 688.3,
+          "end_s": 749.3,
+          "clip_id": "eg:2aUt0QjU5ZI:688.3-749.3",
+          "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+        },
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 309.5,
+          "end_s": 370.4,
+          "clip_id": "eg:2aUt0QjU5ZI:309.5-370.4",
+          "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 1,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "C2-06": {
+      "primary": {
+        "video_id": "2aUt0QjU5ZI",
+        "start_s": 447.2,
+        "end_s": 508.0,
+        "clip_id": "eg:2aUt0QjU5ZI:447.2-508.0",
+        "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+      },
+      "alternates": [
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 688.3,
+          "end_s": 749.3,
+          "clip_id": "eg:2aUt0QjU5ZI:688.3-749.3",
+          "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+        },
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 309.5,
+          "end_s": 370.4,
+          "clip_id": "eg:2aUt0QjU5ZI:309.5-370.4",
+          "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 1,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "C2-07": {
+      "primary": {
+        "video_id": "2aUt0QjU5ZI",
+        "start_s": 447.2,
+        "end_s": 508.0,
+        "clip_id": "eg:2aUt0QjU5ZI:447.2-508.0",
+        "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+      },
+      "alternates": [
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 688.3,
+          "end_s": 749.3,
+          "clip_id": "eg:2aUt0QjU5ZI:688.3-749.3",
+          "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+        },
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 309.5,
+          "end_s": 370.4,
+          "clip_id": "eg:2aUt0QjU5ZI:309.5-370.4",
+          "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 1,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "C2-08": {
+      "primary": {
+        "video_id": "2aUt0QjU5ZI",
+        "start_s": 447.2,
+        "end_s": 508.0,
+        "clip_id": "eg:2aUt0QjU5ZI:447.2-508.0",
+        "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+      },
+      "alternates": [
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 688.3,
+          "end_s": 749.3,
+          "clip_id": "eg:2aUt0QjU5ZI:688.3-749.3",
+          "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+        },
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 309.5,
+          "end_s": 370.4,
+          "clip_id": "eg:2aUt0QjU5ZI:309.5-370.4",
+          "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 1,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "C2-09": {
+      "primary": {
+        "video_id": "2aUt0QjU5ZI",
+        "start_s": 447.2,
+        "end_s": 508.0,
+        "clip_id": "eg:2aUt0QjU5ZI:447.2-508.0",
+        "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+      },
+      "alternates": [
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 688.3,
+          "end_s": 749.3,
+          "clip_id": "eg:2aUt0QjU5ZI:688.3-749.3",
+          "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+        },
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 309.5,
+          "end_s": 370.4,
+          "clip_id": "eg:2aUt0QjU5ZI:309.5-370.4",
+          "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 1,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "C2-10": {
+      "primary": {
+        "video_id": "2aUt0QjU5ZI",
+        "start_s": 447.2,
+        "end_s": 508.0,
+        "clip_id": "eg:2aUt0QjU5ZI:447.2-508.0",
+        "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+      },
+      "alternates": [
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 688.3,
+          "end_s": 749.3,
+          "clip_id": "eg:2aUt0QjU5ZI:688.3-749.3",
+          "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+        },
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 309.5,
+          "end_s": 370.4,
+          "clip_id": "eg:2aUt0QjU5ZI:309.5-370.4",
+          "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 1,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "C2-11": {
+      "primary": {
+        "video_id": "2aUt0QjU5ZI",
+        "start_s": 447.2,
+        "end_s": 508.0,
+        "clip_id": "eg:2aUt0QjU5ZI:447.2-508.0",
+        "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+      },
+      "alternates": [
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 688.3,
+          "end_s": 749.3,
+          "clip_id": "eg:2aUt0QjU5ZI:688.3-749.3",
+          "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+        },
+        {
+          "video_id": "2aUt0QjU5ZI",
+          "start_s": 309.5,
+          "end_s": 370.4,
+          "clip_id": "eg:2aUt0QjU5ZI:309.5-370.4",
+          "reason": "Kein Clip auf C2; nächstes Niveau C1 (Abstand 1)."
+        }
+      ],
+      "fallback": "rendered_audio",
+      "relevance": {
+        "level_gap": 1,
+        "situation_match": false,
+        "grammar_overlap": 0
+      }
+    },
+    "C2-12": {
       "primary": {
         "video_id": "2aUt0QjU5ZI",
         "start_s": 447.2,

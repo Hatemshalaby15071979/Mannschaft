@@ -1,0 +1,650 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A2-07",
+  "level": "A2",
+  "title": {
+    "de": "Im Hotel",
+    "en": "At the hotel"
+  },
+  "minutes": 14,
+  "scene": {
+    "setting_de": "Anna checkt in einem Hotel ein. Sie spricht mit der Rezeption über Zimmer, Frühstück und zusätzliche Wünsche.",
+    "setting_en": "Anna checks into a hotel. She speaks with the reception about the room, breakfast, and additional requests.",
+    "register": "formal",
+    "can_do_de": "Ich kann im Hotel einchecken, nach einem Zimmer fragen, Frühstückszeiten erfragen und höfliche Wünsche äußern.",
+    "can_do_en": "I can check into a hotel, ask about a room, find out breakfast times, and make polite requests.",
+    "situation_tags": [
+      "hotel",
+      "travel",
+      "check-in",
+      "requests"
+    ],
+    "grammar_focus": [
+      "höfliche-wuensche",
+      "dativ-akkusativ",
+      "modalverben",
+      "angabe-fragen"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "rezeption",
+      "voice": "de_older_f",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna kommt im Hotel an. Sie geht an die Rezeption.",
+      "pause_after_ms": 800,
+      "translation": "Anna arrives at the hotel. She goes to the reception."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Guten Abend! Willkommen im Hotel. Wie kann ich Ihnen helfen?",
+      "pause_after_ms": 700,
+      "translation": "Good evening! Welcome to the hotel. How can I help you?"
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Guten Abend. Ich habe eine Reservierung für zwei Nächte.",
+      "pause_after_ms": 800,
+      "translation": "Good evening. I have a reservation for two nights."
+    },
+    {
+      "id": "s004",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich habe eine Reservierung für zwei Nächte.",
+      "pause_after_ms": 1200,
+      "translation": "I have a reservation for two nights.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s005",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie lange ist Anna im Hotel?",
+      "pause_after_ms": 400,
+      "translation": "How long is Anna staying in the hotel?",
+      "answers": [
+        "zwei Nächte",
+        "2 Nächte"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s006",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Soll ich kurz warten? Ich suche Ihren Namen.",
+      "pause_after_ms": 700,
+      "translation": "Let me check. I'll look up your name."
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Mein Name ist Anna Nowak.",
+      "pause_after_ms": 600,
+      "translation": "My name is Anna Nowak."
+    },
+    {
+      "id": "s008",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Ah ja, jetzt habe ich es. Haben Sie eine Bestätigungsmail?",
+      "pause_after_ms": 700,
+      "translation": "Ah yes, I have it now. Do you have a confirmation email?"
+    },
+    {
+      "id": "s009",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, hier ist die Bestätigungsmail.",
+      "pause_after_ms": 600,
+      "translation": "Yes, here is the confirmation email."
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Perfekt. Welche Zimmer haben wir noch?",
+      "pause_after_ms": 600,
+      "translation": "Perfect. Which rooms do we still have?"
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe eine Einzelzimmervorbestellung. Ist sie noch verfügbar?",
+      "pause_after_ms": 800,
+      "translation": "I have a single room reservation. Is it still available?"
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Ja, das Einzelzimmer ist im fünften Stock.",
+      "pause_after_ms": 700,
+      "translation": "Yes, the single room is on the fifth floor."
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Super. Hat das Zimmer einen Balkon?",
+      "pause_after_ms": 600,
+      "translation": "Great. Does the room have a balcony?"
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Ja, das Zimmer hat einen kleinen Balkon mit Stadtblick.",
+      "pause_after_ms": 800,
+      "translation": "Yes, the room has a small balcony with a city view."
+    },
+    {
+      "id": "s015",
+      "type": "echo",
+      "speaker": "rezeption",
+      "text": "ein kleiner Balkon mit Stadtblick",
+      "pause_after_ms": 1200,
+      "translation": "a small balcony with a city view",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s016",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was hat das Zimmer?",
+      "pause_after_ms": 400,
+      "translation": "What does the room have?",
+      "answers": [
+        "einen Balkon",
+        "kleinen Balkon",
+        "Balkon"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Bekomme ich ein Zimmer mit ruhiger Lage?",
+      "pause_after_ms": 700,
+      "translation": "Will I get a room with a quiet location?"
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Das Zimmer ist ruhig. Es gibt keine Lärmquelle in der Nähe.",
+      "pause_after_ms": 800,
+      "translation": "The room is quiet. There is no noise source nearby."
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das wäre mir sehr wichtig, danke.",
+      "pause_after_ms": 700,
+      "translation": "That would be very important to me, thank you."
+    },
+    {
+      "id": "s020",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Kein Problem. Ich gebe Ihnen ein ruhiges Zimmer.",
+      "pause_after_ms": 700,
+      "translation": "No problem. I'll give you a quiet room."
+    },
+    {
+      "id": "s021",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gibt es ein Frühstück im Preis?",
+      "pause_after_ms": 600,
+      "translation": "Is breakfast included in the price?"
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Ja, das Frühstück ist von 7 bis 10 Uhr im Erdgeschoß.",
+      "pause_after_ms": 800,
+      "translation": "Yes, breakfast is from 7 to 10 o'clock in the ground floor."
+    },
+    {
+      "id": "s023",
+      "type": "echo",
+      "speaker": "rezeption",
+      "text": "Frühstück von 7 bis 10 Uhr im Erdgeschoß.",
+      "pause_after_ms": 1200,
+      "translation": "Breakfast from 7 to 10 o'clock in the ground floor.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s024",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wann gibt es Frühstück?",
+      "pause_after_ms": 400,
+      "translation": "When is breakfast?",
+      "answers": [
+        "von 7 bis 10 Uhr",
+        "7-10 Uhr"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann ich später checken? Ich komme erst am Nachmittag an.",
+      "pause_after_ms": 900,
+      "translation": "Can I check in later? I won't arrive until the afternoon."
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Ja, ein später Check-in ist möglich, aber wir räumen Ihr Zimmer bis 15 Uhr.",
+      "pause_after_ms": 900,
+      "translation": "Yes, a late check-in is possible, but we clear your room by 15 o'clock."
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Verstehe. Was ist die Check-out Zeit?",
+      "pause_after_ms": 700,
+      "translation": "Understood. What is the check-out time?"
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Check-out ist bis 11 Uhr am Morgen.",
+      "pause_after_ms": 700,
+      "translation": "Check-out is until 11 o'clock in the morning."
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Muss ich einen Ausweis vorzeigen?",
+      "pause_after_ms": 600,
+      "translation": "Do I have to show an ID?"
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Ja, bitte zeigen Sie einen Reisepass oder Personalausweis vor.",
+      "pause_after_ms": 800,
+      "translation": "Yes, please show a passport or national ID card."
+    },
+    {
+      "id": "s031",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Hier ist mein Reisepass.",
+      "pause_after_ms": 500,
+      "translation": "Here is my passport."
+    },
+    {
+      "id": "s032",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Danke. Ihr Zimmer ist 512. Hier ist Ihre Zimmerschlüsselkarte.",
+      "pause_after_ms": 800,
+      "translation": "Thanks. Your room is 512. Here is your room key card."
+    },
+    {
+      "id": "s033",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Zimmer 512, Schlüsselkarte.",
+      "pause_after_ms": 1200,
+      "translation": "Room 512, key card.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gibt es WLAN im Zimmer?",
+      "pause_after_ms": 600,
+      "translation": "Is there Wi-Fi in the room?"
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Ja, WLAN ist kostenlos. Das Passwort steht auf der Rückseite Ihrer Karte.",
+      "pause_after_ms": 800,
+      "translation": "Yes, Wi-Fi is free. The password is on the back of your card."
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Können Sie mir einen Wecker setzen?",
+      "pause_after_ms": 600,
+      "translation": "Can you set an alarm for me?"
+    },
+    {
+      "id": "s037",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Natürlich. Um wie viel Uhr?",
+      "pause_after_ms": 500,
+      "translation": "Of course. At what time?"
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Um sieben Uhr, bitte.",
+      "pause_after_ms": 500,
+      "translation": "At seven o'clock, please."
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Alles klar. Sie werden um sieben Uhr geweckt.",
+      "pause_after_ms": 700,
+      "translation": "All right. You will be woken at seven o'clock."
+    },
+    {
+      "id": "s040",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wann will Anna geweckt werden?",
+      "pause_after_ms": 400,
+      "translation": "When does Anna want to be woken?",
+      "answers": [
+        "um sieben",
+        "7 Uhr"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s041",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Haben Sie ein Restaurant im Haus?",
+      "pause_after_ms": 600,
+      "translation": "Do you have a restaurant in the house?"
+    },
+    {
+      "id": "s042",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Ja, das Restaurant öffnet ab 19 Uhr.",
+      "pause_after_ms": 700,
+      "translation": "Yes, the restaurant opens at 19 o'clock."
+    },
+    {
+      "id": "s043",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann ich eine Speisekarte vorbestellen?",
+      "pause_after_ms": 600,
+      "translation": "Can I pre-order a menu?"
+    },
+    {
+      "id": "s044",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Ja, Sie können eine Vorspeise und ein Hauptgericht vorbestellen.",
+      "pause_after_ms": 800,
+      "translation": "Yes, you can pre-order an appetizer and a main course."
+    },
+    {
+      "id": "s045",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wunderbar. Dann wünsche ich Ihnen eine gute Nacht.",
+      "pause_after_ms": 700,
+      "translation": "Wonderful. Then I wish you a good night."
+    },
+    {
+      "id": "s046",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Gute Nacht und viel Freude in Ihrem Aufenthalt!",
+      "pause_after_ms": 600,
+      "translation": "Good night and enjoy your stay!"
+    },
+    {
+      "id": "s047",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich habe eine Reservierung für zwei Nächte.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I have a reservation for two nights.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s048",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Gibt es Frühstück im Preis?",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: Is breakfast included in the price?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s049",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Kann ich später einchecken?",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: Can I check in later?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s050",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie höflich: I would like a quiet room, please.",
+      "pause_after_ms": 400,
+      "translation": "Say politely: I would like a quiet room, please.",
+      "answers": [
+        "Ich hätte gern ein ruhiges Zimmer",
+        "Ich möchte ein ruhiges Zimmer"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s051",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie im Hotel einchecken und höflich Wünsche äußern.",
+      "pause_after_ms": 800,
+      "translation": "Well done. Now you can check into a hotel and make polite requests."
+    },
+    {
+      "id": "s052",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: im Hotel einchecken, Zimmer-Wünsche äußern und praktische Fragen klären. Gute Reise und bis zum nächsten Mal!",
+      "pause_after_ms": 900,
+      "translation": "Today we learned: checking into a hotel, expressing room wishes, and clarifying practical questions. Good trip and until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_reservierung",
+      "de": "die Reservierung",
+      "en": "reservation",
+      "pos": "noun",
+      "example_de": "Ich habe eine Reservierung für zwei Nächte.",
+      "example_en": "I have a reservation for two nights."
+    },
+    {
+      "id": "g_bestaetigungsmail",
+      "de": "die Bestätigungsmail",
+      "en": "confirmation email",
+      "pos": "noun",
+      "example_de": "Haben Sie eine Bestätigungsmail?",
+      "example_en": "Do you have a confirmation email?"
+    },
+    {
+      "id": "g_einzelzimmer",
+      "de": "das Einzelzimmer",
+      "en": "single room",
+      "pos": "noun",
+      "example_de": "eine Einzelzimmervorbestellung",
+      "example_en": "a single room reservation"
+    },
+    {
+      "id": "g_verfuegbar",
+      "de": "verfügbar",
+      "en": "available",
+      "pos": "adjective",
+      "example_de": "Ist es noch verfügbar?",
+      "example_en": "Is it still available?"
+    },
+    {
+      "id": "g_balkon",
+      "de": "der Balkon",
+      "en": "balcony",
+      "pos": "noun",
+      "example_de": "Hat das Zimmer einen Balkon?",
+      "example_en": "Does the room have a balcony?"
+    },
+    {
+      "id": "g_stadtblick",
+      "de": "Stadtblick",
+      "en": "city view",
+      "pos": "noun",
+      "example_de": "ein Balkon mit Stadtblick",
+      "example_en": "a balcony with a city view"
+    },
+    {
+      "id": "g_ruhig",
+      "de": "ruhig",
+      "en": "quiet",
+      "pos": "adjective",
+      "example_de": "Das Zimmer ist ruhig.",
+      "example_en": "The room is quiet."
+    },
+    {
+      "id": "g_fruehstueck",
+      "de": "das Frühstück",
+      "en": "breakfast",
+      "pos": "noun",
+      "example_de": "Gibt es ein Frühstück im Preis?",
+      "example_en": "Is breakfast included?"
+    },
+    {
+      "id": "g_check_in",
+      "de": "Check-in",
+      "en": "check-in",
+      "pos": "noun",
+      "example_de": "ein später Check-in",
+      "example_en": "a late check-in"
+    },
+    {
+      "id": "g_check_out",
+      "de": "Check-out",
+      "en": "check-out",
+      "pos": "noun",
+      "example_de": "Check-out ist bis 11 Uhr.",
+      "example_en": "Check-out is until 11 o'clock."
+    },
+    {
+      "id": "g_ausweis",
+      "de": "der Ausweis",
+      "en": "ID card",
+      "pos": "noun",
+      "example_de": "Muss ich einen Ausweis vorzeigen?",
+      "example_en": "Do I have to show an ID?"
+    },
+    {
+      "id": "g_reisepass",
+      "de": "der Reisepass",
+      "en": "passport",
+      "pos": "noun",
+      "example_de": "Hier ist mein Reisepass.",
+      "example_en": "Here is my passport."
+    },
+    {
+      "id": "g_zimmerschluesselkarte",
+      "de": "die Zimmerschlüsselkarte",
+      "en": "room key card",
+      "pos": "noun",
+      "example_de": "Hier ist Ihre Zimmerschlüsselkarte.",
+      "example_en": "Here is your room key card."
+    },
+    {
+      "id": "g_wlan",
+      "de": "WLAN",
+      "en": "Wi-Fi",
+      "pos": "noun",
+      "example_de": "Gibt es WLAN im Zimmer?",
+      "example_en": "Is there Wi-Fi in the room?"
+    },
+    {
+      "id": "g_wecker",
+      "de": "der Wecker",
+      "en": "alarm/wake-up service",
+      "pos": "noun",
+      "example_de": "Können Sie mir einen Wecker setzen?",
+      "example_en": "Can you set an alarm for me?"
+    },
+    {
+      "id": "g_restaurant",
+      "de": "das Restaurant",
+      "en": "restaurant",
+      "pos": "noun",
+      "example_de": "Haben Sie ein Restaurant im Haus?",
+      "example_en": "Do you have a restaurant in the house?"
+    },
+    {
+      "id": "g_speisekarte",
+      "de": "die Speisekarte",
+      "en": "menu",
+      "pos": "noun",
+      "example_de": "Kann ich eine Speisekarte vorbestellen?",
+      "example_en": "Can I pre-order a menu?"
+    },
+    {
+      "id": "g_aufenthalt",
+      "de": "der Aufenthalt",
+      "en": "stay",
+      "pos": "noun",
+      "example_de": "viel Freude in Ihrem Aufenthalt",
+      "example_en": "enjoy your stay"
+    }
+  ]
+}

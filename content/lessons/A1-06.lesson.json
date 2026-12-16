@@ -1,0 +1,1081 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A1-06",
+  "level": "A1",
+  "title": {
+    "de": "Zu Hause: Zimmer und Möbel",
+    "en": "At home: rooms and furniture"
+  },
+  "minutes": 12,
+  "scene": {
+    "setting_de": "Anna zeigt ihrem Freund Tom ihre neue Wohnung. Sie gehen durch die Zimmer und sprechen über Möbel.",
+    "setting_en": "Anna shows her friend Tom her new apartment. They walk through the rooms and talk about furniture.",
+    "register": "informal",
+    "can_do_de": "Ich kann Zimmer und Möbel benennen, sagen wo etwas ist und meine Wohnung einfach beschreiben.",
+    "can_do_en": "I can name rooms and furniture, say where something is, and describe my apartment simply.",
+    "situation_tags": [
+      "home",
+      "rooms",
+      "furniture",
+      "apartment"
+    ],
+    "grammar_focus": [
+      "es-gibt",
+      "dativ-in-auf",
+      "artikel-nominativ",
+      "adjektive-klein-gross",
+      "praepositionen-ort"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna hat eine neue Wohnung. Ihr Freund Tom besucht sie zum ersten Mal.",
+      "pause_after_ms": 800,
+      "translation": "Anna has a new apartment. Her friend Tom is visiting her for the first time."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Hallo Anna! Wow, die Wohnung ist schön hell.",
+      "pause_after_ms": 700,
+      "translation": "Hello Anna! Wow, the apartment is nicely bright.",
+      "gloss": [
+        "g_wohnung",
+        "g_hell"
+      ]
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke! Komm rein. Ich zeige dir die Wohnung.",
+      "pause_after_ms": 700,
+      "translation": "Thanks! Come in. I'll show you the apartment.",
+      "gloss": [
+        "g_komm_rein",
+        "g_zeige"
+      ]
+    },
+    {
+      "id": "s004",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich zeige dir die Wohnung.",
+      "pause_after_ms": 1200,
+      "translation": "I'll show you the apartment.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s005",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was macht Anna?",
+      "pause_after_ms": 400,
+      "translation": "What is Anna doing?",
+      "answers": [
+        "Sie zeigt die Wohnung",
+        "zeigt die Wohnung",
+        "Wohnung zeigen"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s006",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Die Wohnung hat Zimmer: das Wohnzimmer, das Schlafzimmer, die Küche, das Bad.",
+      "pause_after_ms": 800,
+      "translation": "The apartment has rooms: the living room, the bedroom, the kitchen, the bathroom.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Hier ist das Wohnzimmer. Es ist groß.",
+      "pause_after_ms": 700,
+      "translation": "Here is the living room. It is big.",
+      "gloss": [
+        "g_wohnzimmer",
+        "g_gross"
+      ]
+    },
+    {
+      "id": "s008",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja, wirklich. Das Sofa ist sehr schön.",
+      "pause_after_ms": 600,
+      "translation": "Yes, really. The sofa is very nice.",
+      "gloss": [
+        "g_sofa",
+        "g_wirklich"
+      ]
+    },
+    {
+      "id": "s009",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke. Das Sofa ist neu. Der Tisch ist auch neu.",
+      "pause_after_ms": 700,
+      "translation": "Thanks. The sofa is new. The table is also new.",
+      "gloss": [
+        "g_neu",
+        "g_tisch"
+      ]
+    },
+    {
+      "id": "s010",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Das Sofa ist neu.",
+      "pause_after_ms": 1200,
+      "translation": "The sofa is new.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s011",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist neu im Wohnzimmer?",
+      "pause_after_ms": 400,
+      "translation": "What is new in the living room?",
+      "answers": [
+        "das Sofa",
+        "Sofa",
+        "der Tisch",
+        "Sofa und Tisch"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gibt es auch einen Fernseher?",
+      "pause_after_ms": 600,
+      "translation": "Is there also a TV?",
+      "gloss": [
+        "g_gibt_es",
+        "g_fernseher"
+      ]
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, der Fernseher ist an der Wand.",
+      "pause_after_ms": 700,
+      "translation": "Yes, the TV is on the wall.",
+      "gloss": [
+        "g_an_der_wand",
+        "g_wand"
+      ]
+    },
+    {
+      "id": "s014",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Es gibt + Akkusativ: Gibt es einen Fernseher? Ja, es gibt einen Fernseher.",
+      "pause_after_ms": 800,
+      "translation": "There is/are + accusative: Is there a TV? Yes, there is a TV.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wo ist die Küche?",
+      "pause_after_ms": 500,
+      "translation": "Where is the kitchen?",
+      "gloss": [
+        "g_kueche"
+      ]
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Küche ist hier links. Sie ist klein, aber praktisch.",
+      "pause_after_ms": 800,
+      "translation": "The kitchen is here on the left. It is small but practical.",
+      "gloss": [
+        "g_klein",
+        "g_praktisch"
+      ]
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich sehe einen Kühlschrank und einen Herd.",
+      "pause_after_ms": 700,
+      "translation": "I see a fridge and a stove.",
+      "gloss": [
+        "g_kuehlschrank",
+        "g_herd",
+        "g_sehe"
+      ]
+    },
+    {
+      "id": "s018",
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Einen Kühlschrank und einen Herd.",
+      "pause_after_ms": 1200,
+      "translation": "A fridge and a stove.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s019",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was sieht Tom in der Küche?",
+      "pause_after_ms": 400,
+      "translation": "What does Tom see in the kitchen?",
+      "answers": [
+        "Kühlschrank und Herd",
+        "einen Kühlschrank und einen Herd",
+        "Herd und Kühlschrank"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s020",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, und hier ist die Spüle. Der Schrank ist oben.",
+      "pause_after_ms": 700,
+      "translation": "Yes, and here is the sink. The cupboard is above.",
+      "gloss": [
+        "g_spuele",
+        "g_schrank",
+        "g_oben"
+      ]
+    },
+    {
+      "id": "s021",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wo ist etwas? Oben, unten, links, rechts, an der Wand, auf dem Tisch.",
+      "pause_after_ms": 800,
+      "translation": "Where is something? Above, below, left, right, on the wall, on the table.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und das Schlafzimmer?",
+      "pause_after_ms": 500,
+      "translation": "And the bedroom?",
+      "gloss": [
+        "g_schlafzimmer"
+      ]
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das Schlafzimmer ist hinten. Das Bett ist groß und bequem.",
+      "pause_after_ms": 800,
+      "translation": "The bedroom is in the back. The bed is big and comfortable.",
+      "gloss": [
+        "g_bett",
+        "g_bequem",
+        "g_hinten"
+      ]
+    },
+    {
+      "id": "s024",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Das Bett ist groß und bequem.",
+      "pause_after_ms": 1200,
+      "translation": "The bed is big and comfortable.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gibt es einen Schrank für Kleidung?",
+      "pause_after_ms": 600,
+      "translation": "Is there a wardrobe for clothes?",
+      "gloss": [
+        "g_kleiderschrank",
+        "g_kleidung"
+      ]
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, der Kleiderschrank ist neben dem Bett.",
+      "pause_after_ms": 700,
+      "translation": "Yes, the wardrobe is next to the bed.",
+      "gloss": [
+        "g_neben"
+      ]
+    },
+    {
+      "id": "s027",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wo ist der Kleiderschrank?",
+      "pause_after_ms": 400,
+      "translation": "Where is the wardrobe?",
+      "answers": [
+        "neben dem Bett",
+        "Neben dem Bett"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und wo ist das Bad?",
+      "pause_after_ms": 500,
+      "translation": "And where is the bathroom?",
+      "gloss": [
+        "g_bad"
+      ]
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das Bad ist hier rechts. Es ist klein, aber okay.",
+      "pause_after_ms": 700,
+      "translation": "The bathroom is here on the right. It is small but okay.",
+      "gloss": [
+        "g_rechts"
+      ]
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gibt es eine Dusche?",
+      "pause_after_ms": 500,
+      "translation": "Is there a shower?",
+      "gloss": [
+        "g_dusche"
+      ]
+    },
+    {
+      "id": "s031",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, es gibt eine Dusche und ein Waschbecken.",
+      "pause_after_ms": 700,
+      "translation": "Yes, there is a shower and a sink.",
+      "gloss": [
+        "g_waschbecken"
+      ]
+    },
+    {
+      "id": "s032",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Es gibt eine Dusche und ein Waschbecken.",
+      "pause_after_ms": 1200,
+      "translation": "There is a shower and a sink.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s033",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was gibt es im Bad?",
+      "pause_after_ms": 400,
+      "translation": "What is there in the bathroom?",
+      "answers": [
+        "eine Dusche und ein Waschbecken",
+        "Dusche und Waschbecken"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Hast du auch einen Balkon?",
+      "pause_after_ms": 600,
+      "translation": "Do you also have a balcony?",
+      "gloss": [
+        "g_balkon"
+      ]
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja! Der Balkon ist sehr schön. Da stehen zwei Stühle.",
+      "pause_after_ms": 800,
+      "translation": "Yes! The balcony is very nice. There are two chairs there.",
+      "gloss": [
+        "g_stuehle",
+        "g_da"
+      ]
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Super. Hier kann man gut sitzen.",
+      "pause_after_ms": 600,
+      "translation": "Great. You can sit here nicely.",
+      "gloss": [
+        "g_sitzen",
+        "g_man_kann"
+      ]
+    },
+    {
+      "id": "s037",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Möbel: der Stuhl, der Tisch, das Sofa, das Bett, der Schrank. Plural: die Stühle, die Tische.",
+      "pause_after_ms": 800,
+      "translation": "Furniture: chair, table, sofa, bed, cupboard. Plural: chairs, tables.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Im Wohnzimmer liegt noch ein Teppich auf dem Boden.",
+      "pause_after_ms": 800,
+      "translation": "In the living room there is also a rug on the floor.",
+      "gloss": [
+        "g_teppich",
+        "g_boden",
+        "g_liegt"
+      ]
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Der Teppich gefällt mir. Die Wohnung ist wirklich schön.",
+      "pause_after_ms": 700,
+      "translation": "I like the rug. The apartment is really nice.",
+      "gloss": [
+        "g_gefaellt_mir"
+      ]
+    },
+    {
+      "id": "s040",
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Die Wohnung ist wirklich schön.",
+      "pause_after_ms": 1200,
+      "translation": "The apartment is really nice.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s041",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Küche ist hier links.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: The kitchen is here on the left.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s042",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Es gibt eine Dusche und ein Waschbecken.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: There is a shower and a sink.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s043",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Der Kleiderschrank ist neben dem Bett.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: The wardrobe is next to the bed.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s044",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Wohnung ist schön hell.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: The apartment is nicely bright.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s045",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie sagt man: There is a TV?",
+      "pause_after_ms": 400,
+      "translation": "How do you say: There is a TV?",
+      "answers": [
+        "Es gibt einen Fernseher",
+        "Gibt es einen Fernseher"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s046",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wo liegt der Teppich?",
+      "pause_after_ms": 400,
+      "translation": "Where is the rug?",
+      "answers": [
+        "auf dem Boden",
+        "im Wohnzimmer",
+        "auf dem Boden im Wohnzimmer"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s047",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke, Tom! Ich fühle mich hier sehr wohl.",
+      "pause_after_ms": 700,
+      "translation": "Thanks, Tom! I feel very comfortable here.",
+      "gloss": [
+        "g_fuehle_mich",
+        "g_wohl"
+      ]
+    },
+    {
+      "id": "s048",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Tom und Anna sitzen auf dem Balkon und trinken Wasser.",
+      "pause_after_ms": 700,
+      "translation": "Tom and Anna sit on the balcony and drink water."
+    },
+    {
+      "id": "s049",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie Zimmer und Möbel benennen.",
+      "pause_after_ms": 800,
+      "translation": "Well done. Now you can name rooms and furniture."
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ist die Miete teuer?",
+      "translation": "Is the rent expensive?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_miete",
+        "g_teuer"
+      ]
+    },
+    {
+      "id": "s051",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nein, die Miete ist nicht teuer. Sie ist okay.",
+      "translation": "No, the rent is not expensive. It is okay.",
+      "pause_after_ms": 700
+    },
+    {
+      "id": "s052",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Die Miete ist nicht teuer.",
+      "translation": "The rent is not expensive.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s053",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wie viele Zimmer hat die Wohnung?",
+      "translation": "How many rooms does the apartment have?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_wie_viele",
+        "g_zimmer"
+      ]
+    },
+    {
+      "id": "s054",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Wohnung hat drei Zimmer: Wohnzimmer, Schlafzimmer und Küche.",
+      "translation": "The apartment has three rooms: living room, bedroom, and kitchen.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_drei"
+      ]
+    },
+    {
+      "id": "s055",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie viele Zimmer hat die Wohnung?",
+      "translation": "How many rooms does the apartment have?",
+      "answers": [
+        "drei",
+        "3",
+        "drei Zimmer"
+      ],
+      "answer_pause_ms": 2500,
+      "pause_after_ms": 400
+    },
+    {
+      "id": "s056",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Zimmer, Möbel und wo etwas steht. Es gibt einen Fernseher. Das Bett ist neben dem Schrank. Bis zum nächsten Mal!",
+      "pause_after_ms": 900,
+      "translation": "Today we learned: rooms, furniture, and where things are. There is a TV. The bed is next to the cupboard. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_wohnung",
+      "de": "die Wohnung",
+      "en": "apartment",
+      "example_de": "Die Wohnung ist schön hell.",
+      "example_en": "The apartment is nicely bright.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_hell",
+      "de": "hell",
+      "en": "bright/light",
+      "example_de": "Die Wohnung ist schön hell.",
+      "example_en": "The apartment is nicely bright.",
+      "pos": "adjective"
+    },
+    {
+      "id": "g_komm_rein",
+      "de": "Komm rein!",
+      "en": "Come in!",
+      "example_de": "Komm rein.",
+      "example_en": "Come in.",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_zeige",
+      "de": "zeigen",
+      "en": "to show",
+      "example_de": "Ich zeige dir die Wohnung.",
+      "example_en": "I'll show you the apartment.",
+      "pos": "verb"
+    },
+    {
+      "id": "g_wohnzimmer",
+      "de": "das Wohnzimmer",
+      "en": "living room",
+      "example_de": "Hier ist das Wohnzimmer.",
+      "example_en": "Here is the living room.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_gross",
+      "de": "groß",
+      "en": "big",
+      "example_de": "Es ist groß.",
+      "example_en": "It is big.",
+      "pos": "adjective"
+    },
+    {
+      "id": "g_sofa",
+      "de": "das Sofa",
+      "en": "sofa",
+      "example_de": "Das Sofa ist sehr schön.",
+      "example_en": "The sofa is very nice.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_wirklich",
+      "de": "wirklich",
+      "en": "really",
+      "example_de": "Ja, wirklich.",
+      "example_en": "Yes, really.",
+      "pos": "adjective"
+    },
+    {
+      "id": "g_neu",
+      "de": "neu",
+      "en": "new",
+      "example_de": "Das Sofa ist neu.",
+      "example_en": "The sofa is new.",
+      "pos": "adjective"
+    },
+    {
+      "id": "g_tisch",
+      "de": "der Tisch",
+      "en": "table",
+      "example_de": "Der Tisch ist auch neu.",
+      "example_en": "The table is also new.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_gibt_es",
+      "de": "Es gibt ...",
+      "en": "There is / there are ...",
+      "example_de": "Gibt es auch einen Fernseher?",
+      "example_en": "Is there also a TV?",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_fernseher",
+      "de": "der Fernseher",
+      "en": "TV",
+      "example_de": "Der Fernseher ist an der Wand.",
+      "example_en": "The TV is on the wall.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_an_der_wand",
+      "de": "an der Wand",
+      "en": "on the wall",
+      "example_de": "Der Fernseher ist an der Wand.",
+      "example_en": "The TV is on the wall.",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_wand",
+      "de": "die Wand",
+      "en": "wall",
+      "example_de": "an der Wand",
+      "example_en": "on the wall",
+      "pos": "noun"
+    },
+    {
+      "id": "g_kueche",
+      "de": "die Küche",
+      "en": "kitchen",
+      "example_de": "Wo ist die Küche?",
+      "example_en": "Where is the kitchen?",
+      "pos": "noun"
+    },
+    {
+      "id": "g_klein",
+      "de": "klein",
+      "en": "small",
+      "example_de": "Sie ist klein, aber praktisch.",
+      "example_en": "It is small but practical.",
+      "pos": "adjective"
+    },
+    {
+      "id": "g_praktisch",
+      "de": "praktisch",
+      "en": "practical",
+      "example_de": "klein, aber praktisch",
+      "example_en": "small but practical",
+      "pos": "adjective"
+    },
+    {
+      "id": "g_kuehlschrank",
+      "de": "der Kühlschrank",
+      "en": "fridge",
+      "example_de": "einen Kühlschrank",
+      "example_en": "a fridge",
+      "pos": "noun"
+    },
+    {
+      "id": "g_herd",
+      "de": "der Herd",
+      "en": "stove",
+      "example_de": "einen Kühlschrank und einen Herd",
+      "example_en": "a fridge and a stove",
+      "pos": "noun"
+    },
+    {
+      "id": "g_sehe",
+      "de": "sehen",
+      "en": "to see",
+      "example_de": "Ich sehe einen Kühlschrank.",
+      "example_en": "I see a fridge.",
+      "pos": "verb"
+    },
+    {
+      "id": "g_spuele",
+      "de": "die Spüle",
+      "en": "sink",
+      "example_de": "Hier ist die Spüle.",
+      "example_en": "Here is the sink.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_schrank",
+      "de": "der Schrank",
+      "en": "cupboard/wardrobe",
+      "example_de": "Der Schrank ist oben.",
+      "example_en": "The cupboard is above.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_oben",
+      "de": "oben",
+      "en": "above/upstairs",
+      "example_de": "Der Schrank ist oben.",
+      "example_en": "The cupboard is above.",
+      "pos": "adverb"
+    },
+    {
+      "id": "g_schlafzimmer",
+      "de": "das Schlafzimmer",
+      "en": "bedroom",
+      "example_de": "Und das Schlafzimmer?",
+      "example_en": "And the bedroom?",
+      "pos": "noun"
+    },
+    {
+      "id": "g_bett",
+      "de": "das Bett",
+      "en": "bed",
+      "example_de": "Das Bett ist groß und bequem.",
+      "example_en": "The bed is big and comfortable.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_bequem",
+      "de": "bequem",
+      "en": "comfortable",
+      "example_de": "groß und bequem",
+      "example_en": "big and comfortable",
+      "pos": "adjective"
+    },
+    {
+      "id": "g_hinten",
+      "de": "hinten",
+      "en": "in the back",
+      "example_de": "Das Schlafzimmer ist hinten.",
+      "example_en": "The bedroom is in the back.",
+      "pos": "adverb"
+    },
+    {
+      "id": "g_kleiderschrank",
+      "de": "der Kleiderschrank",
+      "en": "wardrobe",
+      "example_de": "Gibt es einen Schrank für Kleidung?",
+      "example_en": "Is there a wardrobe for clothes?",
+      "pos": "noun"
+    },
+    {
+      "id": "g_kleidung",
+      "de": "die Kleidung",
+      "en": "clothes",
+      "example_de": "ein Schrank für Kleidung",
+      "example_en": "a wardrobe for clothes",
+      "pos": "noun"
+    },
+    {
+      "id": "g_neben",
+      "de": "neben",
+      "en": "next to",
+      "example_de": "neben dem Bett",
+      "example_en": "next to the bed",
+      "pos": "preposition"
+    },
+    {
+      "id": "g_bad",
+      "de": "das Bad",
+      "en": "bathroom",
+      "example_de": "Wo ist das Bad?",
+      "example_en": "Where is the bathroom?",
+      "pos": "noun"
+    },
+    {
+      "id": "g_rechts",
+      "de": "rechts",
+      "en": "right",
+      "example_de": "Das Bad ist hier rechts.",
+      "example_en": "The bathroom is here on the right.",
+      "pos": "adverb"
+    },
+    {
+      "id": "g_dusche",
+      "de": "die Dusche",
+      "en": "shower",
+      "example_de": "Gibt es eine Dusche?",
+      "example_en": "Is there a shower?",
+      "pos": "noun"
+    },
+    {
+      "id": "g_waschbecken",
+      "de": "das Waschbecken",
+      "en": "sink (bathroom)",
+      "example_de": "eine Dusche und ein Waschbecken",
+      "example_en": "a shower and a sink",
+      "pos": "noun"
+    },
+    {
+      "id": "g_balkon",
+      "de": "der Balkon",
+      "en": "balcony",
+      "example_de": "Hast du auch einen Balkon?",
+      "example_en": "Do you also have a balcony?",
+      "pos": "noun"
+    },
+    {
+      "id": "g_stuehle",
+      "de": "die Stühle (Pl.)",
+      "en": "chairs",
+      "example_de": "Da stehen zwei Stühle.",
+      "example_en": "There are two chairs there.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_da",
+      "de": "da",
+      "en": "there",
+      "example_de": "Da stehen zwei Stühle.",
+      "example_en": "There are two chairs there.",
+      "pos": "other"
+    },
+    {
+      "id": "g_sitzen",
+      "de": "sitzen",
+      "en": "to sit",
+      "example_de": "Hier kann man gut sitzen.",
+      "example_en": "You can sit here nicely.",
+      "pos": "verb"
+    },
+    {
+      "id": "g_man_kann",
+      "de": "man kann ...",
+      "en": "one can / you can",
+      "example_de": "Hier kann man gut sitzen.",
+      "example_en": "You can sit here nicely.",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_teppich",
+      "de": "der Teppich",
+      "en": "rug/carpet",
+      "example_de": "ein Teppich auf dem Boden",
+      "example_en": "a rug on the floor",
+      "pos": "noun"
+    },
+    {
+      "id": "g_boden",
+      "de": "der Boden",
+      "en": "floor",
+      "example_de": "auf dem Boden",
+      "example_en": "on the floor",
+      "pos": "noun"
+    },
+    {
+      "id": "g_liegt",
+      "de": "liegen",
+      "en": "to lie/be located (flat)",
+      "example_de": "Im Wohnzimmer liegt noch ein Teppich.",
+      "example_en": "In the living room there is also a rug.",
+      "pos": "verb"
+    },
+    {
+      "id": "g_gefaellt_mir",
+      "de": "gefällt mir",
+      "en": "I like it",
+      "example_de": "Der Teppich gefällt mir.",
+      "example_en": "I like the rug.",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_fuehle_mich",
+      "de": "sich wohlfühlen",
+      "en": "to feel comfortable",
+      "example_de": "Ich fühle mich hier sehr wohl.",
+      "example_en": "I feel very comfortable here.",
+      "pos": "verb"
+    },
+    {
+      "id": "g_wohl",
+      "de": "wohl",
+      "en": "comfortable/well",
+      "example_de": "sehr wohl",
+      "example_en": "very comfortable",
+      "pos": "other"
+    },
+    {
+      "id": "g_miete",
+      "de": "die Miete",
+      "en": "rent",
+      "example_de": "Ist die Miete teuer?",
+      "example_en": "Is the rent expensive?",
+      "pos": "noun"
+    },
+    {
+      "id": "g_teuer",
+      "de": "teuer",
+      "en": "expensive",
+      "example_de": "Die Miete ist nicht teuer.",
+      "example_en": "The rent is not expensive.",
+      "pos": "adjective"
+    },
+    {
+      "id": "g_wie_viele",
+      "de": "Wie viele ...?",
+      "en": "How many ...?",
+      "example_de": "Wie viele Zimmer hat die Wohnung?",
+      "example_en": "How many rooms does the apartment have?",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_zimmer",
+      "de": "das Zimmer",
+      "en": "room",
+      "example_de": "Die Wohnung hat drei Zimmer.",
+      "example_en": "The apartment has three rooms.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_drei",
+      "de": "drei",
+      "en": "three",
+      "example_de": "drei Zimmer",
+      "example_en": "three rooms",
+      "pos": "other"
+    }
+  ]
+}

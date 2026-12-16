@@ -1,0 +1,1080 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A1-04",
+  "level": "A1",
+  "title": {
+    "de": "Zahlen, Uhrzeit und Termine",
+    "en": "Numbers, time and appointments"
+  },
+  "minutes": 12,
+  "scene": {
+    "setting_de": "Anna ruft eine Arztpraxis an, um einen Termin zu machen. Sie fragt nach der Uhrzeit und sagt ihre Telefonnummer.",
+    "setting_en": "Anna calls a doctor's office to make an appointment. She asks about the time and gives her phone number.",
+    "register": "formal",
+    "can_do_de": "Ich kann Zahlen sagen, nach der Uhrzeit fragen, einen einfachen Termin vereinbaren und meine Telefonnummer nennen.",
+    "can_do_en": "I can say numbers, ask for the time, make a simple appointment, and give my phone number.",
+    "situation_tags": [
+      "numbers",
+      "time",
+      "appointment",
+      "phone"
+    ],
+    "grammar_focus": [
+      "zahlen-0-100",
+      "uhrzeit",
+      "wann-fragen",
+      "modalverb-koennen",
+      "termin-vokabular"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "rezeption",
+      "voice": "de_older_f",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna möchte einen Termin beim Arzt machen. Sie ruft die Praxis an.",
+      "pause_after_ms": 800,
+      "translation": "Anna wants to make a doctor's appointment. She calls the practice."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Praxis Dr. Weber, guten Morgen. Was kann ich für Sie tun?",
+      "pause_after_ms": 700,
+      "translation": "Practice Dr. Weber, good morning. What can I do for you?",
+      "gloss": [
+        "g_praxis",
+        "g_was_kann_ich_tun"
+      ]
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Guten Morgen. Mein Name ist Anna Nowak. Ich hätte gern einen Termin.",
+      "pause_after_ms": 800,
+      "translation": "Good morning. My name is Anna Nowak. I would like an appointment.",
+      "gloss": [
+        "g_mein_name_ist",
+        "g_haette_gern",
+        "g_termin"
+      ]
+    },
+    {
+      "id": "s004",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich hätte gern einen Termin.",
+      "pause_after_ms": 1200,
+      "translation": "I would like an appointment.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s005",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was möchte Anna?",
+      "pause_after_ms": 400,
+      "translation": "What does Anna want?",
+      "answers": [
+        "einen Termin",
+        "Termin"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s006",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Ich hätte gern ist höflich. Es bedeutet I would like. Für einen Termin sagt man: einen Termin machen oder einen Termin vereinbaren.",
+      "pause_after_ms": 700,
+      "translation": "Ich hätte gern is polite. It means I would like. For an appointment you say: make an appointment or vereinbaren.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Ja, gern. Sind Sie schon Patientin bei uns?",
+      "pause_after_ms": 700,
+      "translation": "Yes, gladly. Are you already a patient with us?",
+      "gloss": [
+        "g_patientin",
+        "g_bei_uns"
+      ]
+    },
+    {
+      "id": "s008",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nein, ich bin neu. Ich bin erst seit zwei Wochen in Berlin.",
+      "pause_after_ms": 800,
+      "translation": "No, I am new. I have only been in Berlin for two weeks.",
+      "gloss": [
+        "g_neu",
+        "g_erst",
+        "g_seit",
+        "g_wochen"
+      ]
+    },
+    {
+      "id": "s009",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich bin erst seit zwei Wochen in Berlin.",
+      "pause_after_ms": 1200,
+      "translation": "I have only been in Berlin for two weeks.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s010",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Seit wann ist Anna in Berlin?",
+      "pause_after_ms": 400,
+      "translation": "Since when has Anna been in Berlin?",
+      "answers": [
+        "seit zwei Wochen",
+        "zwei Wochen"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s011",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Zahlen auf Deutsch: eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn. Zwei Wochen sind vierzehn Tage.",
+      "pause_after_ms": 800,
+      "translation": "Numbers in German: one to ten. Two weeks are fourteen days.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Verstehe. Wann haben Sie Zeit?",
+      "pause_after_ms": 600,
+      "translation": "I understand. When do you have time?",
+      "gloss": [
+        "g_verstehe",
+        "g_wann",
+        "g_zeit_haben"
+      ]
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Am Montag oder am Dienstag. Am Vormittag, bitte.",
+      "pause_after_ms": 800,
+      "translation": "On Monday or on Tuesday. In the morning, please.",
+      "gloss": [
+        "g_montag",
+        "g_dienstag",
+        "g_vormittag"
+      ]
+    },
+    {
+      "id": "s014",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Am Montag oder am Dienstag.",
+      "pause_after_ms": 1200,
+      "translation": "On Monday or on Tuesday.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Am Montag habe ich um neun Uhr oder um halb zehn.",
+      "pause_after_ms": 800,
+      "translation": "On Monday I have at nine o'clock or at half past nine.",
+      "gloss": [
+        "g_um",
+        "g_neun_uhr",
+        "g_halb_zehn"
+      ]
+    },
+    {
+      "id": "s016",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Die Uhrzeit: um neun Uhr ist 9:00. Um halb zehn ist 9:30. Achtung: halb zehn bedeutet halb vor zehn, nicht halb nach neun.",
+      "pause_after_ms": 900,
+      "translation": "The time: um neun Uhr is 9:00. Um halb zehn is 9:30. Careful: halb zehn means half before ten, not half past nine.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s017",
+      "type": "echo",
+      "speaker": "rezeption",
+      "text": "Um neun Uhr oder um halb zehn.",
+      "pause_after_ms": 1200,
+      "translation": "At nine o'clock or at half past nine.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s018",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Uhrzeiten nennt die Rezeption?",
+      "pause_after_ms": 400,
+      "translation": "Which times does the reception mention?",
+      "answers": [
+        "neun Uhr und halb zehn",
+        "9:00 und 9:30",
+        "neun und halb zehn"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Um neun Uhr passt gut. Wie lange dauert der Termin?",
+      "pause_after_ms": 800,
+      "translation": "At nine o'clock works well. How long does the appointment take?",
+      "gloss": [
+        "g_passt_gut",
+        "g_wie_lange",
+        "g_dauert"
+      ]
+    },
+    {
+      "id": "s020",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Ungefähr zwanzig Minuten.",
+      "pause_after_ms": 600,
+      "translation": "About twenty minutes.",
+      "gloss": [
+        "g_ungefaehr",
+        "g_zwanzig",
+        "g_minuten"
+      ]
+    },
+    {
+      "id": "s021",
+      "type": "echo",
+      "speaker": "rezeption",
+      "text": "Ungefähr zwanzig Minuten.",
+      "pause_after_ms": 1200,
+      "translation": "About twenty minutes.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s022",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Zahlen elf bis zwanzig: elf, zwölf, dreizehn, vierzehn, fünfzehn, sechzehn, siebzehn, achtzehn, neunzehn, zwanzig.",
+      "pause_after_ms": 800,
+      "translation": "Numbers eleven to twenty: eleven to twenty.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gut. Kann ich auch am Nachmittag kommen?",
+      "pause_after_ms": 700,
+      "translation": "Good. Can I also come in the afternoon?",
+      "gloss": [
+        "g_nachmittag",
+        "g_kommen",
+        "g_kann"
+      ]
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Am Nachmittag habe ich um Viertel nach drei.",
+      "pause_after_ms": 800,
+      "translation": "In the afternoon I have at quarter past three.",
+      "gloss": [
+        "g_viertel_nach",
+        "g_drei_uhr"
+      ]
+    },
+    {
+      "id": "s025",
+      "type": "echo",
+      "speaker": "rezeption",
+      "text": "Um Viertel nach drei.",
+      "pause_after_ms": 1200,
+      "translation": "At quarter past three.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s026",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Viertel nach drei ist 3:15. Viertel vor vier ist 3:45. Man sagt auch fünfzehn Uhr fünfzehn oder fünfzehn Uhr fünfundvierzig.",
+      "pause_after_ms": 900,
+      "translation": "Quarter past three is 3:15. Quarter to four is 3:45. You can also say 15:15 or 15:45.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s027",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bedeutet Viertel nach drei?",
+      "pause_after_ms": 400,
+      "translation": "What does quarter past three mean?",
+      "answers": [
+        "3:15",
+        "drei Uhr fünfzehn",
+        "15:15"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nein, lieber am Vormittag. Dann nehme ich den Termin um neun Uhr.",
+      "pause_after_ms": 800,
+      "translation": "No, better in the morning. Then I will take the appointment at nine o'clock.",
+      "gloss": [
+        "g_lieber",
+        "g_nehmen"
+      ]
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Sehr gut. Montag, neun Uhr. Wie ist Ihre Telefonnummer?",
+      "pause_after_ms": 700,
+      "translation": "Very good. Monday, nine o'clock. What is your phone number?",
+      "gloss": [
+        "g_telefonnummer",
+        "g_ihre"
+      ]
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Meine Nummer ist null eins sieben sechs, drei vier fünf acht neun.",
+      "pause_after_ms": 900,
+      "translation": "My number is zero one seven six, three four five eight nine.",
+      "gloss": [
+        "g_null",
+        "g_nummer"
+      ]
+    },
+    {
+      "id": "s031",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Null eins sieben sechs.",
+      "pause_after_ms": 1200,
+      "translation": "Zero one seven six.",
+      "repeat": 2,
+      "speed": 0.75
+    },
+    {
+      "id": "s032",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Die Null sagt man bei Telefonnummern oft als null. Zahlen liest man meist in Gruppen.",
+      "pause_after_ms": 700,
+      "translation": "For phone numbers you often say null for zero. Numbers are usually read in groups.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Danke. Und Ihre Adresse?",
+      "pause_after_ms": 600,
+      "translation": "Thank you. And your address?",
+      "gloss": [
+        "g_adresse"
+      ]
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich wohne in der Gartenstraße zwölf, in Berlin.",
+      "pause_after_ms": 900,
+      "translation": "I live at Gartenstraße twelve, in Berlin.",
+      "gloss": [
+        "g_wohne",
+        "g_strasse",
+        "g_postleitzahl"
+      ]
+    },
+    {
+      "id": "s035",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Gartenstraße zwölf.",
+      "pause_after_ms": 1200,
+      "translation": "Gartenstraße twelve.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s036",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "In welcher Straße wohnt Anna?",
+      "pause_after_ms": 400,
+      "translation": "On which street does Anna live?",
+      "answers": [
+        "Gartenstraße",
+        "Gartenstrasse"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s037",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Alles klar. Der Termin ist am Montag um neun Uhr.",
+      "pause_after_ms": 700,
+      "translation": "All clear. The appointment is on Monday at nine o'clock.",
+      "gloss": [
+        "g_alles_klar"
+      ]
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Muss ich etwas mitbringen?",
+      "pause_after_ms": 600,
+      "translation": "Do I need to bring something?",
+      "gloss": [
+        "g_mitbringen",
+        "g_etwas"
+      ]
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Bitte bringen Sie Ihre Versichertenkarte mit.",
+      "pause_after_ms": 700,
+      "translation": "Please bring your insurance card with you.",
+      "gloss": [
+        "g_bitte_bringen_sie",
+        "g_versichertenkarte"
+      ]
+    },
+    {
+      "id": "s040",
+      "type": "echo",
+      "speaker": "rezeption",
+      "text": "Bitte bringen Sie Ihre Versichertenkarte mit.",
+      "pause_after_ms": 1200,
+      "translation": "Please bring your insurance card with you.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s041",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was soll Anna mitbringen?",
+      "pause_after_ms": 400,
+      "translation": "What should Anna bring?",
+      "answers": [
+        "Versichertenkarte",
+        "ihre Versichertenkarte",
+        "die Versichertenkarte"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s042",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, mache ich. Vielen Dank!",
+      "pause_after_ms": 600,
+      "translation": "Yes, I will do that. Thank you very much!",
+      "gloss": [
+        "g_mache_ich",
+        "g_vielen_dank"
+      ]
+    },
+    {
+      "id": "s043",
+      "type": "line",
+      "speaker": "rezeption",
+      "text": "Gern geschehen. Auf Wiederhören!",
+      "pause_after_ms": 500,
+      "translation": "You're welcome. Goodbye on the phone!",
+      "gloss": [
+        "g_gern_geschehen",
+        "g_auf_wiederhoeren"
+      ]
+    },
+    {
+      "id": "s044",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Auf Wiederhören!",
+      "pause_after_ms": 400,
+      "translation": "Goodbye!"
+    },
+    {
+      "id": "s045",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Am Telefon sagt man Auf Wiederhören. Persönlich sagt man Auf Wiedersehen oder Tschüss.",
+      "pause_after_ms": 800,
+      "translation": "On the phone you say Auf Wiederhören. In person you say Auf Wiedersehen or Tschüss.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s046",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich hätte gern einen Termin.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I would like an appointment.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s047",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Um neun Uhr passt gut.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: Nine o'clock works well.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s048",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Meine Nummer ist null eins sieben sechs.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: My number is zero one seven six.",
+      "repeat": 2,
+      "speed": 0.75
+    },
+    {
+      "id": "s049",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Bitte bringen Sie Ihre Versichertenkarte mit.",
+      "pause_after_ms": 1400,
+      "translation": "Repeat: Please bring your insurance card with you.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s050",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie auf Deutsch: I would like an appointment.",
+      "pause_after_ms": 400,
+      "translation": "Say in German: I would like an appointment.",
+      "answers": [
+        "Ich hätte gern einen Termin",
+        "Ich hätte gerne einen Termin"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s051",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie sagt man 9:30 auf Deutsch?",
+      "pause_after_ms": 400,
+      "translation": "How do you say 9:30 in German?",
+      "answers": [
+        "halb zehn",
+        "halb 10"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s052",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was sagt man am Telefon zum Abschied?",
+      "pause_after_ms": 400,
+      "translation": "What do you say on the phone to say goodbye?",
+      "answers": [
+        "Auf Wiederhören"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s053",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna hat jetzt einen Termin: Montag, neun Uhr, Praxis Dr. Weber.",
+      "pause_after_ms": 700,
+      "translation": "Anna now has an appointment: Monday, nine o'clock, Dr. Weber's practice."
+    },
+    {
+      "id": "s054",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie Zahlen und Termine nennen.",
+      "pause_after_ms": 800,
+      "translation": "Well done. Now you can say numbers and appointments."
+    },
+    {
+      "id": "s055",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Merken Sie sich: um neun Uhr, halb zehn, Viertel nach drei. Und am Telefon: Auf Wiederhören.",
+      "pause_after_ms": 800,
+      "translation": "Remember: at nine o'clock, half past nine, quarter past three. And on the phone: Auf Wiederhören.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s056",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: einen Termin machen, Uhrzeiten nennen, Zahlen und Telefonnummern sagen. Bis zum nächsten Mal!",
+      "pause_after_ms": 900,
+      "translation": "Today we learned: making an appointment, telling the time, saying numbers and phone numbers. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_praxis",
+      "de": "die Praxis",
+      "en": "doctor's practice/office",
+      "example_de": "Praxis Dr. Weber, guten Morgen.",
+      "example_en": "Practice Dr. Weber, good morning.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_was_kann_ich_tun",
+      "de": "Was kann ich für Sie tun?",
+      "en": "What can I do for you?",
+      "example_de": "Was kann ich für Sie tun?",
+      "example_en": "What can I do for you?",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_mein_name_ist",
+      "de": "Mein Name ist ...",
+      "en": "My name is ...",
+      "example_de": "Mein Name ist Anna Nowak.",
+      "example_en": "My name is Anna Nowak.",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_haette_gern",
+      "de": "ich hätte gern ...",
+      "en": "I would like ...",
+      "example_de": "Ich hätte gern einen Termin.",
+      "example_en": "I would like an appointment.",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_termin",
+      "de": "der Termin",
+      "en": "appointment",
+      "example_de": "Ich hätte gern einen Termin.",
+      "example_en": "I would like an appointment.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_patientin",
+      "de": "die Patientin",
+      "en": "patient (female)",
+      "example_de": "Sind Sie schon Patientin bei uns?",
+      "example_en": "Are you already a patient with us?",
+      "pos": "noun"
+    },
+    {
+      "id": "g_bei_uns",
+      "de": "bei uns",
+      "en": "with us",
+      "example_de": "Sind Sie schon Patientin bei uns?",
+      "example_en": "Are you already a patient with us?",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_neu",
+      "de": "neu",
+      "en": "new",
+      "example_de": "Nein, ich bin neu.",
+      "example_en": "No, I am new.",
+      "pos": "adjective"
+    },
+    {
+      "id": "g_erst",
+      "de": "erst",
+      "en": "only/just (time)",
+      "example_de": "Ich bin erst seit zwei Wochen in Berlin.",
+      "example_en": "I have only been in Berlin for two weeks.",
+      "pos": "adjective"
+    },
+    {
+      "id": "g_seit",
+      "de": "seit",
+      "en": "since/for",
+      "example_de": "Ich bin erst seit zwei Wochen in Berlin.",
+      "example_en": "I have only been in Berlin for two weeks.",
+      "pos": "preposition"
+    },
+    {
+      "id": "g_wochen",
+      "de": "die Wochen (Pl.)",
+      "en": "weeks",
+      "example_de": "seit zwei Wochen",
+      "example_en": "for two weeks",
+      "pos": "noun"
+    },
+    {
+      "id": "g_verstehe",
+      "de": "verstehen",
+      "en": "to understand",
+      "example_de": "Verstehe.",
+      "example_en": "I understand.",
+      "pos": "verb"
+    },
+    {
+      "id": "g_wann",
+      "de": "wann",
+      "en": "when",
+      "example_de": "Wann haben Sie Zeit?",
+      "example_en": "When do you have time?",
+      "pos": "other"
+    },
+    {
+      "id": "g_zeit_haben",
+      "de": "Zeit haben",
+      "en": "to have time",
+      "example_de": "Wann haben Sie Zeit?",
+      "example_en": "When do you have time?",
+      "pos": "verb"
+    },
+    {
+      "id": "g_montag",
+      "de": "der Montag",
+      "en": "Monday",
+      "example_de": "Am Montag oder am Dienstag.",
+      "example_en": "On Monday or on Tuesday.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_dienstag",
+      "de": "der Dienstag",
+      "en": "Tuesday",
+      "example_de": "Am Montag oder am Dienstag.",
+      "example_en": "On Monday or on Tuesday.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_vormittag",
+      "de": "der Vormittag",
+      "en": "morning (before noon)",
+      "example_de": "Am Vormittag, bitte.",
+      "example_en": "In the morning, please.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_um",
+      "de": "um (+ Uhrzeit)",
+      "en": "at (time)",
+      "example_de": "um neun Uhr",
+      "example_en": "at nine o'clock",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_neun_uhr",
+      "de": "neun Uhr",
+      "en": "nine o'clock",
+      "example_de": "um neun Uhr",
+      "example_en": "at nine o'clock",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_halb_zehn",
+      "de": "halb zehn",
+      "en": "half past nine (9:30)",
+      "example_de": "um halb zehn",
+      "example_en": "at half past nine",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_passt_gut",
+      "de": "passt gut",
+      "en": "works well / suits",
+      "example_de": "Um neun Uhr passt gut.",
+      "example_en": "At nine o'clock works well.",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_wie_lange",
+      "de": "wie lange",
+      "en": "how long",
+      "example_de": "Wie lange dauert der Termin?",
+      "example_en": "How long does the appointment take?",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_dauert",
+      "de": "dauern",
+      "en": "to take (time)",
+      "example_de": "Wie lange dauert der Termin?",
+      "example_en": "How long does the appointment take?",
+      "pos": "verb"
+    },
+    {
+      "id": "g_ungefaehr",
+      "de": "ungefähr",
+      "en": "about/approximately",
+      "example_de": "Ungefähr zwanzig Minuten.",
+      "example_en": "About twenty minutes.",
+      "pos": "adjective"
+    },
+    {
+      "id": "g_zwanzig",
+      "de": "zwanzig",
+      "en": "twenty",
+      "example_de": "Ungefähr zwanzig Minuten.",
+      "example_en": "About twenty minutes.",
+      "pos": "other"
+    },
+    {
+      "id": "g_minuten",
+      "de": "die Minuten (Pl.)",
+      "en": "minutes",
+      "example_de": "Ungefähr zwanzig Minuten.",
+      "example_en": "About twenty minutes.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_nachmittag",
+      "de": "der Nachmittag",
+      "en": "afternoon",
+      "example_de": "Kann ich auch am Nachmittag kommen?",
+      "example_en": "Can I also come in the afternoon?",
+      "pos": "noun"
+    },
+    {
+      "id": "g_kommen",
+      "de": "kommen",
+      "en": "to come",
+      "example_de": "Kann ich auch am Nachmittag kommen?",
+      "example_en": "Can I also come in the afternoon?",
+      "pos": "verb"
+    },
+    {
+      "id": "g_kann",
+      "de": "können",
+      "en": "can/to be able to",
+      "example_de": "Kann ich auch am Nachmittag kommen?",
+      "example_en": "Can I also come in the afternoon?",
+      "pos": "other"
+    },
+    {
+      "id": "g_viertel_nach",
+      "de": "Viertel nach ...",
+      "en": "quarter past ...",
+      "example_de": "Um Viertel nach drei.",
+      "example_en": "At quarter past three.",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_drei_uhr",
+      "de": "drei Uhr",
+      "en": "three o'clock",
+      "example_de": "Viertel nach drei.",
+      "example_en": "Quarter past three.",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_lieber",
+      "de": "lieber",
+      "en": "rather/preferably",
+      "example_de": "Nein, lieber am Vormittag.",
+      "example_en": "No, better in the morning.",
+      "pos": "other"
+    },
+    {
+      "id": "g_nehmen",
+      "de": "nehmen",
+      "en": "to take",
+      "example_de": "Dann nehme ich den Termin um neun Uhr.",
+      "example_en": "Then I will take the appointment at nine o'clock.",
+      "pos": "verb"
+    },
+    {
+      "id": "g_telefonnummer",
+      "de": "die Telefonnummer",
+      "en": "phone number",
+      "example_de": "Wie ist Ihre Telefonnummer?",
+      "example_en": "What is your phone number?",
+      "pos": "noun"
+    },
+    {
+      "id": "g_ihre",
+      "de": "Ihre",
+      "en": "your (formal)",
+      "example_de": "Wie ist Ihre Telefonnummer?",
+      "example_en": "What is your phone number?",
+      "pos": "other"
+    },
+    {
+      "id": "g_null",
+      "de": "null",
+      "en": "zero",
+      "example_de": "null eins sieben sechs",
+      "example_en": "zero one seven six",
+      "pos": "other"
+    },
+    {
+      "id": "g_nummer",
+      "de": "die Nummer",
+      "en": "number",
+      "example_de": "Meine Nummer ist ...",
+      "example_en": "My number is ...",
+      "pos": "noun"
+    },
+    {
+      "id": "g_adresse",
+      "de": "die Adresse",
+      "en": "address",
+      "example_de": "Und Ihre Adresse?",
+      "example_en": "And your address?",
+      "pos": "noun"
+    },
+    {
+      "id": "g_wohne",
+      "de": "wohnen",
+      "en": "to live/reside",
+      "example_de": "Ich wohne in der Gartenstraße zwölf.",
+      "example_en": "I live at Gartenstraße twelve.",
+      "pos": "verb"
+    },
+    {
+      "id": "g_strasse",
+      "de": "die Straße",
+      "en": "street",
+      "example_de": "in der Gartenstraße zwölf",
+      "example_en": "at Gartenstraße twelve",
+      "pos": "noun"
+    },
+    {
+      "id": "g_postleitzahl",
+      "de": "die Postleitzahl (PLZ)",
+      "en": "postal code",
+      "example_de": "in zehn eins eins fünf sieben Berlin",
+      "example_en": "in 10157 Berlin",
+      "pos": "noun"
+    },
+    {
+      "id": "g_alles_klar",
+      "de": "Alles klar.",
+      "en": "All clear. / Okay.",
+      "example_de": "Alles klar. Der Termin ist am Montag.",
+      "example_en": "All clear. The appointment is on Monday.",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_mitbringen",
+      "de": "mitbringen",
+      "en": "to bring along",
+      "example_de": "Muss ich etwas mitbringen?",
+      "example_en": "Do I need to bring something?",
+      "pos": "verb"
+    },
+    {
+      "id": "g_etwas",
+      "de": "etwas",
+      "en": "something",
+      "example_de": "Muss ich etwas mitbringen?",
+      "example_en": "Do I need to bring something?",
+      "pos": "other"
+    },
+    {
+      "id": "g_bitte_bringen_sie",
+      "de": "Bitte bringen Sie ... mit.",
+      "en": "Please bring ... with you.",
+      "example_de": "Bitte bringen Sie Ihre Versichertenkarte mit.",
+      "example_en": "Please bring your insurance card with you.",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_versichertenkarte",
+      "de": "die Versichertenkarte",
+      "en": "health insurance card",
+      "example_de": "Bitte bringen Sie Ihre Versichertenkarte mit.",
+      "example_en": "Please bring your insurance card with you.",
+      "pos": "noun"
+    },
+    {
+      "id": "g_mache_ich",
+      "de": "Mache ich.",
+      "en": "I'll do that.",
+      "example_de": "Ja, mache ich.",
+      "example_en": "Yes, I'll do that.",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_vielen_dank",
+      "de": "Vielen Dank!",
+      "en": "Thank you very much!",
+      "example_de": "Vielen Dank!",
+      "example_en": "Thank you very much!",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_gern_geschehen",
+      "de": "Gern geschehen.",
+      "en": "You're welcome.",
+      "example_de": "Gern geschehen.",
+      "example_en": "You're welcome.",
+      "pos": "phrase"
+    },
+    {
+      "id": "g_auf_wiederhoeren",
+      "de": "Auf Wiederhören!",
+      "en": "Goodbye (on the phone)",
+      "example_de": "Auf Wiederhören!",
+      "example_en": "Goodbye!",
+      "pos": "phrase"
+    }
+  ]
+}

@@ -1,0 +1,921 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A1-10",
+  "level": "A1",
+  "title": {
+    "de": "Körper und Gesundheit",
+    "en": "Body and health"
+  },
+  "minutes": 12,
+  "scene": {
+    "setting_de": "Anna fühlt sich nicht gut. Tom fragt, was weh tut, und gibt einfache Ratschläge.",
+    "setting_en": "Anna doesn't feel well. Tom asks what hurts and gives simple advice.",
+    "register": "informal",
+    "can_do_de": "Ich kann Körperteile nennen, sagen was weh tut und einfache Gesundheitstipps verstehen.",
+    "can_do_en": "I can name body parts, say what hurts, and understand simple health tips.",
+    "situation_tags": [
+      "health",
+      "body",
+      "feelings",
+      "advice"
+    ],
+    "grammar_focus": [
+      "weh-tun",
+      "dativ-mir-dir",
+      "imperativ-einfach",
+      "sollen"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna sieht müde aus. Tom macht sich Sorgen.",
+      "pause_after_ms": 800,
+      "translation": "Anna looks tired. Tom is worried."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Anna, geht es dir gut?",
+      "pause_after_ms": 600,
+      "translation": "Anna, are you okay?",
+      "gloss": [
+        "g_geht_es_dir"
+      ]
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nicht so gut. Ich bin müde und mein Kopf tut weh.",
+      "pause_after_ms": 800,
+      "translation": "Not so well. I am tired and my head hurts.",
+      "gloss": [
+        "g_nicht_so_gut",
+        "g_muede",
+        "g_kopf",
+        "g_weh_tun"
+      ]
+    },
+    {
+      "id": "s004",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Mein Kopf tut weh.",
+      "pause_after_ms": 1200,
+      "translation": "My head hurts.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s005",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was tut Anna weh?",
+      "pause_after_ms": 400,
+      "translation": "What hurts Anna?",
+      "answers": [
+        "der Kopf",
+        "Kopf",
+        "ihr Kopf"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s006",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Man sagt: Mein Kopf tut weh. Mir tut der Kopf weh. Auch: Mein Bauch tut weh.",
+      "pause_after_ms": 800,
+      "translation": "You say: My head hurts. My head hurts (to me). Also: My stomach hurts.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Tut dir auch der Hals weh?",
+      "pause_after_ms": 600,
+      "translation": "Does your throat hurt too?",
+      "gloss": [
+        "g_hals"
+      ]
+    },
+    {
+      "id": "s008",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ein bisschen. Und ich habe Husten.",
+      "pause_after_ms": 800,
+      "translation": "Yes, a little. And I have a cough.",
+      "gloss": [
+        "g_ein_bisschen",
+        "g_husten"
+      ]
+    },
+    {
+      "id": "s009",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich habe Husten.",
+      "pause_after_ms": 1200,
+      "translation": "I have a cough.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s010",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Hat Anna Husten?",
+      "pause_after_ms": 400,
+      "translation": "Does Anna have a cough?",
+      "answers": [
+        "ja",
+        "Ja"
+      ],
+      "answer_pause_ms": 2000
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Du solltest zu Hause bleiben.",
+      "pause_after_ms": 700,
+      "translation": "You should stay at home.",
+      "gloss": [
+        "g_solltest",
+        "g_zu_hause_bleiben"
+      ]
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, vielleicht. Ich habe auch Fieber.",
+      "pause_after_ms": 700,
+      "translation": "Yes, maybe. I also have a fever.",
+      "gloss": [
+        "g_vielleicht",
+        "g_fieber"
+      ]
+    },
+    {
+      "id": "s013",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich habe auch Fieber.",
+      "pause_after_ms": 1200,
+      "translation": "I also have a fever.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Dann trink viel Wasser und Tee.",
+      "pause_after_ms": 700,
+      "translation": "Then drink lots of water and tea.",
+      "gloss": [
+        "g_trink",
+        "g_viel"
+      ]
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gute Idee. Mein Körper braucht Ruhe.",
+      "pause_after_ms": 800,
+      "translation": "Good idea. My body needs rest.",
+      "gloss": [
+        "g_koerper",
+        "g_ruhe"
+      ]
+    },
+    {
+      "id": "s016",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Körperteile: der Kopf, der Hals, der Bauch, der Rücken, die Hand, das Bein.",
+      "pause_after_ms": 800,
+      "translation": "Body parts: head, throat, stomach, back, hand, leg.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Tut dir der Rücken auch weh?",
+      "pause_after_ms": 600,
+      "translation": "Does your back hurt too?",
+      "gloss": [
+        "g_ruecken"
+      ]
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nein, nur der Kopf und der Hals.",
+      "pause_after_ms": 700,
+      "translation": "No, only the head and the throat."
+    },
+    {
+      "id": "s019",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was tut Anna nicht weh?",
+      "pause_after_ms": 400,
+      "translation": "What does not hurt Anna?",
+      "answers": [
+        "der Rücken",
+        "Rücken"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s020",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Hast du Medikamente?",
+      "pause_after_ms": 500,
+      "translation": "Do you have medicine?",
+      "gloss": [
+        "g_medikamente"
+      ]
+    },
+    {
+      "id": "s021",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ich habe Tabletten zu Hause.",
+      "pause_after_ms": 700,
+      "translation": "Yes, I have tablets at home.",
+      "gloss": [
+        "g_tabletten"
+      ]
+    },
+    {
+      "id": "s022",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich habe Tabletten zu Hause.",
+      "pause_after_ms": 1200,
+      "translation": "I have tablets at home.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gut. Nimm eine Tablette und schlaf ein bisschen.",
+      "pause_after_ms": 800,
+      "translation": "Good. Take a tablet and sleep a bit.",
+      "gloss": [
+        "g_nimm",
+        "g_schlaf"
+      ]
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke. Ich lege mich ins Bett.",
+      "pause_after_ms": 700,
+      "translation": "Thanks. I'll lie down in bed.",
+      "gloss": [
+        "g_lege_mich"
+      ]
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Soll ich dir Suppe kochen?",
+      "pause_after_ms": 600,
+      "translation": "Should I cook you soup?"
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist sehr lieb. Ja, bitte.",
+      "pause_after_ms": 700,
+      "translation": "That's very kind. Yes, please.",
+      "gloss": [
+        "g_lieb"
+      ]
+    },
+    {
+      "id": "s027",
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Soll ich dir Suppe kochen?",
+      "pause_after_ms": 1200,
+      "translation": "Should I cook you soup?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s028",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bietet Tom an?",
+      "pause_after_ms": 400,
+      "translation": "What does Tom offer?",
+      "answers": [
+        "Suppe kochen",
+        "er kocht Suppe",
+        "Suppe"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Hast du Schmerzen im Bauch?",
+      "pause_after_ms": 600,
+      "translation": "Do you have pain in your stomach?",
+      "gloss": [
+        "g_schmerzen",
+        "g_bauch"
+      ]
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nein, der Bauch ist okay.",
+      "pause_after_ms": 600,
+      "translation": "No, the stomach is okay."
+    },
+    {
+      "id": "s031",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Kannst du gut sehen? Ist dir schwindelig?",
+      "pause_after_ms": 800,
+      "translation": "Can you see well? Are you dizzy?",
+      "gloss": [
+        "g_sehen",
+        "g_schwindelig"
+      ]
+    },
+    {
+      "id": "s032",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ein bisschen schwindelig. Ich brauche Schlaf.",
+      "pause_after_ms": 800,
+      "translation": "A little dizzy. I need sleep."
+    },
+    {
+      "id": "s033",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich brauche Schlaf.",
+      "pause_after_ms": 1200,
+      "translation": "I need sleep.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s034",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Beim Arzt oder mit Freunden: Mir ist kalt. Mir ist schlecht. Mir ist schwindelig.",
+      "pause_after_ms": 800,
+      "translation": "At the doctor or with friends: I feel cold. I feel sick. I feel dizzy.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s035",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie sagt Anna: I feel a little dizzy?",
+      "pause_after_ms": 400,
+      "translation": "How does Anna say: I feel a little dizzy?",
+      "answers": [
+        "Ein bisschen schwindelig",
+        "Mir ist schwindelig",
+        "schwindelig"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ruf morgen den Arzt an, wenn es nicht besser wird.",
+      "pause_after_ms": 900,
+      "translation": "Call the doctor tomorrow if it doesn't get better.",
+      "gloss": [
+        "g_anrufen",
+        "g_arzt",
+        "g_besser"
+      ]
+    },
+    {
+      "id": "s037",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, das mache ich. Danke, Tom.",
+      "pause_after_ms": 600,
+      "translation": "Yes, I'll do that. Thanks, Tom."
+    },
+    {
+      "id": "s038",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Mein Kopf tut weh.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: My head hurts.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s039",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich habe Husten und Fieber.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I have a cough and a fever.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s040",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Du solltest zu Hause bleiben.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: You should stay at home.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s041",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich brauche Ruhe.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I need rest.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s042",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: My head hurts.",
+      "pause_after_ms": 400,
+      "translation": "Say: My head hurts.",
+      "answers": [
+        "Mein Kopf tut weh",
+        "Mir tut der Kopf weh"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s043",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was sagt man bei Fieber?",
+      "pause_after_ms": 400,
+      "translation": "What do you say when you have a fever?",
+      "answers": [
+        "Ich habe Fieber"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s044",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna ruht sich aus. Tom bringt ihr Tee und Suppe.",
+      "pause_after_ms": 700,
+      "translation": "Anna rests. Tom brings her tea and soup."
+    },
+    {
+      "id": "s045",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie über Gesundheit und Körper sprechen.",
+      "pause_after_ms": 800,
+      "translation": "Well done. Now you can talk about health and the body."
+    },
+    {
+      "id": "s046",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Tut dir auch das Bein weh?",
+      "translation": "Does your leg hurt too?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_bein"
+      ]
+    },
+    {
+      "id": "s047",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nein, mein Bein ist okay. Nur mein Kopf.",
+      "translation": "No, my leg is okay. Only my head.",
+      "pause_after_ms": 700
+    },
+    {
+      "id": "s048",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Nur mein Kopf tut weh.",
+      "translation": "Only my head hurts.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s049",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wasch dir die Hände und ruh dich aus.",
+      "translation": "Wash your hands and rest.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_haende",
+        "g_wasch_dir"
+      ]
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ich wasche mir die Hände.",
+      "translation": "Yes, I'll wash my hands.",
+      "pause_after_ms": 600
+    },
+    {
+      "id": "s051",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was soll Anna tun? Nennen Sie eine Sache.",
+      "translation": "What should Anna do? Name one thing.",
+      "pause_after_ms": 400,
+      "answers": [
+        "ausruhen",
+        "sich ausruhen",
+        "Hände waschen",
+        "schlafen",
+        "Wasser trinken"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s052",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gute Besserung!",
+      "translation": "Get well soon!",
+      "pause_after_ms": 500,
+      "gloss": [
+        "g_gute_besserung"
+      ]
+    },
+    {
+      "id": "s053",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke dir!",
+      "translation": "Thank you!",
+      "pause_after_ms": 400
+    },
+    {
+      "id": "s054",
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Gute Besserung!",
+      "translation": "Get well soon!",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s055",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Man sagt: Gute Besserung! wenn jemand krank ist. Antwort: Danke!",
+      "translation": "You say: Get well soon! when someone is sick. Answer: Thanks!",
+      "pause_after_ms": 700,
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s056",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Körperteile, was weh tut, und einfache Tipps bei Krankheit. Gute Besserung und bis zum nächsten Mal!",
+      "pause_after_ms": 900,
+      "translation": "Today we learned: body parts, what hurts, and simple tips for illness. Get well and until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_geht_es_dir",
+      "de": "Geht es dir gut?",
+      "en": "Are you okay?",
+      "pos": "phrase",
+      "example_de": "Geht es dir gut?",
+      "example_en": "Are you okay?"
+    },
+    {
+      "id": "g_nicht_so_gut",
+      "de": "nicht so gut",
+      "en": "not so well",
+      "pos": "phrase",
+      "example_de": "Nicht so gut.",
+      "example_en": "Not so well."
+    },
+    {
+      "id": "g_muede",
+      "de": "müde",
+      "en": "tired",
+      "pos": "adjective",
+      "example_de": "Ich bin müde.",
+      "example_en": "I am tired."
+    },
+    {
+      "id": "g_kopf",
+      "de": "der Kopf",
+      "en": "head",
+      "pos": "noun",
+      "example_de": "Mein Kopf tut weh.",
+      "example_en": "My head hurts."
+    },
+    {
+      "id": "g_weh_tun",
+      "de": "wehtun",
+      "en": "to hurt",
+      "pos": "verb",
+      "example_de": "Mein Kopf tut weh.",
+      "example_en": "My head hurts."
+    },
+    {
+      "id": "g_hals",
+      "de": "der Hals",
+      "en": "throat/neck",
+      "pos": "noun",
+      "example_de": "Tut dir auch der Hals weh?",
+      "example_en": "Does your throat hurt too?"
+    },
+    {
+      "id": "g_ein_bisschen",
+      "de": "ein bisschen",
+      "en": "a little",
+      "pos": "phrase",
+      "example_de": "Ja, ein bisschen.",
+      "example_en": "Yes, a little."
+    },
+    {
+      "id": "g_husten",
+      "de": "der Husten",
+      "en": "cough",
+      "pos": "noun",
+      "example_de": "Ich habe Husten.",
+      "example_en": "I have a cough."
+    },
+    {
+      "id": "g_solltest",
+      "de": "solltest",
+      "en": "should (advice)",
+      "pos": "verb",
+      "example_de": "Du solltest zu Hause bleiben.",
+      "example_en": "You should stay at home."
+    },
+    {
+      "id": "g_zu_hause_bleiben",
+      "de": "zu Hause bleiben",
+      "en": "to stay at home",
+      "pos": "phrase",
+      "example_de": "Du solltest zu Hause bleiben.",
+      "example_en": "You should stay at home."
+    },
+    {
+      "id": "g_vielleicht",
+      "de": "vielleicht",
+      "en": "maybe",
+      "pos": "adverb",
+      "example_de": "Ja, vielleicht.",
+      "example_en": "Yes, maybe."
+    },
+    {
+      "id": "g_fieber",
+      "de": "das Fieber",
+      "en": "fever",
+      "pos": "noun",
+      "example_de": "Ich habe auch Fieber.",
+      "example_en": "I also have a fever."
+    },
+    {
+      "id": "g_trink",
+      "de": "trinken",
+      "en": "to drink",
+      "pos": "verb",
+      "example_de": "Dann trink viel Wasser.",
+      "example_en": "Then drink lots of water."
+    },
+    {
+      "id": "g_viel",
+      "de": "viel",
+      "en": "a lot/much",
+      "pos": "adverb",
+      "example_de": "Trink viel Wasser.",
+      "example_en": "Drink lots of water."
+    },
+    {
+      "id": "g_koerper",
+      "de": "der Körper",
+      "en": "body",
+      "pos": "noun",
+      "example_de": "Mein Körper braucht Ruhe.",
+      "example_en": "My body needs rest."
+    },
+    {
+      "id": "g_ruhe",
+      "de": "die Ruhe",
+      "en": "rest/quiet",
+      "pos": "noun",
+      "example_de": "Mein Körper braucht Ruhe.",
+      "example_en": "My body needs rest."
+    },
+    {
+      "id": "g_ruecken",
+      "de": "der Rücken",
+      "en": "back",
+      "pos": "noun",
+      "example_de": "Tut dir der Rücken auch weh?",
+      "example_en": "Does your back hurt too?"
+    },
+    {
+      "id": "g_medikamente",
+      "de": "die Medikamente (Pl.)",
+      "en": "medicine",
+      "pos": "noun",
+      "example_de": "Hast du Medikamente?",
+      "example_en": "Do you have medicine?"
+    },
+    {
+      "id": "g_tabletten",
+      "de": "die Tabletten (Pl.)",
+      "en": "tablets/pills",
+      "pos": "noun",
+      "example_de": "Ich habe Tabletten zu Hause.",
+      "example_en": "I have tablets at home."
+    },
+    {
+      "id": "g_nimm",
+      "de": "nehmen",
+      "en": "to take",
+      "pos": "verb",
+      "example_de": "Nimm eine Tablette.",
+      "example_en": "Take a tablet."
+    },
+    {
+      "id": "g_schlaf",
+      "de": "schlafen",
+      "en": "to sleep",
+      "pos": "verb",
+      "example_de": "und schlaf ein bisschen.",
+      "example_en": "and sleep a bit."
+    },
+    {
+      "id": "g_lege_mich",
+      "de": "sich legen",
+      "en": "to lie down",
+      "pos": "verb",
+      "example_de": "Ich lege mich ins Bett.",
+      "example_en": "I'll lie down in bed."
+    },
+    {
+      "id": "g_lieb",
+      "de": "lieb",
+      "en": "kind/sweet",
+      "pos": "adjective",
+      "example_de": "Das ist sehr lieb.",
+      "example_en": "That's very kind."
+    },
+    {
+      "id": "g_schmerzen",
+      "de": "die Schmerzen (Pl.)",
+      "en": "pain",
+      "pos": "noun",
+      "example_de": "Hast du Schmerzen im Bauch?",
+      "example_en": "Do you have pain in your stomach?"
+    },
+    {
+      "id": "g_bauch",
+      "de": "der Bauch",
+      "en": "stomach/belly",
+      "pos": "noun",
+      "example_de": "Schmerzen im Bauch",
+      "example_en": "pain in the stomach"
+    },
+    {
+      "id": "g_sehen",
+      "de": "sehen",
+      "en": "to see",
+      "pos": "verb",
+      "example_de": "Kannst du gut sehen?",
+      "example_en": "Can you see well?"
+    },
+    {
+      "id": "g_schwindelig",
+      "de": "schwindelig",
+      "en": "dizzy",
+      "pos": "adjective",
+      "example_de": "Ist dir schwindelig?",
+      "example_en": "Are you dizzy?"
+    },
+    {
+      "id": "g_anrufen",
+      "de": "anrufen",
+      "en": "to call",
+      "pos": "verb",
+      "example_de": "Ruf morgen den Arzt an.",
+      "example_en": "Call the doctor tomorrow."
+    },
+    {
+      "id": "g_arzt",
+      "de": "der Arzt",
+      "en": "doctor",
+      "pos": "noun",
+      "example_de": "Ruf morgen den Arzt an.",
+      "example_en": "Call the doctor tomorrow."
+    },
+    {
+      "id": "g_besser",
+      "de": "besser",
+      "en": "better",
+      "pos": "adjective",
+      "example_de": "wenn es nicht besser wird.",
+      "example_en": "if it doesn't get better."
+    },
+    {
+      "id": "g_bein",
+      "de": "das Bein",
+      "en": "leg",
+      "pos": "noun",
+      "example_de": "Tut dir auch das Bein weh?",
+      "example_en": "Does your leg hurt too?"
+    },
+    {
+      "id": "g_haende",
+      "de": "die Hände (Pl.)",
+      "en": "hands",
+      "pos": "noun",
+      "example_de": "Wasch dir die Hände.",
+      "example_en": "Wash your hands."
+    },
+    {
+      "id": "g_wasch_dir",
+      "de": "sich waschen",
+      "en": "to wash oneself",
+      "pos": "verb",
+      "example_de": "Wasch dir die Hände.",
+      "example_en": "Wash your hands."
+    },
+    {
+      "id": "g_gute_besserung",
+      "de": "Gute Besserung!",
+      "en": "Get well soon!",
+      "pos": "phrase",
+      "example_de": "Gute Besserung!",
+      "example_en": "Get well soon!"
+    }
+  ]
+}

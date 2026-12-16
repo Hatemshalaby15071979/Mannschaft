@@ -1,0 +1,1771 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C2-04",
+  "level": "C2",
+  "title": {
+    "de": "Nuancen der Höflichkeit",
+    "en": "Nuances of politeness"
+  },
+  "minutes": 22,
+  "scene": {
+    "setting_de": "Berlin, ein heller Trainingsraum einer Sprach- und Kommunikationsschule. Die Trainerin Dr. Franziska Bauer leitet einen Workshop für internationale Fachkräfte zum Thema Höflichkeit im Deutschen. Teilnehmende sind Sofia, Projektleiterin aus Italien, Tarek, Ingenieur aus Ägypten, und Lars, Teamleiter in einem Berliner Unternehmen. An der Wand hängt eine Folie mit dem Satz: „Höflichkeit ist eine Brücke, kein Versteck.“",
+    "setting_en": "Berlin, a bright training room at a language and communication school. The trainer Dr Franziska Bauer leads a workshop for international professionals on politeness in German. The participants are Sofia, project manager from Italy, Tarek, engineer from Egypt, and Lars, team leader at a Berlin company. On the wall is a slide with the sentence: “Politeness is a bridge, not a hiding place.”",
+    "register": "professional-reflective",
+    "can_do_de": "Ich kann Bitten, Absagen und Kritik situationsgerecht abschwächen, Konjunktiv II und Modalpartikeln einsetzen, Vorwürfe respektvoll formulieren und Unterschiede zwischen Sie und Du sowie zwischen Kulturen erklären.",
+    "can_do_en": "I can soften requests, refusals and criticism to suit the situation, use subjunctive II and modal particles, formulate reproaches respectfully and explain differences between Sie and Du and between cultures.",
+    "situation_tags": [
+      "politeness",
+      "communication",
+      "register",
+      "intercultural"
+    ],
+    "grammar_focus": [
+      "konjunktiv-zwei",
+      "modalpartikeln",
+      "passiv",
+      "nominalisierung"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "trainer",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "sofia",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tarek",
+      "voice": "de_older_m",
+      "lang": "de"
+    },
+    {
+      "role": "lars",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Berlin, ein heller Trainingsraum mit einer kleinen Bühne. Auf der Folie steht: „Höflichkeit ist eine Brücke, kein Versteck.“ Dr. Franziska Bauer begrüßt die drei Teilnehmenden und schreibt ein Wort an die Tafel: Abschwächung.",
+      "translation": "Berlin, a bright training room with a small stage. On the slide it says: “Politeness is a bridge, not a hiding place.” Dr Franziska Bauer welcomes the three participants and writes one word on the board: mitigation.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_hoefl_hoeflichkeit",
+        "g_hoefl_abschwaechung"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Willkommen. Höflichkeit ist keine feste Regel, sondern eine Frage der Beziehung. Heute schauen wir, wie man Bitten, Absagen und Kritik so formuliert, dass die Botschaft klar bleibt.",
+      "translation": "Welcome. Politeness is not a fixed rule but a question of relationship. Today we look at how to phrase requests, refusals and criticism so that the message remains clear.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_hoeflichkeit",
+        "g_hoefl_bitte",
+        "g_hoefl_absage"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "sofia",
+      "text": "Mir fällt auf, dass Deutsche manchmal sehr direkt sind und trotzdem höflich wirken. Wie geht das? Bei uns klingt ein direkter Satz schnell unhöflich.",
+      "translation": "I notice that Germans are sometimes very direct and still sound polite. How does that work? Where I come from a direct sentence quickly sounds impolite.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_hoefl_direkt",
+        "g_hoefl_hoeflich"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Das Geheimnis liegt in der Abschwächung. Ein Befehl wird zur Frage, ein Nein wird zur Andeutung, und der Tonfall trägt die Freundlichkeit. Der Inhalt bleibt, die Schärfe verschwindet.",
+      "translation": "The secret lies in mitigation. A command becomes a question, a no becomes a hint, and the tone of voice carries the friendliness. The content stays, the sharpness disappears.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_hoefl_abschwaechung",
+        "g_hoefl_andeutung",
+        "g_hoefl_tonfall"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "tarek",
+      "text": "In meiner Sprache sagt man Nein sehr direkt. Hier habe ich oft Angst, unhöflich zu wirken, wenn ich eine Bitte ablehne. Also rede ich lange um den heißen Brei.",
+      "translation": "In my language one says no very directly. Here I am often afraid of sounding impolite when I turn down a request. So I talk around the point for a long time.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_direkt",
+        "g_hoefl_bitte"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "lars",
+      "text": "Das Problem kenne ich von deutscher Seite. Wir haben manchmal Angst, zu direkt zu sein. Deshalb sagen wir „Vielleicht könnten wir …“ und niemand weiß, ob es ernst gemeint ist.",
+      "translation": "I know the problem from the German side. We are sometimes afraid of being too direct. That is why we say “Perhaps we could …” and nobody knows whether it is meant seriously.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_direkt"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Beide Seiten kennen das. Höflichkeit balanciert zwei Bedürfnisse: Klarheit und Gesichtswahrung. Wer zu direkt ist, verletzt das Gegenüber. Wer zu indirekt ist, bleibt unverständlich.",
+      "translation": "Both sides know this. Politeness balances two needs: clarity and saving face. Whoever is too direct hurts the other person. Whoever is too indirect remains incomprehensible.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_hoefl_hoeflichkeit",
+        "g_hoefl_gesicht",
+        "g_hoefl_indirekt"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Zwei Werkzeuge der deutschen Höflichkeit: der Konjunktiv II („Könnten Sie …?“, „Ich würde vorschlagen …“, „Das wäre hilfreich“) und die Modalpartikeln (mal, doch, ja, eben, halt). Sie verändern nicht den Inhalt, sondern die Beziehung.",
+      "translation": "Two tools of German politeness: subjunctive II (“Could you …?”, “I would suggest …”, “That would be helpful”) and modal particles (mal, doch, ja, eben, halt). They do not change the content, only the relationship.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_hoefl_konjunktiv",
+        "g_hoefl_partikel"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche zwei Bedürfnisse balanciert die Höflichkeit laut Trainerin?",
+      "translation": "Which two needs does politeness balance according to the trainer?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_hoefl_hoeflichkeit"
+      ],
+      "answers": [
+        "Klarheit und Gesichtswahrung"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s009"
+    },
+    {
+      "type": "echo",
+      "speaker": "trainer",
+      "text": "Könnten Sie mir bitte den Bericht bis Freitag schicken?",
+      "translation": "Could you please send me the report by Friday?",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_hoefl_konjunktiv",
+        "g_hoefl_bitte"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Die erste Übung beginnt: Bitten in E-Mails. Die Trainerin projiziert zwei Sätze an die Wand. Der erste steht in einem roten Kasten, der zweite in einem grünen. Sofia liest den roten Satz laut vor.",
+      "translation": "The first exercise begins: requests in emails. The trainer projects two sentences onto the wall. The first is in a red box, the second in a green one. Sofia reads the red sentence aloud.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_hoefl_bitte"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Rot: „Schicken Sie mir den Bericht bis Freitag.“ Grün: „Könnten Sie mir den Bericht bis Freitag schicken?“ Was ist der Unterschied – inhaltlich und in der Wirkung?",
+      "translation": "Red: “Send me the report by Friday.” Green: “Could you send me the report by Friday?” What is the difference – in content and in effect?",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_bitte",
+        "g_hoefl_konjunktiv"
+      ],
+      "id": "s012"
+    },
+    {
+      "type": "line",
+      "speaker": "sofia",
+      "text": "Inhaltlich ist es dasselbe. Aber der rote Satz klingt wie ein Befehl. Der grüne Satz lässt mir die Wahl und klingt deshalb höflicher, ohne schwächer zu sein.",
+      "translation": "In content it is the same. But the red sentence sounds like a command. The green sentence leaves me the choice and therefore sounds politer without being weaker.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_hoeflich",
+        "g_hoefl_aufforderung"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "tarek",
+      "text": "Und das Wörtchen „mal“ macht den Satz noch leichter: „Schick mir mal den Bericht.“ Das klingt fast wie unter Kollegen. Obwohl der Inhalt gleich bleibt.",
+      "translation": "And the little word “mal” makes the sentence even lighter: “Send me the report, will you.” It almost sounds like between colleagues. Although the content stays the same.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_partikel"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Genau. Modalpartikeln wie mal, doch, ja und eben sind kleine Signale. Sie zeigen Nähe, Ungeduld, Selbstverständlichkeit oder Höflichkeit. Aber sie passen nicht in jede Situation.",
+      "translation": "Exactly. Modal particles like mal, doch, ja and eben are small signals. They show closeness, impatience, taken-for-grantedness or politeness. But they do not fit every situation.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_partikel"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "lars",
+      "text": "Und Vorsicht bei „ja“: „Das ist ja interessant“ kann Bewunderung ausdrücken – oder Ironie. Im Umgangston hängt sehr viel vom Tonfall ab.",
+      "translation": "And be careful with “ja”: “That is indeed interesting” can express admiration – or irony. In everyday tone of voice a great deal depends on the tone of voice.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_umgangston",
+        "g_hoefl_tonfall"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Deshalb lernt man Partikeln nicht aus einer Liste, sondern aus dem Zusammenhang. Beobachten Sie, welche Partikel in einem Gespräch fällt und wie die andere Person reagiert.",
+      "translation": "That is why you do not learn particles from a list but from context. Observe which particle occurs in a conversation and how the other person reacts.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_hoefl_partikel"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "sofia",
+      "text": "Und in einer formellen E-Mail an einen Kunden würde ich „mal“ lieber weglassen. Da gilt „Könnten Sie“ als angemessene Form.",
+      "translation": "And in a formal email to a client I would rather leave out “mal”. There “Könnten Sie” counts as the appropriate form.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_hoefl_siezen",
+        "g_hoefl_konjunktiv"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Richtig. Die Abschwächung darf die Klarheit nicht verschlucken. Ein freundlicher Satz mit klarer Frist ist besser als eine höfliche Andeutung, die niemand versteht.",
+      "translation": "Right. The mitigation must not swallow up the clarity. A friendly sentence with a clear deadline is better than a polite hint that nobody understands.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_abschwaechen",
+        "g_hoefl_andeutung"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Partikeln und ihre Wirkung: mal (lockert auf, klingt vertraut) – doch (lockt zur Zustimmung) – ja (betont als bekannt) – eben/halt (klingt resigniert oder selbstverständlich) – denn (macht Fragen weicher). Achtung: Im Schriftlichen mit Fremden sparsam einsetzen.",
+      "translation": "Particles and their effect: mal (lightens, sounds familiar) – doch (invites agreement) – ja (stresses something as known) – eben/halt (sounds resigned or self-evident) – denn (makes questions softer). Caution: use sparingly in writing with strangers.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_hoefl_partikel"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Funktion haben Modalpartikeln, und wo sollte man vorsichtig sein?",
+      "translation": "What function do modal particles have, and where should one be careful?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_hoefl_partikel"
+      ],
+      "answers": [
+        "Sie zeigen Beziehung und Nähe, verändern den Inhalt nicht; bei „ja“ kann Ironie mitschwingen, im Schriftlichen mit Fremden sparsam einsetzen"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s021"
+    },
+    {
+      "type": "echo",
+      "speaker": "sofia",
+      "text": "Der grüne Satz lässt mir die Wahl und klingt deshalb höflicher, ohne schwächer zu sein.",
+      "translation": "The green sentence leaves me the choice and therefore sounds politer without being weaker.",
+      "pause_after_ms": 2200,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_hoefl_hoeflich"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Die zweite Übung: Absagen und Kritik. Sofia muss einem Kunden mitteilen, dass der Termin nicht gehalten werden kann. Tarek soll einem Kollegen eine Anfrage abschlagen. Beide wirken unsicher.",
+      "translation": "The second exercise: refusals and criticism. Sofia has to tell a client that the deadline cannot be met. Tarek has to turn down a colleague's request. Both look uncertain.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_hoefl_absage"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "sofia",
+      "text": "Ich muss dem Kunden sagen, dass wir den Termin nicht halten können. Wie mache ich das, ohne sein Gesicht zu verlieren – und ohne dass er glaubt, es sei nicht wichtig?",
+      "translation": "I have to tell the client that we cannot meet the deadline. How do I do that without him losing face – and without him thinking it is not important?",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_gesicht",
+        "g_hoefl_gesichtsverlust"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Sie geben zuerst die Botschaft, entschuldigen sich kurz, begründen und bieten eine Lösung an: „Der Termin am Freitag wird leider knapp. Wir brauchen zwei Wochen länger. Dafür liefern wir Ihnen dann eine vollständige Fassung.“",
+      "translation": "You give the message first, apologise briefly, give a reason and offer a solution: “Friday's deadline will unfortunately be tight. We need two more weeks. In return we will then deliver a complete version.”",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_hoefl_absage",
+        "g_hoefl_vorschlag"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "tarek",
+      "text": "Für das Nein an meinen Kollegen nehme ich den Konjunktiv: „Ich würde dir ja gern helfen, aber ich habe diese Woche keine Kapazität.“ Das klingt erträglicher als ein klares Nein.",
+      "translation": "For the no to my colleague I use the subjunctive: “I would gladly help you, but I have no capacity this week.” That sounds more bearable than a clear no.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_konjunktiv",
+        "g_hoefl_absage",
+        "g_hoefl_abschwaechen"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "line",
+      "speaker": "lars",
+      "text": "Aber irgendwann muss die Absage deutlich sein. Wenn ich nur sage „Vielleicht später“, hängt der Kollege in der Luft. Ich ergänze: „Ab Montag habe ich wieder Zeit.“",
+      "translation": "But at some point the refusal must be clear. If I only say “perhaps later”, the colleague is left hanging. I add: “From Monday I have time again.”",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_absage",
+        "g_hoefl_absagen"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Sehr gut. Höflichkeit darf die Botschaft nicht verschlucken. Eine klare Absage mit weichem Ton ist besser als ein vages Versprechen. Und ein konkreter Vorschlag zeigt Wertschätzung.",
+      "translation": "Very good. Politeness must not swallow up the message. A clear refusal with a soft tone is better than a vague promise. And a concrete suggestion shows appreciation.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_absage",
+        "g_hoefl_vorschlag",
+        "g_hoefl_abschwaechen"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "sofia",
+      "text": "Und wie reagiere ich auf einen Vorwurf? Der Satz „Sie haben den Fehler gemacht“ klingt wie ein Angriff. Ich merke, dass ich sofort defensiv werde.",
+      "translation": "And how do I react to a reproach? The sentence “You made the mistake” sounds like an attack. I notice that I immediately become defensive.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_vorwurf"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Dann wechseln Sie die Perspektive. Statt „Sie haben“ sagen Sie „Da ist ein Fehler passiert“ oder „Wir haben ein Problem“. Das Passiv und die Wir-Form nehmen dem Vorwurf die Spitze, ohne ihn zu leugnen.",
+      "translation": "Then change the perspective. Instead of “You have” say “A mistake has happened” or “We have a problem”. The passive and the we-form take the edge off the reproach without denying it.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_hoefl_vorwurf",
+        "g_hoefl_vorwerfen"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "lars",
+      "text": "Im Team sage ich manchmal: „Lass uns mal schauen, woran es gelegen hat.“ Das ist eine Bitte um gemeinsame Analyse, kein Schuldspruch. Und es klingt nicht wie ein Vorwurf.",
+      "translation": "In the team I sometimes say: “Let's take a look at what caused it.” That is a request for joint analysis, not a verdict of guilt. And it does not sound like a reproach.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_vorwurf",
+        "g_hoefl_bitte"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Und wenn Sie selbst kritisieren müssen? Nennen Sie zuerst die Sache, dann die Wirkung, dann eine Bitte: „Die Folie war schwer lesbar. Könnten Sie die Schrift beim nächsten Mal größer machen?“",
+      "translation": "And when you have to criticise yourself? Name the matter first, then the effect, then a request: “The slide was hard to read. Could you make the font larger next time?”",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_hoefl_bitte",
+        "g_hoefl_konjunktiv"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "tarek",
+      "text": "Das ist die Drei-Schritt-Regel: Sache, Wirkung, Bitte. Ohne den ersten Schritt wirkt die Bitte wie ein Vorwurf. Ohne den letzten Schritt bleibt die Kritik stehen.",
+      "translation": "That is the three-step rule: matter, effect, request. Without the first step the request feels like a reproach. Without the last step the criticism just stands there.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_bitte",
+        "g_hoefl_vorwurf"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Vorwürfe entschärfen: Passiv („Da ist ein Fehler passiert“), Wir-Form („Wir haben ein Problem“), Konjunktiv II („Könnten wir …?“) und die Drei-Schritt-Regel: Sache nennen – Wirkung beschreiben – Bitte formulieren. Nicht die Schuld verschweigen, sondern den Angriff vermeiden.",
+      "translation": "Defusing reproaches: passive (“A mistake has happened”), we-form (“We have a problem”), subjunctive II (“Could we …?”) and the three-step rule: name the matter – describe the effect – formulate a request. Do not conceal guilt, but avoid the attack.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_hoefl_vorwurf",
+        "g_hoefl_konjunktiv"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie formuliert man einen Vorwurf höflicher?",
+      "translation": "How do you phrase a reproach more politely?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_hoefl_vorwurf"
+      ],
+      "answers": [
+        "Mit Passiv („Da ist ein Fehler passiert“), Wir-Form („Wir haben ein Problem“) oder der Drei-Schritt-Regel: Sache, Wirkung, Bitte"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s035"
+    },
+    {
+      "type": "echo",
+      "speaker": "trainer",
+      "text": "Da ist ein Fehler passiert. Lassen Sie uns schauen, wie wir ihn beheben.",
+      "translation": "A mistake has happened. Let us look at how we can fix it.",
+      "pause_after_ms": 2000,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_hoefl_vorwurf"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Nach der Mittagspause sitzen die vier in einem Stuhlkreis. Lars erzählt von seinem Unternehmen, in dem sich alle duzen. Sofia und Tarek berichten, wie die Anrede in ihren Ländern funktioniert. Die Trainerin moderiert das Gespräch.",
+      "translation": "After the lunch break the four sit in a circle of chairs. Lars talks about his company, where everyone addresses each other informally. Sofia and Tarek report how forms of address work in their countries. The trainer moderates the discussion.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_hoefl_anrede",
+        "g_hoefl_duzen"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "lars",
+      "text": "In vielen Start-ups duzen sich alle, auch die Geschäftsführung. Aber im Kundenkontakt bleibt das Sie oft Pflicht. Die Anrede wechselt also mit der Situation.",
+      "translation": "In many start-ups everyone addresses each other informally, including the management. But in customer contact the formal you is often obligatory. So the form of address changes with the situation.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_duzen",
+        "g_hoefl_sie",
+        "g_hoefl_anrede"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "sofia",
+      "text": "In Italien wechselt man schneller zum Du. Aber das Du ist dann auch verbindlicher. Im Deutschen wirkt das Du für Fremde manchmal zu nah, in Italien ist es schnell ein Zeichen von Sympathie.",
+      "translation": "In Italy people switch to the informal you more quickly. But the informal you is then also more binding. In German the informal you sometimes feels too close for strangers, in Italy it quickly signals sympathy.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_hoefl_du",
+        "g_hoefl_duzen"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "tarek",
+      "text": "In Ägypten ist die Anrede sehr wichtig. Man verwendet Titel, Vornamen und Namen, um Respekt zu zeigen. Wer einen Titel weglässt, kann versehentlich respektlos wirken.",
+      "translation": "In Egypt the form of address is very important. People use titles, first names and surnames to show respect. Whoever leaves out a title can accidentally seem disrespectful.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_anrede"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Die Anrede zeigt die Distanz zwischen den Sprechenden. Wer vom Sie zum Du wechselt, verändert die Beziehung. Der Wechsel sollte angeboten werden, nicht erzwungen. Der höfliche Satz lautet: „Wollen wir uns duzen?“",
+      "translation": "The form of address shows the distance between the speakers. Whoever switches from Sie to Du changes the relationship. The switch should be offered, not forced. The polite sentence is: “Shall we address each other informally?”",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_hoefl_anrede",
+        "g_hoefl_distanz",
+        "g_hoefl_duzen"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "lars",
+      "text": "Und ein Kompromiss ist oft die beste Lösung. Im Team sagen wir: „Sagen wir doch einfach du.“ Aber im Meeting mit Kunden gehen wir automatisch zurück zum Sie.",
+      "translation": "And a compromise is often the best solution. In the team we say: “Let's just say du.” But in meetings with clients we automatically go back to Sie.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_hoefl_kompromiss",
+        "g_hoefl_duzen",
+        "g_hoefl_siezen"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Manchmal entsteht daraus eine Mischform: Man duzt sich, aber bleibt beim Nachnamen. So signalisiert man Vertrautheit und Respekt zugleich. Wichtig ist, dass beide Seiten sich wohlfühlen.",
+      "translation": "Sometimes a hybrid form arises: people use du but keep the surname. In this way they signal familiarity and respect at the same time. What matters is that both sides feel comfortable.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_vertrautheit",
+        "g_hoefl_duzen"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "sofia",
+      "text": "Die Vertrautheit muss also wachsen. Wenn mir jemand sofort das Du anbietet, fühle ich mich zwar willkommen, aber manchmal noch nicht bereit.",
+      "translation": "So familiarity has to grow. When someone immediately offers the du, I do feel welcome, but sometimes I am not yet ready.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_hoefl_vertrautheit",
+        "g_hoefl_du"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "tarek",
+      "text": "Dann kann man höflich antworten: „Gern, aber geben Sie mir noch ein bisschen Zeit.“ Höflichkeit heißt nicht, sofort Ja zu sagen. Sie heißt, die Grenze des anderen zu respektieren.",
+      "translation": "Then one can answer politely: “Gladly, but give me a little more time.” Politeness does not mean saying yes immediately. It means respecting the other person's boundary.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_hoeflichkeit",
+        "g_hoefl_distanz"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Interkulturelle Etikette heißt nicht, alle Regeln perfekt zu kennen. Sie heißt, Fehler zu erklären, nachzufragen und zwischen den Erwartungen zu vermitteln. Wer fragt, wirkt nicht unsicher, sondern aufmerksam.",
+      "translation": "Intercultural etiquette does not mean knowing all the rules perfectly. It means explaining mistakes, asking questions and mediating between expectations. Asking does not make you seem unsure but attentive.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_hoefl_etikette"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Anrede im Vergleich: Sie = Distanz und Form, Du = Vertrautheit und Nähe. Der Wechsel wird angeboten („Wollen wir uns duzen?“), nicht verlangt. In Teams sind Mischformen üblich (Du + Nachname). Im Zweifel: zuerst Sie, dann fragen.",
+      "translation": "Forms of address compared: Sie = distance and formality, Du = familiarity and closeness. The switch is offered (“Shall we address each other informally?”), not demanded. In teams hybrid forms are common (du + surname). When in doubt: Sie first, then ask.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_hoefl_anrede",
+        "g_hoefl_sie",
+        "g_hoefl_du"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum ist der Wechsel vom Sie zum Du sensibel?",
+      "translation": "Why is the switch from Sie to Du sensitive?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_hoefl_duzen"
+      ],
+      "answers": [
+        "Weil die Anrede die Distanz und die Beziehung verändert; der Wechsel sollte angeboten werden, nicht erzwungen, und kann als Mischform (Du + Nachname) erfolgen"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s048"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bedeutet interkulturelle Etikette für die Trainerin?",
+      "translation": "What does intercultural etiquette mean for the trainer?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_hoefl_etikette"
+      ],
+      "answers": [
+        "Nicht alle Regeln perfekt zu kennen, sondern Fehler zu erklären, nachzufragen und zwischen Erwartungen zu vermitteln"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s049"
+    },
+    {
+      "type": "echo",
+      "speaker": "trainer",
+      "text": "Der Wechsel sollte angeboten werden, nicht erzwungen.",
+      "translation": "The switch should be offered, not forced.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_hoefl_anrede"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Zum Abschluss spielt die Gruppe eine typische Szene aus dem Arbeitsalltag. Sofia hat eine Nachricht bekommen, die sie verunsichert. Lars erklärt die Bedeutung. Die Trainerin fasst am Ende zusammen.",
+      "translation": "Finally the group plays a typical scene from working life. Sofia has received a message that unsettles her. Lars explains its meaning. The trainer summarises at the end.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_hoefl_umgangston"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "sofia",
+      "text": "Ein deutscher Kollege hat mir geschrieben: „Das müssen wir mal besprechen.“ Ich dachte sofort, es sei dringend und schlimm. Aber er hat mich erst zwei Tage später angerufen.",
+      "translation": "A German colleague wrote to me: “We have to discuss this at some point.” I immediately thought it was urgent and bad. But he only called me two days later.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_partikel"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "lars",
+      "text": "Das ist ein klassisches Missverständnis. „Mal“ schwächt die Dringlichkeit ab. Aber es kann auch heißen: Es ist wichtig, wir sollten es nicht vergessen. Der Ton macht die Musik.",
+      "translation": "That is a classic misunderstanding. “Mal” weakens the urgency. But it can also mean: it is important, we should not forget it. It's how you say it.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_partikel",
+        "g_hoefl_tonfall"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Deshalb fragen Sie einfach nach: „Meinst du, wir sollten das diese Woche klären?“ So vermeiden Sie Missverständnisse und zeigen gleichzeitig Interesse.",
+      "translation": "So simply ask: “Do you think we should clarify this this week?” That way you avoid misunderstandings and at the same time show interest.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_hoefl_bitte"
+      ],
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "tarek",
+      "text": "Und im Zweifel schreibt man lieber eine kurze, klare Bitte als eine lange Andeutung. Klarheit ist auch eine Form von Respekt. Sie verschwendet nicht die Zeit des anderen.",
+      "translation": "And when in doubt it is better to write a short, clear request than a long hint. Clarity is also a form of respect. It does not waste the other person's time.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_bitte",
+        "g_hoefl_andeutung"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Genau. Höflichkeit ist eine Brücke, kein Versteck. Sie verbindet Klarheit mit Rücksicht. Wer freundlich und deutlich spricht, wird ernst genommen – und bleibt in Erinnerung.",
+      "translation": "Exactly. Politeness is a bridge, not a hiding place. It connects clarity with consideration. Whoever speaks in a friendly and clear way is taken seriously – and is remembered.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_hoefl_hoeflichkeit"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "line",
+      "speaker": "sofia",
+      "text": "Ich nehme mit: Das Sie ist nicht kalt, das Du ist nicht immer warm. Und der Konjunktiv ist mein neuer bester Freund.",
+      "translation": "I take away: Sie is not cold, Du is not always warm. And the subjunctive is my new best friend.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_hoefl_sie",
+        "g_hoefl_du",
+        "g_hoefl_konjunktiv"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "lars",
+      "text": "Und die Modalpartikel ist der beste Freund des Konjunktivs: „Könntest du mir mal helfen?“",
+      "translation": "And the modal particle is the subjunctive's best friend: “Could you give me a hand?”",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_hoefl_partikel",
+        "g_hoefl_konjunktiv"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "tarek",
+      "text": "Ich achte ab morgen auf die Anrede und frage bei Unsicherheit einfach nach. Das ist höflicher als zu raten.",
+      "translation": "From tomorrow I will pay attention to the form of address and simply ask when unsure. That is politer than guessing.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_hoefl_anrede",
+        "g_hoefl_hoeflich"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Damit sind wir am Ende. Höflichkeit ist erlernbar, sie ist kein Charakterzug. Und der beste Test ist immer: Würde ich diesen Satz selbst gern hören?",
+      "translation": "That brings us to the end. Politeness can be learned, it is not a character trait. And the best test is always: would I like to hear this sentence myself?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_hoefl_hoeflichkeit"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Merksätze: Bitte = Konjunktiv II + „bitte“ + klare Frist. Absage = Botschaft zuerst, kurze Begründung, Alternative. Vorwurf = Passiv oder Wir-Form + Drei-Schritt-Regel. Anrede = anbieten, nicht erzwingen. Partikeln = sparsam, situationsabhängig.",
+      "translation": "Key rules: request = subjunctive II + “bitte” + clear deadline. Refusal = message first, brief reason, alternative. Reproach = passive or we-form + three-step rule. Form of address = offer, do not force. Particles = sparingly, situation-dependent.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_hoefl_bitte",
+        "g_hoefl_absage",
+        "g_hoefl_vorwurf"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was rät die Trainerin, wenn man bei einer Nachricht wie „Das müssen wir mal besprechen“ unsicher ist?",
+      "translation": "What does the trainer advise when one is unsure about a message like “We have to discuss this at some point”?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_hoefl_bitte"
+      ],
+      "answers": [
+        "Einfach nachfragen, zum Beispiel: „Meinst du, wir sollten das diese Woche klären?“"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s062"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei Werkzeuge, mit denen man eine Bitte oder Kritik abschwächt.",
+      "translation": "Name three tools with which one softens a request or criticism.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_hoefl_abschwaechen"
+      ],
+      "answers": [
+        "Konjunktiv II, Modalpartikeln wie „mal“, Passiv oder Wir-Form, eine Bitte am Ende"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s063"
+    },
+    {
+      "type": "echo",
+      "speaker": "trainer",
+      "text": "Höflichkeit ist eine Brücke, kein Versteck.",
+      "translation": "Politeness is a bridge, not a hiding place.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_hoefl_hoeflichkeit"
+      ],
+      "id": "s064"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Höflichkeit: Höflichkeit, höflich, Sie, Du, duzen, siezen, Anrede, Bitte, bitten, auffordern, Aufforderung, Absage, absagen, zusagen, Vorschlag, vorschlagen, Andeutung, andeuten, Untertreibung, Understatement, Beschwerde, sich beschweren, Vorwurf, vorwerfen, Konjunktiv II, Modalpartikel, Abschwächung, abschwächen, Tonfall, Umgangston, Gesicht, Gesichtsverlust, Direktheit, direkt, indirekt, Distanz, Vertrautheit, Etikette, Kompromiss.",
+      "translation": "Word field politeness: politeness, polite, formal you, informal you, to address informally, to address formally, form of address, request, to ask, to urge, directive, refusal, to cancel, to accept, suggestion, to suggest, hint, to hint, understatement, understatement, complaint, to complain, reproach, to reproach, subjunctive II, modal particle, mitigation, to soften, tone of voice, register, face, loss of face, directness, direct, indirect, distance, familiarity, etiquette, compromise.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_hoefl_hoeflichkeit"
+      ],
+      "id": "s065"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Der Workshop endet mit Applaus. Die drei Teilnehmenden haben gelernt, dass Höflichkeit nicht aus festen Floskeln besteht, sondern aus Aufmerksamkeit: für den Inhalt, für das Gegenüber und für den Moment. Wer diese drei im Blick behält, findet fast immer die richtige Nuance.",
+      "translation": "The workshop ends with applause. The three participants have learned that politeness does not consist of fixed phrases but of attentiveness: for the content, for the other person and for the moment. Whoever keeps these three in view almost always finds the right nuance.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_hoefl_hoeflichkeit",
+        "g_hoefl_abschwaechung"
+      ],
+      "id": "s066"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie je ein Beispiel für eine direkte und eine abgeschwächte Formulierung.",
+      "translation": "Name one example each of a direct and a softened formulation.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_hoefl_abschwaechung"
+      ],
+      "answers": [
+        "Direkt: „Schicken Sie mir den Bericht.“ – Abgeschwächt: „Könnten Sie mir den Bericht bitte schicken?“"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s067"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Könnten Sie mir bitte den Bericht bis Freitag schicken?",
+      "translation": "Repeat: Could you please send me the report by Friday?",
+      "pause_after_ms": 2000,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s068"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Der Termin wird leider knapp. Wir brauchen zwei Wochen länger.",
+      "translation": "Repeat: The deadline will unfortunately be tight. We need two more weeks.",
+      "pause_after_ms": 2000,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s069"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Da ist ein Fehler passiert. Lassen Sie uns schauen, wie wir ihn beheben.",
+      "translation": "Repeat: A mistake has happened. Let us look at how we can fix it.",
+      "pause_after_ms": 2200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s070"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Höflichkeit ist eine Brücke, kein Versteck.",
+      "translation": "Repeat: Politeness is a bridge, not a hiding place.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s071"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Politeness is more than choosing the right words.",
+      "translation": "Say: Politeness is more than choosing the right words.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Höflichkeit ist mehr als die Wahl der richtigen Wörter"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s072"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: In many start-ups everyone addresses each other informally.",
+      "translation": "Say: In many start-ups everyone addresses each other informally.",
+      "pause_after_ms": 400,
+      "answers": [
+        "In vielen Start-ups duzen sich alle"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s073"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The form of address shows the relationship between the speakers.",
+      "translation": "Say: The form of address shows the relationship between the speakers.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Anrede zeigt die Beziehung zwischen den Sprechenden"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s074"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: A suggestion shows appreciation.",
+      "translation": "Say: A suggestion shows appreciation.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Ein Vorschlag zeigt Wertschätzung"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s075"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Höflichkeit",
+      "translation": "politeness",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_hoeflichkeit"
+      ],
+      "id": "s076"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "höflich",
+      "translation": "polite",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_hoeflich"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Sie",
+      "translation": "the formal you",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_sie"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Du",
+      "translation": "the informal you",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_du"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "duzen",
+      "translation": "to address informally",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_duzen"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "siezen",
+      "translation": "to address formally",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_siezen"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Anrede",
+      "translation": "form of address",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_anrede"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Bitte",
+      "translation": "request",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_bitte"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "bitten",
+      "translation": "to ask / to request",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_bitten"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "auffordern",
+      "translation": "to request / to urge",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_auffordern"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Aufforderung",
+      "translation": "request / directive",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_aufforderung"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Absage",
+      "translation": "refusal / cancellation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_absage"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "absagen",
+      "translation": "to cancel / to turn down",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_absagen"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "zusagen",
+      "translation": "to accept / to confirm",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_zusagen"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Vorschlag",
+      "translation": "suggestion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_vorschlag"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "vorschlagen",
+      "translation": "to suggest",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_vorschlagen"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Andeutung",
+      "translation": "hint",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_andeutung"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "andeuten",
+      "translation": "to hint",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_andeuten"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Untertreibung",
+      "translation": "understatement",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_untertreibung"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Understatement",
+      "translation": "understatement",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_understatement"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Beschwerde",
+      "translation": "complaint",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_beschwerde"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "sich beschweren",
+      "translation": "to complain",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_beschweren"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Vorwurf",
+      "translation": "reproach",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_vorwurf"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "vorwerfen",
+      "translation": "to reproach",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_vorwerfen"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Konjunktiv II",
+      "translation": "subjunctive II",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_konjunktiv"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Modalpartikel",
+      "translation": "modal particle",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_partikel"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Abschwächung",
+      "translation": "mitigation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_abschwaechung"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "abschwächen",
+      "translation": "to soften / to mitigate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_abschwaechen"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Tonfall",
+      "translation": "tone of voice",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_tonfall"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Umgangston",
+      "translation": "tone / register",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_umgangston"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Gesicht",
+      "translation": "face (in the sense of reputation)",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_gesicht"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Gesichtsverlust",
+      "translation": "loss of face",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_gesichtsverlust"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Direktheit",
+      "translation": "directness",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_direktheit"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "direkt",
+      "translation": "direct",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_direkt"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "indirekt",
+      "translation": "indirect",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_indirekt"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Distanz",
+      "translation": "distance",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_distanz"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Vertrautheit",
+      "translation": "familiarity",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_vertrautheit"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Etikette",
+      "translation": "etiquette",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_etikette"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Kompromiss",
+      "translation": "compromise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_kompromiss"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "vermitteln",
+      "translation": "to mediate / to convey",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_hoefl_vermitteln"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie Bitten, Absagen und Kritik abschwächen, Konjunktiv II und Modalpartikeln einsetzen und die Anrede passend wählen.",
+      "translation": "Well done. Now you can soften requests, refusals and criticism, use subjunctive II and modal particles and choose the right form of address.",
+      "pause_after_ms": 900,
+      "id": "s116"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Bitten mit Konjunktiv II und Modalpartikeln abzuschwächen, Absagen klar und freundlich zu formulieren, Vorwürfe mit Passiv, Wir-Form und der Drei-Schritt-Regel zu entschärfen und den Wechsel zwischen Sie und Du sowie kulturelle Unterschiede zu erklären. Bis zum nächsten Mal!",
+      "translation": "Today we learned: to soften requests with subjunctive II and modal particles, to formulate refusals clearly and kindly, to defuse reproaches with passive, we-form and the three-step rule and to explain the switch between Sie and Du and cultural differences. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s117"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_hoefl_hoeflichkeit",
+      "de": "die Höflichkeit",
+      "en": "politeness",
+      "pos": "noun",
+      "example_de": "Höflichkeit ist mehr als die Wahl der richtigen Wörter.",
+      "example_en": "Politeness is more than choosing the right words."
+    },
+    {
+      "id": "g_hoefl_hoeflich",
+      "de": "höflich",
+      "en": "polite",
+      "pos": "adjective",
+      "example_de": "Er antwortete höflich, aber bestimmt.",
+      "example_en": "He answered politely but firmly."
+    },
+    {
+      "id": "g_hoefl_sie",
+      "de": "das Sie",
+      "en": "the formal you",
+      "pos": "noun",
+      "example_de": "Im Kundenkontakt bleibt das Sie oft Pflicht.",
+      "example_en": "In customer contact the formal you is often obligatory."
+    },
+    {
+      "id": "g_hoefl_du",
+      "de": "das Du",
+      "en": "the informal you",
+      "pos": "noun",
+      "example_de": "Das Du ist dann auch verbindlicher als das Sie.",
+      "example_en": "The informal you is then also more binding than the formal you."
+    },
+    {
+      "id": "g_hoefl_duzen",
+      "de": "duzen",
+      "en": "to address informally",
+      "pos": "verb",
+      "example_de": "In vielen Start-ups duzen sich alle.",
+      "example_en": "In many start-ups everyone addresses each other informally."
+    },
+    {
+      "id": "g_hoefl_siezen",
+      "de": "siezen",
+      "en": "to address formally",
+      "pos": "verb",
+      "example_de": "Neue Kunden werden zunächst gesiezt.",
+      "example_en": "New customers are initially addressed formally."
+    },
+    {
+      "id": "g_hoefl_anrede",
+      "de": "die Anrede",
+      "en": "form of address",
+      "pos": "noun",
+      "example_de": "Die Anrede zeigt die Beziehung zwischen den Sprechenden.",
+      "example_en": "The form of address shows the relationship between the speakers."
+    },
+    {
+      "id": "g_hoefl_bitte",
+      "de": "die Bitte",
+      "en": "request",
+      "pos": "noun",
+      "example_de": "Eine Bitte klingt weicher als ein Befehl.",
+      "example_en": "A request sounds softer than a command."
+    },
+    {
+      "id": "g_hoefl_bitten",
+      "de": "bitten",
+      "en": "to ask / to request",
+      "pos": "verb",
+      "example_de": "Ich möchte Sie bitten, den Bericht bis Freitag zu schicken.",
+      "example_en": "I would like to ask you to send the report by Friday."
+    },
+    {
+      "id": "g_hoefl_auffordern",
+      "de": "auffordern",
+      "en": "to request / to urge",
+      "pos": "verb",
+      "example_de": "Der Chef forderte die Mitarbeiter auf, pünktlich zu erscheinen.",
+      "example_en": "The boss urged the employees to arrive on time."
+    },
+    {
+      "id": "g_hoefl_aufforderung",
+      "de": "die Aufforderung",
+      "en": "request / directive",
+      "pos": "noun",
+      "example_de": "Die Aufforderung war freundlich formuliert.",
+      "example_en": "The request was phrased in a friendly way."
+    },
+    {
+      "id": "g_hoefl_absage",
+      "de": "die Absage",
+      "en": "refusal / cancellation",
+      "pos": "noun",
+      "example_de": "Eine klare Absage mit weichem Ton ist besser als ein vages Versprechen.",
+      "example_en": "A clear refusal with a soft tone is better than a vague promise."
+    },
+    {
+      "id": "g_hoefl_absagen",
+      "de": "absagen",
+      "en": "to cancel / to turn down",
+      "pos": "verb",
+      "example_de": "Wir mussten den Termin leider absagen.",
+      "example_en": "Unfortunately we had to cancel the appointment."
+    },
+    {
+      "id": "g_hoefl_zusagen",
+      "de": "zusagen",
+      "en": "to accept / to confirm",
+      "pos": "verb",
+      "example_de": "Der Kunde sagte den Termin kurzfristig zu.",
+      "example_en": "The client confirmed the appointment at short notice."
+    },
+    {
+      "id": "g_hoefl_vorschlag",
+      "de": "der Vorschlag",
+      "en": "suggestion",
+      "pos": "noun",
+      "example_de": "Ihr Vorschlag ist ein guter Kompromiss.",
+      "example_en": "Your suggestion is a good compromise."
+    },
+    {
+      "id": "g_hoefl_vorschlagen",
+      "de": "vorschlagen",
+      "en": "to suggest",
+      "pos": "verb",
+      "example_de": "Ich würde vorschlagen, zwei Wochen länger zu rechnen.",
+      "example_en": "I would suggest allowing two more weeks."
+    },
+    {
+      "id": "g_hoefl_andeutung",
+      "de": "die Andeutung",
+      "en": "hint",
+      "pos": "noun",
+      "example_de": "Im Zweifel schreibt man lieber eine klare Bitte als eine lange Andeutung.",
+      "example_en": "When in doubt it is better to write a clear request than a long hint."
+    },
+    {
+      "id": "g_hoefl_andeuten",
+      "de": "andeuten",
+      "en": "to hint",
+      "pos": "verb",
+      "example_de": "Er deutete an, dass er mit dem Plan nicht zufrieden war.",
+      "example_en": "He hinted that he was not satisfied with the plan."
+    },
+    {
+      "id": "g_hoefl_untertreibung",
+      "de": "die Untertreibung",
+      "en": "understatement",
+      "pos": "noun",
+      "example_de": "Das ist eine typisch britische Untertreibung.",
+      "example_en": "That is a typically British understatement."
+    },
+    {
+      "id": "g_hoefl_understatement",
+      "de": "das Understatement",
+      "en": "understatement",
+      "pos": "noun",
+      "example_de": "Höfliche Kritik kommt oft als Understatement daher.",
+      "example_en": "Polite criticism often comes across as understatement."
+    },
+    {
+      "id": "g_hoefl_beschwerde",
+      "de": "die Beschwerde",
+      "en": "complaint",
+      "pos": "noun",
+      "example_de": "Die Beschwerde des Kunden wurde sofort bearbeitet.",
+      "example_en": "The customer's complaint was dealt with immediately."
+    },
+    {
+      "id": "g_hoefl_beschweren",
+      "de": "sich beschweren",
+      "en": "to complain",
+      "pos": "verb",
+      "example_de": "Sie beschwerte sich über den späten Liefertermin.",
+      "example_en": "She complained about the late delivery date."
+    },
+    {
+      "id": "g_hoefl_vorwurf",
+      "de": "der Vorwurf",
+      "en": "reproach",
+      "pos": "noun",
+      "example_de": "Ein Vorwurf in der Wir-Form wirkt weniger angreifend.",
+      "example_en": "A reproach in the we-form feels less attacking."
+    },
+    {
+      "id": "g_hoefl_vorwerfen",
+      "de": "vorwerfen",
+      "en": "to reproach",
+      "pos": "verb",
+      "example_de": "Bitte werfen Sie mir nicht vor, dass ich zu spät informiert habe.",
+      "example_en": "Please do not reproach me for informing you too late."
+    },
+    {
+      "id": "g_hoefl_konjunktiv",
+      "de": "der Konjunktiv II",
+      "en": "subjunctive II",
+      "pos": "noun",
+      "example_de": "Mit dem Konjunktiv II wird eine Bitte zur Möglichkeit abgeschwächt.",
+      "example_en": "With subjunctive II a request is softened into a possibility."
+    },
+    {
+      "id": "g_hoefl_partikel",
+      "de": "die Modalpartikel",
+      "en": "modal particle",
+      "pos": "noun",
+      "example_de": "Die Partikel „mal“ macht den Satz leichter und weniger streng.",
+      "example_en": "The particle “mal” makes the sentence lighter and less strict."
+    },
+    {
+      "id": "g_hoefl_abschwaechung",
+      "de": "die Abschwächung",
+      "en": "mitigation",
+      "pos": "noun",
+      "example_de": "Eine Abschwächung nimmt der Botschaft die Schärfe, nicht die Klarheit.",
+      "example_en": "Mitigation takes the sharpness from the message, not the clarity."
+    },
+    {
+      "id": "g_hoefl_abschwaechen",
+      "de": "abschwächen",
+      "en": "to soften / to mitigate",
+      "pos": "verb",
+      "example_de": "Sie schwächte ihre Kritik mit einem Lächeln ab.",
+      "example_en": "She softened her criticism with a smile."
+    },
+    {
+      "id": "g_hoefl_tonfall",
+      "de": "der Tonfall",
+      "en": "tone of voice",
+      "pos": "noun",
+      "example_de": "Derselbe Satz kann je nach Tonfall freundlich oder scharf klingen.",
+      "example_en": "The same sentence can sound friendly or sharp depending on the tone of voice."
+    },
+    {
+      "id": "g_hoefl_umgangston",
+      "de": "der Umgangston",
+      "en": "tone / register",
+      "pos": "noun",
+      "example_de": "Im Team herrscht ein lockerer Umgangston.",
+      "example_en": "There is a relaxed tone in the team."
+    },
+    {
+      "id": "g_hoefl_gesicht",
+      "de": "das Gesicht",
+      "en": "face (in the sense of reputation)",
+      "pos": "noun",
+      "example_de": "Höflichkeit balanciert Klarheit und Gesichtswahrung.",
+      "example_en": "Politeness balances clarity and saving face."
+    },
+    {
+      "id": "g_hoefl_gesichtsverlust",
+      "de": "der Gesichtsverlust",
+      "en": "loss of face",
+      "pos": "noun",
+      "example_de": "Die Absage wurde so formuliert, dass kein Gesichtsverlust entstand.",
+      "example_en": "The refusal was phrased so that no loss of face arose."
+    },
+    {
+      "id": "g_hoefl_direktheit",
+      "de": "die Direktheit",
+      "en": "directness",
+      "pos": "noun",
+      "example_de": "Deutsche Direktheit wird im Ausland oft als Unhöflichkeit gelesen.",
+      "example_en": "German directness is often read abroad as rudeness."
+    },
+    {
+      "id": "g_hoefl_direkt",
+      "de": "direkt",
+      "en": "direct",
+      "pos": "adjective",
+      "example_de": "In meiner Sprache sagt man Nein sehr direkt.",
+      "example_en": "In my language one says no very directly."
+    },
+    {
+      "id": "g_hoefl_indirekt",
+      "de": "indirekt",
+      "en": "indirect",
+      "pos": "adjective",
+      "example_de": "Eine indirekte Formulierung kann missverstanden werden.",
+      "example_en": "An indirect formulation can be misunderstood."
+    },
+    {
+      "id": "g_hoefl_distanz",
+      "de": "die Distanz",
+      "en": "distance",
+      "pos": "noun",
+      "example_de": "Die Anrede zeigt die Distanz zwischen den Sprechenden.",
+      "example_en": "The form of address shows the distance between the speakers."
+    },
+    {
+      "id": "g_hoefl_vertrautheit",
+      "de": "die Vertrautheit",
+      "en": "familiarity",
+      "pos": "noun",
+      "example_de": "Das Du setzt gegenseitige Vertrautheit voraus.",
+      "example_en": "The informal you presumes mutual familiarity."
+    },
+    {
+      "id": "g_hoefl_etikette",
+      "de": "die Etikette",
+      "en": "etiquette",
+      "pos": "noun",
+      "example_de": "Interkulturelle Etikette heißt nicht, alle Regeln zu kennen.",
+      "example_en": "Intercultural etiquette does not mean knowing all the rules."
+    },
+    {
+      "id": "g_hoefl_kompromiss",
+      "de": "der Kompromiss",
+      "en": "compromise",
+      "pos": "noun",
+      "example_de": "Ein Kompromiss ist oft die beste Lösung.",
+      "example_en": "A compromise is often the best solution."
+    },
+    {
+      "id": "g_hoefl_vermitteln",
+      "de": "vermitteln",
+      "en": "to mediate / to convey",
+      "pos": "verb",
+      "example_de": "Wer fragt, kann zwischen den Erwartungen vermitteln.",
+      "example_en": "Whoever asks can mediate between expectations."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1320,
+    "version": 1
+  }
+}

@@ -1,0 +1,531 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A2-11",
+  "level": "A2",
+  "title": {
+    "de": "Am Telefon und online",
+    "en": "On the phone and online"
+  },
+  "minutes": 14,
+  "scene": {
+    "setting_de": "Anna telefoniert mit dem Kundenservice einer Airline und schreibt eine E-Mail, um eine Buchung zu ändern.",
+    "setting_en": "Anna calls an airline's customer service and writes an email to change a booking.",
+    "register": "formal",
+    "can_do_de": "Ich kann am Telefon höflich nach Informationen fragen, Änderungen bitten und kurze E-Mails schreiben.",
+    "can_do_en": "I can politely ask for information on the phone, request changes, and write short emails.",
+    "situation_tags": [
+      "phone",
+      "email",
+      "booking",
+      "customer-service"
+    ],
+    "grammar_focus": [
+      "telefon-sprechweise",
+      "höfliche-fragen",
+      "email-struktur",
+      "modalverben"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "agent",
+      "voice": "de_older_f",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna ruft die Airline an. Sie möchte ihren Flug ändern.",
+      "pause_after_ms": 800,
+      "translation": "Anna calls the airline. She wants to change her flight."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Guten Tag, Kundenservice der Lufthansa. Wie kann ich helfen?",
+      "pause_after_ms": 700,
+      "translation": "Good day, Lufthansa customer service. How can I help?"
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Guten Tag. Ich hätte gern meinen Flug vom 15. Juli geändert.",
+      "pause_after_ms": 900,
+      "translation": "Good day. I would like to change my flight on July 15th."
+    },
+    {
+      "id": "s004",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich hätte gern meinen Flug geändert.",
+      "pause_after_ms": 1200,
+      "translation": "I would like to change my flight.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s005",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Sicher. Können Sie mir Ihre Buchungsnummer nennen?",
+      "pause_after_ms": 700,
+      "translation": "Of course. Can you give me your booking number?"
+    },
+    {
+      "id": "s006",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, das ist AB1234CD.",
+      "pause_after_ms": 600,
+      "translation": "Yes, it's AB1234CD."
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Moment, ich suche Ihre Buchung.",
+      "pause_after_ms": 600,
+      "translation": "One moment, I'm looking up your booking."
+    },
+    {
+      "id": "s008",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Ich habe Ihre Buchung. Der Flug ist um 9:45 Uhr nach Frankfurt.",
+      "pause_after_ms": 900,
+      "translation": "I have your booking. The flight is at 9:45 to Frankfurt."
+    },
+    {
+      "id": "s009",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Genau. Kann ich auf einen späteren Termin wechseln?",
+      "pause_after_ms": 800,
+      "translation": "Exactly. Can I switch to a later time?"
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Ja, es gibt einen Flug um 14:20 Uhr.",
+      "pause_after_ms": 700,
+      "translation": "Yes, there is a flight at 14:20."
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das passt. Ist der Preis gleich?",
+      "pause_after_ms": 600,
+      "translation": "That works. Is the price the same?"
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Ja, der Preis bleibt 240 Euro.",
+      "pause_after_ms": 700,
+      "translation": "Yes, the price stays at 240 euros."
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Muss ich einen Aufpreis zahlen?",
+      "pause_after_ms": 600,
+      "translation": "Do I have to pay a surcharge?"
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Nein, für dieses Datum fällt kein Aufpreis an.",
+      "pause_after_ms": 800,
+      "translation": "No, for this date there is no surcharge."
+    },
+    {
+      "id": "s015",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Fallt ein Aufpreis an?",
+      "pause_after_ms": 400,
+      "translation": "Is there a surcharge?",
+      "answers": [
+        "nein",
+        "Kein Aufpreis"
+      ],
+      "answer_pause_ms": 2000
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Können Sie den Termin jetzt ändern?",
+      "pause_after_ms": 600,
+      "translation": "Can you change the appointment now?"
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Ja, ich ändere Ihren Flug auf den 15. Juli, 14:20 Uhr.",
+      "pause_after_ms": 900,
+      "translation": "Yes, I'm changing your flight to July 15, 14:20."
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Perfekt. Erhalte ich eine Bestätigung per E-Mail?",
+      "pause_after_ms": 700,
+      "translation": "Perfect. Will I get a confirmation by email?"
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Ja, die Bestätigung kommt in 10 Minuten per E-Mail.",
+      "pause_after_ms": 800,
+      "translation": "Yes, the confirmation will come by email in 10 minutes."
+    },
+    {
+      "id": "s020",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke. Wie sage ich am besten, wenn ich später komme?",
+      "pause_after_ms": 800,
+      "translation": "Thanks. How do I best say if I arrive later?"
+    },
+    {
+      "id": "s021",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Sie können am selben Morgen anrufen oder online stornieren.",
+      "pause_after_ms": 800,
+      "translation": "You can call the same morning or cancel online."
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann ich meinen Koffer online vorbestellen?",
+      "pause_after_ms": 600,
+      "translation": "Can I pre-order my suitcase online?"
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Ja, Sie können zusätzliches Gepäck online buchen.",
+      "pause_after_ms": 700,
+      "translation": "Yes, you can book extra luggage online."
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was kostet ein größerer Koffer?",
+      "pause_after_ms": 600,
+      "translation": "How much does a larger suitcase cost?"
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Ein größerer Koffer kostet 25 Euro extra.",
+      "pause_after_ms": 700,
+      "translation": "A larger suitcase costs 25 euros extra."
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gut. Ich schreibe eine E-Mail an den Kundenservice, um meinen Koffer zu buchen.",
+      "pause_after_ms": 900,
+      "translation": "Good. I'll write an email to customer service to book my suitcase."
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Liebes Team, ich möchte meinen Koffer auf 25 kg erweitern.",
+      "pause_after_ms": 900,
+      "translation": "Dear team, I would like to extend my suitcase to 25 kg."
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Meine Buchungsnummer ist AB1234CD.",
+      "pause_after_ms": 700,
+      "translation": "My booking number is AB1234CD."
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Mit freundlichen Grüßen, Anna Nowak.",
+      "pause_after_ms": 700,
+      "translation": "With kind regards, Anna Nowak."
+    },
+    {
+      "id": "s030",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Mit freundlichen Grüßen, Anna Nowak.",
+      "pause_after_ms": 1200,
+      "translation": "With kind regards, Anna Nowak.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s031",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "E-Mail-Struktur: Betreff, Anrede (Sehr geehrte.../Liebes Team), Inhalt, Grußformel (Mit freundlichen Grüßen), Name.",
+      "pause_after_ms": 800,
+      "translation": "Email structure: subject, greeting, content, closing, name.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s032",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Danke für Ihren Anruf. Kann ich noch etwas für Sie tun?",
+      "pause_after_ms": 700,
+      "translation": "Thank you for your call. Can I do anything else for you?"
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nein, vielen Dank. Einen schönen Tag!",
+      "pause_after_ms": 600,
+      "translation": "No, thank you very much. Have a nice day!"
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "agent",
+      "text": "Gern geschehen. Auf Wiederhören!",
+      "pause_after_ms": 500,
+      "translation": "You're welcome. Goodbye!"
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Auf Wiederhören!",
+      "pause_after_ms": 400,
+      "translation": "Goodbye!"
+    },
+    {
+      "id": "s036",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was sagt man am Schluss am Telefon?",
+      "pause_after_ms": 400,
+      "translation": "What do you say at the end on the phone?",
+      "answers": [
+        "Auf Wiederhören"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s037",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich hätte gern meinen Flug geändert.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I would like to change my flight.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s038",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Können Sie mir Ihre Buchungsnummer nennen?",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: Can you give me your booking number?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s039",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Mit freundlichen Grüßen, Anna Nowak.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: With kind regards, Anna Nowak.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s040",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie höflich: I would like to change my flight.",
+      "pause_after_ms": 400,
+      "translation": "Say politely: I would like to change my flight.",
+      "answers": [
+        "Ich hätte gern meinen Flug geändert"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s041",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie am Telefon fragen und kurze E-Mails schreiben.",
+      "pause_after_ms": 800,
+      "translation": "Well done. Now you can ask on the phone and write short emails."
+    },
+    {
+      "id": "s042",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: am Telefon buchen, Änderungen bitten und höfliche E-Mails formulieren. Bis zum nächsten Mal!",
+      "pause_after_ms": 900,
+      "translation": "Today we learned: booking on the phone, requesting changes, and formulating polite emails. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_airline",
+      "de": "die Airline",
+      "en": "airline",
+      "pos": "noun",
+      "example_de": "die Airline anrufen",
+      "example_en": "call the airline"
+    },
+    {
+      "id": "g_flug",
+      "de": "der Flug",
+      "en": "flight",
+      "pos": "noun",
+      "example_de": "meinen Flug geändert",
+      "example_en": "change my flight"
+    },
+    {
+      "id": "g_buchungsnummer",
+      "de": "die Buchungsnummer",
+      "en": "booking number",
+      "pos": "noun",
+      "example_de": "Ihre Buchungsnummer",
+      "example_en": "your booking number"
+    },
+    {
+      "id": "g_termin",
+      "de": "der Termin",
+      "en": "appointment/time",
+      "pos": "noun",
+      "example_de": "auf einen späteren Termin wechseln",
+      "example_en": "switch to a later time"
+    },
+    {
+      "id": "g_aufpreis",
+      "de": "der Aufpreis",
+      "en": "surcharge",
+      "pos": "noun",
+      "example_de": "einen Aufpreis zahlen",
+      "example_en": "pay a surcharge"
+    },
+    {
+      "id": "g_bestaetigung",
+      "de": "die Bestätigung",
+      "en": "confirmation",
+      "pos": "noun",
+      "example_de": "eine Bestätigung per E-Mail",
+      "example_en": "a confirmation by email"
+    },
+    {
+      "id": "g_stornieren",
+      "de": "stornieren",
+      "en": "to cancel",
+      "pos": "verb",
+      "example_de": "online stornieren",
+      "example_en": "cancel online"
+    },
+    {
+      "id": "g_gepaeck",
+      "de": "das Gepäck",
+      "en": "luggage",
+      "pos": "noun",
+      "example_de": "zusätzliches Gepäck buchen",
+      "example_en": "book extra luggage"
+    },
+    {
+      "id": "g_koffer",
+      "de": "der Koffer",
+      "en": "suitcase",
+      "pos": "noun",
+      "example_de": "einen Koffer vorbestellen",
+      "example_en": "pre-order a suitcase"
+    },
+    {
+      "id": "g_e_mail",
+      "de": "die E-Mail",
+      "en": "email",
+      "pos": "noun",
+      "example_de": "eine E-Mail schreiben",
+      "example_en": "write an email"
+    },
+    {
+      "id": "g_betreff",
+      "de": "der Betreff",
+      "en": "subject (line)",
+      "pos": "noun",
+      "example_de": "E-Mail-Betreff",
+      "example_en": "email subject"
+    },
+    {
+      "id": "g_gruesformel",
+      "de": "die Grußformel",
+      "en": "closing salutation",
+      "pos": "noun",
+      "example_de": "Mit freundlichen Grüßen",
+      "example_en": "With kind regards"
+    },
+    {
+      "id": "g_kundsendienst",
+      "de": "der Kundenservice",
+      "en": "customer service",
+      "pos": "noun",
+      "example_de": "den Kundenservice anrufen",
+      "example_en": "call customer service"
+    },
+    {
+      "id": "g_waehrung",
+      "de": "die Währung",
+      "en": "currency",
+      "pos": "noun",
+      "example_de": "der Preis bleibt gleich",
+      "example_en": "the price stays the same"
+    },
+    {
+      "id": "g_aenderung",
+      "de": "die Änderung",
+      "en": "change",
+      "pos": "noun",
+      "example_de": "eine Buchung ändern",
+      "example_en": "change a booking"
+    }
+  ]
+}

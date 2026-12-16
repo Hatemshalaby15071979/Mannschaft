@@ -1,0 +1,1858 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B2-10",
+  "level": "B2",
+  "title": {
+    "de": "Mediation und Kompromiss",
+    "en": "Mediation and compromise"
+  },
+  "minutes": 20,
+  "scene": {
+    "setting_de": "Im Innenhof eines Mehrfamilienhauses streiten sich Herr Braun und Frau Yildiz über Fahrräder und Lärm. Anna, die im Haus wohnt, ist ausgebildete Mediatorin und bietet ein Vermittlungsgespräch an. Am Ende steht ein schriftlicher Kompromiss.",
+    "setting_en": "In the courtyard of an apartment building, Mr Braun and Ms Yildiz are arguing about bicycles and noise. Anna, who lives in the building, is a trained mediator and offers a mediation meeting. At the end there is a written compromise.",
+    "register": "formal-professional",
+    "can_do_de": "Ich kann einen Konflikt neutral moderieren, Standpunkte zusammenfassen, Ich-Botschaften nutzen, Kompromisse aushandeln und Vereinbarungen protokollieren.",
+    "can_do_en": "I can moderate a conflict neutrally, summarise points of view, use I-messages, negotiate compromises and record agreements in minutes.",
+    "situation_tags": [
+      "mediation",
+      "conflict-resolution",
+      "neighbourhood",
+      "negotiation"
+    ],
+    "grammar_focus": [
+      "konjunktiv-zwei",
+      "passiv",
+      "konnektoren",
+      "hoefliche-fragen"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "braun",
+      "voice": "de_older_m",
+      "lang": "de"
+    },
+    {
+      "role": "yildiz",
+      "voice": "de_older_f",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Es ist Samstagmorgen im Innenhof eines Mehrfamilienhauses. Herr Braun und Frau Yildiz streiten sich lautstark über Fahrräder und Lärm. Anna kommt dazu und schlägt ein Vermittlungsgespräch vor.",
+      "translation": "It is Saturday morning in the courtyard of an apartment building. Mr Braun and Ms Yildiz are arguing loudly about bicycles and noise. Anna comes along and suggests a mediation meeting.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_auseinandersetzung",
+        "g_mediation"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Guten Morgen, Sie beide. Ich höre, dass es Streit gibt. Darf ich fragen, worum es geht?",
+      "translation": "Good morning, both of you. I hear there is a dispute. May I ask what it is about?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_konflikt"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Diese Fahrräder blockieren seit Wochen unseren Weg! Man kommt mit dem Kinderwagen nicht mehr durch.",
+      "translation": "These bicycles have been blocking our path for weeks! You can't get through with a pram anymore.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_forderung"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "yildiz",
+      "text": "Und Ihr Hund bellt jeden Morgen um sechs Uhr! Ich kann nicht mehr schlafen.",
+      "translation": "And your dog barks every morning at six! I can't sleep anymore.",
+      "pause_after_ms": 900,
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich verstehe, dass Sie beide verärgert sind. Ich bin ausgebildete Mediatorin. Wären Sie bereit, ein Vermittlungsgespräch zu führen?",
+      "translation": "I understand that you are both annoyed. I am a trained mediator. Would you be willing to have a mediation meeting?",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_vermittler",
+        "g_mediation"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Von mir aus. Aber ich will nicht, dass mir etwas vorgeschrieben wird.",
+      "translation": "Fine by me. But I don't want anything imposed on me.",
+      "pause_after_ms": 800,
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "yildiz",
+      "text": "Ich bin auch dabei, wenn es fair zugeht.",
+      "translation": "I'm in too, as long as it is fair.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_fair"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gut. Dann setzen wir uns heute Nachmittag in den Gemeinschaftsraum. Ich bleibe neutral und unparteiisch.",
+      "translation": "Good. Then let's sit down in the community room this afternoon. I will remain neutral and impartial.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_neutral",
+        "g_unparteiisch"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Regeln der Mediation: neutral bleiben, alle anhören, Standpunkte zusammenfassen, nicht bewerten, gemeinsam nach Lösungen suchen.",
+      "translation": "Rules of mediation: remain neutral, listen to everyone, summarise points of view, do not judge, look for solutions together.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s009"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist Annas Rolle im Gespräch?",
+      "translation": "What is Anna's role in the meeting?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_vermittler",
+        "g_neutral"
+      ],
+      "answers": [
+        "sie ist Mediatorin und bleibt neutral und unparteiisch"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s010"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich bleibe neutral und unparteiisch.",
+      "translation": "I remain neutral and impartial.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s011"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Am Nachmittag sitzen alle im Gemeinschaftsraum. Anna eröffnet das Gespräch und erklärt die Abläufe.",
+      "translation": "In the afternoon everyone sits in the community room. Anna opens the meeting and explains the process.",
+      "pause_after_ms": 800,
+      "id": "s012"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Zuerst darf jeder seinen Standpunkt schildern. Bitte sprechen Sie ruhig und respektvoll. Wer möchte beginnen?",
+      "translation": "First each person may describe their point of view. Please speak calmly and respectfully. Who would like to start?",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_standpunkt",
+        "g_ruhig",
+        "g_respektvoll"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Also: Die Fahrräder von Frau Yildiz und ihren Gästen stehen im Flur und im Hof. Der Weg ist eng. Meine Frau und ich haben zwei kleine Kinder.",
+      "translation": "So: Ms Yildiz's bicycles and those of her guests are in the hallway and courtyard. The path is narrow. My wife and I have two small children.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_standpunkt"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Außerdem ist es abends manchmal laut, wenn Besuch kommt. Ich möchte einfach meine Ruhe haben.",
+      "translation": "Besides, it is sometimes loud in the evening when visitors come. I simply want my peace and quiet.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_beduerfnis"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke, Herr Braun. Frau Yildiz, wie erleben Sie die Situation?",
+      "translation": "Thank you, Mr Braun. Ms Yildiz, how do you experience the situation?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_perspektive"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "yildiz",
+      "text": "Ich sehe es anders. Der Hof ist groß, aber die Fahrradständer sind kaputt. Deshalb stehen die Räder überall.",
+      "translation": "I see it differently. The courtyard is large, but the bike racks are broken. That's why the bikes are everywhere.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_perspektive"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "yildiz",
+      "text": "Und der Hund bellt nur, weil er morgens allein im Hof ist. Ich habe nichts gegen Ihre Kinder.",
+      "translation": "And the dog only barks because he is alone in the courtyard in the morning. I have nothing against your children.",
+      "pause_after_ms": 900,
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich fasse zusammen: Herr Braun braucht einen freien Weg und Ruhe. Frau Yildiz braucht funktionierende Fahrradständer und tolerante Nachbarn.",
+      "translation": "I summarise: Mr Braun needs a clear path and quiet. Ms Yildiz needs working bike racks and tolerant neighbours.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_beduerfnis"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welches Bedürfnis hat Herr Braun?",
+      "translation": "What need does Mr Braun have?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_beduerfnis"
+      ],
+      "answers": [
+        "einen freien Weg und Ruhe"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das war die fünfte Nachbarschafts-Auseinandersetzung in diesem Jahr. Ist das richtig?",
+      "translation": "That was the fifth neighbourhood dispute this year. Is that correct?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_auseinandersetzung"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "yildiz",
+      "text": "Ja, und es wird immer lauter. Ich möchte keinen Streit mehr.",
+      "translation": "Yes, and it keeps getting louder. I don't want any more arguing.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_konflikt"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Ich auch nicht. Aber ich muss auch sagen, was mich stört.",
+      "translation": "Me neither. But I also have to say what bothers me.",
+      "pause_after_ms": 800,
+      "id": "s023"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Ich-Botschaft statt Vorwurf: „Ich fühle mich gestört, wenn …“ statt „Sie sind schuld.“ Beschreiben statt bewerten.",
+      "translation": "I-message instead of accusation: “I feel disturbed when…” instead of “You are to blame.” Describe instead of judging.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sehr gut. Versuchen Sie einmal eine Ich-Botschaft: „Ich brauche …, wenn …“. Herr Braun?",
+      "translation": "Very good. Try an I-message: “I need… when…”. Mr Braun?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ich_botschaft"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Ich brauche einen freien Weg, wenn ich mit dem Kinderwagen rausgehe, weil es morgens eng ist.",
+      "translation": "I need a clear path when I go out with the pram because it is narrow in the morning.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ich_botschaft"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "line",
+      "speaker": "yildiz",
+      "text": "Ich brauche Platz für meine Räder, wenn Besuch da ist, weil der Keller zu eng ist.",
+      "translation": "I need space for my bikes when visitors are there because the cellar is too tight.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ich_botschaft"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das hilft sehr. Nun zum aktiven Zuhören: Frau Yildiz, können Sie Herrn Brauns Wunsch wiedergeben?",
+      "translation": "That helps a lot. Now on active listening: Ms Yildiz, can you repeat Mr Braun's wish?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_aktives_zuhoeren"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "yildiz",
+      "text": "Er möchte einen freien Weg für den Kinderwagen und abends weniger Lärm.",
+      "translation": "He would like a clear path for the pram and less noise in the evening.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_aktives_zuhoeren",
+        "g_verstaendnis"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Richtig. Und Herr Braun, was ist Frau Yildiz' Anliegen?",
+      "translation": "Correct. And Mr Braun, what is Ms Yildiz's concern?",
+      "pause_after_ms": 800,
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Sie braucht funktionierende Fahrradständer und mehr Rücksicht von mir.",
+      "translation": "She needs working bike racks and more consideration from me.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verstaendnis"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist der Unterschied zwischen Vorwurf und Ich-Botschaft?",
+      "translation": "What is the difference between an accusation and an I-message?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ich_botschaft"
+      ],
+      "answers": [
+        "Die Ich-Botschaft beschreibt eigene Gefühle und Bedürfnisse, der Vorwurf greift die andere Person an"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s032"
+    },
+    {
+      "type": "echo",
+      "speaker": "yildiz",
+      "text": "Ich brauche Platz für meine Räder, wenn Besuch da ist.",
+      "translation": "I need space for my bikes when visitors are there.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Jetzt sammeln wir Vorschläge. Was könnte den Weg freimachen?",
+      "translation": "Now let's collect proposals. What could clear the path?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vorschlag"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "yildiz",
+      "text": "Wir könnten die alten Ständer reparieren lassen. Dann haben die Räder wieder einen festen Platz.",
+      "translation": "We could have the old racks repaired. Then the bikes have a fixed place again.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_vorschlag"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Wer bezahlt das? Die Hausverwaltung oder wir?",
+      "translation": "Who pays for that? The property management or us?",
+      "pause_after_ms": 700,
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ein Vorschlag: Die Hausverwaltung repariert die Ständer, und im Gegenzug räumen wir den Hof gemeinsam auf.",
+      "translation": "One proposal: the property management repairs the racks, and in return we clear the courtyard together.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_vorschlag"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "yildiz",
+      "text": "Das wäre ein fairer Kompromiss. Ich würde beim Aufräumen helfen.",
+      "translation": "That would be a fair compromise. I would help with clearing up.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kompromiss",
+        "g_fair"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Ich auch, aber nur samstags. Unter der Woche arbeite ich.",
+      "translation": "Me too, but only on Saturdays. During the week I work.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kompromiss"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und die Ruhezeiten? Welche Regel schlagen Sie vor?",
+      "translation": "And the quiet hours? Which rule do you suggest?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_regel"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Ab zweiundzwanzig Uhr bitte keine laute Musik im Hof. Und der Hund sollte morgens nicht vor sieben Uhr bellen.",
+      "translation": "After ten p.m. please no loud music in the courtyard. And the dog should not bark before seven in the morning.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_regel",
+        "g_einhalten"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "yildiz",
+      "text": "Mit Ruhezeiten ab zweiundzwanzig Uhr bin ich einverstanden. Morgens bringe ich den Hund zu einer Nachbarin, die früh aufsteht.",
+      "translation": "I agree to quiet hours from ten p.m. In the mornings I will take the dog to a neighbour who gets up early.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_einhalten",
+        "g_zugestaendnis"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Kompromisse aushandeln: Vorschlag machen – Bedenken prüfen – Zugeständnis anbieten – Bedingung nennen. Formulierungen: Wäre es möglich, …? Ich bin einverstanden, wenn …",
+      "translation": "Negotiating compromises: make a proposal – examine concerns – offer a concession – state a condition. Phrases: Would it be possible to…? I agree if…",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Frau Yildiz, das ist ein großes Zugeständnis. Herr Braun, wären Sie im Gegenzug bereit, beim Fahrradständer mitzuhelfen?",
+      "translation": "Ms Yildiz, that is a big concession. Mr Braun, in return would you be willing to help with the bike rack?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_zugestaendnis",
+        "g_kompromissbereit"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Ja, das wäre ich. Ich kann sogar die Schrauben besorgen.",
+      "translation": "Yes, I would. I could even get the screws.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kompromissbereit"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "yildiz",
+      "text": "Dann brauchen wir noch eine Regel für Besuch. Wenn Gäste kommen, stelle ich deren Räder künftig in den Keller.",
+      "translation": "Then we need a rule for visitors. When guests come, I will put their bikes in the cellar in future.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_regel"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Einverstanden. Und wenn ich sehe, dass etwas blockiert ist, spreche ich Sie direkt an, statt mich zu ärgern.",
+      "translation": "Agreed. And when I see something is blocked, I will talk to you directly instead of getting annoyed.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_einigung"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sehr gut. Halten wir fest: Reparatur der Ständer, gemeinsames Aufräumen samstags, Ruhezeiten ab 22 Uhr, Hund morgens bei der Nachbarin.",
+      "translation": "Very good. Let's note: repair of the racks, clearing up together on Saturdays, quiet hours from 10 p.m., dog with the neighbour in the mornings.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_einigung"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche vier Punkte umfasst der Kompromiss?",
+      "translation": "Which four points does the compromise include?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_kompromiss"
+      ],
+      "answers": [
+        "Reparatur der Fahrradständer, gemeinsames Aufräumen samstags, Ruhezeiten ab 22 Uhr, Hund morgens bei der Nachbarin"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "yildiz",
+      "text": "Klingt gut. Ist das dann verbindlich?",
+      "translation": "Sounds good. Is it binding then?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_verbindlich"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ich schreibe ein Protokoll. Wenn beide unterschreiben, ist es eine verbindliche Vereinbarung.",
+      "translation": "Yes, I will write minutes. If both sign, it is a binding agreement.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_protokoll",
+        "g_unterschreiben",
+        "g_verbindlich",
+        "g_vereinbarung"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Und was passiert, wenn sich jemand nicht daran hält?",
+      "translation": "And what happens if someone does not keep to it?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_einhalten"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann sprechen wir zuerst hier noch einmal darüber. Eine Eskalation vor Gericht wollen wir vermeiden.",
+      "translation": "Then we first talk about it here again. We want to avoid escalation to court.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_eskalation"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Gut. Ich bin gespannt, ob es funktioniert.",
+      "translation": "Good. I am curious whether it will work.",
+      "pause_after_ms": 700,
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "yildiz",
+      "text": "Ich gebe dem eine faire Chance. Wenn beide Geduld haben, klappt es vielleicht.",
+      "translation": "I will give it a fair chance. If both have patience, maybe it will work.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_geduld",
+        "g_fair"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie soll ein Streit vermieden werden, wenn sich jemand nicht an die Absprache hält?",
+      "translation": "How should a dispute be avoided if someone does not keep to the agreement?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_eskalation"
+      ],
+      "answers": [
+        "zuerst noch einmal miteinander sprechen, Eskalation vermeiden"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s056"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Ein Protokoll enthält: Datum, Teilnehmende, Anliegen, Vereinbarungen, Zuständigkeiten, nächsten Termin, Unterschriften.",
+      "translation": "Minutes contain: date, participants, concerns, agreements, responsibilities, next date, signatures.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich lese das Protokoll laut vor, damit alle einverstanden sind.",
+      "translation": "I will read the minutes aloud so that everyone agrees.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_protokoll"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Vereinbarung vom Samstag: Die Hausverwaltung repariert die Fahrradständer. Herr Braun besorgt Schrauben und hilft samstags beim Aufräumen.",
+      "translation": "Agreement of Saturday: the property management repairs the bike racks. Mr Braun gets screws and helps clear up on Saturdays.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_vereinbarung"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "yildiz",
+      "text": "Und Frau Yildiz sorgt für Ruhe ab 22 Uhr und bringt den Hund morgens zur Nachbarin.",
+      "translation": "And Ms Yildiz ensures quiet from 10 p.m. and takes the dog to the neighbour in the mornings.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_vereinbarung"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Beide Seiten übernehmen eine Verpflichtung. Wir treffen uns in sechs Wochen zur Überprüfung.",
+      "translation": "Both sides take on an obligation. We will meet in six weeks to review.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_verpflichtung",
+        "g_naechster_schritt"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Einverstanden. Wo unterschreibe ich?",
+      "translation": "Agreed. Where do I sign?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_unterschreiben"
+      ],
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "yildiz",
+      "text": "Ich unterschreibe auch. Vielen Dank, Frau Anna, dass Sie vermittelt haben.",
+      "translation": "I will sign too. Thank you, Ms Anna, for mediating.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_unterschreiben"
+      ],
+      "id": "s063"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gern. Hier ist die Unterschrift noch einmal. Beide erhalten eine Kopie.",
+      "translation": "With pleasure. Here is the signature again. Both will receive a copy.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_unterschrift"
+      ],
+      "id": "s064"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Wenn beide unterschreiben, ist es eine verbindliche Vereinbarung.",
+      "translation": "If both sign, it is a binding agreement.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s065"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was passiert, wenn beide das Protokoll unterschreiben?",
+      "translation": "What happens when both sign the minutes?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_protokoll",
+        "g_unterschrift"
+      ],
+      "answers": [
+        "dann ist es eine verbindliche Vereinbarung"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s066"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Sechs Wochen später treffen sich alle wieder im Gemeinschaftsraum. Anna fragt nach dem Stand der Vereinbarung.",
+      "translation": "Six weeks later everyone meets again in the community room. Anna asks how the agreement is going.",
+      "pause_after_ms": 800,
+      "id": "s067"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wie funktioniert unsere Vereinbarung in der Praxis?",
+      "translation": "How is our agreement working in practice?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vereinbarung"
+      ],
+      "id": "s068"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Überraschend gut. Die Ständer sind repariert, der Weg ist frei. Und morgens ist es endlich ruhig.",
+      "translation": "Surprisingly well. The racks are repaired, the path is clear. And in the mornings it is finally quiet.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_vereinbarung"
+      ],
+      "id": "s069"
+    },
+    {
+      "type": "line",
+      "speaker": "yildiz",
+      "text": "Der Hund ist bei meiner Nachbarin sehr glücklich. Und ich schlafe wieder durch.",
+      "translation": "The dog is very happy at my neighbour's. And I sleep through the night again.",
+      "pause_after_ms": 800,
+      "id": "s070"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Ich hätte nicht gedacht, dass ein Kompromiss so viel verändert.",
+      "translation": "I wouldn't have thought that a compromise could change so much.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kompromiss"
+      ],
+      "id": "s071"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das freut mich sehr. Gibt es noch einen Punkt, den wir nachbessern sollten?",
+      "translation": "I'm very pleased. Is there any point we should improve?",
+      "pause_after_ms": 800,
+      "id": "s072"
+    },
+    {
+      "type": "line",
+      "speaker": "yildiz",
+      "text": "Vielleicht könnten wir das Protokoll um eine Regel für den Fahrradkeller ergänzen.",
+      "translation": "Perhaps we could add a rule for the bike cellar to the minutes.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_protokoll",
+        "g_regel"
+      ],
+      "id": "s073"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Gute Idee. Dann kann niemand mehr sagen, er hätte es nicht gewusst.",
+      "translation": "Good idea. Then nobody can say they didn't know.",
+      "pause_after_ms": 800,
+      "id": "s074"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Einverstanden. Dann gilt die Vereinbarung ab sofort für ein Jahr. Seid ihr kompromissbereit für die Verlängerung?",
+      "translation": "Agreed. Then the agreement applies from now on for one year. Are you willing to compromise on an extension?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_vereinbarung",
+        "g_kompromissbereit"
+      ],
+      "id": "s075"
+    },
+    {
+      "type": "line",
+      "speaker": "yildiz",
+      "text": "Ja, auf jeden Fall.",
+      "translation": "Yes, definitely.",
+      "pause_after_ms": 600,
+      "id": "s076"
+    },
+    {
+      "type": "line",
+      "speaker": "braun",
+      "text": "Ich auch. Und vielen Dank, dass Sie den Konflikt so gut gelöst haben.",
+      "translation": "Me too. And thank you for resolving the conflict so well.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_konflikt",
+        "g_loesung"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das haben Sie beide selbst geschafft. Ich habe nur moderiert.",
+      "translation": "You both achieved that yourselves. I only moderated.",
+      "pause_after_ms": 800,
+      "id": "s078"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie lange gilt die Vereinbarung?",
+      "translation": "How long is the agreement valid?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_vereinbarung"
+      ],
+      "answers": [
+        "ein Jahr"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s079"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Gelungene Mediation: aus Streit wird Verständnis, aus Forderungen werden Bedürfnisse, aus Bedürfnissen werden Vereinbarungen.",
+      "translation": "Successful mediation: dispute becomes understanding, demands become needs, needs become agreements.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s080"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wortfeld Mediation: Konflikt, Kompromiss, Einigung, Vereinbarung, Vorschlag, Zugeständnis, Protokoll, Unterschrift, nächster Schritt.",
+      "translation": "Word field mediation: conflict, compromise, agreement, arrangement, proposal, concession, minutes, signature, next step.",
+      "pause_after_ms": 1100,
+      "id": "s081"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei Elemente eines guten Kompromisses.",
+      "translation": "Name three elements of a good compromise.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_kompromiss"
+      ],
+      "answers": [
+        "fair, ausgewogen, verbindlich, beide Seiten machen Zugeständnisse"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s082"
+    },
+    {
+      "type": "echo",
+      "speaker": "braun",
+      "text": "Ich hätte nicht gedacht, dass ein Kompromiss so viel verändert.",
+      "translation": "I wouldn't have thought that a compromise could change so much.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s083"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich bleibe neutral und unparteiisch.",
+      "translation": "Repeat: I remain neutral and impartial.",
+      "pause_after_ms": 1300,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s084"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich brauche einen freien Weg, wenn ich mit dem Kinderwagen rausgehe.",
+      "translation": "Repeat: I need a clear path when I go out with the pram.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s085"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wären Sie bereit, beim Fahrradständer mitzuhelfen?",
+      "translation": "Repeat: Would you be willing to help with the bike rack?",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s086"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wenn beide unterschreiben, ist es eine verbindliche Vereinbarung.",
+      "translation": "Repeat: If both sign, it is a binding agreement.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s087"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Eine Eskalation vor Gericht wollen wir vermeiden.",
+      "translation": "Repeat: We want to avoid escalation to court.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s088"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: I understand that you are both annoyed.",
+      "translation": "Say: I understand that you are both annoyed.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Ich verstehe, dass Sie beide verärgert sind"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s089"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: I need quiet in the evenings so that my children can sleep.",
+      "translation": "Say: I need quiet in the evenings so that my children can sleep.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Ich brauche abends Ruhe, damit meine Kinder schlafen können"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s090"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: That would be a fair compromise. I would help.",
+      "translation": "Say: That would be a fair compromise. I would help.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Das wäre ein fairer Kompromiss. Ich würde helfen"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s091"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Please both sign the minutes.",
+      "translation": "Say: Please both sign the minutes.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Bitte unterschreiben Sie beide das Protokoll"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s092"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Anna hat den Nachbarschaftskonflikt erfolgreich moderiert. Aus zwei verfeindeten Parteien sind Nachbarn geworden, die eine verbindliche Vereinbarung teilen.",
+      "translation": "Anna has successfully moderated the neighbourhood conflict. Two hostile parties have become neighbours who share a binding agreement.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_konflikt",
+        "g_vereinbarung"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Mediation",
+      "translation": "the mediation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_mediation"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Vermittler",
+      "translation": "the mediator",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vermittler"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Konflikt",
+      "translation": "the conflict",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_konflikt"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Kompromiss",
+      "translation": "the compromise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kompromiss"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Einigung",
+      "translation": "the agreement",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_einigung"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Vereinbarung",
+      "translation": "the agreement",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vereinbarung"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verhandlung",
+      "translation": "the negotiation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verhandlung"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "neutral",
+      "translation": "neutral",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_neutral"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "unparteiisch",
+      "translation": "impartial",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_unparteiisch"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Verständnis",
+      "translation": "the understanding",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verstaendnis"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "zuhören",
+      "translation": "to listen",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zuzuhoeren"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Standpunkt",
+      "translation": "the point of view",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_standpunkt"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Perspektive",
+      "translation": "the perspective",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_perspektive"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Interesse",
+      "translation": "the interest",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_interesse"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Bedürfnis",
+      "translation": "the need",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_beduerfnis"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Forderung",
+      "translation": "the demand",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_forderung"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Vorschlag",
+      "translation": "the proposal",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vorschlag"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Lösung",
+      "translation": "the solution",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_loesung"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Akzeptanz",
+      "translation": "the acceptance",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_akzeptanz"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Zugeständnis",
+      "translation": "the concession",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zugestaendnis"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "gerecht",
+      "translation": "fair",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_gerecht"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "fair",
+      "translation": "fair",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_fair"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "ausgewogen",
+      "translation": "balanced",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ausgewogen"
+      ],
+      "id": "s116"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "verbindlich",
+      "translation": "binding",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verbindlich"
+      ],
+      "id": "s117"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Regel",
+      "translation": "the rule",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_regel"
+      ],
+      "id": "s118"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "vereinbaren",
+      "translation": "to agree on",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vereinbaren"
+      ],
+      "id": "s119"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "einhalten",
+      "translation": "to keep to",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_einhalten"
+      ],
+      "id": "s120"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verpflichtung",
+      "translation": "the obligation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verpflichtung"
+      ],
+      "id": "s121"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Protokoll",
+      "translation": "the minutes / protocol",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_protokoll"
+      ],
+      "id": "s122"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Unterschrift",
+      "translation": "the signature",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_unterschrift"
+      ],
+      "id": "s123"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "unterschreiben",
+      "translation": "to sign",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_unterschreiben"
+      ],
+      "id": "s124"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der nächste Schritt",
+      "translation": "the next step",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_naechster_schritt"
+      ],
+      "id": "s125"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Eskalation",
+      "translation": "the escalation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eskalation"
+      ],
+      "id": "s126"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Geduld",
+      "translation": "the patience",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_geduld"
+      ],
+      "id": "s127"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "respektvoll",
+      "translation": "respectful",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_respektvoll"
+      ],
+      "id": "s128"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "ruhig",
+      "translation": "calm",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ruhig"
+      ],
+      "id": "s129"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Ich-Botschaft",
+      "translation": "the I-message",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ich_botschaft"
+      ],
+      "id": "s130"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das aktive Zuhören",
+      "translation": "the active listening",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_aktives_zuhoeren"
+      ],
+      "id": "s131"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Auseinandersetzung",
+      "translation": "the dispute",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_auseinandersetzung"
+      ],
+      "id": "s132"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "kompromissbereit",
+      "translation": "willing to compromise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kompromissbereit"
+      ],
+      "id": "s133"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie einen Konflikt neutral moderieren, Kompromisse aushandeln und Vereinbarungen in einem Protokoll festhalten.",
+      "translation": "Well done. Now you can moderate a conflict neutrally, negotiate compromises and record agreements in minutes.",
+      "pause_after_ms": 900,
+      "id": "s134"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Standpunkte zusammenfassen, Ich-Botschaften formulieren, aktiv zuhören, Zugeständnisse machen, einen ausgewogenen Kompromiss finden und verbindlich unterschreiben. Bis zum nächsten Mal!",
+      "translation": "Today we learned: summarising points of view, formulating I-messages, active listening, making concessions, finding a balanced compromise and signing in a binding way. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s135"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_mediation",
+      "de": "die Mediation",
+      "en": "the mediation",
+      "pos": "noun",
+      "example_de": "Die Mediation hilft bei festgefahrenen Konflikten.",
+      "example_en": "Mediation helps with deadlocked conflicts."
+    },
+    {
+      "id": "g_vermittler",
+      "de": "der Vermittler",
+      "en": "the mediator",
+      "pos": "noun",
+      "example_de": "Der Vermittler bleibt neutral.",
+      "example_en": "The mediator remains neutral."
+    },
+    {
+      "id": "g_konflikt",
+      "de": "der Konflikt",
+      "en": "the conflict",
+      "pos": "noun",
+      "example_de": "Der Konflikt zwischen den Nachbarn dauerte Monate.",
+      "example_en": "The conflict between the neighbours lasted for months."
+    },
+    {
+      "id": "g_kompromiss",
+      "de": "der Kompromiss",
+      "en": "the compromise",
+      "pos": "noun",
+      "example_de": "Beide Seiten fanden einen Kompromiss.",
+      "example_en": "Both sides found a compromise."
+    },
+    {
+      "id": "g_einigung",
+      "de": "die Einigung",
+      "en": "the agreement",
+      "pos": "noun",
+      "example_de": "Die Einigung wurde schriftlich festgehalten.",
+      "example_en": "The agreement was recorded in writing."
+    },
+    {
+      "id": "g_vereinbarung",
+      "de": "die Vereinbarung",
+      "en": "the agreement",
+      "pos": "noun",
+      "example_de": "Die Vereinbarung gilt für ein Jahr.",
+      "example_en": "The agreement is valid for one year."
+    },
+    {
+      "id": "g_verhandlung",
+      "de": "die Verhandlung",
+      "en": "the negotiation",
+      "pos": "noun",
+      "example_de": "Die Verhandlung war hart, aber fair.",
+      "example_en": "The negotiation was tough but fair."
+    },
+    {
+      "id": "g_neutral",
+      "de": "neutral",
+      "en": "neutral",
+      "pos": "adjective",
+      "example_de": "Als Mediatorin bleibe ich neutral.",
+      "example_en": "As a mediator I remain neutral."
+    },
+    {
+      "id": "g_unparteiisch",
+      "de": "unparteiisch",
+      "en": "impartial",
+      "pos": "adjective",
+      "example_de": "Sie muss unparteiisch bleiben.",
+      "example_en": "She has to remain impartial."
+    },
+    {
+      "id": "g_verstaendnis",
+      "de": "das Verständnis",
+      "en": "the understanding",
+      "pos": "noun",
+      "example_de": "Ich zeige Verständnis für beide Seiten.",
+      "example_en": "I show understanding for both sides."
+    },
+    {
+      "id": "g_zuzuhoeren",
+      "de": "zuhören",
+      "en": "to listen",
+      "pos": "verb",
+      "example_de": "Zuhören ist der erste Schritt zur Lösung.",
+      "example_en": "Listening is the first step towards a solution."
+    },
+    {
+      "id": "g_standpunkt",
+      "de": "der Standpunkt",
+      "en": "the point of view",
+      "pos": "noun",
+      "example_de": "Jeder erklärt zuerst seinen Standpunkt.",
+      "example_en": "Everyone first explains their point of view."
+    },
+    {
+      "id": "g_perspektive",
+      "de": "die Perspektive",
+      "en": "the perspective",
+      "pos": "noun",
+      "example_de": "Versuchen Sie, die Perspektive zu wechseln.",
+      "example_en": "Try to change perspective."
+    },
+    {
+      "id": "g_interesse",
+      "de": "das Interesse",
+      "en": "the interest",
+      "pos": "noun",
+      "example_de": "Hinter den Forderungen stehen echte Interessen.",
+      "example_en": "Behind the demands are real interests."
+    },
+    {
+      "id": "g_beduerfnis",
+      "de": "das Bedürfnis",
+      "en": "the need",
+      "pos": "noun",
+      "example_de": "Jeder Mensch hat das Bedürfnis nach Ruhe.",
+      "example_en": "Every person has a need for quiet."
+    },
+    {
+      "id": "g_forderung",
+      "de": "die Forderung",
+      "en": "the demand",
+      "pos": "noun",
+      "example_de": "Seine Forderung war zu hoch.",
+      "example_en": "His demand was too high."
+    },
+    {
+      "id": "g_vorschlag",
+      "de": "der Vorschlag",
+      "en": "the proposal",
+      "pos": "noun",
+      "example_de": "Ihr Vorschlag klingt vernünftig.",
+      "example_en": "Her proposal sounds sensible."
+    },
+    {
+      "id": "g_loesung",
+      "de": "die Lösung",
+      "en": "the solution",
+      "pos": "noun",
+      "example_de": "Gemeinsam finden wir eine Lösung.",
+      "example_en": "Together we will find a solution."
+    },
+    {
+      "id": "g_akzeptanz",
+      "de": "die Akzeptanz",
+      "en": "the acceptance",
+      "pos": "noun",
+      "example_de": "Die Akzeptanz der Regel ist hoch.",
+      "example_en": "Acceptance of the rule is high."
+    },
+    {
+      "id": "g_zugestaendnis",
+      "de": "das Zugeständnis",
+      "en": "the concession",
+      "pos": "noun",
+      "example_de": "Ein Zugeständnis kann den Weg öffnen.",
+      "example_en": "A concession can open the way."
+    },
+    {
+      "id": "g_gerecht",
+      "de": "gerecht",
+      "en": "fair",
+      "pos": "adjective",
+      "example_de": "Die Lösung muss gerecht sein.",
+      "example_en": "The solution must be fair."
+    },
+    {
+      "id": "g_fair",
+      "de": "fair",
+      "en": "fair",
+      "pos": "adjective",
+      "example_de": "Wir wollen eine faire Vereinbarung.",
+      "example_en": "We want a fair agreement."
+    },
+    {
+      "id": "g_ausgewogen",
+      "de": "ausgewogen",
+      "en": "balanced",
+      "pos": "adjective",
+      "example_de": "Der Kompromiss ist ausgewogen.",
+      "example_en": "The compromise is balanced."
+    },
+    {
+      "id": "g_verbindlich",
+      "de": "verbindlich",
+      "en": "binding",
+      "pos": "adjective",
+      "example_de": "Die Absprache ist verbindlich.",
+      "example_en": "The agreement is binding."
+    },
+    {
+      "id": "g_regel",
+      "de": "die Regel",
+      "en": "the rule",
+      "pos": "noun",
+      "example_de": "Die neue Regel gilt ab Montag.",
+      "example_en": "The new rule applies from Monday."
+    },
+    {
+      "id": "g_vereinbaren",
+      "de": "vereinbaren",
+      "en": "to agree on",
+      "pos": "verb",
+      "example_de": "Wir vereinbaren feste Zeiten.",
+      "example_en": "We agree on fixed times."
+    },
+    {
+      "id": "g_einhalten",
+      "de": "einhalten",
+      "en": "to keep to",
+      "pos": "verb",
+      "example_de": "Bitte halten Sie die Ruhezeiten ein.",
+      "example_en": "Please keep to the quiet hours."
+    },
+    {
+      "id": "g_verpflichtung",
+      "de": "die Verpflichtung",
+      "en": "the obligation",
+      "pos": "noun",
+      "example_de": "Beide übernehmen eine Verpflichtung.",
+      "example_en": "Both take on an obligation."
+    },
+    {
+      "id": "g_protokoll",
+      "de": "das Protokoll",
+      "en": "the minutes / protocol",
+      "pos": "noun",
+      "example_de": "Das Protokoll hält alle Punkte fest.",
+      "example_en": "The minutes record all points."
+    },
+    {
+      "id": "g_unterschrift",
+      "de": "die Unterschrift",
+      "en": "the signature",
+      "pos": "noun",
+      "example_de": "Fehlt noch Ihre Unterschrift?",
+      "example_en": "Is your signature still missing?"
+    },
+    {
+      "id": "g_unterschreiben",
+      "de": "unterschreiben",
+      "en": "to sign",
+      "pos": "verb",
+      "example_de": "Bitte unterschreiben Sie beide das Protokoll.",
+      "example_en": "Please both sign the minutes."
+    },
+    {
+      "id": "g_naechster_schritt",
+      "de": "der nächste Schritt",
+      "en": "the next step",
+      "pos": "noun",
+      "example_de": "Der nächste Schritt ist ein Gespräch in sechs Wochen.",
+      "example_en": "The next step is a meeting in six weeks."
+    },
+    {
+      "id": "g_eskalation",
+      "de": "die Eskalation",
+      "en": "the escalation",
+      "pos": "noun",
+      "example_de": "Wir wollen eine Eskalation vermeiden.",
+      "example_en": "We want to avoid escalation."
+    },
+    {
+      "id": "g_geduld",
+      "de": "die Geduld",
+      "en": "the patience",
+      "pos": "noun",
+      "example_de": "Mediation braucht Geduld.",
+      "example_en": "Mediation needs patience."
+    },
+    {
+      "id": "g_respektvoll",
+      "de": "respektvoll",
+      "en": "respectful",
+      "pos": "adjective",
+      "example_de": "Sprechen Sie respektvoll miteinander.",
+      "example_en": "Speak to each other respectfully."
+    },
+    {
+      "id": "g_ruhig",
+      "de": "ruhig",
+      "en": "calm",
+      "pos": "adjective",
+      "example_de": "Bleiben Sie ruhig und sachlich.",
+      "example_en": "Stay calm and objective."
+    },
+    {
+      "id": "g_ich_botschaft",
+      "de": "die Ich-Botschaft",
+      "en": "the I-message",
+      "pos": "noun",
+      "example_de": "Eine Ich-Botschaft beschreibt meine Gefühle.",
+      "example_en": "An I-message describes my feelings."
+    },
+    {
+      "id": "g_aktives_zuhoeren",
+      "de": "das aktive Zuhören",
+      "en": "the active listening",
+      "pos": "noun",
+      "example_de": "Aktives Zuhören besteht aus Nachfragen und Spiegeln.",
+      "example_en": "Active listening consists of asking and mirroring."
+    },
+    {
+      "id": "g_auseinandersetzung",
+      "de": "die Auseinandersetzung",
+      "en": "the dispute",
+      "pos": "noun",
+      "example_de": "Die Auseinandersetzung im Hof wurde lauter.",
+      "example_en": "The dispute in the courtyard became louder."
+    },
+    {
+      "id": "g_kompromissbereit",
+      "de": "kompromissbereit",
+      "en": "willing to compromise",
+      "pos": "adjective",
+      "example_de": "Beide waren kompromissbereit.",
+      "example_en": "Both were willing to compromise."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1200,
+    "version": 1
+  }
+}

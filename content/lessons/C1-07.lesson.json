@@ -1,0 +1,1784 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C1-07",
+  "level": "C1",
+  "title": {
+    "de": "Medienkritik",
+    "en": "Media criticism"
+  },
+  "minutes": 21,
+  "scene": {
+    "setting_de": "In der Redaktion des Leipziger Tagblatts. Chefredakteurin Dr. Carla Hahn hat das Team zu einer Krisensitzung geladen. Der Redakteur Tom Brandt hat einen viralen Artikel über eine Kaffeestudie geschrieben. Die Medienwissenschaftlerin Dr. Eva Lindner und der Medienkritiker Herr Ostermann sind als Gäste anwesend.",
+    "setting_en": "In the editorial office of the Leipzig Tagblatt. Editor-in-chief Dr Carla Hahn has called the team to a crisis meeting. Editor Tom Brandt wrote a viral article about a coffee study. Media researcher Dr Eva Lindner and media critic Mr Ostermann are present as guests.",
+    "register": "journalistic-critical",
+    "can_do_de": "Ich kann über Medienkritik diskutieren, sprachliche Manipulation erkennen, Qualitätskriterien der Presse benennen und Forderungen nach Transparenz begründen.",
+    "can_do_en": "I can discuss media criticism, recognise linguistic manipulation, name quality criteria of the press and justify demands for transparency.",
+    "situation_tags": [
+      "media",
+      "journalism",
+      "criticism",
+      "ethics"
+    ],
+    "grammar_focus": [
+      "passiv",
+      "konjunktiv-zwei",
+      "nominalisierung",
+      "konnektoren"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "hahn",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    },
+    {
+      "role": "lindner",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "ostermann",
+      "voice": "de_older_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Konferenzraum der Redaktion des Leipziger Tagblatts. Chefredakteurin Dr. Carla Hahn wirft einen Ausdruck auf den Tisch. Die Überschrift lautet: „Studie beweist: Kaffee macht dumm.“ Der Artikel hat über 200.000 Klicks erreicht.",
+      "translation": "Conference room of the editorial office of the Leipzig Tagblatt. Editor-in-chief Dr Carla Hahn throws a printout onto the table. The headline reads: “Study proves: coffee makes you stupid.” The article has reached over 200,000 clicks.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_redaktion",
+        "g_med_schlagzeile",
+        "g_med_reichweite"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "hahn",
+      "text": "Tom, dieser Artikel hat uns enorme Reichweite gebracht. Aber beim Presserat liegt eine Beschwerde vor. Bitte erklären Sie uns, wie es dazu kam.",
+      "translation": "Tom, this article brought us enormous reach. But there is a complaint at the press council. Please explain to us how it came about.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_med_reichweite",
+        "g_med_presserat"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Die Schlagzeile war zugespitzt, ja. Aber sie hat funktioniert. Der Artikel selbst erklärt die Studie doch ganz korrekt.",
+      "translation": "The headline was exaggerated, yes. But it worked. The article itself explains the study quite correctly after all.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_med_schlagzeile",
+        "g_med_artikel"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "ostermann",
+      "text": "Sie hat funktioniert wie ein Köder. Genau darin liegt der Unterschied zwischen Information und Manipulation.",
+      "translation": "It worked like bait. That is exactly where the difference lies between information and manipulation.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_med_manipulation"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Herr Ostermann, wir sind eine Zeitung, kein wissenschaftliches Journal. Wir müssen die Leute erreichen.",
+      "translation": "Mr Ostermann, we are a newspaper, not an academic journal. We have to reach people.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_med_journalismus"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "ostermann",
+      "text": "Erreichen schon. Aber eine Überschrift, die eine einzelne Studie als Beweis verkauft, verzerrt das Ergebnis, bevor jemand den ersten Satz liest.",
+      "translation": "Reach people, sure. But a headline that sells a single study as proof distorts the result before anyone reads the first sentence.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_med_ueberschrift",
+        "g_med_verzerrt"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "lindner",
+      "text": "Ich muss Tom teilweise widersprechen. Zuspitzung ist nicht automatisch Falschmeldung. Entscheidend ist, ob der Kern der Aussage stimmt und ob der Text den Kontext liefert.",
+      "translation": "I have to partly disagree with Tom. Exaggeration is not automatically a false report. What matters is whether the core of the statement is true and whether the text provides the context.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_med_falschmeldung"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "hahn",
+      "text": "Und stimmt der Kern? Tom, was steht in der Studie?",
+      "translation": "And is the core true? Tom, what does the study say?",
+      "pause_after_ms": 800,
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Es war eine Beobachtungsstudie mit 40 Teilnehmern. Die Gruppe, die vier Tassen Kaffee trank, schnitt bei einem Konzentrationstest schlechter ab.",
+      "translation": "It was an observational study with 40 participants. The group that drank four cups of coffee scored worse on a concentration test.",
+      "pause_after_ms": 950,
+      "id": "s009"
+    },
+    {
+      "type": "line",
+      "speaker": "lindner",
+      "text": "Also eine Korrelation bei einer sehr kleinen Stichprobe. Daraus folgt keine Kausalität, und mit „alle Kaffeetrinker werden dumm“ hat das nichts zu tun.",
+      "translation": "So a correlation in a very small sample. No causality follows from that, and it has nothing to do with “all coffee drinkers become stupid”.",
+      "pause_after_ms": 1000,
+      "id": "s010"
+    },
+    {
+      "type": "line",
+      "speaker": "ostermann",
+      "text": "Und genau das hat die Schlagzeile nahegelegt. Die Leser erinnern sich an die Überschrift und nicht an den einschränkenden Absatz auf Seite drei.",
+      "translation": "And that is exactly what the headline suggested. Readers remember the headline, not the qualifying paragraph on page three.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_med_schlagzeile"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Aber muss eine Zeitung nicht auch zuspitzen dürfen? Sonst liest doch niemand mehr.",
+      "translation": "But must a newspaper not be allowed to sharpen things? Otherwise nobody reads it anymore.",
+      "pause_after_ms": 850,
+      "id": "s012"
+    },
+    {
+      "type": "line",
+      "speaker": "lindner",
+      "text": "Zuspitzen ja, verzerren nein. Der Unterschied ist: Eine Zuspitzung bleibt wahr, eine Verzerrung nicht.",
+      "translation": "Sharpening yes, distorting no. The difference is: sharpening remains true, distortion does not.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_med_verzerrt"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "hahn",
+      "text": "Mich interessiert vor allem die Außenwirkung. Die Beschwerde wirft uns einseitige Berichterstattung und mangelnde Transparenz vor. Was ist dran?",
+      "translation": "What interests me above all is the external effect. The complaint accuses us of one-sided reporting and a lack of transparency. What is there to it?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_med_einseitig",
+        "g_med_transparenz"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "ostermann",
+      "text": "Die Kritik ist berechtigt. Der Artikel nennt weder die Zahl der Teilnehmer noch die Gegenseite. Er berichtet nicht, sondern erzeugt ein Bild.",
+      "translation": "The criticism is justified. The article names neither the number of participants nor the other side. It does not report but creates an image.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_med_kritik",
+        "g_med_berichten"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Qualitätskriterien der Presse: Quellen prüfen, Kontext geben, Meinung und Nachricht trennen, ausgewogen berichten, Fehler transparent berichtigen, Gegendarstellung ermöglichen. Der Ehrenkodex verlangt Sorgfalt.",
+      "translation": "Quality criteria of the press: check sources, give context, separate opinion and news, report in a balanced way, correct mistakes transparently, allow right of reply. The code of conduct demands diligence.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_med_ehrenkodex",
+        "g_med_quelle",
+        "g_med_ausgewogen"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Vorwürfe erhebt die Beschwerde gegen den Artikel?",
+      "translation": "Which three accusations does the complaint raise against the article?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_med_kritik"
+      ],
+      "answers": [
+        "einseitige Berichterstattung, mangelnde Transparenz, verzerrte Schlagzeile"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s017"
+    },
+    {
+      "type": "echo",
+      "speaker": "lindner",
+      "text": "Zuspitzen ja, verzerren nein.",
+      "translation": "Sharpening yes, distorting no.",
+      "pause_after_ms": 1300,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_med_verzerrt"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Dr. Hahn bittet Dr. Lindner, die theoretische Einordnung zu übernehmen. In einem kurzen Vortrag erklärt sie, wie Sprache die Wahrnehmung steuert und welche Rolle das Framing spielt.",
+      "translation": "Dr Hahn asks Dr Lindner to take over the theoretical classification. In a short presentation she explains how language steers perception and what role framing plays.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_med_framing"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "lindner",
+      "text": "Jede Schlagzeile wählt einen Rahmen. Sie sagt nicht nur, was passiert ist, sondern auch, wie wir es verstehen sollen.",
+      "translation": "Every headline chooses a frame. It does not only say what happened but also how we are supposed to understand it.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_med_framing",
+        "g_med_schlagzeile"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und das Framing ist bei einer kurzen Schlagzeile unvermeidbar. Jede Auswahl ist eine Vereinfachung.",
+      "translation": "And framing is unavoidable in a short headline. Every selection is a simplification.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_med_framing"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "lindner",
+      "text": "Unvermeidbar, aber nicht beliebig. Entscheidend ist, ob sie fair bleibt und ob der Text den Rahmen wieder öffnet.",
+      "translation": "Unavoidable, but not arbitrary. What matters is whether it remains fair and whether the text reopens the frame.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_med_framing",
+        "g_med_ausgewogen"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "ostermann",
+      "text": "Und was ist mit Meinung und Nachricht? Der Kommentar von Tom steht heute neben der Meldung, ohne Kennzeichnung.",
+      "translation": "And what about opinion and news? Tom's commentary stands next to the report today without any label.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_med_meinung",
+        "g_med_kommentar",
+        "g_med_nachricht"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "hahn",
+      "text": "Der Kommentar ist doch als Meinung erkennbar, oder?",
+      "translation": "But the commentary is recognisable as opinion, isn't it?",
+      "pause_after_ms": 750,
+      "gloss": [
+        "g_med_meinung"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "ostermann",
+      "text": "Nur für Leser, die den Unterschied schon kennen. Für die anderen verschwimmt die Grenze zwischen Nachricht und Meinung.",
+      "translation": "Only for readers who already know the difference. For the others the boundary between news and opinion blurs.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_med_meinung",
+        "g_med_nachricht"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "lindner",
+      "text": "Das ist ein empirisch gut belegtes Problem. Leser übernehmen die Haltung des Textes, auch wenn sie die Quelle nicht prüfen.",
+      "translation": "That is an empirically well-documented problem. Readers adopt the attitude of the text even if they do not check the source.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_med_pruefen",
+        "g_med_quelle"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Also müssen wir kennzeichnen und die Quelle verlinken. Das ist technisch kein Problem.",
+      "translation": "So we have to label things and link the source. That is technically not a problem.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_med_quelle"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "ostermann",
+      "text": "Wichtiger als der Link ist die Frage, wer geantwortet hat. Gab es eine Gegenstimme im Artikel?",
+      "translation": "More important than the link is the question of who responded. Was there an opposing voice in the article?",
+      "pause_after_ms": 900,
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich habe die Studienleiterin zitiert und eine Ernährungsberaterin, die das genauso sieht.",
+      "translation": "I quoted the study leader and a nutrition adviser who sees it the same way.",
+      "pause_after_ms": 850,
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "ostermann",
+      "text": "Das ist keine Ausgewogenheit, das ist Verstärkung. Eine Ausgewogenheit hätte unabhängige Wissenschaftler gebraucht, die die Aussage einordnen.",
+      "translation": "That is not balance, that is reinforcement. Balance would have needed independent scientists to classify the statement.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_med_ausgewogen"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "lindner",
+      "text": "Dem stimme ich zu. Ausgewogenheit heißt nicht, zwei Meinungen zu zeigen, sondern die relevante Gegenperspektive mit dem besten verfügbaren Wissen zu verbinden.",
+      "translation": "I agree with that. Balance does not mean showing two opinions but connecting the relevant opposing perspective with the best available knowledge.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_med_ausgewogen"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "hahn",
+      "text": "Und was ist mit der Recherche? Tom, wie viele Quellen haben Sie überhaupt geprüft?",
+      "translation": "And what about the investigation? Tom, how many sources did you actually check?",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_med_recherche",
+        "g_med_pruefen"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich habe die Pressemitteilung der Universität gelesen und die Kurzfassung der Studie. Für einen schnellen Artikel reicht das.",
+      "translation": "I read the university's press release and the summary of the study. That is enough for a quick article.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_med_quelle"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "lindner",
+      "text": "Die Pressemitteilung ist keine primäre Quelle. Wir sollen nach Möglichkeit die Studie selbst lesen und mit den Autoren sprechen.",
+      "translation": "The press release is not a primary source. We should if possible read the study itself and speak with the authors.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_med_quelle",
+        "g_med_recherchieren"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "ostermann",
+      "text": "Das ist journalistische Sorgfalt. Ohne sie entsteht genau das, was wir heute sehen: eine aus einer Pressemitteilung abgeschriebene Verzerrung.",
+      "translation": "That is journalistic diligence. Without it we get exactly what we see today: a distortion copied from a press release.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_med_journalismus",
+        "g_med_verzerrt"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Sprachliche Manipulation erkennen: vage Zahlen („viele“, „zahlreiche“) – Suggestivfragen – einseitige Wortwahl – fehlende Quellen – Autorität ohne Beleg – emotionale Bilder – Verkürzung von Zusammenhängen.",
+      "translation": "Recognising linguistic manipulation: vague numbers (“many”, “numerous”) – loaded questions – one-sided choice of words – missing sources – authority without evidence – emotional images – truncation of connections.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_med_manipulation"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum ist die Pressemitteilung keine primäre Quelle?",
+      "translation": "Why is the press release not a primary source?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_med_quelle"
+      ],
+      "answers": [
+        "weil sie die Studie vereinfacht und nicht die Originaldaten enthält"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s037"
+    },
+    {
+      "type": "echo",
+      "speaker": "ostermann",
+      "text": "Das ist keine Ausgewogenheit, das ist Verstärkung.",
+      "translation": "That is not balance, that is reinforcement.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s038"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Die Diskussion wird grundsätzlicher. Tom fragt, ob die Kritik nicht auf einer idealisierten Vorstellung von Journalismus beruhe. Dr. Hahn schlägt vor, konkrete Konsequenzen zu beschließen.",
+      "translation": "The discussion becomes more fundamental. Tom asks whether the criticism does not rest on an idealised notion of journalism. Dr Hahn proposes to agree on concrete consequences.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_med_kritik"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich finde, die Kritik ist unfair. Immerhin haben wir die Studie recherchiert. Sollen wir jetzt jeden Artikel von einem Gremium prüfen lassen?",
+      "translation": "I think the criticism is unfair. After all, we researched the study. Should we now have every article checked by a committee?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_med_kritik",
+        "g_med_recherchieren"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "lindner",
+      "text": "Niemand fordert eine Vorzensur. Es geht um interne Standards: Quellencheck vor Veröffentlichung, klare Trennung von Meinung und Nachricht, offene Kennzeichnung.",
+      "translation": "Nobody demands prior censorship. It is about internal standards: source check before publication, clear separation of opinion and news, open labelling.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_med_quelle",
+        "g_med_meinung",
+        "g_med_nachricht"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "ostermann",
+      "text": "Und um den Mut, Fehler einzuräumen. Eine Berichtigung ist kein Gesichtsverlust, sondern ein Vertrauensbeweis.",
+      "translation": "And about the courage to admit mistakes. A correction is not a loss of face but proof of trust.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_med_berichtigung",
+        "g_med_vertrauen"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und was ist mit einer Gegendarstellung? Die liegt uns doch vor.",
+      "translation": "And what about a right of reply? We do have one on file.",
+      "pause_after_ms": 750,
+      "gloss": [
+        "g_med_gegendarstellung"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "hahn",
+      "text": "Richtig. Wir drucken die Gegendarstellung auf Seite drei und schreiben eine ausführliche Berichtigung.",
+      "translation": "Right. We will print the right of reply on page three and write a detailed correction.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_med_gegendarstellung",
+        "g_med_berichtigung"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "ostermann",
+      "text": "Auf Seite drei? Bei einer derart reichweitenstarken Schlagzeile müsste die Berichtigung genauso prominent erscheinen.",
+      "translation": "On page three? With such a high-reach headline the correction would have to appear just as prominently.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_med_berichtigung",
+        "g_med_reichweite"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "hahn",
+      "text": "Da haben Sie recht. Wir stellen die Berichtigung oben auf die Titelseite und verlinken sie im Artikel.",
+      "translation": "You are right there. We will put the correction at the top of the front page and link it in the article.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_med_berichtigung",
+        "g_med_artikel"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und den Artikel löschen wir?",
+      "translation": "And do we delete the article?",
+      "pause_after_ms": 650,
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "lindner",
+      "text": "Nein. Wir aktualisieren ihn mit einer transparenten Korrektur und einem Hinweis, was falsch war. Löschen wäre Zensur, Korrigieren ist Verantwortung.",
+      "translation": "No. We update it with a transparent correction and a note about what was wrong. Deleting would be censorship, correcting is responsibility.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_med_transparenz",
+        "g_med_verantwortung"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "ostermann",
+      "text": "Und der Presserat? Der wird die Beschwerde prüfen.",
+      "translation": "And the press council? It will examine the complaint.",
+      "pause_after_ms": 750,
+      "gloss": [
+        "g_med_presserat"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "hahn",
+      "text": "Ich weiß. Wir haben gegen Ziffer zwei des Ehrenkodex verstoßen: Die Schlagzeile deckt sich nicht mit dem Inhalt.",
+      "translation": "I know. We violated clause two of the code of conduct: the headline does not match the content.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_med_ehrenkodex",
+        "g_med_schlagzeile"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Dann war es doch eine Falschmeldung?",
+      "translation": "Then it was a false report after all?",
+      "pause_after_ms": 650,
+      "gloss": [
+        "g_med_falschmeldung"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "lindner",
+      "text": "Nicht unbedingt. Eine Verzerrung ist nicht dasselbe wie eine Falschmeldung. Aber die Wirkung auf die Öffentlichkeit kann ähnlich problematisch sein.",
+      "translation": "Not necessarily. A distortion is not the same as a false report. But the effect on the public can be similarly problematic.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_med_falschmeldung",
+        "g_med_verzerrt",
+        "g_med_oeffentlichkeit"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "ostermann",
+      "text": "Und Gerüchte entstehen genau an dieser Stelle: wo zugespitzte Überschriften mit fehlendem Kontext zusammentreffen.",
+      "translation": "And rumours arise exactly at this point: where exaggerated headlines meet missing context.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_med_geruecht",
+        "g_med_ueberschrift"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Redemittel der Medienkritik: Mir fällt auf, dass … – Der Text erweckt den Eindruck, … – Es wäre genauer, wenn … – Die Quelle wird nicht genannt. – Das ist nicht ausgewogen, weil … – Man kann zuspitzen, aber man darf nicht verzerren.",
+      "translation": "Phrases of media criticism: I notice that … – The text gives the impression … – It would be more precise if … – The source is not named. – That is not balanced because … – One may sharpen, but one must not distort.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_med_kritik"
+      ],
+      "id": "s054"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche zwei Konsequenzen beschließt Dr. Hahn für den Text?",
+      "translation": "Which two consequences does Dr Hahn decide on for the text?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_med_berichtigung"
+      ],
+      "answers": [
+        "Die Berichtigung erscheint oben auf der Titelseite und wird im Artikel verlinkt; die Gegendarstellung kommt auf Seite drei"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s055"
+    },
+    {
+      "type": "echo",
+      "speaker": "lindner",
+      "text": "Löschen wäre Zensur, Korrigieren ist Verantwortung.",
+      "translation": "Deleting would be censorship, correcting is responsibility.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_med_verantwortung"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Zum Abschluss der Sitzung einigen sich alle auf neue Leitlinien für die Redaktion. Tom soll die Berichtigung schreiben und einen Artikel darüber, was er aus dem Fehler gelernt hat.",
+      "translation": "At the end of the meeting everyone agrees on new guidelines for the editorial office. Tom is to write the correction and an article about what he has learned from the mistake.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_med_redaktion",
+        "g_med_berichtigung"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "hahn",
+      "text": "Halten wir fest: Jede Überschrift muss vom Artikel gedeckt sein. Quellen werden vor der Veröffentlichung geprüft, und Meinung wird klar gekennzeichnet.",
+      "translation": "Let us record: every headline must be covered by the article. Sources are checked before publication, and opinion is clearly labelled.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_med_ueberschrift",
+        "g_med_quelle",
+        "g_med_meinung"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "lindner",
+      "text": "Und wir brauchen einen sichtbaren Hinweis, wie wir mit Fehlern umgehen. Transparenz schafft Glaubwürdigkeit zurück.",
+      "translation": "And we need a visible note on how we deal with mistakes. Transparency restores credibility.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_med_transparenz",
+        "g_med_glaubwuerdigkeit"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "ostermann",
+      "text": "Glaubwürdigkeit ist kein Marketingbegriff. Sie ist das Ergebnis von hundert kleinen Entscheidungen, in denen man sich für die Wahrheit entscheidet.",
+      "translation": "Credibility is not a marketing term. It is the result of a hundred small decisions in which one chooses the truth.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_med_glaubwuerdigkeit"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich habe unterschätzt, dass Leser die Schlagzeile ernster nehmen als den Text. Ich habe die Wirkung meiner Wörter nicht mitgedacht.",
+      "translation": "I underestimated that readers take the headline more seriously than the text. I did not think through the effect of my words.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_med_schlagzeile"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "line",
+      "speaker": "lindner",
+      "text": "Das ist ein guter Anfang. Medienkompetenz gilt auch für uns selbst. Wir müssen unsere eigenen Routinen hinterfragen.",
+      "translation": "That is a good start. Media literacy applies to us too. We must question our own routines.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_med_medienkompetenz",
+        "g_med_hinterfragen"
+      ],
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "hahn",
+      "text": "Tom, schreiben Sie die Berichtigung bis heute Abend. Und nächste Woche laden wir eine Expertin für Wissenschaftskommunikation ein.",
+      "translation": "Tom, write the correction by this evening. And next week we will invite an expert on science communication.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_med_berichtigung"
+      ],
+      "id": "s063"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Mache ich. Und die Schlagzeile künftig erst, wenn der Artikel steht.",
+      "translation": "I will. And the headline in future only once the article is finished.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_med_schlagzeile"
+      ],
+      "id": "s064"
+    },
+    {
+      "type": "line",
+      "speaker": "ostermann",
+      "text": "Das ist der Punkt. Die Überschrift soll den Text zusammenfassen, nicht einen anderen Text erfinden.",
+      "translation": "That is the point. The headline should summarise the text, not invent another text.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_med_ueberschrift"
+      ],
+      "id": "s065"
+    },
+    {
+      "type": "line",
+      "speaker": "lindner",
+      "text": "Und wenn wir irren, korrigieren wir laut, schnell und an der gleichen Stelle. Das ist der Unterschied zwischen Journalismus und Propaganda.",
+      "translation": "And if we err, we correct loudly, quickly and in the same place. That is the difference between journalism and propaganda.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_med_journalismus"
+      ],
+      "id": "s066"
+    },
+    {
+      "type": "line",
+      "speaker": "hahn",
+      "text": "Gut gesagt. Ich schreibe die Leitlinien und veröffentliche sie auf unserer Website. Die Öffentlichkeit soll sehen, wie wir arbeiten.",
+      "translation": "Well said. I will write the guidelines and publish them on our website. The public should see how we work.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_med_oeffentlichkeit"
+      ],
+      "id": "s067"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was unterscheidet laut Dr. Lindner Journalismus von Propaganda?",
+      "translation": "What distinguishes journalism from propaganda according to Dr Lindner?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_med_journalismus"
+      ],
+      "answers": [
+        "dass man Fehler laut, schnell und an der gleichen Stelle korrigiert",
+        "Transparenz und offener Umgang mit Irrtümern"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s068"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei Regeln der neuen Leitlinien.",
+      "translation": "Name three rules of the new guidelines.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_med_quelle"
+      ],
+      "answers": [
+        "Schlagzeile muss vom Artikel gedeckt sein; Quellen vor Veröffentlichung prüfen; Meinung klar kennzeichnen; Fehler transparent korrigieren"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s069"
+    },
+    {
+      "type": "echo",
+      "speaker": "ostermann",
+      "text": "Die Überschrift soll den Text zusammenfassen, nicht einen anderen Text erfinden.",
+      "translation": "The headline should summarise the text, not invent another text.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s070"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Medien: Medien, Presse, Journalismus, Redaktion, Quelle, Recherche, Bericht, Schlagzeile, Überschrift, Nachricht, Artikel, Kommentar, Meinung, objektiv, sachlich, ausgewogen, verzerrt, einseitig, Framing, Manipulation, Desinformation, Falschmeldung, Gerücht, Glaubwürdigkeit, Vertrauen, Transparenz, Berichtigung, Gegendarstellung, Presserat, Ehrenkodex, Verantwortung.",
+      "translation": "Word field media: media, press, journalism, editorial office, source, investigation, report, headline, heading, news, article, commentary, opinion, objective, factual, balanced, distorted, one-sided, framing, manipulation, disinformation, false report, rumour, credibility, trust, transparency, correction, right of reply, press council, code of conduct, responsibility.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_med_medien"
+      ],
+      "id": "s071"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Die Redaktion hat gelernt, dass Medienkritik kein Angriff auf die Presse ist, sondern ihr Qualitätsmaßstab. Wer Quellen prüft, ausgewogen berichtet, transparent korrigiert und Überschriften an den Inhalt bindet, schützt Vertrauen und Glaubwürdigkeit.",
+      "translation": "The editorial office has learned that media criticism is not an attack on the press but its quality standard. Whoever checks sources, reports in a balanced way, corrects transparently and binds headlines to the content protects trust and credibility.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_med_kritik",
+        "g_med_vertrauen",
+        "g_med_glaubwuerdigkeit"
+      ],
+      "id": "s072"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei Merkmale einer manipulativen Schlagzeile.",
+      "translation": "Name three features of a manipulative headline.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_med_manipulation"
+      ],
+      "answers": [
+        "vage Zahlen, fehlende Quelle, einseitige Wortwahl, emotionaler Appell, Autorität ohne Beleg, Verkürzung"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s073"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Schlagzeile deckt sich nicht mit dem Inhalt.",
+      "translation": "Repeat: The headline does not match the content.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s074"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Berichtigung erscheint an prominenter Stelle.",
+      "translation": "Repeat: The correction appears in a prominent place.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s075"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wir müssen unsere eigenen Routinen hinterfragen.",
+      "translation": "Repeat: We must question our own routines.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s076"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Transparenz schafft Glaubwürdigkeit zurück.",
+      "translation": "Repeat: Transparency restores credibility.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s077"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The media must check their sources.",
+      "translation": "Say: The media must check their sources.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Medien müssen ihre Quellen prüfen"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s078"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: This report is one-sided and distorted.",
+      "translation": "Say: This report is one-sided and distorted.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Diese Meldung ist einseitig und verzerrt"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s079"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: We separate opinion and news.",
+      "translation": "Say: We separate opinion and news.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Wir trennen Meinung und Nachricht"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s080"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The public demands transparency.",
+      "translation": "Say: The public demands transparency.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Öffentlichkeit verlangt Transparenz"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Medien",
+      "translation": "the media",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_medien"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Presse",
+      "translation": "the press",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_presse"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Journalismus",
+      "translation": "journalism",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_journalismus"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Redaktion",
+      "translation": "the editorial office",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_redaktion"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Quelle",
+      "translation": "the source",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_quelle"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Recherche",
+      "translation": "the investigation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_recherche"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "recherchieren",
+      "translation": "to investigate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_recherchieren"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Bericht",
+      "translation": "the report",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_bericht"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "berichten",
+      "translation": "to report",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_berichten"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Schlagzeile",
+      "translation": "the headline",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_schlagzeile"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Überschrift",
+      "translation": "the heading",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_ueberschrift"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Nachricht",
+      "translation": "the news item",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_nachricht"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Reichweite",
+      "translation": "the reach",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_reichweite"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Artikel",
+      "translation": "the article",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_artikel"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Kommentar",
+      "translation": "the commentary",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_kommentar"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Meinung",
+      "translation": "the opinion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_meinung"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "objektiv",
+      "translation": "objective",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_objektiv"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "sachlich",
+      "translation": "factual",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_sachlich"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "ausgewogen",
+      "translation": "balanced",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_ausgewogen"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "verzerrt",
+      "translation": "distorted",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_verzerrt"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "einseitig",
+      "translation": "one-sided",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_einseitig"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Framing",
+      "translation": "framing",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_framing"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Manipulation",
+      "translation": "manipulation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_manipulation"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Desinformation",
+      "translation": "disinformation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_desinformation"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Falschmeldung",
+      "translation": "false report",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_falschmeldung"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Gerücht",
+      "translation": "rumour",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_geruecht"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Glaubwürdigkeit",
+      "translation": "credibility",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_glaubwuerdigkeit"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Vertrauen",
+      "translation": "trust",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_vertrauen"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Transparenz",
+      "translation": "transparency",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_transparenz"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Berichtigung",
+      "translation": "correction",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_berichtigung"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gegendarstellung",
+      "translation": "right of reply",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_gegendarstellung"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Presserat",
+      "translation": "the press council",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_presserat"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Ehrenkodex",
+      "translation": "the code of conduct",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_ehrenkodex"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verantwortung",
+      "translation": "responsibility",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_verantwortung"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Kritik",
+      "translation": "criticism",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_kritik"
+      ],
+      "id": "s116"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "kritisieren",
+      "translation": "to criticise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_kritisieren"
+      ],
+      "id": "s117"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "hinterfragen",
+      "translation": "to question",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_hinterfragen"
+      ],
+      "id": "s118"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "prüfen",
+      "translation": "to check",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_pruefen"
+      ],
+      "id": "s119"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Medienkompetenz",
+      "translation": "media literacy",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_medienkompetenz"
+      ],
+      "id": "s120"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Öffentlichkeit",
+      "translation": "the public",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_med_oeffentlichkeit"
+      ],
+      "id": "s121"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie Medienkritik sachlich formulieren, Manipulation erkennen und Qualitätsstandards begründen.",
+      "translation": "Well done. Now you can formulate media criticism factually, recognise manipulation and justify quality standards.",
+      "pause_after_ms": 900,
+      "id": "s122"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Schlagzeilen und ihre Wirkung zu analysieren, Quellen zu prüfen, Framing und Manipulation zu erkennen, ausgewogene Berichterstattung zu fordern und den fairen Umgang mit Fehlern durch Berichtigung und Gegendarstellung zu beschreiben. Bis zum nächsten Mal!",
+      "translation": "Today we learned: to analyse headlines and their effect, to check sources, to recognise framing and manipulation, to demand balanced reporting and to describe the fair handling of mistakes through correction and right of reply. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s123"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_med_medien",
+      "de": "die Medien",
+      "en": "the media",
+      "pos": "noun",
+      "example_de": "Die Medien prägen unsere Sicht auf die Welt.",
+      "example_en": "The media shape our view of the world."
+    },
+    {
+      "id": "g_med_presse",
+      "de": "die Presse",
+      "en": "the press",
+      "pos": "noun",
+      "example_de": "Die Presse hat eine Kontrollfunktion.",
+      "example_en": "The press has a watchdog function."
+    },
+    {
+      "id": "g_med_journalismus",
+      "de": "der Journalismus",
+      "en": "journalism",
+      "pos": "noun",
+      "example_de": "Guter Journalismus prüft Quellen.",
+      "example_en": "Good journalism checks sources."
+    },
+    {
+      "id": "g_med_redaktion",
+      "de": "die Redaktion",
+      "en": "the editorial office",
+      "pos": "noun",
+      "example_de": "Die Redaktion diskutiert die Schlagzeile.",
+      "example_en": "The editorial office discusses the headline."
+    },
+    {
+      "id": "g_med_quelle",
+      "de": "die Quelle",
+      "en": "the source",
+      "pos": "noun",
+      "example_de": "Die Quelle der Meldung ist unbekannt.",
+      "example_en": "The source of the report is unknown."
+    },
+    {
+      "id": "g_med_recherche",
+      "de": "die Recherche",
+      "en": "the investigation",
+      "pos": "noun",
+      "example_de": "Die Recherche dauerte drei Wochen.",
+      "example_en": "The investigation lasted three weeks."
+    },
+    {
+      "id": "g_med_recherchieren",
+      "de": "recherchieren",
+      "en": "to investigate",
+      "pos": "verb",
+      "example_de": "Wir recherchieren den Fall gründlich.",
+      "example_en": "We investigate the case thoroughly."
+    },
+    {
+      "id": "g_med_bericht",
+      "de": "der Bericht",
+      "en": "the report",
+      "pos": "noun",
+      "example_de": "Der Bericht erscheint morgen.",
+      "example_en": "The report will appear tomorrow."
+    },
+    {
+      "id": "g_med_berichten",
+      "de": "berichten",
+      "en": "to report",
+      "pos": "verb",
+      "example_de": "Die Zeitung berichtet über die Studie.",
+      "example_en": "The newspaper reports on the study."
+    },
+    {
+      "id": "g_med_schlagzeile",
+      "de": "die Schlagzeile",
+      "en": "the headline",
+      "pos": "noun",
+      "example_de": "Die Schlagzeile war bewusst zugespitzt.",
+      "example_en": "The headline was deliberately exaggerated."
+    },
+    {
+      "id": "g_med_ueberschrift",
+      "de": "die Überschrift",
+      "en": "the heading",
+      "pos": "noun",
+      "example_de": "Die Überschrift passt nicht zum Inhalt.",
+      "example_en": "The heading does not match the content."
+    },
+    {
+      "id": "g_med_nachricht",
+      "de": "die Nachricht",
+      "en": "the news item",
+      "pos": "noun",
+      "example_de": "Die Nachricht verbreitete sich rasend schnell.",
+      "example_en": "The news item spread at breakneck speed."
+    },
+    {
+      "id": "g_med_reichweite",
+      "de": "die Reichweite",
+      "en": "the reach",
+      "pos": "noun",
+      "example_de": "Die Reichweite des Artikels war enorm.",
+      "example_en": "The reach of the article was enormous."
+    },
+    {
+      "id": "g_med_artikel",
+      "de": "der Artikel",
+      "en": "the article",
+      "pos": "noun",
+      "example_de": "Der Artikel beruht auf einer einzigen Studie.",
+      "example_en": "The article is based on a single study."
+    },
+    {
+      "id": "g_med_kommentar",
+      "de": "der Kommentar",
+      "en": "the commentary",
+      "pos": "noun",
+      "example_de": "Der Kommentar ist klar als Meinung gekennzeichnet.",
+      "example_en": "The commentary is clearly marked as opinion."
+    },
+    {
+      "id": "g_med_meinung",
+      "de": "die Meinung",
+      "en": "the opinion",
+      "pos": "noun",
+      "example_de": "Meinung und Nachricht sollten getrennt sein.",
+      "example_en": "Opinion and news should be kept separate."
+    },
+    {
+      "id": "g_med_objektiv",
+      "de": "objektiv",
+      "en": "objective",
+      "pos": "adjective",
+      "example_de": "Die Berichterstattung sollte objektiv sein.",
+      "example_en": "Reporting should be objective."
+    },
+    {
+      "id": "g_med_sachlich",
+      "de": "sachlich",
+      "en": "factual",
+      "pos": "adjective",
+      "example_de": "Bleiben Sie in der Kritik sachlich.",
+      "example_en": "Stay factual in your criticism."
+    },
+    {
+      "id": "g_med_ausgewogen",
+      "de": "ausgewogen",
+      "en": "balanced",
+      "pos": "adjective",
+      "example_de": "Der Beitrag war nicht ausgewogen.",
+      "example_en": "The piece was not balanced."
+    },
+    {
+      "id": "g_med_verzerrt",
+      "de": "verzerrt",
+      "en": "distorted",
+      "pos": "adjective",
+      "example_de": "Das Bild in dem Artikel ist verzerrt.",
+      "example_en": "The picture in the article is distorted."
+    },
+    {
+      "id": "g_med_einseitig",
+      "de": "einseitig",
+      "en": "one-sided",
+      "pos": "adjective",
+      "example_de": "Eine einseitige Darstellung schadet dem Vertrauen.",
+      "example_en": "A one-sided presentation harms trust."
+    },
+    {
+      "id": "g_med_framing",
+      "de": "das Framing",
+      "en": "framing",
+      "pos": "noun",
+      "example_de": "Das Framing lenkt die Wahrnehmung.",
+      "example_en": "Framing steers perception."
+    },
+    {
+      "id": "g_med_manipulation",
+      "de": "die Manipulation",
+      "en": "manipulation",
+      "pos": "noun",
+      "example_de": "Wer Überschriften zuspitzt, riskiert Manipulation.",
+      "example_en": "Whoever exaggerates headlines risks manipulation."
+    },
+    {
+      "id": "g_med_desinformation",
+      "de": "die Desinformation",
+      "en": "disinformation",
+      "pos": "noun",
+      "example_de": "Desinformation verbreitet sich oft schneller als Fakten.",
+      "example_en": "Disinformation often spreads faster than facts."
+    },
+    {
+      "id": "g_med_falschmeldung",
+      "de": "die Falschmeldung",
+      "en": "false report",
+      "pos": "noun",
+      "example_de": "Die Falschmeldung musste korrigiert werden.",
+      "example_en": "The false report had to be corrected."
+    },
+    {
+      "id": "g_med_geruecht",
+      "de": "das Gerücht",
+      "en": "rumour",
+      "pos": "noun",
+      "example_de": "Das Gerücht hielt sich wochenlang.",
+      "example_en": "The rumour persisted for weeks."
+    },
+    {
+      "id": "g_med_glaubwuerdigkeit",
+      "de": "die Glaubwürdigkeit",
+      "en": "credibility",
+      "pos": "noun",
+      "example_de": "Die Glaubwürdigkeit der Redaktion steht auf dem Spiel.",
+      "example_en": "The editorial office's credibility is at stake."
+    },
+    {
+      "id": "g_med_vertrauen",
+      "de": "das Vertrauen",
+      "en": "trust",
+      "pos": "noun",
+      "example_de": "Vertrauen gewinnt man nur mit Transparenz.",
+      "example_en": "Trust is won only with transparency."
+    },
+    {
+      "id": "g_med_transparenz",
+      "de": "die Transparenz",
+      "en": "transparency",
+      "pos": "noun",
+      "example_de": "Transparenz bedeutet, Quellen offenzulegen.",
+      "example_en": "Transparency means disclosing sources."
+    },
+    {
+      "id": "g_med_berichtigung",
+      "de": "die Berichtigung",
+      "en": "correction",
+      "pos": "noun",
+      "example_de": "Die Berichtigung erscheint an prominenter Stelle.",
+      "example_en": "The correction appears in a prominent place."
+    },
+    {
+      "id": "g_med_gegendarstellung",
+      "de": "die Gegendarstellung",
+      "en": "right of reply",
+      "pos": "noun",
+      "example_de": "Die betroffene Person verlangte eine Gegendarstellung.",
+      "example_en": "The person affected demanded a right of reply."
+    },
+    {
+      "id": "g_med_presserat",
+      "de": "der Presserat",
+      "en": "the press council",
+      "pos": "noun",
+      "example_de": "Der Presserat rügte die Schlagzeile.",
+      "example_en": "The press council criticised the headline."
+    },
+    {
+      "id": "g_med_ehrenkodex",
+      "de": "der Ehrenkodex",
+      "en": "the code of conduct",
+      "pos": "noun",
+      "example_de": "Der Ehrenkodex verpflichtet zur Sorgfalt.",
+      "example_en": "The code of conduct obliges diligence."
+    },
+    {
+      "id": "g_med_verantwortung",
+      "de": "die Verantwortung",
+      "en": "responsibility",
+      "pos": "noun",
+      "example_de": "Journalisten tragen eine besondere Verantwortung.",
+      "example_en": "Journalists bear a special responsibility."
+    },
+    {
+      "id": "g_med_kritik",
+      "de": "die Kritik",
+      "en": "criticism",
+      "pos": "noun",
+      "example_de": "Kritik an den Medien ist notwendig.",
+      "example_en": "Criticism of the media is necessary."
+    },
+    {
+      "id": "g_med_kritisieren",
+      "de": "kritisieren",
+      "en": "to criticise",
+      "pos": "verb",
+      "example_de": "Man darf eine Zeitung kritisieren, ohne sie zu verurteilen.",
+      "example_en": "One may criticise a newspaper without condemning it."
+    },
+    {
+      "id": "g_med_hinterfragen",
+      "de": "hinterfragen",
+      "en": "to question",
+      "pos": "verb",
+      "example_de": "Wir müssen unsere eigenen Routinen hinterfragen.",
+      "example_en": "We must question our own routines."
+    },
+    {
+      "id": "g_med_pruefen",
+      "de": "prüfen",
+      "en": "to check",
+      "pos": "verb",
+      "example_de": "Bevor wir veröffentlichen, prüfen wir jede Zahl.",
+      "example_en": "Before we publish, we check every figure."
+    },
+    {
+      "id": "g_med_medienkompetenz",
+      "de": "die Medienkompetenz",
+      "en": "media literacy",
+      "pos": "noun",
+      "example_de": "Medienkompetenz schützt vor Manipulation.",
+      "example_en": "Media literacy protects against manipulation."
+    },
+    {
+      "id": "g_med_oeffentlichkeit",
+      "de": "die Öffentlichkeit",
+      "en": "the public",
+      "pos": "noun",
+      "example_de": "Die Öffentlichkeit erwartet Aufklärung.",
+      "example_en": "The public expects clarification."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1260,
+    "version": 1
+  }
+}

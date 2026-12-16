@@ -1,0 +1,762 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A2-08",
+  "level": "A2",
+  "title": {
+    "de": "Kleidung kaufen",
+    "en": "Buying clothes"
+  },
+  "minutes": 14,
+  "scene": {
+    "setting_de": "Anna kauft neue Kleidung im Geschäft. Sie fragt nach Größe, Farbe und Preis und probiert Sachen an.",
+    "setting_en": "Anna buys new clothes in a shop. She asks about size, color and price, and tries things on.",
+    "register": "formal",
+    "can_do_de": "Ich kann nach Größen und Preisen fragen, Kleidung anprobieren und höflich um Hilfe bitten.",
+    "can_do_en": "I can ask about sizes and prices, try clothes on, and ask for help politely.",
+    "situation_tags": [
+      "shopping",
+      "clothes",
+      "sizes",
+      "fitting"
+    ],
+    "grammar_focus": [
+      "dativ-akkusativ",
+      "modalverben",
+      "adjektive",
+      "höfliche-fragen"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "verk",
+      "voice": "de_older_f",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna geht in ein Kleidergeschäft. Sie sucht eine Jacke.",
+      "pause_after_ms": 800,
+      "translation": "Anna goes into a clothing store. She is looking for a jacket."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Guten Tag! Ich suche eine neue Jacke.",
+      "pause_after_ms": 700,
+      "translation": "Good day! I'm looking for a new jacket.",
+      "gloss": [
+        "g_jacke"
+      ]
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Guten Tag! Was tragen Sie gerne?",
+      "pause_after_ms": 700,
+      "translation": "Good day! What size do you usually wear?"
+    },
+    {
+      "id": "s004",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich trage meistens Größe M.",
+      "pause_after_ms": 600,
+      "translation": "I usually wear size M."
+    },
+    {
+      "id": "s005",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich trage meistens Größe M.",
+      "pause_after_ms": 1200,
+      "translation": "I usually wear size M.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s006",
+      "type": "line",
+      "speaker": "verk",
+      "text": "M oder L? Die Passform ist wichtig.",
+      "pause_after_ms": 600,
+      "translation": "M or L? The fit is important."
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich möchte lieber L, weil sie lockerer sitzt.",
+      "pause_after_ms": 800,
+      "translation": "I'd prefer L, because it fits looser."
+    },
+    {
+      "id": "s008",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Gut. Diese Jacke ist in L da.",
+      "pause_after_ms": 700,
+      "translation": "Good. This jacket is available in L."
+    },
+    {
+      "id": "s009",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann ich sie anprobieren?",
+      "pause_after_ms": 500,
+      "translation": "Can I try it on?"
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Natürlich. Die Umkleidekabine ist dort drüben.",
+      "pause_after_ms": 700,
+      "translation": "Of course. The fitting room is over there."
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke. Passt die Jacke gut?",
+      "pause_after_ms": 600,
+      "translation": "Thanks. Does the jacket fit well?"
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Ja, die Jacke sitzt perfekt.",
+      "pause_after_ms": 600,
+      "translation": "Yes, the jacket fits perfectly."
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Welche Farben haben Sie?",
+      "pause_after_ms": 500,
+      "translation": "What colors do you have?"
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Es gibt Schwarz, Grau, Blau und Beige.",
+      "pause_after_ms": 700,
+      "translation": "There's black, gray, blue and beige."
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Mir gefällt das Grau am besten.",
+      "pause_after_ms": 600,
+      "translation": "I like the gray one best."
+    },
+    {
+      "id": "s016",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Das Grau ist sehr modern.",
+      "pause_after_ms": 600,
+      "translation": "The gray one is very modern."
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kostet die Jacke viel?",
+      "pause_after_ms": 500,
+      "translation": "Does the jacket cost a lot?"
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Die Jacke kostet 89 Euro 90.",
+      "pause_after_ms": 700,
+      "translation": "The jacket costs 89 euros 90."
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist mir zu teuer.",
+      "pause_after_ms": 600,
+      "translation": "That's too expensive for me."
+    },
+    {
+      "id": "s020",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Gibt es eine Rabattaktion?",
+      "pause_after_ms": 600,
+      "translation": "Is there a discount promotion?"
+    },
+    {
+      "id": "s021",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, im Sale gibt es 20 Prozent Rabatt.",
+      "pause_after_ms": 800,
+      "translation": "Yes, in the sale there's a 20 percent discount."
+    },
+    {
+      "id": "s022",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "20 Prozent Rabatt im Sale.",
+      "pause_after_ms": 1200,
+      "translation": "20 percent discount in the sale.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Dann kostet die Jacke nur 71 Euro 90.",
+      "pause_after_ms": 800,
+      "translation": "Then the jacket costs only 71 euros 90."
+    },
+    {
+      "id": "s024",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie viel kostet die Jacke mit Rabatt?",
+      "pause_after_ms": 400,
+      "translation": "How much does the jacket cost with the discount?",
+      "answers": [
+        "71 Euro 90",
+        "71,90",
+        "71.90"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Super! Dann nehme ich die graue Jacke.",
+      "pause_after_ms": 700,
+      "translation": "Great! Then I'll take the gray jacket."
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Gute Wahl. Soll ich sie Ihnen einpacken?",
+      "pause_after_ms": 600,
+      "translation": "Good choice. Shall I pack it for you?"
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, bitte. Ich zahle mit Karte.",
+      "pause_after_ms": 600,
+      "translation": "Yes, please. I'll pay by card."
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Klar. Hier ist die Kasse.",
+      "pause_after_ms": 500,
+      "translation": "Sure. The register is over here."
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke! Das war sehr freundlich.",
+      "pause_after_ms": 500,
+      "translation": "Thanks! That was very friendly."
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Gern geschehen. Einen schönen Tag!",
+      "pause_after_ms": 500,
+      "translation": "You're welcome. Have a nice day!"
+    },
+    {
+      "id": "s031",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna hat ihre neue graue Jacke gekauft.",
+      "pause_after_ms": 700,
+      "translation": "Anna bought her new gray jacket."
+    },
+    {
+      "id": "s032",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie Kleidung kaufen und nach Größen und Preisen fragen.",
+      "pause_after_ms": 800,
+      "translation": "Well done. Now you can buy clothes and ask about sizes and prices."
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Aus welchem Material besteht die Jacke?",
+      "translation": "What material is the jacket made of?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_material",
+        "g_besteht_aus"
+      ]
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Die Jacke besteht aus Baumwolle und Polyester.",
+      "translation": "The jacket is made of cotton and polyester.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_baumwolle",
+        "g_polyester"
+      ]
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gut. Ist sie wasserdicht?",
+      "translation": "Good. Is it waterproof?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_wasserdicht"
+      ]
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Nein, aber sie ist winddicht.",
+      "translation": "No, but it is windproof.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_winddicht"
+      ]
+    },
+    {
+      "id": "s037",
+      "type": "echo",
+      "speaker": "verk",
+      "text": "Die Jacke ist winddicht.",
+      "translation": "The jacket is windproof.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s038",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Ist die Jacke wasserdicht?",
+      "translation": "Is the jacket waterproof?",
+      "pause_after_ms": 400,
+      "answers": [
+        "nein",
+        "Nein"
+      ],
+      "answer_pause_ms": 2000
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Kann ich die Jacke auch in der Maschine waschen?",
+      "translation": "Can I also wash the jacket in the washing machine?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_waschen",
+        "g_maschine"
+      ]
+    },
+    {
+      "id": "s040",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Ja, bei 30 Grad im Schonprogramm.",
+      "translation": "Yes, at 30 degrees on the gentle cycle.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_schonprogramm"
+      ]
+    },
+    {
+      "id": "s041",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gibt es ein Umtauschrecht, wenn die Größe nicht passt?",
+      "translation": "Is there a right of exchange if the size doesn't fit?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_umtauschrecht"
+      ]
+    },
+    {
+      "id": "s042",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Sie haben 14 Tage Umtauschfrist mit Kassebon.",
+      "translation": "You have a 14-day exchange period with receipt.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kaassebon",
+        "g_14_tage"
+      ]
+    },
+    {
+      "id": "s043",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie lange ist die Umtauschfrist?",
+      "translation": "How long is the exchange period?",
+      "pause_after_ms": 400,
+      "answers": [
+        "14 Tage",
+        "vierzehn Tage"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s044",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Brauch ich eine Mitgliedskarte für den Rabatt?",
+      "translation": "Do I need a membership card for the discount?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_mitgliedskarte"
+      ]
+    },
+    {
+      "id": "s045",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Nein, der Sale-Rabatt gilt für alle.",
+      "translation": "No, the sale discount applies to everyone.",
+      "pause_after_ms": 700
+    },
+    {
+      "id": "s046",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Soll ich noch Hosen kaufen?",
+      "translation": "Should I buy trousers too?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_hose"
+      ]
+    },
+    {
+      "id": "s047",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Wir haben moderne Hosen in vielen Farben.",
+      "translation": "We have modern trousers in many colors.",
+      "pause_after_ms": 700
+    },
+    {
+      "id": "s048",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Zeigen Sie mir bitte die graue Hose.",
+      "translation": "Please show me the gray trousers.",
+      "pause_after_ms": 600
+    },
+    {
+      "id": "s049",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Natürlich. Kommen Sie mit, ich zeige Ihnen die Auswahl.",
+      "translation": "Of course. Come with me, I'll show you the selection.",
+      "pause_after_ms": 700
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Hose sitzt sehr bequem.",
+      "translation": "The trousers fit very comfortably.",
+      "pause_after_ms": 600
+    },
+    {
+      "id": "s051",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Schön! Möchten Sie beide Stücke zusammen einpacken?",
+      "translation": "Nice! Would you like both items packed together?",
+      "pause_after_ms": 700
+    },
+    {
+      "id": "s052",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, bitte. Zusammen sind sie günstiger, oder?",
+      "translation": "Yes, please. Together they are cheaper, right?",
+      "pause_after_ms": 700
+    },
+    {
+      "id": "s053",
+      "type": "line",
+      "speaker": "verk",
+      "text": "Ja, bei zwei Artikeln gibt es zusätzlich 10 Prozent Rabatt.",
+      "translation": "Yes, with two items you get an additional 10 percent discount.",
+      "pause_after_ms": 800
+    },
+    {
+      "id": "s054",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie viel zusätzlicher Rabatt gilt bei zwei Artikeln?",
+      "translation": "How much additional discount applies with two items?",
+      "pause_after_ms": 400,
+      "answers": [
+        "10 Prozent",
+        "zehn Prozent"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s055",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: nach Größe und Farbe fragen, anprobieren und mit Rabatt kaufen. Bis zum nächsten Mal!",
+      "pause_after_ms": 900,
+      "translation": "Today we learned: asking about size and color, trying on, and buying with a discount. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_jacke",
+      "de": "die Jacke",
+      "en": "jacket",
+      "pos": "noun",
+      "example_de": "Ich suche eine neue Jacke.",
+      "example_en": "I'm looking for a new jacket."
+    },
+    {
+      "id": "g_groesse",
+      "de": "die Größe",
+      "en": "size",
+      "pos": "noun",
+      "example_de": "Ich trage Größe M.",
+      "example_en": "I wear size M."
+    },
+    {
+      "id": "g_grau",
+      "de": "grau",
+      "en": "gray",
+      "pos": "adjective",
+      "example_de": "Mir gefällt das Grau am besten.",
+      "example_en": "I like the gray one best."
+    },
+    {
+      "id": "g_blaeu",
+      "de": "blau",
+      "en": "blue",
+      "pos": "adjective",
+      "example_de": "Es gibt Schwarz, Grau, Blau und Beige.",
+      "example_en": "There's black, gray, blue and beige."
+    },
+    {
+      "id": "g_schwarz",
+      "de": "schwarz",
+      "en": "black",
+      "pos": "adjective",
+      "example_de": "Es gibt Schwarz...",
+      "example_en": "There's black..."
+    },
+    {
+      "id": "g_beige",
+      "de": "beige",
+      "en": "beige",
+      "pos": "adjective",
+      "example_de": "...und Beige.",
+      "example_en": "...and beige."
+    },
+    {
+      "id": "g_kosten",
+      "de": "kosten",
+      "en": "to cost",
+      "pos": "verb",
+      "example_de": "Kostet die Jacke viel?",
+      "example_en": "Does the jacket cost a lot?"
+    },
+    {
+      "id": "g_rabatt",
+      "de": "der Rabatt",
+      "en": "discount",
+      "pos": "noun",
+      "example_de": "20 Prozent Rabatt",
+      "example_en": "20 percent discount"
+    },
+    {
+      "id": "g_sale",
+      "de": "der Sale",
+      "en": "sale",
+      "pos": "noun",
+      "example_de": "im Sale",
+      "example_en": "in the sale"
+    },
+    {
+      "id": "g_einpacken",
+      "de": "einpacken",
+      "en": "to pack",
+      "pos": "verb",
+      "example_de": "Soll ich sie Ihnen einpacken?",
+      "example_en": "Shall I pack it for you?"
+    },
+    {
+      "id": "g_kasse",
+      "de": "die Kasse",
+      "en": "register/checkout",
+      "pos": "noun",
+      "example_de": "Hier ist die Kasse.",
+      "example_en": "The register is over here."
+    },
+    {
+      "id": "g_umkleidekabine",
+      "de": "die Umkleidekabine",
+      "en": "fitting room",
+      "pos": "noun",
+      "example_de": "Die Umkleidekabine ist dort drüben.",
+      "example_en": "The fitting room is over there."
+    },
+    {
+      "id": "g_material",
+      "de": "das Material",
+      "en": "material",
+      "pos": "noun",
+      "example_de": "Aus welchem Material besteht die Jacke?",
+      "example_en": "What material is the jacket made of?"
+    },
+    {
+      "id": "g_besteht_aus",
+      "de": "bestehen aus",
+      "en": "to consist of",
+      "pos": "verb",
+      "example_de": "besteht aus Baumwolle",
+      "example_en": "consists of cotton"
+    },
+    {
+      "id": "g_baumwolle",
+      "de": "die Baumwolle",
+      "en": "cotton",
+      "pos": "noun",
+      "example_de": "aus Baumwolle",
+      "example_en": "of cotton"
+    },
+    {
+      "id": "g_polyester",
+      "de": "Polyester",
+      "en": "polyester",
+      "pos": "noun",
+      "example_de": "aus Polyester",
+      "example_en": "of polyester"
+    },
+    {
+      "id": "g_wasserdicht",
+      "de": "wasserdicht",
+      "en": "waterproof",
+      "pos": "adjective",
+      "example_de": "Ist sie wasserdicht?",
+      "example_en": "Is it waterproof?"
+    },
+    {
+      "id": "g_winddicht",
+      "de": "winddicht",
+      "en": "windproof",
+      "pos": "adjective",
+      "example_de": "sie ist winddicht",
+      "example_en": "it is windproof"
+    },
+    {
+      "id": "g_waschen",
+      "de": "waschen",
+      "en": "to wash",
+      "pos": "verb",
+      "example_de": "in der Maschine waschen",
+      "example_en": "wash in the machine"
+    },
+    {
+      "id": "g_maschine",
+      "de": "die Maschine",
+      "en": "machine",
+      "pos": "noun",
+      "example_de": "in der Maschine",
+      "example_en": "in the machine"
+    },
+    {
+      "id": "g_schonprogramm",
+      "de": "das Schonprogramm",
+      "en": "gentle cycle",
+      "pos": "noun",
+      "example_de": "im Schonprogramm",
+      "example_en": "on the gentle cycle"
+    },
+    {
+      "id": "g_umtauschrecht",
+      "de": "das Umtauschrecht",
+      "en": "right of exchange",
+      "pos": "noun",
+      "example_de": "Gibt es ein Umtauschrecht?",
+      "example_en": "Is there a right of exchange?"
+    },
+    {
+      "id": "g_kaassebon",
+      "de": "der Kassebon",
+      "en": "receipt",
+      "pos": "noun",
+      "example_de": "mit Kassebon",
+      "example_en": "with receipt"
+    },
+    {
+      "id": "g_14_tage",
+      "de": "14 Tage",
+      "en": "14 days",
+      "pos": "phrase",
+      "example_de": "14 Tage Umtauschfrist",
+      "example_en": "14-day exchange period"
+    },
+    {
+      "id": "g_mitgliedskarte",
+      "de": "die Mitgliedskarte",
+      "en": "membership card",
+      "pos": "noun",
+      "example_de": "eine Mitgliedskarte",
+      "example_en": "a membership card"
+    },
+    {
+      "id": "g_hose",
+      "de": "die Hose",
+      "en": "trousers",
+      "pos": "noun",
+      "example_de": "die graue Hose",
+      "example_en": "the gray trousers"
+    }
+  ]
+}

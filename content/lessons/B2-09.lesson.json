@@ -1,0 +1,1717 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B2-09",
+  "level": "B2",
+  "title": {
+    "de": "Kultur und Gesellschaft",
+    "en": "Culture and society"
+  },
+  "minutes": 20,
+  "scene": {
+    "setting_de": "Anna und Tom besuchen das Kulturhaus in ihrem Viertel. Dort läuft die Ausstellung „Stadt der Vielfalt“. Mira, die Leiterin des Hauses, führt sie durch die Ausstellung und erzählt von Projekten für Nachbarschaft, Integration und Ehrenamt.",
+    "setting_en": "Anna and Tom visit the community arts centre in their district. The exhibition “City of Diversity” is running there. Mira, the director of the centre, shows them around and talks about projects for neighbourhood, integration and volunteering.",
+    "register": "cultural",
+    "can_do_de": "Ich kann über Kultur und Gesellschaft sprechen, eine Ausstellung beschreiben, über Vielfalt und Integration diskutieren und meine Meinung respektvoll begründen.",
+    "can_do_en": "I can talk about culture and society, describe an exhibition, discuss diversity and integration and give reasons for my opinion respectfully.",
+    "situation_tags": [
+      "culture",
+      "society",
+      "community",
+      "discussion"
+    ],
+    "grammar_focus": [
+      "konnektoren",
+      "konjunktiv-zwei",
+      "vergleiche",
+      "passiv"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    },
+    {
+      "role": "mira",
+      "voice": "de_older_f",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna und Tom betreten das Kulturhaus in ihrem Viertel. In der großen Halle hängt die Ausstellung „Stadt der Vielfalt“. Mira, die Leiterin des Hauses, kommt auf sie zu.",
+      "translation": "Anna and Tom enter the community arts centre in their district. The exhibition “City of Diversity” hangs in the large hall. Mira, the director of the centre, comes up to them.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kultur",
+        "g_ausstellung",
+        "g_vielfalt"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Herzlich willkommen im Kulturhaus! Schön, dass Sie unsere Ausstellung besuchen.",
+      "translation": "Welcome to the cultural centre! Nice that you are visiting our exhibition.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ausstellung"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Guten Tag. Die Fotos sind wunderschön. Worum geht es in der Ausstellung genau?",
+      "translation": "Good day. The photos are beautiful. What exactly is the exhibition about?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ausstellung"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Es geht um die Menschen in dieser Nachbarschaft: ihre Herkunft, ihre Sprachen und ihre Geschichten.",
+      "translation": "It is about the people in this neighbourhood: their origins, their languages and their stories.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_nachbarschaft",
+        "g_herkunft",
+        "g_sprache"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Die Vielfalt hier ist beeindruckend. Wie viele Kulturen leben in diesem Viertel?",
+      "translation": "The diversity here is impressive. How many cultures live in this district?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vielfalt"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Über fünfzig. Die Ausstellung zeigt, wie Migration die Geschichte unserer Stadt geprägt hat.",
+      "translation": "Over fifty. The exhibition shows how migration has shaped our city's history.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_migration"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist auch ein Thema für die Gesellschaft insgesamt, oder?",
+      "translation": "That is also a topic for society as a whole, isn't it?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_gesellschaft"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Absolut. Kultur und Gesellschaft hängen eng zusammen. Kunst kann Brücken bauen.",
+      "translation": "Absolutely. Culture and society are closely connected. Art can build bridges.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_kultur",
+        "g_gesellschaft",
+        "g_kunst"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Über Ausstellungen sprechen: Es geht um … Die Ausstellung zeigt, wie … Besonders beeindruckend finde ich … Kunst kann Brücken bauen.",
+      "translation": "Talking about exhibitions: It is about… The exhibition shows how… I find… particularly impressive. Art can build bridges.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s009"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Worum geht es in der Ausstellung „Stadt der Vielfalt“?",
+      "translation": "What is the exhibition “City of Diversity” about?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ausstellung"
+      ],
+      "answers": [
+        "um die Menschen in der Nachbarschaft, ihre Herkunft, Sprachen und Geschichten"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s010"
+    },
+    {
+      "type": "echo",
+      "speaker": "mira",
+      "text": "Kunst kann Brücken bauen.",
+      "translation": "Art can build bridges.",
+      "pause_after_ms": 1000,
+      "repeat": 3,
+      "speed": 0.8,
+      "id": "s011"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gibt es auch Veranstaltungen für Jugendliche im Kulturhaus?",
+      "translation": "Are there also events for young people at the cultural centre?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_veranstaltung",
+        "g_jugend"
+      ],
+      "id": "s012"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Ja, jedes Jahr im Sommer feiern wir das Festival der Kulturen mit Musik, Theater und Literatur.",
+      "translation": "Yes, every summer we celebrate the Festival of Cultures with music, theatre and literature.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_festival",
+        "g_kultur",
+        "g_musik",
+        "g_theater",
+        "g_literatur"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gibt es dort auch traditionelle Bräuche aus verschiedenen Ländern?",
+      "translation": "Are there also traditional customs from different countries there?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_tradition",
+        "g_brauch"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Natürlich. Die Traditionen der Familien werden gezeigt, aber immer modern und lebendig.",
+      "translation": "Of course. The families' traditions are shown, but always modern and lively.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_tradition"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wer organisiert das Festival? Die Stadt oder ein Verein?",
+      "translation": "Who organises the festival? The city or an association?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_festival",
+        "g_verein"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Ein Verein aus der Nachbarschaft, zusammen mit Ehrenamtlichen und vielen Freiwilligen.",
+      "translation": "An association from the neighbourhood, together with volunteers and many helpers.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_verein",
+        "g_nachbarschaft",
+        "g_ehrenamt",
+        "g_freiwillig"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das klingt nach viel Arbeit. Wie kann man mitmachen?",
+      "translation": "That sounds like a lot of work. How can someone join in?",
+      "pause_after_ms": 700,
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Jede Hilfe ist willkommen. Das Ehrenamt ist freiwillig, aber sehr bereichernd.",
+      "translation": "Any help is welcome. Volunteering is voluntary but very rewarding.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ehrenamt",
+        "g_freiwillig"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wer organisiert das Festival der Kulturen?",
+      "translation": "Who organises the Festival of Cultures?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_festival"
+      ],
+      "answers": [
+        "ein Verein aus der Nachbarschaft, mit Ehrenamtlichen und Freiwilligen"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s020"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Gesellschaft: Nachbarschaft, Gemeinschaft, Verein, Ehrenamt, freiwillig, Begegnung, Teilhabe, Integration.",
+      "translation": "Word field society: neighbourhood, community, association, volunteering, voluntary, encounter, participation, integration.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich lese oft in den Medien, dass Integration schwierig sei. Wie sehen Sie das?",
+      "translation": "I often read in the media that integration is difficult. How do you see that?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_medien",
+        "g_integration"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Integration ist keine Einbahnstraße. Sie gelingt nur gemeinsam – mit Sprache, Bildung und Begegnung.",
+      "translation": "Integration is not a one-way street. It only succeeds together – with language, education and encounters.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_integration",
+        "g_sprache",
+        "g_bildung",
+        "g_begegnung"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Was heißt das konkret? Welche Projekte gibt es?",
+      "translation": "What does that mean concretely? Which projects are there?",
+      "pause_after_ms": 700,
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Wir haben Deutschkurse in der Bibliothek, ein Theaterprojekt für Jugendliche und ein Café für alle Generationen.",
+      "translation": "We have German courses in the library, a theatre project for young people and a café for all generations.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_bibliothek",
+        "g_theater",
+        "g_jugend",
+        "g_generation"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ein Café für alle Generationen? Das finde ich spannend.",
+      "translation": "A café for all generations? I find that exciting.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_generation"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Dort treffen sich junge und alte Menschen. Das Alter spielt keine Rolle, nur der Respekt.",
+      "translation": "There young and old people meet. Age plays no role, only respect.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_alter",
+        "g_respekt"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und die Sprache? Ist Deutsch immer die gemeinsame Sprache im Café?",
+      "translation": "And the language? Is German always the common language in the café?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprache"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Meistens ja. Aber viele bringen ihre Kinder mit, die helfen beim Übersetzen. So entstehen Begegnungen.",
+      "translation": "Mostly yes. But many bring their children, who help with translating. That is how encounters arise.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_begegnung"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie zwei Projekte des Kulturhauses.",
+      "translation": "Name two projects of the cultural centre.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Deutschkurse in der Bibliothek, ein Theaterprojekt für Jugendliche, ein Café für alle Generationen"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Manchmal hört man Vorurteile über Menschen aus anderen Ländern. Was kann man dagegen tun?",
+      "translation": "Sometimes you hear prejudices about people from other countries. What can be done about it?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vorurteil"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Vorurteile entstehen, wenn man sich nicht kennt. Persönliche Begegnungen bauen sie ab.",
+      "translation": "Prejudices arise when people don't know each other. Personal encounters reduce them.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vorurteil",
+        "g_begegnung"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Also ist Toleranz mehr als nur ein Wort?",
+      "translation": "So tolerance is more than just a word?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_toleranz"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Toleranz heißt nicht, alles gut zu finden. Es heißt, andere Meinungen zu achten und zu diskutieren.",
+      "translation": "Tolerance does not mean finding everything good. It means respecting other opinions and discussing them.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_toleranz",
+        "g_meinung",
+        "g_diskussion"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Meinung äußern: Meiner Meinung nach … Ich finde, dass … Einerseits …, andererseits … Da stimme ich Ihnen zu. Da bin ich anderer Meinung.",
+      "translation": "Expressing an opinion: In my opinion… I think that… On the one hand…, on the other hand… I agree with you on that. I see that differently.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s035"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Also ist Toleranz mehr als nur ein Wort?",
+      "translation": "So tolerance is more than just a word?",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das finde ich auch. Aber was ist mit den Werten unserer Gesellschaft?",
+      "translation": "I think so too. But what about the values of our society?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_wert",
+        "g_gesellschaft"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Werte wie Respekt, Freiheit und Gleichheit sind wichtig. Aber sie müssen gelebt werden.",
+      "translation": "Values like respect, freedom and equality are important. But they must be lived.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wert",
+        "g_respekt"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und Normen verändern sich? Früher gab es andere Regeln in der Familie.",
+      "translation": "And norms change? In the past there were different rules in the family.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_norm"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Ja, Normen wandeln sich von Generation zu Generation. Das führt oft zu Debatten.",
+      "translation": "Yes, norms change from generation to generation. That often leads to debates.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_norm",
+        "g_generation",
+        "g_debatte"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gerade in den Medien wird viel über solche Debatten gestritten.",
+      "translation": "Especially in the media there is a lot of argument about such debates.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_medien",
+        "g_debatte"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Das stimmt. Umso wichtiger ist es, ruhig zu diskutieren und zuzuhören.",
+      "translation": "That's true. All the more important it is to discuss calmly and listen.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_diskussion"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bedeutet Toleranz laut Mira?",
+      "translation": "What does tolerance mean according to Mira?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_toleranz"
+      ],
+      "answers": [
+        "andere Meinungen zu achten und zu diskutieren"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe das Gefühl, Teilhabe ist hier wirklich wichtig. Jeder soll dazugehören.",
+      "translation": "I have the feeling participation is really important here. Everyone should belong.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_teilhabe"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Genau das ist unser Ziel. Soziale Teilhabe beginnt mit kleinen Dingen: einem Gespräch, einer Einladung, einem Kurs.",
+      "translation": "That is exactly our goal. Social participation begins with small things: a conversation, an invitation, a course.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_teilhabe",
+        "g_sozial"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Also ist die soziale Frage auch eine kulturelle Frage?",
+      "translation": "So is the social question also a cultural question?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_sozial",
+        "g_kultur"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Ja. Bildung, Sprache und Kunst gehören zusammen. Das zeigt unsere Ausstellung sehr gut.",
+      "translation": "Yes. Education, language and art belong together. Our exhibition shows that very well.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_bildung",
+        "g_sprache",
+        "g_kunst",
+        "g_ausstellung"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich möchte mich gern engagieren. Kann ich beim nächsten Festival helfen?",
+      "translation": "I would like to get involved. Can I help at the next festival?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_festival"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Sehr gern! Wir brauchen immer Freiwillige für den Aufbau und für die Betreuung der Gäste.",
+      "translation": "With pleasure! We always need volunteers for setting up and looking after the guests.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_freiwillig"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich wäre auch dabei. Vielleicht kann ich beim Bühnenprogramm helfen.",
+      "translation": "I would be there too. Maybe I can help with the stage programme.",
+      "pause_after_ms": 800,
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Perfekt. Ich schicke Ihnen beiden die Termine für die Vorbereitungstreffen.",
+      "translation": "Perfect. I will send both of you the dates for the preparation meetings.",
+      "pause_after_ms": 800,
+      "id": "s051"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was möchten Anna und Tom beim nächsten Festival tun?",
+      "translation": "What do Anna and Tom want to do at the next festival?",
+      "pause_after_ms": 400,
+      "answers": [
+        "freiwillig helfen, beim Aufbau und bei der Betreuung der Gäste"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s052"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Sich engagieren: Ich möchte mich gern engagieren. Kann ich mithelfen? Ich wäre auch dabei. Ich schicke Ihnen die Termine.",
+      "translation": "Getting involved: I would like to get involved. Can I help? I would be there too. I'll send you the dates.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Übrigens: Am Sonntag gibt es im Museum eine Führung durch die Ausstellung.",
+      "translation": "By the way: on Sunday there is a guided tour of the exhibition at the museum.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_museum",
+        "g_ausstellung"
+      ],
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das interessiert mich sehr. Können Sie mir die Uhrzeit sagen?",
+      "translation": "That interests me very much. Can you tell me the time?",
+      "pause_after_ms": 700,
+      "id": "s055"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Die Führung beginnt um elf Uhr und dauert etwa eine Stunde. Der Eintritt ist frei.",
+      "translation": "The tour begins at eleven and lasts about an hour. Admission is free.",
+      "pause_after_ms": 800,
+      "id": "s056"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wir kommen gern. Und danach gehen wir vielleicht noch ins Theater.",
+      "translation": "We would love to come. And afterwards we might go to the theatre.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_theater"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Sehr gute Idee. Das Stück heute Abend heißt „Neue Nachbarn“ und behandelt das Thema Migration.",
+      "translation": "Very good idea. Tonight's play is called “New Neighbours” and deals with migration.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_migration",
+        "g_theater"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das klingt nach einem perfekten Tag. Danke für die Führung!",
+      "translation": "That sounds like a perfect day. Thanks for the tour!",
+      "pause_after_ms": 700,
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "mira",
+      "text": "Danke für Ihr Interesse! Kultur lebt vom Mitmachen. Bis Sonntag!",
+      "translation": "Thanks for your interest! Culture lives from participation. See you Sunday!",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kultur"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie viel kostet der Eintritt zur Führung am Sonntag?",
+      "translation": "How much does admission to the tour on Sunday cost?",
+      "pause_after_ms": 400,
+      "answers": [
+        "nichts, der Eintritt ist frei",
+        "frei"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s061"
+    },
+    {
+      "type": "echo",
+      "speaker": "mira",
+      "text": "Kultur lebt vom Mitmachen.",
+      "translation": "Culture lives from participation.",
+      "pause_after_ms": 1200,
+      "repeat": 3,
+      "speed": 0.8,
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Der Besuch hat sich gelohnt. Ich sehe das Viertel jetzt mit anderen Augen.",
+      "translation": "The visit was worth it. I now see the district with different eyes.",
+      "pause_after_ms": 800,
+      "id": "s063"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Mir geht es genauso. Ich wusste gar nicht, wie viel hier passiert.",
+      "translation": "I feel the same. I didn't know how much happens here.",
+      "pause_after_ms": 700,
+      "id": "s064"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Vielleicht sollten wir öfter solche Veranstaltungen besuchen.",
+      "translation": "Maybe we should attend such events more often.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_veranstaltung"
+      ],
+      "id": "s065"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Auf jeden Fall. Und im Sommer helfen wir beim Festival der Kulturen.",
+      "translation": "Definitely. And in summer we'll help at the Festival of Cultures.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_festival",
+        "g_kultur"
+      ],
+      "id": "s066"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Abgemacht. Dann sehen wir uns am Sonntag in der Ausstellung!",
+      "translation": "Deal. Then we'll see each other on Sunday at the exhibition!",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_ausstellung"
+      ],
+      "id": "s067"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Anna und Tom haben viel über Kultur, Gesellschaft und Vielfalt gelernt. Sie wollen sich künftig ehrenamtlich im Kulturhaus engagieren.",
+      "translation": "Anna and Tom have learned a lot about culture, society and diversity. They plan to volunteer at the cultural centre in future.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_kultur",
+        "g_gesellschaft",
+        "g_vielfalt",
+        "g_ehrenamt"
+      ],
+      "id": "s068"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Kultur: Ausstellung, Festival, Tradition, Brauch, Museen, Theater, Musik, Literatur, Sprache, Identität.",
+      "translation": "Word field culture: exhibition, festival, tradition, custom, museums, theatre, music, literature, language, identity.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s069"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei Wörter aus dem Bereich Kultur.",
+      "translation": "Name three words from the field of culture.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Ausstellung, Festival, Tradition, Brauch, Musik, Theater, Literatur, Sprache, Identität"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s070"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Vielfalt der Kulturen bereichert unsere Gesellschaft.",
+      "translation": "Repeat: The diversity of cultures enriches our society.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s071"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Integration beginnt in der Nachbarschaft und beim Ehrenamt.",
+      "translation": "Repeat: Integration begins in the neighbourhood and in volunteering.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s072"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Toleranz heißt, andere Meinungen zu achten und zu diskutieren.",
+      "translation": "Repeat: Tolerance means respecting other opinions and discussing them.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s073"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich möchte mich gern ehrenamtlich engagieren.",
+      "translation": "Repeat: I would like to get involved as a volunteer.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s074"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: In my opinion culture and society are closely connected.",
+      "translation": "Say: In my opinion culture and society are closely connected.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Meiner Meinung nach hängen Kultur und Gesellschaft eng zusammen"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s075"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Prejudices arise when people don't know each other.",
+      "translation": "Say: Prejudices arise when people don't know each other.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Vorurteile entstehen, wenn man sich nicht kennt"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s076"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: I would like to help at the festival.",
+      "translation": "Say: I would like to help at the festival.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Ich möchte gern beim Festival helfen"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s077"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Kultur und Gesellschaft sind eng verbunden. Anna und Tom haben gelernt, wie Vielfalt, Sprache und Begegnung das Zusammenleben prägen.",
+      "translation": "Culture and society are closely connected. Anna and Tom have learned how diversity, language and encounters shape living together.",
+      "pause_after_ms": 900,
+      "id": "s078"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Kultur",
+      "translation": "the culture",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kultur"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gesellschaft",
+      "translation": "the society",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_gesellschaft"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Kunst",
+      "translation": "the art",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kunst"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Museum",
+      "translation": "the museum",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_museum"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Ausstellung",
+      "translation": "the exhibition",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ausstellung"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Veranstaltung",
+      "translation": "the event",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_veranstaltung"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Festival",
+      "translation": "the festival",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_festival"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Tradition",
+      "translation": "the tradition",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_tradition"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Brauch",
+      "translation": "the custom",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_brauch"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Vielfalt",
+      "translation": "the diversity",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vielfalt"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Integration",
+      "translation": "the integration",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_integration"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Migration",
+      "translation": "the migration",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_migration"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Herkunft",
+      "translation": "the origin",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_herkunft"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Sprache",
+      "translation": "the language",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sprache"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Identität",
+      "translation": "the identity",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_identitaet"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gemeinschaft",
+      "translation": "the community",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_gemeinschaft"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Nachbarschaft",
+      "translation": "the neighbourhood",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_nachbarschaft"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Ehrenamt",
+      "translation": "the volunteering",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ehrenamt"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "freiwillig",
+      "translation": "voluntary",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_freiwillig"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Verein",
+      "translation": "the association",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verein"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Bibliothek",
+      "translation": "the library",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_bibliothek"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Theater",
+      "translation": "the theatre",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_theater"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Musik",
+      "translation": "the music",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_musik"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Literatur",
+      "translation": "the literature",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_literatur"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Medien",
+      "translation": "the media",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_medien"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Diskussion",
+      "translation": "the discussion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_diskussion"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Meinung",
+      "translation": "the opinion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_meinung"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Debatte",
+      "translation": "the debate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_debatte"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Vorurteil",
+      "translation": "the prejudice",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vorurteil"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Toleranz",
+      "translation": "the tolerance",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_toleranz"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Respekt",
+      "translation": "the respect",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_respekt"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Wert",
+      "translation": "the value",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_wert"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Norm",
+      "translation": "the social norm",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_norm"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Generation",
+      "translation": "the generation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_generation"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Jugend",
+      "translation": "the youth",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_jugend"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Alter",
+      "translation": "the age",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_alter"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Bildung",
+      "translation": "the education",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_bildung"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "sozial",
+      "translation": "social",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sozial"
+      ],
+      "id": "s116"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Teilhabe",
+      "translation": "the participation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_teilhabe"
+      ],
+      "id": "s117"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Begegnung",
+      "translation": "the encounter",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_begegnung"
+      ],
+      "id": "s118"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie über Kultur und Gesellschaft sprechen, Vielfalt beschreiben und Ihre Meinung respektvoll begründen.",
+      "translation": "Well done. Now you can talk about culture and society, describe diversity and give reasons for your opinion respectfully.",
+      "pause_after_ms": 900,
+      "id": "s119"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: eine Ausstellung beschreiben, über Migration und Integration sprechen, Traditionen und Bräuche erklären, Vorurteile hinterfragen und bürgerliches Engagement planen. Bis zum nächsten Mal!",
+      "translation": "Today we learned: describing an exhibition, talking about migration and integration, explaining traditions and customs, questioning prejudices and planning civic engagement. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s120"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_kultur",
+      "de": "die Kultur",
+      "en": "the culture",
+      "pos": "noun",
+      "example_de": "Kultur verbindet Menschen verschiedener Herkunft.",
+      "example_en": "Culture connects people of different origins."
+    },
+    {
+      "id": "g_gesellschaft",
+      "de": "die Gesellschaft",
+      "en": "the society",
+      "pos": "noun",
+      "example_de": "Die Gesellschaft wird immer vielfältiger.",
+      "example_en": "Society is becoming more and more diverse."
+    },
+    {
+      "id": "g_kunst",
+      "de": "die Kunst",
+      "en": "the art",
+      "pos": "noun",
+      "example_de": "Die Kunst im Museum erzählt Geschichten.",
+      "example_en": "The art in the museum tells stories."
+    },
+    {
+      "id": "g_museum",
+      "de": "das Museum",
+      "en": "the museum",
+      "pos": "noun",
+      "example_de": "Das Museum hat montags geschlossen.",
+      "example_en": "The museum is closed on Mondays."
+    },
+    {
+      "id": "g_ausstellung",
+      "de": "die Ausstellung",
+      "en": "the exhibition",
+      "pos": "noun",
+      "example_de": "Die Ausstellung zeigt Fotografien aus der Stadt.",
+      "example_en": "The exhibition shows photographs from the city."
+    },
+    {
+      "id": "g_veranstaltung",
+      "de": "die Veranstaltung",
+      "en": "the event",
+      "pos": "noun",
+      "example_de": "Die Veranstaltung beginnt um 18 Uhr.",
+      "example_en": "The event begins at 6 p.m."
+    },
+    {
+      "id": "g_festival",
+      "de": "das Festival",
+      "en": "the festival",
+      "pos": "noun",
+      "example_de": "Das Festival lockt Tausende Besucher an.",
+      "example_en": "The festival attracts thousands of visitors."
+    },
+    {
+      "id": "g_tradition",
+      "de": "die Tradition",
+      "en": "the tradition",
+      "pos": "noun",
+      "example_de": "Diese Tradition gibt es seit 200 Jahren.",
+      "example_en": "This tradition has existed for 200 years."
+    },
+    {
+      "id": "g_brauch",
+      "de": "der Brauch",
+      "en": "the custom",
+      "pos": "noun",
+      "example_de": "Ein alter Brauch wird jedes Jahr gefeiert.",
+      "example_en": "An old custom is celebrated every year."
+    },
+    {
+      "id": "g_vielfalt",
+      "de": "die Vielfalt",
+      "en": "the diversity",
+      "pos": "noun",
+      "example_de": "Die Vielfalt der Kulturen bereichert die Stadt.",
+      "example_en": "The diversity of cultures enriches the city."
+    },
+    {
+      "id": "g_integration",
+      "de": "die Integration",
+      "en": "the integration",
+      "pos": "noun",
+      "example_de": "Integration beginnt in der Nachbarschaft.",
+      "example_en": "Integration begins in the neighbourhood."
+    },
+    {
+      "id": "g_migration",
+      "de": "die Migration",
+      "en": "the migration",
+      "pos": "noun",
+      "example_de": "Migration prägt die Geschichte der Stadt.",
+      "example_en": "Migration shapes the history of the city."
+    },
+    {
+      "id": "g_herkunft",
+      "de": "die Herkunft",
+      "en": "the origin",
+      "pos": "noun",
+      "example_de": "Menschen aus aller Welt haben unterschiedliche Herkünfte.",
+      "example_en": "People from all over the world have different origins."
+    },
+    {
+      "id": "g_sprache",
+      "de": "die Sprache",
+      "en": "the language",
+      "pos": "noun",
+      "example_de": "Die Sprache ist der Schlüssel zur Teilhabe.",
+      "example_en": "Language is the key to participation."
+    },
+    {
+      "id": "g_identitaet",
+      "de": "die Identität",
+      "en": "the identity",
+      "pos": "noun",
+      "example_de": "Sprache gehört zur Identität.",
+      "example_en": "Language is part of identity."
+    },
+    {
+      "id": "g_gemeinschaft",
+      "de": "die Gemeinschaft",
+      "en": "the community",
+      "pos": "noun",
+      "example_de": "Die Gemeinschaft hilft neuen Nachbarn.",
+      "example_en": "The community helps new neighbours."
+    },
+    {
+      "id": "g_nachbarschaft",
+      "de": "die Nachbarschaft",
+      "en": "the neighbourhood",
+      "pos": "noun",
+      "example_de": "In unserer Nachbarschaft leben viele Familien.",
+      "example_en": "Many families live in our neighbourhood."
+    },
+    {
+      "id": "g_ehrenamt",
+      "de": "das Ehrenamt",
+      "en": "the volunteering",
+      "pos": "noun",
+      "example_de": "Sie arbeitet im Ehrenamt für die Bibliothek.",
+      "example_en": "She volunteers for the library."
+    },
+    {
+      "id": "g_freiwillig",
+      "de": "freiwillig",
+      "en": "voluntary",
+      "pos": "adjective",
+      "example_de": "Die Teilnahme ist freiwillig.",
+      "example_en": "Participation is voluntary."
+    },
+    {
+      "id": "g_verein",
+      "de": "der Verein",
+      "en": "the association",
+      "pos": "noun",
+      "example_de": "Der Verein organisiert das Stadtfest.",
+      "example_en": "The association organises the city festival."
+    },
+    {
+      "id": "g_bibliothek",
+      "de": "die Bibliothek",
+      "en": "the library",
+      "pos": "noun",
+      "example_de": "Die Bibliothek bietet Deutschkurse an.",
+      "example_en": "The library offers German courses."
+    },
+    {
+      "id": "g_theater",
+      "de": "das Theater",
+      "en": "the theatre",
+      "pos": "noun",
+      "example_de": "Das Theater spielt ein Stück über Migration.",
+      "example_en": "The theatre puts on a play about migration."
+    },
+    {
+      "id": "g_musik",
+      "de": "die Musik",
+      "en": "the music",
+      "pos": "noun",
+      "example_de": "Die Musik bringt alle Generationen zusammen.",
+      "example_en": "The music brings all generations together."
+    },
+    {
+      "id": "g_literatur",
+      "de": "die Literatur",
+      "en": "the literature",
+      "pos": "noun",
+      "example_de": "Die Literatur der Stadt ist sehr lebendig.",
+      "example_en": "The city's literature scene is very lively."
+    },
+    {
+      "id": "g_medien",
+      "de": "die Medien",
+      "en": "the media",
+      "pos": "noun",
+      "example_de": "Die Medien berichten über das Projekt.",
+      "example_en": "The media report on the project."
+    },
+    {
+      "id": "g_diskussion",
+      "de": "die Diskussion",
+      "en": "the discussion",
+      "pos": "noun",
+      "example_de": "Die Diskussion war lebhaft und respektvoll.",
+      "example_en": "The discussion was lively and respectful."
+    },
+    {
+      "id": "g_meinung",
+      "de": "die Meinung",
+      "en": "the opinion",
+      "pos": "noun",
+      "example_de": "Meiner Meinung nach ist das eine gute Idee.",
+      "example_en": "In my opinion that is a good idea."
+    },
+    {
+      "id": "g_debatte",
+      "de": "die Debatte",
+      "en": "the debate",
+      "pos": "noun",
+      "example_de": "Die Debatte über Bildung ist wichtig.",
+      "example_en": "The debate about education is important."
+    },
+    {
+      "id": "g_vorurteil",
+      "de": "das Vorurteil",
+      "en": "the prejudice",
+      "pos": "noun",
+      "example_de": "Vorurteile entstehen oft aus Unwissenheit.",
+      "example_en": "Prejudices often arise from ignorance."
+    },
+    {
+      "id": "g_toleranz",
+      "de": "die Toleranz",
+      "en": "the tolerance",
+      "pos": "noun",
+      "example_de": "Toleranz bedeutet, andere Meinungen zu achten.",
+      "example_en": "Tolerance means respecting other opinions."
+    },
+    {
+      "id": "g_respekt",
+      "de": "der Respekt",
+      "en": "the respect",
+      "pos": "noun",
+      "example_de": "Respekt ist die Basis jedes Gesprächs.",
+      "example_en": "Respect is the basis of every conversation."
+    },
+    {
+      "id": "g_wert",
+      "de": "der Wert",
+      "en": "the value",
+      "pos": "noun",
+      "example_de": "Familie hat für sie einen hohen Wert.",
+      "example_en": "Family has high value for her."
+    },
+    {
+      "id": "g_norm",
+      "de": "die Norm",
+      "en": "the social norm",
+      "pos": "noun",
+      "example_de": "Gesellschaftliche Normen verändern sich.",
+      "example_en": "Social norms change."
+    },
+    {
+      "id": "g_generation",
+      "de": "die Generation",
+      "en": "the generation",
+      "pos": "noun",
+      "example_de": "Die junge Generation engagiert sich stark.",
+      "example_en": "The young generation is very engaged."
+    },
+    {
+      "id": "g_jugend",
+      "de": "die Jugend",
+      "en": "the youth",
+      "pos": "noun",
+      "example_de": "Die Jugend braucht Räume zum Lernen.",
+      "example_en": "Young people need spaces to learn."
+    },
+    {
+      "id": "g_alter",
+      "de": "das Alter",
+      "en": "the age",
+      "pos": "noun",
+      "example_de": "Menschen jeden Alters sind willkommen.",
+      "example_en": "People of every age are welcome."
+    },
+    {
+      "id": "g_bildung",
+      "de": "die Bildung",
+      "en": "the education",
+      "pos": "noun",
+      "example_de": "Bildung öffnet Türen.",
+      "example_en": "Education opens doors."
+    },
+    {
+      "id": "g_sozial",
+      "de": "sozial",
+      "en": "social",
+      "pos": "adjective",
+      "example_de": "Das Projekt hat eine soziale Aufgabe.",
+      "example_en": "The project has a social mission."
+    },
+    {
+      "id": "g_teilhabe",
+      "de": "die Teilhabe",
+      "en": "the participation",
+      "pos": "noun",
+      "example_de": "Teilhabe am gesellschaftlichen Leben ist ein Ziel.",
+      "example_en": "Participation in social life is a goal."
+    },
+    {
+      "id": "g_begegnung",
+      "de": "die Begegnung",
+      "en": "the encounter",
+      "pos": "noun",
+      "example_de": "Die Begegnung im Café war sehr herzlich.",
+      "example_en": "The encounter in the café was very warm."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1200,
+    "version": 1
+  }
+}

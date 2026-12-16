@@ -1,0 +1,1875 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C1-12",
+  "level": "C1",
+  "title": {
+    "de": "Rhetorik und Wiederholung",
+    "en": "Rhetoric and repetition"
+  },
+  "minutes": 22,
+  "scene": {
+    "setting_de": "Frankfurt, ein heller Seminarraum mit einer kleinen Bühne. Die Rhetoriktrainerin Dr. Claudia Martens leitet einen Tagesworkshop zum Thema „Die Kunst der Wiederholung“. Drei Teilnehmende sind dabei: die Studentin Leila, der erfahrene Betriebsrat Benno und der junge Lehrer Marek. Jeder hält eine kurze Rede und erhält Feedback zur Wirkung.",
+    "setting_en": "Frankfurt, a bright seminar room with a small stage. Rhetoric trainer Dr Claudia Martens leads a one-day workshop on “The art of repetition”. Three participants take part: student Leila, experienced works councillor Benno and young teacher Marek. Each delivers a short speech and receives feedback on its effect.",
+    "register": "rhetorical-reflective",
+    "can_do_de": "Ich kann Redemittel der Wiederholung erkennen und einsetzen, Aufbau und Wirkung einer Rede analysieren, Stimme und Pausen gezielt einsetzen und zwischen Überzeugung und Manipulation unterscheiden.",
+    "can_do_en": "I can recognise and use rhetorical devices of repetition, analyse the structure and effect of a speech, deliberately use voice and pauses and distinguish persuasion from manipulation.",
+    "situation_tags": [
+      "rhetoric",
+      "speech",
+      "communication",
+      "workshop"
+    ],
+    "grammar_focus": [
+      "konjunktiv-zwei",
+      "nominalisierung",
+      "passiv",
+      "konnektoren"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "trainer",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "leila",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "benno",
+      "voice": "de_older_m",
+      "lang": "de"
+    },
+    {
+      "role": "marek",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Frankfurt, ein heller Seminarraum mit einer kleinen Bühne. Auf einem Flipchart steht: „Wiederholung ist keine Wiederholung – sie ist Verstärkung.“ Dr. Claudia Martens begrüßt die drei Teilnehmenden am Morgen.",
+      "translation": "Frankfurt, a bright seminar room with a small stage. On a flipchart it says: “Repetition is not repetition – it is amplification.” Dr Claudia Martens welcomes the three participants in the morning.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_rhetorik",
+        "g_rhet_wiederholung"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Willkommen zum Workshop. Rhetorik ist kein Trick, um Menschen zu manipulieren. Rhetorik ist ein Handwerk, das Klarheit schafft. Heute üben wir die Wiederholung.",
+      "translation": "Welcome to the workshop. Rhetoric is not a trick to manipulate people. Rhetoric is a craft that creates clarity. Today we practise repetition.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_rhet_rhetorik",
+        "g_rhet_manipulieren"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "leila",
+      "text": "Ehrlich gesagt habe ich ein bisschen Angst vor dem Wort Rhetorik. Ich will niemanden überreden, ich will nur verstanden werden.",
+      "translation": "Honestly, I am a little afraid of the word rhetoric. I don't want to persuade anyone, I just want to be understood.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_rhet_rhetorik",
+        "g_rhet_ueberredung"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Das ist ein guter Anfang. Es gibt einen Unterschied zwischen Überredung und Überzeugung. Überredung arbeitet mit Druck oder Täuschung. Überzeugung arbeitet mit Einsicht.",
+      "translation": "That is a good start. There is a difference between persuasion by pressure and conviction. Persuasion by pressure works with pressure or deception. Conviction works with insight.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_rhet_ueberredung",
+        "g_rhet_ueberzeugung",
+        "g_rhet_ueberzeugen"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "benno",
+      "text": "Und woher weiß das Publikum, ob ich es ehrlich meine?",
+      "translation": "And how does the audience know whether I mean it honestly?",
+      "pause_after_ms": 750,
+      "gloss": [
+        "g_rhet_publikum"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Über drei Wege: Ethos, Pathos und Logos. Ethos ist Ihre Glaubwürdigkeit, Logos ist die Kraft der Argumente, Pathos ist die nachfühlbare Bedeutung für die Zuhörer.",
+      "translation": "Through three paths: ethos, pathos and logos. Ethos is your credibility, logos is the strength of the arguments, pathos is the felt significance for the listeners.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_rhet_ethos",
+        "g_rhet_pathos",
+        "g_rhet_logos",
+        "g_rhet_zuhoerer"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "marek",
+      "text": "Und die Wiederholung? Ist die nicht eher ein Trick der Werbung?",
+      "translation": "And repetition? Isn't that rather a trick of advertising?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_wiederholung"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Wiederholung ist ein Werkzeug. In der Werbung kann sie täuschen, in der Wissenschaft schafft sie Sicherheit. Es kommt darauf an, was Sie wiederholen und warum.",
+      "translation": "Repetition is a tool. In advertising it can deceive, in science it creates certainty. It depends on what you repeat and why.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_rhet_wiederholung"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Rhetorische Figuren der Wiederholung: die Anapher (gleicher Anfang: „Wir brauchen … Wir brauchen …“) – die Epipher (gleiches Ende) – das Trikolon (drei parallele Glieder) – die Klimax (Steigerung: „Wir reden, wir handeln, wir verändern“).",
+      "translation": "Rhetorical figures of repetition: anaphora (same beginning: “We need … We need …”) – epiphora (same ending) – tricolon (three parallel members) – climax (escalation: “We talk, we act, we change”).",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_rhet_anapher",
+        "g_rhet_epipher",
+        "g_rhet_trikolon",
+        "g_rhet_klimax"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist der Unterschied zwischen Überredung und Überzeugung?",
+      "translation": "What is the difference between persuasion by pressure and conviction?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_rhet_ueberredung"
+      ],
+      "answers": [
+        "Überredung arbeitet mit Druck oder Täuschung, Überzeugung mit Einsicht"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s010"
+    },
+    {
+      "type": "echo",
+      "speaker": "trainer",
+      "text": "Wiederholung ist keine Wiederholung – sie ist Verstärkung.",
+      "translation": "Repetition is not repetition – it is amplification.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_rhet_wiederholung"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Die erste Übung beginnt. Leila stellt sich auf die kleine Bühne. Ihr Thema: Warum jede Schule einen Freiwilligentag braucht. Sie atmet einmal tief durch und beginnt leise.",
+      "translation": "The first exercise begins. Leila steps onto the small stage. Her topic: why every school needs a volunteer day. She takes a deep breath and begins quietly.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_rede"
+      ],
+      "id": "s012"
+    },
+    {
+      "type": "line",
+      "speaker": "leila",
+      "text": "Wir brauchen Zeit. Wir brauchen Menschen. Wir brauchen Mut.",
+      "translation": "We need time. We need people. We need courage.",
+      "pause_after_ms": 1400,
+      "gloss": [
+        "g_rhet_anapher",
+        "g_rhet_trikolon"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "leila",
+      "text": "Denn eine Schule ist nicht nur ein Gebäude. Sie ist ein Ort, an dem Kinder lernen, füreinander da zu sein. Wer einmal geholfen hat, vergisst dieses Gefühl nicht.",
+      "translation": "For a school is not just a building. It is a place where children learn to be there for one another. Whoever has helped once does not forget that feeling.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_rhet_metapher"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "benno",
+      "text": "Das war ein klassisches Trikolon am Anfang. Drei Sätze, gleicher Anfang, gleicher Rhythmus. Und der letzte Satz war fast eine Metapher.",
+      "translation": "That was a classic tricolon at the beginning. Three sentences, same beginning, same rhythm. And the last sentence was almost a metaphor.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_rhet_trikolon",
+        "g_rhet_anapher",
+        "g_rhet_metapher"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "marek",
+      "text": "Mir hat die Pause vor dem letzten Satz gefallen. Dadurch wirkte der Satz größer. Und Ihre Stimme wurde ruhiger.",
+      "translation": "I liked the pause before the last sentence. It made the sentence seem bigger. And your voice became calmer.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_rhet_pause",
+        "g_rhet_stimme"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Sehr gut beobachtet. Leila, wie haben Sie sich auf der Bühne gefühlt?",
+      "translation": "Very well observed. Leila, how did you feel on stage?",
+      "pause_after_ms": 800,
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "leila",
+      "text": "Am Anfang war ich nervös. Meine Hände haben gezittert. Aber nach dem dritten Satz wurde es besser.",
+      "translation": "At the beginning I was nervous. My hands were shaking. But after the third sentence it got better.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_rhet_gestik"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Ihre Körpersprache war ruhig, Ihre Mimik freundlich. Nur das Tempo war am Anfang zu schnell. Wenn Sie langsamer sprechen, kann das Publikum die Wiederholung wirklich hören.",
+      "translation": "Your body language was calm, your facial expression friendly. Only the pace was too fast at the beginning. If you speak more slowly, the audience can really hear the repetition.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_rhet_koerpersprache",
+        "g_rhet_mimik",
+        "g_rhet_tempo",
+        "g_rhet_publikum"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "benno",
+      "text": "Darf ich fragen: Ist es nicht gefährlich, so stark zu wiederholen? Das klingt doch schnell wie eine Parole.",
+      "translation": "May I ask: isn't it dangerous to repeat so strongly? Doesn't it quickly sound like a slogan?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_rhet_wiederholung"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Berechtigte Frage. Eine Wiederholung wird dann zur Manipulation, wenn sie eine Behauptung ersetzt statt sie zu stützen. Der Satz „Wir brauchen Mut“ braucht danach ein Beispiel, warum.",
+      "translation": "A justified question. Repetition becomes manipulation when it replaces a claim instead of supporting it. The sentence “We need courage” needs an example afterwards of why.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_rhet_manipulation",
+        "g_rhet_these"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "leila",
+      "text": "Und ich könnte eine rhetorische Frage stellen: „Wollen wir wirklich, dass unsere Kinder nur für Noten lernen?“",
+      "translation": "And I could ask a rhetorical question: “Do we really want our children to learn only for grades?”",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_rhet_frage"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Ja. Aber eine rhetorische Frage darf nicht das Denken abschalten. Sie soll öffnen, nicht einschüchtern.",
+      "translation": "Yes. But a rhetorical question must not switch off thinking. It should open up, not intimidate.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_rhet_frage"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wirkmittel der Rede: Betonung (das wichtige Wort hervorheben) – Pause (Zeit zum Nachklingen) – Tempo (langsam bei Kernaussagen) – Stimme (ruhig und tragfähig) – Gestik und Mimik (unterstützen, nicht übertreiben).",
+      "translation": "Means of delivery: emphasis (highlight the important word) – pause (time to resonate) – pace (slow for key statements) – voice (calm and carrying) – gestures and facial expression (support, do not overdo).",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_rhet_betonung",
+        "g_rhet_pause",
+        "g_rhet_tempo"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche zwei Kritikpunkte nennt die Trainerin zu Leilas Vortrag?",
+      "translation": "Which two points of criticism does the trainer name regarding Leila's presentation?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_rhet_tempo"
+      ],
+      "answers": [
+        "Das Tempo war am Anfang zu schnell; die Wiederholung braucht ein Beispiel, um nicht zur Parole zu werden"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s025"
+    },
+    {
+      "type": "echo",
+      "speaker": "leila",
+      "text": "Eine Schule ist nicht nur ein Gebäude. Sie ist ein Ort, an dem Kinder lernen, füreinander da zu sein.",
+      "translation": "A school is not just a building. It is a place where children learn to be there for one another.",
+      "pause_after_ms": 2000,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s026"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Nun ist Benno an der Reihe. Der Betriebsrat spricht über die Ausbildung junger Fachkräfte. Er stellt sich breit hin, legt eine Hand auf das Rednerpult und wechselt zwischen laut und leise.",
+      "translation": "Now it is Benno's turn. The works councillor speaks about training young skilled workers. He stands broadly, puts one hand on the lectern and alternates between loud and quiet.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_rhet_vortrag"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "benno",
+      "text": "Fachkräfte sind das Fundament unseres Betriebs. Ohne sie steht kein Haus, ohne sie steht keine Zukunft.",
+      "translation": "Skilled workers are the foundation of our company. Without them no house stands, without them no future stands.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_rhet_metapher",
+        "g_rhet_wiederholung"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "benno",
+      "text": "Wir haben nicht zu wenige Bewerbungen. Wir haben zu wenige Praktika. Wir haben zu wenige Menschen, die sich kümmern.",
+      "translation": "We do not have too few applications. We have too few internships. We have too few people who care.",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_rhet_anapher",
+        "g_rhet_trikolon"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "benno",
+      "text": "Also: Wir müssen reden. Wir müssen handeln. Wir müssen ausbilden.",
+      "translation": "So: we must talk. We must act. We must train.",
+      "pause_after_ms": 1300,
+      "gloss": [
+        "g_rhet_klimax"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "leila",
+      "text": "Der Schluss hat mich wirklich erreicht. Die Klimax war wie ein Paukenschlag.",
+      "translation": "The ending really reached me. The climax was like a drumbeat.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_rhet_klimax",
+        "g_rhet_schluss"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "marek",
+      "text": "Mir war es stellenweise zu laut. Aber die Antithese am Anfang war stark: nicht zu wenige Bewerbungen, sondern zu wenige Praktika.",
+      "translation": "In places it was too loud for me. But the antithesis at the beginning was strong: not too few applications but too few internships.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_rhet_antithese"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "benno",
+      "text": "Ich wollte, dass die Leute sich angesprochen fühlen. Deshalb habe ich wiederholt. Und ich habe bewusst eine Pause nach jedem Satz gemacht.",
+      "translation": "I wanted people to feel addressed. That is why I repeated. And I deliberately made a pause after each sentence.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_rhet_pause",
+        "g_rhet_wiederholung"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Das war wirkungsvoll. Aber achten Sie auf die Beweisführung. Ihre These ist stark, doch nach der Klimax fehlte ein konkretes Argument: Wie viele Praktika fehlen, und was kostet das?",
+      "translation": "That was effective. But pay attention to the chain of evidence. Your thesis is strong, yet after the climax a concrete argument was missing: how many internships are missing, and what does that cost?",
+      "pause_after_ms": 1100,
+      "gloss": [
+        "g_rhet_beweisfuehrung",
+        "g_rhet_these",
+        "g_rhet_argument",
+        "g_rhet_klimax"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "benno",
+      "text": "Sie haben recht. Ich hatte Zahlen, aber ich habe sie weggelassen, weil ich die Rede kürzen musste.",
+      "translation": "You are right. I had figures, but I left them out because I had to shorten the speech.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_rhet_rede"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Kürzen Sie lieber die Wiederholung als das Argument. Ein starkes Bild ohne Beleg bleibt ein Versprechen, kein Beweis.",
+      "translation": "Better shorten the repetition than the argument. A strong image without evidence remains a promise, not a proof.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_rhet_argument",
+        "g_rhet_beweisfuehrung"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "leila",
+      "text": "Kann eine Übertreibung trotzdem erlaubt sein, wenn sie klar erkennbar ist?",
+      "translation": "Can an exaggeration still be permissible if it is clearly recognisable?",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_rhet_uebertreibung"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Ja, wenn sie als Übertreibung erkennbar ist. Ironie und Übertreibung können auflockern. Aber sie dürfen nicht die Tatsachen verdrehen.",
+      "translation": "Yes, if it is recognisable as exaggeration. Irony and exaggeration can lighten things up. But they must not twist the facts.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_rhet_ironie",
+        "g_rhet_uebertreibung"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "marek",
+      "text": "Und der Vergleich? „Wie ein Haus ohne Fundament“ ist ein Vergleich, oder?",
+      "translation": "And the comparison? “Like a house without a foundation” is a comparison, isn't it?",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_rhet_vergleich"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Genau. Der Vergleich macht das Abstrakte anschaulich. Die Metapher sagt direkt „Fachkräfte sind das Fundament“, der Vergleich sagt „wie ein Fundament“.",
+      "translation": "Exactly. The comparison makes the abstract vivid. The metaphor says directly “skilled workers are the foundation”, the comparison says “like a foundation”.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_rhet_vergleich",
+        "g_rhet_metapher"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Aufbau einer klassischen Rede: Einleitung (Thema, These, Aufmerksamkeit) – Hauptteil (Argumente, Beispiele, Beweisführung, Einwand aufgreifen) – Schluss (Zusammenfassung, Appell, letzter Satz). Der Schluss bleibt am längsten im Gedächtnis.",
+      "translation": "Structure of a classical speech: introduction (topic, thesis, attention) – main part (arguments, examples, evidence, taking up objections) – conclusion (summary, appeal, final sentence). The conclusion remains in memory longest.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_rhet_aufbau",
+        "g_rhet_einleitung",
+        "g_rhet_schluss"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Teile einer klassischen Rede nennt die Trainerin?",
+      "translation": "Which three parts of a classical speech does the trainer name?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_rhet_aufbau"
+      ],
+      "answers": [
+        "Einleitung, Hauptteil und Schluss"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s042"
+    },
+    {
+      "type": "echo",
+      "speaker": "trainer",
+      "text": "Ein starkes Bild ohne Beleg bleibt ein Versprechen, kein Beweis.",
+      "translation": "A strong image without evidence remains a promise, not a proof.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s043"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Am Nachmittag hält Marek seine Rede. Sein Thema: digitale Bildung an Schulen. Er spricht frei, nutzt eine rhetorische Frage und eine Wiederholung. Doch dann macht er einen Satz, bei dem die Trainerin die Hand hebt.",
+      "translation": "In the afternoon Marek gives his speech. His topic: digital education in schools. He speaks freely, uses a rhetorical question and a repetition. But then he says a sentence at which the trainer raises her hand.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_rhet_rede"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "marek",
+      "text": "Wollen wir unsere Kinder auf die Zukunft vorbereiten – oder auf die Vergangenheit? Die Antwort ist einfach: Wir müssen handeln. Wir müssen lernen. Wir müssen investieren.",
+      "translation": "Do we want to prepare our children for the future – or for the past? The answer is simple: we must act. We must learn. We must invest.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_rhet_frage",
+        "g_rhet_anapher",
+        "g_rhet_klimax"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "marek",
+      "text": "Wer heute nicht mitmacht, verliert morgen seine Zukunft. Wer nicht für uns ist, ist gegen die Kinder.",
+      "translation": "Whoever does not join in today loses their future tomorrow. Whoever is not for us is against the children.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_rhet_uebertreibung",
+        "g_rhet_antithese"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Stopp. Marek, bei diesem Satz bin ich nicht mehr bei Ihnen. Was machen Sie gerade?",
+      "translation": "Stop. Marek, at this sentence I am no longer with you. What are you doing right now?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_rhet_manipulation"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "marek",
+      "text": "Ich habe zugespitzt. Das war doch nur rhetorisch gemeint.",
+      "translation": "I was sharpening it. That was only meant rhetorically.",
+      "pause_after_ms": 750,
+      "gloss": [
+        "g_rhet_rhetorik"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Es ist rhetorisch, aber es ist eine Manipulation durch Angst. Sie machen aus einem Einwand einen Feind. Das ist der Punkt, an dem Überzeugung in Manipulation kippt.",
+      "translation": "It is rhetorical, but it is manipulation through fear. You turn an objection into an enemy. That is the point where conviction tips into manipulation.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_rhet_manipulation",
+        "g_rhet_einwand",
+        "g_rhet_ueberzeugung"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "benno",
+      "text": "Ich habe das auch so empfunden. Der Satz hat mich unter Druck gesetzt, obwohl ich Mareks Anliegen teile.",
+      "translation": "I felt that way too. The sentence put me under pressure even though I share Marek's concern.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_rhet_manipulation"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "leila",
+      "text": "Wie hätte man den Satz besser formulieren können?",
+      "translation": "How could the sentence have been phrased better?",
+      "pause_after_ms": 750,
+      "gloss": [
+        "g_rhet_these"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Zum Beispiel: „Wer heute nicht in Bildung investiert, riskiert, dass unsere Kinder den Anschluss verlieren.“ Das ist eine klare These, aber kein Feindbild.",
+      "translation": "For example: “Whoever does not invest in education today risks our children falling behind.” That is a clear thesis, but not an image of an enemy.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_rhet_these"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "marek",
+      "text": "Und dann müsste ich den Einwand nennen: Was kostet die Investition? Und ihn widerlegen oder wenigstens beantworten.",
+      "translation": "And then I would have to name the objection: what does the investment cost? And refute it or at least answer it.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_rhet_einwand",
+        "g_rhet_widerlegen"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Genau. Eine gute Rede lädt zum Einwand ein und beantwortet ihn. Sie muss nicht jeden überreden, aber sie muss den Zuhörer respektieren.",
+      "translation": "Exactly. A good speech invites objections and answers them. It does not have to persuade everyone, but it must respect the listener.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_rhet_einwand",
+        "g_rhet_zuhoerer",
+        "g_rhet_ueberredung"
+      ],
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "benno",
+      "text": "Das heißt, die drei Wege müssen zusammenwirken: Glaubwürdigkeit, Gefühl und Argument.",
+      "translation": "That means the three paths must work together: credibility, feeling and argument.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_rhet_ethos",
+        "g_rhet_pathos",
+        "g_rhet_logos",
+        "g_rhet_argument"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Ja. Ohne Logos wirkt Pathos leer. Ohne Pathos bleibt Logos kalt. Und ohne Ethos misstraut das Publikum beiden.",
+      "translation": "Yes. Without logos pathos seems empty. Without pathos logos remains cold. And without ethos the audience distrusts both.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_rhet_logos",
+        "g_rhet_pathos",
+        "g_rhet_ethos",
+        "g_rhet_publikum"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Ethik der Rhetorik: Überzeugen heißt, Gründe zu geben. Manipulieren heißt, Angst, Scham oder Feindbilder zu benutzen, um vom Argument abzulenken. Prüffragen: Ist die These belegt? Werde ich zum Gegner gemacht? Darf ich widersprechen?",
+      "translation": "Ethics of rhetoric: convincing means giving reasons. Manipulating means using fear, shame or images of enemies to distract from the argument. Test questions: Is the thesis supported? Am I turned into an opponent? May I disagree?",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_rhet_ethos",
+        "g_rhet_manipulation",
+        "g_rhet_ueberzeugen"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum kritisiert die Trainerin den Satz „Wer nicht für uns ist, ist gegen die Kinder“?",
+      "translation": "Why does the trainer criticise the sentence “Whoever is not for us is against the children”?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_rhet_manipulation"
+      ],
+      "answers": [
+        "weil er eine Manipulation durch Angst ist und aus einem Einwand einen Feind macht",
+        "Menschen werden unter Druck gesetzt und ein Feindbild aufgebaut"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s058"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie formuliert die Trainerin die These um?",
+      "translation": "How does the trainer rephrase the thesis?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_rhet_these"
+      ],
+      "answers": [
+        "Wer heute nicht in Bildung investiert, riskiert, dass unsere Kinder den Anschluss verlieren"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s059"
+    },
+    {
+      "type": "echo",
+      "speaker": "trainer",
+      "text": "Eine gute Rede lädt zum Einwand ein und beantwortet ihn.",
+      "translation": "A good speech invites objections and answers them.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_rhet_einwand"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Zum Abschluss hält jeder Teilnehmende eine zweite, kurze Version seiner Rede. Dieses Mal sollen sie eine Figur bewusst einsetzen, eine Pause setzen und auf eine klare Beweisführung achten. Die Trainerin gibt ein letztes Feedback.",
+      "translation": "Finally each participant gives a second, short version of their speech. This time they are to use one figure deliberately, place a pause and pay attention to a clear chain of evidence. The trainer gives a final feedback.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_rhet_beweisfuehrung",
+        "g_rhet_pause"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "line",
+      "speaker": "leila",
+      "text": "Wir brauchen Zeit. Wir brauchen Menschen. Wir brauchen Mut. Und wir brauchen Zahlen: 120 Schülerinnen und Schüler haben im letzten Jahr an unserer Schule geholfen. 80 Prozent sagen, dass sie dabei mehr gelernt haben als im Unterricht.",
+      "translation": "We need time. We need people. We need courage. And we need figures: 120 pupils helped at our school last year. 80 percent say they learned more doing so than in class.",
+      "pause_after_ms": 1200,
+      "gloss": [
+        "g_rhet_anapher",
+        "g_rhet_trikolon",
+        "g_rhet_argument"
+      ],
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "benno",
+      "text": "Fachkräfte sind das Fundament unseres Betriebs. Wir haben nicht zu wenige Bewerbungen, wir haben zu wenige Praktika: 45 Stellen blieben im letzten Jahr unbesetzt. Deshalb meine Bitte: Öffnen Sie Ihr Unternehmen für ein Praktikum.",
+      "translation": "Skilled workers are the foundation of our company. We do not have too few applications, we have too few internships: 45 positions remained unfilled last year. Therefore my request: open your company for an internship.",
+      "pause_after_ms": 1200,
+      "gloss": [
+        "g_rhet_metapher",
+        "g_rhet_antithese",
+        "g_rhet_argument"
+      ],
+      "id": "s063"
+    },
+    {
+      "type": "line",
+      "speaker": "marek",
+      "text": "Wollen wir unsere Kinder auf die Zukunft vorbereiten? Dann investieren wir heute. Studien zeigen, dass digitale Medien das Lernen unterstützen, wenn die Lehrkräfte weitergebildet werden. Wer heute nicht in Bildung investiert, riskiert, dass unsere Kinder den Anschluss verlieren. Danke.",
+      "translation": "Do we want to prepare our children for the future? Then we invest today. Studies show that digital media support learning when teachers are trained further. Whoever does not invest in education today risks our children falling behind. Thank you.",
+      "pause_after_ms": 1200,
+      "gloss": [
+        "g_rhet_frage",
+        "g_rhet_these",
+        "g_rhet_beweisfuehrung",
+        "g_rhet_schluss"
+      ],
+      "id": "s064"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Das war eine große Veränderung. Leila und Benno haben ihre Wiederholung mit Belegen verbunden. Marek hat seinen Einwand ernst genommen und sachlich beantwortet.",
+      "translation": "That was a big change. Leila and Benno combined their repetition with evidence. Marek took his objection seriously and answered it factually.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_rhet_wiederholung",
+        "g_rhet_einwand"
+      ],
+      "id": "s065"
+    },
+    {
+      "type": "line",
+      "speaker": "leila",
+      "text": "Ich merke, dass Wiederholung nicht automatisch laut und aggressiv sein muss. Sie kann leise sein und trotzdem bleiben.",
+      "translation": "I notice that repetition does not automatically have to be loud and aggressive. It can be quiet and still remain.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_rhet_wiederholung",
+        "g_rhet_stimme"
+      ],
+      "id": "s066"
+    },
+    {
+      "type": "line",
+      "speaker": "benno",
+      "text": "Und eine Pause ist kein Vergessen, sondern ein Raum, in dem das Publikum mitdenken kann.",
+      "translation": "And a pause is not forgetting but a space in which the audience can think along.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_rhet_pause",
+        "g_rhet_publikum"
+      ],
+      "id": "s067"
+    },
+    {
+      "type": "line",
+      "speaker": "marek",
+      "text": "Ich habe gelernt, dass Betonung nicht dasselbe ist wie Druck. Man kann einen Satz betonen, ohne den Zuhörer anzugreifen.",
+      "translation": "I learned that emphasis is not the same as pressure. One can emphasise a sentence without attacking the listener.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_rhet_betonung",
+        "g_rhet_zuhoerer"
+      ],
+      "id": "s068"
+    },
+    {
+      "type": "line",
+      "speaker": "trainer",
+      "text": "Und das ist die wichtigste Lektion: Rhetorik ist gelungene Verständigung. Wer klar aufbaut, glaubwürdig bleibt, Gründe nennt und das Publikum respektiert, wird gehört – auch wenn man anderer Meinung ist.",
+      "translation": "And that is the most important lesson: rhetoric is successful communication. Whoever structures clearly, remains credible, gives reasons and respects the audience will be heard – even if people disagree.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_rhet_rhetorik",
+        "g_rhet_aufbau",
+        "g_rhet_publikum"
+      ],
+      "id": "s069"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Veränderungen beobachten die Teilnehmenden an ihrer zweiten Rede?",
+      "translation": "Which three changes do the participants observe in their second speech?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_rhet_wiederholung"
+      ],
+      "answers": [
+        "Wiederholung wird mit Belegen verbunden; die Pause lässt das Publikum mitdenken; Betonung ist nicht Druck"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s070"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist Rhetorik laut Trainerin am Ende des Workshops?",
+      "translation": "What is rhetoric according to the trainer at the end of the workshop?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_rhet_rhetorik"
+      ],
+      "answers": [
+        "gelungene Verständigung: klar aufbauen, glaubwürdig bleiben, Gründe nennen, das Publikum respektieren"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s071"
+    },
+    {
+      "type": "echo",
+      "speaker": "trainer",
+      "text": "Rhetorik ist gelungene Verständigung.",
+      "translation": "Rhetoric is successful communication.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_rhet_rhetorik"
+      ],
+      "id": "s072"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Rhetorik: Rhetorik, Rede, Vortrag, Wiederholung, Anapher, Epipher, Trikolon, Klimax, Antithese, These, rhetorische Frage, Metapher, Vergleich, Übertreibung, Ironie, Pause, Tempo, Betonung, Stimme, Körpersprache, Gestik, Mimik, Publikum, Zuhörer, Überzeugung, überreden, Manipulation, Ethos, Pathos, Logos, Argument, Beweisführung, Einwand, widerlegen, Aufbau, Einleitung, Schluss.",
+      "translation": "Word field rhetoric: rhetoric, speech, presentation, repetition, anaphora, epiphora, tricolon, climax, antithesis, thesis, rhetorical question, metaphor, comparison, exaggeration, irony, pause, pace, emphasis, voice, body language, gestures, facial expression, audience, listener, conviction, to persuade, manipulation, ethos, pathos, logos, argument, chain of evidence, objection, to refute, structure, introduction, conclusion.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_rhet_rhetorik"
+      ],
+      "id": "s073"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Der Workshop endet mit Applaus. Die drei Teilnehmenden haben nicht gelernt, das Publikum zu täuschen, sondern es zu erreichen.",
+      "translation": "The workshop ends with applause. The three participants have not learned to deceive the audience but to reach it.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_rhet_publikum"
+      ],
+      "id": "s074"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Wiederholung, Pause und Klarheit sind Werkzeuge – und es liegt an der Person, die sie benutzt, ob sie Verständigung oder Manipulation daraus macht.",
+      "translation": "Repetition, pause and clarity are tools – and it is up to the person who uses them whether they turn them into communication or manipulation.",
+      "pause_after_ms": 1050,
+      "gloss": [
+        "g_rhet_wiederholung",
+        "g_rhet_manipulation",
+        "g_rhet_pause"
+      ],
+      "id": "s075"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei rhetorische Figuren und ihre Wirkung.",
+      "translation": "Name three rhetorical figures and their effect.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_rhet_anapher"
+      ],
+      "answers": [
+        "Anapher: gleicher Satzanfang prägt sich ein; Trikolon: drei parallele Glieder schaffen Rhythmus; Klimax: Steigerung erzeugt Höhepunkt"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s076"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Rhetorik ist gelungene Verständigung.",
+      "translation": "Repeat: Rhetoric is successful communication.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s077"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wir brauchen Zeit. Wir brauchen Menschen. Wir brauchen Mut.",
+      "translation": "Repeat: We need time. We need people. We need courage.",
+      "pause_after_ms": 2000,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s078"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ein starkes Bild ohne Beleg bleibt ein Versprechen.",
+      "translation": "Repeat: A strong image without evidence remains a promise.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s079"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Eine gute Rede lädt zum Einwand ein und beantwortet ihn.",
+      "translation": "Repeat: A good speech invites objections and answers them.",
+      "pause_after_ms": 2000,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s080"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Repetition is not repetition – it is amplification.",
+      "translation": "Say: Repetition is not repetition – it is amplification.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Wiederholung ist keine Wiederholung – sie ist Verstärkung"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s081"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Your body language was calm.",
+      "translation": "Say: Your body language was calm.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Ihre Körpersprache war ruhig"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s082"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The conclusion remains in memory as the last sentence.",
+      "translation": "Say: The conclusion remains in memory as the last sentence.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Der Schluss bleibt als letzter Satz im Gedächtnis"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s083"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: Good arguments convince without pressure.",
+      "translation": "Say: Good arguments convince without pressure.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Gute Argumente überzeugen ohne Druck"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Rhetorik",
+      "translation": "rhetoric",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_rhetorik"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Rede",
+      "translation": "speech",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_rede"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Vortrag",
+      "translation": "presentation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_vortrag"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Wiederholung",
+      "translation": "repetition",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_wiederholung"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "wiederholen",
+      "translation": "to repeat",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_wiederholen"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Anapher",
+      "translation": "anaphora",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_anapher"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Epipher",
+      "translation": "epiphora",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_epipher"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Trikolon",
+      "translation": "tricolon",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_trikolon"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Klimax",
+      "translation": "climax",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_klimax"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Antithese",
+      "translation": "antithesis",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_antithese"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die These",
+      "translation": "thesis",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_these"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die rhetorische Frage",
+      "translation": "rhetorical question",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_frage"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Metapher",
+      "translation": "metaphor",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_metapher"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Vergleich",
+      "translation": "simile / comparison",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_vergleich"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Übertreibung",
+      "translation": "exaggeration",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_uebertreibung"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Ironie",
+      "translation": "irony",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_ironie"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Pause",
+      "translation": "pause",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_pause"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Tempo",
+      "translation": "pace",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_tempo"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Betonung",
+      "translation": "emphasis",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_betonung"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Stimme",
+      "translation": "voice",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_stimme"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Körpersprache",
+      "translation": "body language",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_koerpersprache"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gestik",
+      "translation": "gestures",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_gestik"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Mimik",
+      "translation": "facial expression",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_mimik"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Publikum",
+      "translation": "audience",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_publikum"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Zuhörer",
+      "translation": "listener",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_zuhoerer"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Überzeugung",
+      "translation": "conviction",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_ueberzeugung"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "überzeugen",
+      "translation": "to convince",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_ueberzeugen"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Überredung",
+      "translation": "persuasion by pressure",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_ueberredung"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Manipulation",
+      "translation": "manipulation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_manipulation"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "manipulieren",
+      "translation": "to manipulate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_manipulieren"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Ethos",
+      "translation": "ethos",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_ethos"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Pathos",
+      "translation": "pathos",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_pathos"
+      ],
+      "id": "s116"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Logos",
+      "translation": "logos",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_logos"
+      ],
+      "id": "s117"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Argument",
+      "translation": "argument",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_argument"
+      ],
+      "id": "s118"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Beweisführung",
+      "translation": "chain of evidence",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_beweisfuehrung"
+      ],
+      "id": "s119"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Einwand",
+      "translation": "objection",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_einwand"
+      ],
+      "id": "s120"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "widerlegen",
+      "translation": "to refute",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_widerlegen"
+      ],
+      "id": "s121"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Aufbau",
+      "translation": "structure",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_aufbau"
+      ],
+      "id": "s122"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Einleitung",
+      "translation": "introduction",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_einleitung"
+      ],
+      "id": "s123"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Schluss",
+      "translation": "conclusion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rhet_schluss"
+      ],
+      "id": "s124"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie Redemittel der Wiederholung erkennen, eine Rede aufbauen und zwischen Überzeugung und Manipulation unterscheiden.",
+      "translation": "Well done. Now you can recognise rhetorical devices of repetition, structure a speech and distinguish conviction from manipulation.",
+      "pause_after_ms": 900,
+      "id": "s125"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Anapher, Trikolon und Klimax gezielt einzusetzen, Pausen und Betonung als Wirkmittel zu verstehen, den Aufbau einer Rede zu analysieren und ethisch zwischen Überzeugung und Manipulation abzuwägen. Bis zum nächsten Mal!",
+      "translation": "Today we learned: to use anaphora, tricolon and climax deliberately, to understand pauses and emphasis as means of effect, to analyse the structure of a speech and to weigh up ethically between conviction and manipulation. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s126"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_rhet_rhetorik",
+      "de": "die Rhetorik",
+      "en": "rhetoric",
+      "pos": "noun",
+      "example_de": "Rhetorik ist die Kunst, überzeugend zu sprechen.",
+      "example_en": "Rhetoric is the art of speaking convincingly."
+    },
+    {
+      "id": "g_rhet_rede",
+      "de": "die Rede",
+      "en": "speech",
+      "pos": "noun",
+      "example_de": "Die Rede dauerte genau zwölf Minuten.",
+      "example_en": "The speech lasted exactly twelve minutes."
+    },
+    {
+      "id": "g_rhet_vortrag",
+      "de": "der Vortrag",
+      "en": "presentation",
+      "pos": "noun",
+      "example_de": "Sein Vortrag war klar und ruhig.",
+      "example_en": "His presentation was clear and calm."
+    },
+    {
+      "id": "g_rhet_wiederholung",
+      "de": "die Wiederholung",
+      "en": "repetition",
+      "pos": "noun",
+      "example_de": "Die Wiederholung prägt die Botschaft ein.",
+      "example_en": "Repetition burns the message in."
+    },
+    {
+      "id": "g_rhet_wiederholen",
+      "de": "wiederholen",
+      "en": "to repeat",
+      "pos": "verb",
+      "example_de": "Wiederholen Sie den wichtigsten Satz zweimal.",
+      "example_en": "Repeat the most important sentence twice."
+    },
+    {
+      "id": "g_rhet_anapher",
+      "de": "die Anapher",
+      "en": "anaphora",
+      "pos": "noun",
+      "example_de": "Die Anapher wiederholt den Satzanfang.",
+      "example_en": "The anaphora repeats the beginning of the sentence."
+    },
+    {
+      "id": "g_rhet_epipher",
+      "de": "die Epipher",
+      "en": "epiphora",
+      "pos": "noun",
+      "example_de": "Die Epipher wiederholt das Satzende.",
+      "example_en": "The epiphora repeats the end of the sentence."
+    },
+    {
+      "id": "g_rhet_trikolon",
+      "de": "das Trikolon",
+      "en": "tricolon",
+      "pos": "noun",
+      "example_de": "Das Trikolon verbindet drei parallele Glieder.",
+      "example_en": "The tricolon connects three parallel members."
+    },
+    {
+      "id": "g_rhet_klimax",
+      "de": "die Klimax",
+      "en": "climax",
+      "pos": "noun",
+      "example_de": "Die Klimax steigert die Begriffe bis zum Höhepunkt.",
+      "example_en": "The climax escalates the terms to a peak."
+    },
+    {
+      "id": "g_rhet_antithese",
+      "de": "die Antithese",
+      "en": "antithesis",
+      "pos": "noun",
+      "example_de": "Die Antithese stellt zwei Gegensätze gegenüber.",
+      "example_en": "The antithesis contrasts two opposites."
+    },
+    {
+      "id": "g_rhet_these",
+      "de": "die These",
+      "en": "thesis",
+      "pos": "noun",
+      "example_de": "Die These steht am Anfang der Rede.",
+      "example_en": "The thesis stands at the beginning of the speech."
+    },
+    {
+      "id": "g_rhet_frage",
+      "de": "die rhetorische Frage",
+      "en": "rhetorical question",
+      "pos": "noun",
+      "example_de": "Die rhetorische Frage erwartet keine Antwort.",
+      "example_en": "The rhetorical question expects no answer."
+    },
+    {
+      "id": "g_rhet_metapher",
+      "de": "die Metapher",
+      "en": "metaphor",
+      "pos": "noun",
+      "example_de": "Die Metapher vom Fundament trägt das ganze Bild.",
+      "example_en": "The metaphor of the foundation carries the whole image."
+    },
+    {
+      "id": "g_rhet_vergleich",
+      "de": "der Vergleich",
+      "en": "simile / comparison",
+      "pos": "noun",
+      "example_de": "Der Vergleich macht das Abstrakte anschaulich.",
+      "example_en": "The comparison makes the abstract vivid."
+    },
+    {
+      "id": "g_rhet_uebertreibung",
+      "de": "die Übertreibung",
+      "en": "exaggeration",
+      "pos": "noun",
+      "example_de": "Die Übertreibung soll das Publikum wachrütteln.",
+      "example_en": "The exaggeration is meant to wake up the audience."
+    },
+    {
+      "id": "g_rhet_ironie",
+      "de": "die Ironie",
+      "en": "irony",
+      "pos": "noun",
+      "example_de": "Die Ironie ist nur für aufmerksame Zuhörer erkennbar.",
+      "example_en": "The irony is recognisable only to attentive listeners."
+    },
+    {
+      "id": "g_rhet_pause",
+      "de": "die Pause",
+      "en": "pause",
+      "pos": "noun",
+      "example_de": "Die Pause nach dem Satz wirkt stärker als jedes Wort.",
+      "example_en": "The pause after the sentence is stronger than any word."
+    },
+    {
+      "id": "g_rhet_tempo",
+      "de": "das Tempo",
+      "en": "pace",
+      "pos": "noun",
+      "example_de": "Das Tempo bestimmt die Spannung der Rede.",
+      "example_en": "The pace determines the tension of the speech."
+    },
+    {
+      "id": "g_rhet_betonung",
+      "de": "die Betonung",
+      "en": "emphasis",
+      "pos": "noun",
+      "example_de": "Die Betonung liegt auf dem letzten Wort.",
+      "example_en": "The emphasis lies on the last word."
+    },
+    {
+      "id": "g_rhet_stimme",
+      "de": "die Stimme",
+      "en": "voice",
+      "pos": "noun",
+      "example_de": "Eine ruhige Stimme schafft Vertrauen.",
+      "example_en": "A calm voice creates trust."
+    },
+    {
+      "id": "g_rhet_koerpersprache",
+      "de": "die Körpersprache",
+      "en": "body language",
+      "pos": "noun",
+      "example_de": "Die Körpersprache verrät mehr als die Worte.",
+      "example_en": "Body language reveals more than words."
+    },
+    {
+      "id": "g_rhet_gestik",
+      "de": "die Gestik",
+      "en": "gestures",
+      "pos": "noun",
+      "example_de": "Die Gestik unterstützt die Aussage.",
+      "example_en": "Gestures support the statement."
+    },
+    {
+      "id": "g_rhet_mimik",
+      "de": "die Mimik",
+      "en": "facial expression",
+      "pos": "noun",
+      "example_de": "Seine Mimik blieb ernst und freundlich.",
+      "example_en": "His facial expression remained serious and friendly."
+    },
+    {
+      "id": "g_rhet_publikum",
+      "de": "das Publikum",
+      "en": "audience",
+      "pos": "noun",
+      "example_de": "Das Publikum lachte an der richtigen Stelle.",
+      "example_en": "The audience laughed at the right moment."
+    },
+    {
+      "id": "g_rhet_zuhoerer",
+      "de": "der Zuhörer",
+      "en": "listener",
+      "pos": "noun",
+      "example_de": "Jeder Zuhörer merkt, ob jemand etwas glaubt.",
+      "example_en": "Every listener notices whether someone believes something."
+    },
+    {
+      "id": "g_rhet_ueberzeugung",
+      "de": "die Überzeugung",
+      "en": "conviction",
+      "pos": "noun",
+      "example_de": "Überzeugung klingt anders als Routine.",
+      "example_en": "Conviction sounds different from routine."
+    },
+    {
+      "id": "g_rhet_ueberzeugen",
+      "de": "überzeugen",
+      "en": "to convince",
+      "pos": "verb",
+      "example_de": "Gute Argumente überzeugen ohne Druck.",
+      "example_en": "Good arguments convince without pressure."
+    },
+    {
+      "id": "g_rhet_ueberredung",
+      "de": "die Überredung",
+      "en": "persuasion by pressure",
+      "pos": "noun",
+      "example_de": "Überredung setzt auf Druck, Überzeugung auf Einsicht.",
+      "example_en": "Persuasion by pressure relies on pressure, conviction on insight."
+    },
+    {
+      "id": "g_rhet_manipulation",
+      "de": "die Manipulation",
+      "en": "manipulation",
+      "pos": "noun",
+      "example_de": "Manipulation täuscht den Zuhörer über die Absicht.",
+      "example_en": "Manipulation deceives the listener about the intention."
+    },
+    {
+      "id": "g_rhet_manipulieren",
+      "de": "manipulieren",
+      "en": "to manipulate",
+      "pos": "verb",
+      "example_de": "Wer nur Angst erzeugt, manipuliert das Publikum.",
+      "example_en": "Whoever only creates fear manipulates the audience."
+    },
+    {
+      "id": "g_rhet_ethos",
+      "de": "das Ethos",
+      "en": "ethos",
+      "pos": "noun",
+      "example_de": "Das Ethos ist die Glaubwürdigkeit der sprechenden Person.",
+      "example_en": "Ethos is the credibility of the speaker."
+    },
+    {
+      "id": "g_rhet_pathos",
+      "de": "das Pathos",
+      "en": "pathos",
+      "pos": "noun",
+      "example_de": "Das Pathos spricht die Gefühle an.",
+      "example_en": "Pathos addresses the emotions."
+    },
+    {
+      "id": "g_rhet_logos",
+      "de": "der Logos",
+      "en": "logos",
+      "pos": "noun",
+      "example_de": "Der Logos beruht auf Argument und Beweis.",
+      "example_en": "Logos rests on argument and proof."
+    },
+    {
+      "id": "g_rhet_argument",
+      "de": "das Argument",
+      "en": "argument",
+      "pos": "noun",
+      "example_de": "Ein gutes Argument stützt die These.",
+      "example_en": "A good argument supports the thesis."
+    },
+    {
+      "id": "g_rhet_beweisfuehrung",
+      "de": "die Beweisführung",
+      "en": "chain of evidence",
+      "pos": "noun",
+      "example_de": "Die Beweisführung war lückenhaft.",
+      "example_en": "The chain of evidence was incomplete."
+    },
+    {
+      "id": "g_rhet_einwand",
+      "de": "der Einwand",
+      "en": "objection",
+      "pos": "noun",
+      "example_de": "Der Einwand zwang die Rednerin zum Nachdenken.",
+      "example_en": "The objection forced the speaker to think."
+    },
+    {
+      "id": "g_rhet_widerlegen",
+      "de": "widerlegen",
+      "en": "to refute",
+      "pos": "verb",
+      "example_de": "Sie konnte den Einwand nicht widerlegen.",
+      "example_en": "She could not refute the objection."
+    },
+    {
+      "id": "g_rhet_aufbau",
+      "de": "der Aufbau",
+      "en": "structure",
+      "pos": "noun",
+      "example_de": "Der Aufbau der Rede folgt einem klaren Muster.",
+      "example_en": "The structure of the speech follows a clear pattern."
+    },
+    {
+      "id": "g_rhet_einleitung",
+      "de": "die Einleitung",
+      "en": "introduction",
+      "pos": "noun",
+      "example_de": "Die Einleitung weckt die Neugier des Publikums.",
+      "example_en": "The introduction arouses the audience's curiosity."
+    },
+    {
+      "id": "g_rhet_schluss",
+      "de": "der Schluss",
+      "en": "conclusion",
+      "pos": "noun",
+      "example_de": "Der Schluss bleibt als letzter Satz im Gedächtnis.",
+      "example_en": "The conclusion remains in memory as the last sentence."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1320,
+    "version": 1
+  }
+}

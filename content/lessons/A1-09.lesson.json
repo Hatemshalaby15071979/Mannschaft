@@ -1,0 +1,985 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A1-09",
+  "level": "A1",
+  "title": {
+    "de": "Wetter und Jahreszeiten",
+    "en": "Weather and seasons"
+  },
+  "minutes": 12,
+  "scene": {
+    "setting_de": "Anna und Tom planen ein Picknick. Sie schauen aus dem Fenster und sprechen über das Wetter.",
+    "setting_en": "Anna and Tom plan a picnic. They look out the window and talk about the weather.",
+    "register": "informal",
+    "can_do_de": "Ich kann über das Wetter sprechen, Jahreszeiten nennen und einfache Pläne machen.",
+    "can_do_en": "I can talk about the weather, name seasons, and make simple plans.",
+    "situation_tags": [
+      "weather",
+      "seasons",
+      "plans",
+      "small-talk"
+    ],
+    "grammar_focus": [
+      "es-ist-plus-adjektiv",
+      "werden",
+      "gern-lieber",
+      "zeitangaben"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna und Tom wollen ein Picknick machen. Sie schauen nach draußen.",
+      "pause_after_ms": 800,
+      "translation": "Anna and Tom want to have a picnic. They look outside."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wie ist das Wetter heute?",
+      "pause_after_ms": 600,
+      "translation": "How is the weather today?",
+      "gloss": [
+        "g_wetter"
+      ]
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Es ist sonnig und warm.",
+      "pause_after_ms": 700,
+      "translation": "It is sunny and warm.",
+      "gloss": [
+        "g_sonnig",
+        "g_warm"
+      ]
+    },
+    {
+      "id": "s004",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Es ist sonnig und warm.",
+      "pause_after_ms": 1200,
+      "translation": "It is sunny and warm.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s005",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie ist das Wetter?",
+      "pause_after_ms": 400,
+      "translation": "How is the weather?",
+      "answers": [
+        "sonnig und warm",
+        "sonnig",
+        "warm"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s006",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Für das Wetter sagt man oft: Es ist... Es ist kalt. Es ist warm. Es regnet.",
+      "pause_after_ms": 800,
+      "translation": "For weather you often say: It is... It is cold. It is warm. It is raining.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Super! Perfekt für ein Picknick.",
+      "pause_after_ms": 600,
+      "translation": "Great! Perfect for a picnic.",
+      "gloss": [
+        "g_perfekt",
+        "g_picknick"
+      ]
+    },
+    {
+      "id": "s008",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, aber morgen soll es regnen.",
+      "pause_after_ms": 800,
+      "translation": "Yes, but tomorrow it is supposed to rain.",
+      "gloss": [
+        "g_morgen",
+        "g_regnen"
+      ]
+    },
+    {
+      "id": "s009",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Morgen soll es regnen.",
+      "pause_after_ms": 1200,
+      "translation": "Tomorrow it is supposed to rain.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s010",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie wird das Wetter morgen?",
+      "pause_after_ms": 400,
+      "translation": "How will the weather be tomorrow?",
+      "answers": [
+        "es soll regnen",
+        "Regen",
+        "regnen"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s011",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Oh nein. Dann machen wir das Picknick heute.",
+      "pause_after_ms": 700,
+      "translation": "Oh no. Then we'll do the picnic today."
+    },
+    {
+      "id": "s012",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Gute Idee. Es sind fünfundzwanzig Grad.",
+      "pause_after_ms": 800,
+      "translation": "Good idea. It's twenty-five degrees.",
+      "gloss": [
+        "g_grad"
+      ]
+    },
+    {
+      "id": "s013",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Es sind fünfundzwanzig Grad.",
+      "pause_after_ms": 1200,
+      "translation": "It's twenty-five degrees.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Im Winter ist es viel kälter.",
+      "pause_after_ms": 700,
+      "translation": "In winter it is much colder.",
+      "gloss": [
+        "g_winter",
+        "g_kaelter"
+      ]
+    },
+    {
+      "id": "s015",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, im Winter ist es kalt und es schneit manchmal.",
+      "pause_after_ms": 800,
+      "translation": "Yes, in winter it is cold and it sometimes snows.",
+      "gloss": [
+        "g_kalt",
+        "g_schneit"
+      ]
+    },
+    {
+      "id": "s016",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Die Jahreszeiten: der Frühling, der Sommer, der Herbst, der Winter.",
+      "pause_after_ms": 700,
+      "translation": "The seasons: spring, summer, autumn, winter.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s017",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Im Winter ist es kalt.",
+      "pause_after_ms": 1200,
+      "translation": "In winter it is cold.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s018",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie ist das Wetter im Winter?",
+      "pause_after_ms": 400,
+      "translation": "How is the weather in winter?",
+      "answers": [
+        "kalt",
+        "es ist kalt",
+        "kalt und es schneit"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s019",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Welche Jahreszeit magst du am liebsten?",
+      "pause_after_ms": 700,
+      "translation": "Which season do you like best?",
+      "gloss": [
+        "g_jahreszeit",
+        "g_am_liebsten"
+      ]
+    },
+    {
+      "id": "s020",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich mag den Sommer am liebsten. Und du?",
+      "pause_after_ms": 700,
+      "translation": "I like summer best. And you?",
+      "gloss": [
+        "g_sommer"
+      ]
+    },
+    {
+      "id": "s021",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich mag den Herbst lieber. Die Farben sind schön.",
+      "pause_after_ms": 800,
+      "translation": "I prefer autumn. The colors are beautiful.",
+      "gloss": [
+        "g_herbst",
+        "g_lieber"
+      ]
+    },
+    {
+      "id": "s022",
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Ich mag den Herbst lieber.",
+      "pause_after_ms": 1200,
+      "translation": "I prefer autumn.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s023",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Jahreszeit mag Tom lieber?",
+      "pause_after_ms": 400,
+      "translation": "Which season does Tom prefer?",
+      "answers": [
+        "den Herbst",
+        "Herbst"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Im Frühling ist es auch schön. Es ist nicht zu heiß.",
+      "pause_after_ms": 800,
+      "translation": "In spring it is also nice. It is not too hot.",
+      "gloss": [
+        "g_fruehling",
+        "g_heiss"
+      ]
+    },
+    {
+      "id": "s025",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja, und die Blumen blühen.",
+      "pause_after_ms": 600,
+      "translation": "Yes, and the flowers bloom.",
+      "gloss": [
+        "g_blumen",
+        "g_bluehen"
+      ]
+    },
+    {
+      "id": "s026",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Aber heute ist Sommerwetter!",
+      "pause_after_ms": 600,
+      "translation": "But today is summer weather!",
+      "gloss": [
+        "g_sommerwetter"
+      ]
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Sollen wir in den Park gehen?",
+      "pause_after_ms": 600,
+      "translation": "Should we go to the park?",
+      "gloss": [
+        "g_sollen",
+        "g_park"
+      ]
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, gute Idee. Nimm bitte eine Jacke mit.",
+      "pause_after_ms": 800,
+      "translation": "Yes, good idea. Please take a jacket with you.",
+      "gloss": [
+        "g_jacke",
+        "g_mitnehmen"
+      ]
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Warum? Es ist doch warm.",
+      "pause_after_ms": 600,
+      "translation": "Why? It is warm though.",
+      "gloss": [
+        "g_doch"
+      ]
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Am Abend wird es kühl.",
+      "pause_after_ms": 700,
+      "translation": "In the evening it gets cool.",
+      "gloss": [
+        "g_kuehl",
+        "g_wird"
+      ]
+    },
+    {
+      "id": "s031",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Am Abend wird es kühl.",
+      "pause_after_ms": 1200,
+      "translation": "In the evening it gets cool.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s032",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Werden bedeutet to become/get: Es wird kühl. Es wird dunkel. Es wird warm.",
+      "pause_after_ms": 800,
+      "translation": "Werden means to become/get: It gets cool. It gets dark. It gets warm.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s033",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum soll Tom eine Jacke mitnehmen?",
+      "pause_after_ms": 400,
+      "translation": "Why should Tom take a jacket?",
+      "answers": [
+        "am Abend wird es kühl",
+        "es wird kühl",
+        "kühl am Abend"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Okay, ich nehme eine Jacke mit.",
+      "pause_after_ms": 600,
+      "translation": "Okay, I'll take a jacket with me."
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und vergiss den Sonnenschutz nicht!",
+      "pause_after_ms": 700,
+      "translation": "And don't forget the sunscreen!",
+      "gloss": [
+        "g_vergiss",
+        "g_sonnenschutz"
+      ]
+    },
+    {
+      "id": "s036",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gut. Die Sonne ist heute stark.",
+      "pause_after_ms": 700,
+      "translation": "Good. The sun is strong today.",
+      "gloss": [
+        "g_sonne",
+        "g_stark"
+      ]
+    },
+    {
+      "id": "s037",
+      "type": "echo",
+      "speaker": "tom",
+      "text": "Die Sonne ist heute stark.",
+      "pause_after_ms": 1200,
+      "translation": "The sun is strong today.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ist es windig?",
+      "pause_after_ms": 500,
+      "translation": "Is it windy?",
+      "gloss": [
+        "g_windig"
+      ]
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Nein, es ist nicht windig. Nur sonnig.",
+      "pause_after_ms": 700,
+      "translation": "No, it is not windy. Just sunny."
+    },
+    {
+      "id": "s040",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Perfekt. Dann gehen wir jetzt los.",
+      "pause_after_ms": 600,
+      "translation": "Perfect. Then let's go now.",
+      "gloss": [
+        "g_losgehen"
+      ]
+    },
+    {
+      "id": "s041",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wie ist das Wetter heute?",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: How is the weather today?",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s042",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Es ist sonnig und warm.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: It is sunny and warm.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s043",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Morgen soll es regnen.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: Tomorrow it is supposed to rain.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s044",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Am Abend wird es kühl.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: In the evening it gets cool.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s045",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: It is sunny and warm.",
+      "pause_after_ms": 400,
+      "translation": "Say: It is sunny and warm.",
+      "answers": [
+        "Es ist sonnig und warm"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s046",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie zwei Jahreszeiten.",
+      "pause_after_ms": 400,
+      "translation": "Name two seasons.",
+      "answers": [
+        "Frühling Sommer",
+        "Sommer Winter",
+        "Herbst Winter",
+        "Frühling Herbst",
+        "Sommer Herbst",
+        "Frühling Winter"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s047",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna und Tom gehen in den Park. Das Wetter ist perfekt.",
+      "pause_after_ms": 700,
+      "translation": "Anna and Tom go to the park. The weather is perfect."
+    },
+    {
+      "id": "s048",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie über das Wetter und die Jahreszeiten sprechen.",
+      "pause_after_ms": 800,
+      "translation": "Well done. Now you can talk about the weather and the seasons."
+    },
+    {
+      "id": "s049",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Regnet es oft im April?",
+      "translation": "Does it rain often in April?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_april",
+        "g_oft"
+      ]
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, im April regnet es oft. Nimm immer einen Schirm mit.",
+      "translation": "Yes, in April it often rains. Always take an umbrella with you.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_immer",
+        "g_schirm"
+      ]
+    },
+    {
+      "id": "s051",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Im April regnet es oft.",
+      "translation": "In April it often rains.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s052",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und im Sommer?",
+      "translation": "And in summer?",
+      "pause_after_ms": 400
+    },
+    {
+      "id": "s053",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Im Sommer scheint die Sonne und es ist heiß.",
+      "translation": "In summer the sun shines and it is hot.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_scheint"
+      ]
+    },
+    {
+      "id": "s054",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was braucht man oft im April?",
+      "translation": "What do you often need in April?",
+      "pause_after_ms": 400,
+      "answers": [
+        "einen Schirm",
+        "Schirm"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s055",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wetterwörter: die Sonne, der Regen, der Wind, die Wolke, der Schnee.",
+      "translation": "Weather words: sun, rain, wind, cloud, snow.",
+      "pause_after_ms": 800,
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s056",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: Wetter beschreiben, Jahreszeiten nennen und einfache Pläne machen. Bis zum nächsten Mal!",
+      "pause_after_ms": 900,
+      "translation": "Today we learned: describing weather, naming seasons, and making simple plans. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_wetter",
+      "de": "das Wetter",
+      "en": "weather",
+      "pos": "noun",
+      "example_de": "Wie ist das Wetter heute?",
+      "example_en": "How is the weather today?"
+    },
+    {
+      "id": "g_sonnig",
+      "de": "sonnig",
+      "en": "sunny",
+      "pos": "adjective",
+      "example_de": "Es ist sonnig und warm.",
+      "example_en": "It is sunny and warm."
+    },
+    {
+      "id": "g_warm",
+      "de": "warm",
+      "en": "warm",
+      "pos": "adjective",
+      "example_de": "Es ist sonnig und warm.",
+      "example_en": "It is sunny and warm."
+    },
+    {
+      "id": "g_perfekt",
+      "de": "perfekt",
+      "en": "perfect",
+      "pos": "adjective",
+      "example_de": "Perfekt für ein Picknick.",
+      "example_en": "Perfect for a picnic."
+    },
+    {
+      "id": "g_picknick",
+      "de": "das Picknick",
+      "en": "picnic",
+      "pos": "noun",
+      "example_de": "Perfekt für ein Picknick.",
+      "example_en": "Perfect for a picnic."
+    },
+    {
+      "id": "g_morgen",
+      "de": "morgen",
+      "en": "tomorrow",
+      "pos": "adverb",
+      "example_de": "Morgen soll es regnen.",
+      "example_en": "Tomorrow it is supposed to rain."
+    },
+    {
+      "id": "g_regnen",
+      "de": "regnen",
+      "en": "to rain",
+      "pos": "verb",
+      "example_de": "Morgen soll es regnen.",
+      "example_en": "Tomorrow it is supposed to rain."
+    },
+    {
+      "id": "g_grad",
+      "de": "Grad",
+      "en": "degrees",
+      "pos": "noun",
+      "example_de": "Es sind fünfundzwanzig Grad.",
+      "example_en": "It's twenty-five degrees."
+    },
+    {
+      "id": "g_winter",
+      "de": "der Winter",
+      "en": "winter",
+      "pos": "noun",
+      "example_de": "Im Winter ist es viel kälter.",
+      "example_en": "In winter it is much colder."
+    },
+    {
+      "id": "g_kaelter",
+      "de": "kälter",
+      "en": "colder",
+      "pos": "adjective",
+      "example_de": "viel kälter",
+      "example_en": "much colder"
+    },
+    {
+      "id": "g_kalt",
+      "de": "kalt",
+      "en": "cold",
+      "pos": "adjective",
+      "example_de": "Im Winter ist es kalt.",
+      "example_en": "In winter it is cold."
+    },
+    {
+      "id": "g_schneit",
+      "de": "schneien",
+      "en": "to snow",
+      "pos": "verb",
+      "example_de": "es schneit manchmal.",
+      "example_en": "it sometimes snows."
+    },
+    {
+      "id": "g_jahreszeit",
+      "de": "die Jahreszeit",
+      "en": "season",
+      "pos": "noun",
+      "example_de": "Welche Jahreszeit magst du am liebsten?",
+      "example_en": "Which season do you like best?"
+    },
+    {
+      "id": "g_am_liebsten",
+      "de": "am liebsten",
+      "en": "most of all / best",
+      "pos": "phrase",
+      "example_de": "am liebsten",
+      "example_en": "best of all"
+    },
+    {
+      "id": "g_sommer",
+      "de": "der Sommer",
+      "en": "summer",
+      "pos": "noun",
+      "example_de": "Ich mag den Sommer am liebsten.",
+      "example_en": "I like summer best."
+    },
+    {
+      "id": "g_herbst",
+      "de": "der Herbst",
+      "en": "autumn",
+      "pos": "noun",
+      "example_de": "Ich mag den Herbst lieber.",
+      "example_en": "I prefer autumn."
+    },
+    {
+      "id": "g_lieber",
+      "de": "lieber",
+      "en": "rather/prefer",
+      "pos": "adverb",
+      "example_de": "Ich mag den Herbst lieber.",
+      "example_en": "I prefer autumn."
+    },
+    {
+      "id": "g_fruehling",
+      "de": "der Frühling",
+      "en": "spring",
+      "pos": "noun",
+      "example_de": "Im Frühling ist es auch schön.",
+      "example_en": "In spring it is also nice."
+    },
+    {
+      "id": "g_heiss",
+      "de": "heiß",
+      "en": "hot",
+      "pos": "adjective",
+      "example_de": "Es ist nicht zu heiß.",
+      "example_en": "It is not too hot."
+    },
+    {
+      "id": "g_blumen",
+      "de": "die Blumen (Pl.)",
+      "en": "flowers",
+      "pos": "noun",
+      "example_de": "Die Blumen blühen.",
+      "example_en": "The flowers bloom."
+    },
+    {
+      "id": "g_bluehen",
+      "de": "blühen",
+      "en": "to bloom",
+      "pos": "verb",
+      "example_de": "Die Blumen blühen.",
+      "example_en": "The flowers bloom."
+    },
+    {
+      "id": "g_sommerwetter",
+      "de": "das Sommerwetter",
+      "en": "summer weather",
+      "pos": "noun",
+      "example_de": "Aber heute ist Sommerwetter!",
+      "example_en": "But today is summer weather!"
+    },
+    {
+      "id": "g_sollen",
+      "de": "sollen",
+      "en": "should",
+      "pos": "verb",
+      "example_de": "Sollen wir in den Park gehen?",
+      "example_en": "Should we go to the park?"
+    },
+    {
+      "id": "g_park",
+      "de": "der Park",
+      "en": "park",
+      "pos": "noun",
+      "example_de": "in den Park gehen",
+      "example_en": "go to the park"
+    },
+    {
+      "id": "g_jacke",
+      "de": "die Jacke",
+      "en": "jacket",
+      "pos": "noun",
+      "example_de": "Nimm bitte eine Jacke mit.",
+      "example_en": "Please take a jacket with you."
+    },
+    {
+      "id": "g_mitnehmen",
+      "de": "mitnehmen",
+      "en": "to take along",
+      "pos": "verb",
+      "example_de": "Nimm bitte eine Jacke mit.",
+      "example_en": "Please take a jacket with you."
+    },
+    {
+      "id": "g_doch",
+      "de": "doch",
+      "en": "though/after all",
+      "pos": "adverb",
+      "example_de": "Es ist doch warm.",
+      "example_en": "It is warm though."
+    },
+    {
+      "id": "g_kuehl",
+      "de": "kühl",
+      "en": "cool",
+      "pos": "adjective",
+      "example_de": "Am Abend wird es kühl.",
+      "example_en": "In the evening it gets cool."
+    },
+    {
+      "id": "g_wird",
+      "de": "werden",
+      "en": "to become/get",
+      "pos": "verb",
+      "example_de": "Am Abend wird es kühl.",
+      "example_en": "In the evening it gets cool."
+    },
+    {
+      "id": "g_vergiss",
+      "de": "vergessen",
+      "en": "to forget",
+      "pos": "verb",
+      "example_de": "Und vergiss den Sonnenschutz nicht!",
+      "example_en": "And don't forget the sunscreen!"
+    },
+    {
+      "id": "g_sonnenschutz",
+      "de": "der Sonnenschutz",
+      "en": "sunscreen/sun protection",
+      "pos": "noun",
+      "example_de": "den Sonnenschutz",
+      "example_en": "the sunscreen"
+    },
+    {
+      "id": "g_sonne",
+      "de": "die Sonne",
+      "en": "sun",
+      "pos": "noun",
+      "example_de": "Die Sonne ist heute stark.",
+      "example_en": "The sun is strong today."
+    },
+    {
+      "id": "g_stark",
+      "de": "stark",
+      "en": "strong",
+      "pos": "adjective",
+      "example_de": "Die Sonne ist heute stark.",
+      "example_en": "The sun is strong today."
+    },
+    {
+      "id": "g_windig",
+      "de": "windig",
+      "en": "windy",
+      "pos": "adjective",
+      "example_de": "Ist es windig?",
+      "example_en": "Is it windy?"
+    },
+    {
+      "id": "g_losgehen",
+      "de": "losgehen",
+      "en": "to get going/leave",
+      "pos": "verb",
+      "example_de": "Dann gehen wir jetzt los.",
+      "example_en": "Then let's go now."
+    },
+    {
+      "id": "g_april",
+      "de": "der April",
+      "en": "April",
+      "pos": "noun",
+      "example_de": "im April",
+      "example_en": "in April"
+    },
+    {
+      "id": "g_oft",
+      "de": "oft",
+      "en": "often",
+      "pos": "adverb",
+      "example_de": "Es regnet oft.",
+      "example_en": "It rains often."
+    },
+    {
+      "id": "g_immer",
+      "de": "immer",
+      "en": "always",
+      "pos": "adverb",
+      "example_de": "Nimm immer einen Schirm mit.",
+      "example_en": "Always take an umbrella with you."
+    },
+    {
+      "id": "g_schirm",
+      "de": "der Schirm",
+      "en": "umbrella",
+      "pos": "noun",
+      "example_de": "einen Schirm",
+      "example_en": "an umbrella"
+    },
+    {
+      "id": "g_scheint",
+      "de": "scheinen",
+      "en": "to shine",
+      "pos": "verb",
+      "example_de": "Die Sonne scheint.",
+      "example_en": "The sun shines."
+    }
+  ]
+}

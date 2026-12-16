@@ -1,0 +1,1719 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "C1-06",
+  "level": "C1",
+  "title": {
+    "de": "Wissenschaftliche Diskussion",
+    "en": "Academic discussion"
+  },
+  "minutes": 21,
+  "scene": {
+    "setting_de": "Universität Heidelberg, Hörsaal 3. Auf dem Podium diskutieren Dr. Miriam Roth, Bildungspsychologin, Dr. Jan Novak, Statistiker, und die Doktorandin Clara Weiß. Das Thema: Verändert digitales Lesen unser tiefes Verständnis? Ein Moderator führt durch die Diskussion über Thesen, Evidenz, Methodik und Replikation.",
+    "setting_en": "Heidelberg University, lecture hall 3. On the podium Dr Miriam Roth, educational psychologist, Dr Jan Novak, statistician, and doctoral researcher Clara Weiss are discussing. The topic: does digital reading change our deep understanding? A moderator guides the discussion about theses, evidence, methodology and replication.",
+    "register": "academic-skeptical",
+    "can_do_de": "Ich kann eine wissenschaftliche These begründen, Evidenz bewerten, methodische Einwände formulieren und den Forschungsstand kritisch einordnen.",
+    "can_do_en": "I can substantiate an academic thesis, assess evidence, formulate methodological objections and critically situate the state of research.",
+    "situation_tags": [
+      "science",
+      "research",
+      "discussion",
+      "university"
+    ],
+    "grammar_focus": [
+      "konjunktiv-zwei",
+      "passiv",
+      "nominalisierung",
+      "konnektoren"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "moderator",
+      "voice": "de_narrator_m",
+      "lang": "de"
+    },
+    {
+      "role": "roth",
+      "voice": "de_older_f",
+      "lang": "de"
+    },
+    {
+      "role": "novak",
+      "voice": "de_older_m",
+      "lang": "de"
+    },
+    {
+      "role": "clara",
+      "voice": "de_young_f",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Universität Heidelberg, Hörsaal 3. Auf dem Podium sitzen Dr. Miriam Roth, Bildungspsychologin, Dr. Jan Novak, Statistiker, und die Doktorandin Clara Weiß. Die Podiumsdiskussion trägt den Titel: Verändert digitales Lesen unser tiefes Verständnis?",
+      "translation": "Heidelberg University, lecture hall 3. On the podium sit Dr Miriam Roth, educational psychologist, Dr Jan Novak, statistician, and doctoral researcher Clara Weiss. The panel discussion is entitled: does digital reading change our deep understanding?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_wissenschaft",
+        "g_sci_forschung"
+      ],
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Meine Damen und Herren, willkommen zur Podiumsdiskussion. Frau Dr. Roth, Sie beginnen mit Ihrer These.",
+      "translation": "Ladies and gentlemen, welcome to the panel discussion. Dr Roth, you begin with your thesis.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_these"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "roth",
+      "text": "Meine These lautet: Wer lange Texte am Bildschirm liest, versteht komplexe Zusammenhänge schlechter als beim Lesen auf Papier.",
+      "translation": "My thesis is: people who read long texts on screen understand complex connections less well than when reading on paper.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sci_these"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "novak",
+      "text": "Und meine erste Frage ist, ob die Daten diese starke Behauptung wirklich tragen.",
+      "translation": "And my first question is whether the data really support this strong claim.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_sci_behauptung",
+        "g_sci_evidenz"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "roth",
+      "text": "Wir haben in drei Studien insgesamt 420 Studierende befragt und ihre Leseleistung mit standardisierten Tests erhoben.",
+      "translation": "In three studies we surveyed a total of 420 students and recorded their reading performance with standardised tests.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sci_studie",
+        "g_sci_erhebung"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "clara",
+      "text": "Die Teilnehmerinnen und Teilnehmer lasen denselben wissenschaftlichen Artikel, einmal auf Papier und einmal am Bildschirm.",
+      "translation": "The participants read the same academic article, once on paper and once on screen.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_sci_methode"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "novak",
+      "text": "Wie haben Sie die Stichprobe ausgewählt?",
+      "translation": "How did you select the sample?",
+      "pause_after_ms": 750,
+      "gloss": [
+        "g_sci_stichprobe"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "roth",
+      "text": "Zufällig aus drei Fachbereichen, mit gleicher Geschlechterverteilung und ähnlichen Vorkenntnissen.",
+      "translation": "Randomly from three departments, with an equal gender distribution and similar prior knowledge.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_sci_stichprobe"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "novak",
+      "text": "Und ist das Ergebnis korrelativ oder kausal? Vielleicht lesen auf Papier ohnehin diejenigen, die längere Texte lieben.",
+      "translation": "And is the result correlational or causal? Perhaps those who love longer texts read on paper anyway.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sci_korrelation",
+        "g_sci_kausalitaet"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "line",
+      "speaker": "clara",
+      "text": "Das ist ein berechtigter Einwand. Deshalb haben wir in der dritten Studie die Lesezeit und die Lesegewohnheit kontrolliert.",
+      "translation": "That is a justified objection. That is why in the third study we controlled for reading time and reading habit.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sci_einwaende"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "line",
+      "speaker": "roth",
+      "text": "Die Ergebnisse zeigen einen signifikanten Unterschied bei Detailfragen und beim Verständnis von Argumenten.",
+      "translation": "The results show a significant difference in detail questions and in understanding arguments.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_sci_ergebnis"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "line",
+      "speaker": "novak",
+      "text": "Ein Unterschied von wie viel?",
+      "translation": "A difference of how much?",
+      "pause_after_ms": 650,
+      "id": "s012"
+    },
+    {
+      "type": "line",
+      "speaker": "roth",
+      "text": "Etwa zwölf Prozent niedrigere Trefferquote am Bildschirm.",
+      "translation": "About twelve percent lower hit rate on screen.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_befund"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "clara",
+      "text": "Interessant ist, dass der Unterschied bei langsamen Leserinnen und Lesern deutlich größer war.",
+      "translation": "Interestingly, the difference was significantly larger among slow readers.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_sci_befund"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wissenschaftliche Diskussion: These aufstellen – Begründung liefern – Evidenz nennen – Einwand aufnehmen – Methode prüfen – vorläufige Schlussfolgerung ziehen. Typische Verben: belegen, widerlegen, bezweifeln, replizieren.",
+      "translation": "Academic discussion: state the thesis – provide justification – name evidence – take up the objection – examine the method – draw a provisional conclusion. Typical verbs: prove, refute, doubt, replicate.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_sci_diskussion",
+        "g_sci_einwaende"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie lautet die These von Dr. Roth?",
+      "translation": "What is Dr Roth's thesis?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_sci_these"
+      ],
+      "answers": [
+        "Wer lange Texte am Bildschirm liest, versteht komplexe Zusammenhänge schlechter als beim Lesen auf Papier"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s016"
+    },
+    {
+      "type": "echo",
+      "speaker": "novak",
+      "text": "Korrelation ist nicht gleich Kausalität.",
+      "translation": "Correlation is not the same as causality.",
+      "pause_after_ms": 1300,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_sci_korrelation",
+        "g_sci_kausalitaet"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Der Moderator gibt das Wort an Dr. Novak, der ein Blatt mit Tabellen in die Höhe hält. Es geht nun um die Methodik: Wie wurde gemessen, und was bedeutet das Ergebnis für tiefes Verständnis?",
+      "translation": "The moderator gives the floor to Dr Novak, who holds up a sheet with tables. The topic is now methodology: how was it measured, and what does the result mean for deep understanding?",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_sci_methodik"
+      ],
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "novak",
+      "text": "Die Messung der Trefferquote ist reliabel, aber ist sie auch valide für tiefes Verständnis? Ein Multiple-Choice-Test misst nicht alles.",
+      "translation": "The measurement of the hit rate is reliable, but is it also valid for deep understanding? A multiple-choice test does not measure everything.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sci_reliabilitaet",
+        "g_sci_gueltigkeit"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "roth",
+      "text": "Wir haben zusätzlich offene Fragen ausgewertet. Die Auswertung ist aufwendiger, zeigt aber ähnliche Muster.",
+      "translation": "We additionally evaluated open questions. The evaluation is more elaborate but shows similar patterns.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sci_auswerten",
+        "g_sci_auswertung"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "clara",
+      "text": "Und wir haben die Gültigkeit der Skala in einer Vorstudie überprüft und die Reliabilität berechnet.",
+      "translation": "And we checked the validity of the scale in a preliminary study and calculated the reliability.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_sci_gueltigkeit",
+        "g_sci_reliabilitaet"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "novak",
+      "text": "Das ist gut. Aber 420 Studierende sind nicht repräsentativ für die Gesamtbevölkerung. Wer sind die Verlierer dieser Verschiebung?",
+      "translation": "That is good. But 420 students are not representative of the general population. Who are the losers of this shift?",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sci_stichprobe"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "roth",
+      "text": "Das stimmt. Die Einschränkung ist in der Veröffentlichung ausdrücklich benannt, und wir untersuchen derzeit ältere Erwachsene.",
+      "translation": "That is true. The limitation is explicitly named in the publication, and we are currently studying older adults.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sci_einschraenkung",
+        "g_sci_veroeffentlichung"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "novak",
+      "text": "Wurde die Studie bereits repliziert? Eine einzelne Untersuchung ist kein Forschungsstand.",
+      "translation": "Has the study already been replicated? A single investigation is not a state of research.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_sci_replizieren",
+        "g_sci_forschungsstand"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "clara",
+      "text": "Eine Arbeitsgruppe in Bremen wiederholt gerade die Erhebung mit 600 Teilnehmerinnen und Teilnehmern.",
+      "translation": "A working group in Bremen is currently repeating the survey with 600 participants.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_sci_erhebung",
+        "g_sci_replizieren"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "novak",
+      "text": "Erst wenn die Ergebnisse repliziert sind, halte ich die Schlussfolgerung für belastbar.",
+      "translation": "Only when the results have been replicated do I consider the conclusion robust.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_sci_ergebnis",
+        "g_sci_replizieren"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "line",
+      "speaker": "roth",
+      "text": "Ich widerspreche nicht. Aber ich bezweifle, dass das Medium gar keine Rolle spielt.",
+      "translation": "I do not object. But I doubt that the medium plays no role at all.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_sci_bezweifeln"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "novak",
+      "text": "Das behaupte ich auch nicht. Ich bezweifle nur die starke Behauptung, dass digitales Lesen grundsätzlich oberflächlicher macht.",
+      "translation": "I am not claiming that either. I only doubt the strong claim that digital reading fundamentally makes us shallower.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sci_behauptung",
+        "g_sci_bezweifeln"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "roth",
+      "text": "Dann handelt es sich also um einen graduellen Unterschied, nicht um einen Gegensatz von gut und schlecht.",
+      "translation": "Then it is a gradual difference, not a contrast between good and bad.",
+      "pause_after_ms": 850,
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "clara",
+      "text": "Ich würde ergänzen: Die Art der Aufgabe entscheidet mit. Wer weiß, dass es auf Details ankommt, liest aufmerksamer.",
+      "translation": "I would add: the type of task also matters. Those who know that details matter read more attentively.",
+      "pause_after_ms": 900,
+      "id": "s030"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Methodik prüfen: Stichprobe und Repräsentativität – Operationalisierung und Validität – Reliabilität der Messung – Kontrolle von Störvariablen – Replikation durch unabhängige Teams.",
+      "translation": "Checking methodology: sample and representativeness – operationalisation and validity – reliability of measurement – control of confounding variables – replication by independent teams.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_sci_methodik",
+        "g_sci_stichprobe",
+        "g_sci_gueltigkeit"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche zwei methodischen Einwände erhebt Dr. Novak?",
+      "translation": "Which two methodological objections does Dr Novak raise?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_sci_einwaende"
+      ],
+      "answers": [
+        "Die Stichprobe ist nicht repräsentativ, und eine einzelne Studie ist nicht repliziert",
+        "Multiple-Choice-Test misst tiefes Verständnis nicht vollständig; Korrelation ist nicht Kausalität"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s032"
+    },
+    {
+      "type": "echo",
+      "speaker": "roth",
+      "text": "Dann handelt es sich also um einen graduellen Unterschied, nicht um einen Gegensatz von gut und schlecht.",
+      "translation": "Then it is a gradual difference, not a contrast between good and bad.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s033"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Der Moderator fasst die bisherigen Positionen zusammen und öffnet die Diskussion für Alternativerklärungen. Clara schaltet sich ein und schlägt eine neue Perspektive vor.",
+      "translation": "The moderator summarises the positions so far and opens the discussion to alternative explanations. Clara joins in and proposes a new perspective.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_sci_diskussion"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Lassen Sie uns über mögliche Ursachen sprechen. Wenn das Medium nicht alles erklärt, was dann?",
+      "translation": "Let us talk about possible causes. If the medium does not explain everything, what does?",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_sci_ursache"
+      ],
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "clara",
+      "text": "Vielleicht ist es weniger das Medium als die Gewohnheit. Wer selten am Bildschirm liest, verliert leichter die Orientierung.",
+      "translation": "Perhaps it is less the medium than the habit. Those who rarely read on screen lose orientation more easily.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sci_ursache"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "roth",
+      "text": "Das würde den Zusammenhang erklären und wäre ein wichtiges Gegenargument zur reinen Mediendebatte.",
+      "translation": "That would explain the connection and would be an important counter-argument to a purely media-focused debate.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_sci_gegenargument",
+        "g_sci_debatte"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "novak",
+      "text": "Ja, das wäre eine alternative Ursache. Man könnte Lesegewohnheiten als Kontrollvariable in die Auswertung aufnehmen.",
+      "translation": "Yes, that would be an alternative cause. One could include reading habits as a control variable in the evaluation.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sci_ursache",
+        "g_sci_auswertung"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "roth",
+      "text": "Es könnte auch an der Haltung liegen: Digitale Texte werden oft überflogen, weil man sie schneller konsumieren möchte.",
+      "translation": "It could also be due to attitude: digital texts are often skimmed because one wants to consume them faster.",
+      "pause_after_ms": 900,
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "clara",
+      "text": "In unserem Experiment haben wir die Aufgabenstellung betont. Viele Teilnehmer waren überrascht, dass es auf Details ankam.",
+      "translation": "In our experiment we emphasised the task instructions. Many participants were surprised that details mattered.",
+      "pause_after_ms": 900,
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Frau Dr. Roth, widersprechen Sie der Gewohnheits-Erklärung?",
+      "translation": "Dr Roth, do you object to the habit explanation?",
+      "pause_after_ms": 750,
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "roth",
+      "text": "Nur in einem Punkt: Ich kritisiere, dass wir oft keine klare Theorie darüber haben, was Verstehen eigentlich heißt.",
+      "translation": "Only on one point: I criticise that we often have no clear theory about what understanding actually means.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sci_kritisieren",
+        "g_sci_theorie"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "line",
+      "speaker": "novak",
+      "text": "Da stimme ich zu. Ohne klare Operationalisierung bleibt der Befund schwer deutbar, selbst wenn die Statistik korrekt ist.",
+      "translation": "I agree with that. Without clear operationalisation the finding remains hard to interpret, even if the statistics are correct.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sci_befund",
+        "g_sci_methodik"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "clara",
+      "text": "Und die Wirkung könnte vom Textgenre abhängen. Ein Roman wird anders gelesen als ein Fachartikel.",
+      "translation": "And the effect could depend on the text genre. A novel is read differently from an academic article.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_sci_wirkung"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Also ein Konsens in der Methodik, aber nicht in der Deutung?",
+      "translation": "So a consensus in methodology, but not in interpretation?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_konsens"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "roth",
+      "text": "So würde ich es formulieren. Wir sind uns einig, dass saubere Methodik nötig ist, und uneinig darüber, wie stark das Medium wirkt.",
+      "translation": "That is how I would put it. We agree that clean methodology is necessary and disagree about how strongly the medium has an effect.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_sci_methodik",
+        "g_sci_wirkung"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "line",
+      "speaker": "novak",
+      "text": "Ein Konsens, der ehrlich ist, weil er die offenen Fragen nennt.",
+      "translation": "A consensus that is honest because it names the open questions.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_konsens"
+      ],
+      "id": "s047"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Redemittel der Wissenschaft: Ich würde differenzieren … – Ein berechtigter Einwand ist … – Das Ergebnis deutet darauf hin, dass … – Die Daten sind mit Vorsicht zu interpretieren. – Daraus folgt nicht zwingend …",
+      "translation": "Academic phrases: I would differentiate … – A justified objection is … – The result suggests that … – The data must be interpreted with caution. – It does not necessarily follow that …",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_sci_diskussion"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was schlägt Clara als alternative Ursache vor?",
+      "translation": "What does Clara propose as an alternative cause?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_sci_ursache"
+      ],
+      "answers": [
+        "die Lesegewohnheit beziehungsweise die Gewohnheit statt das Medium allein"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s049"
+    },
+    {
+      "type": "echo",
+      "speaker": "roth",
+      "text": "Wir sind uns einig, dass saubere Methodik nötig ist, und uneinig darüber, wie stark das Medium wirkt.",
+      "translation": "We agree that clean methodology is necessary and disagree about how strongly the medium has an effect.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s050"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Die Diskussion neigt sich dem Ende zu. Der Moderator bittet um ein Schlusswort und öffnet das Mikrofon für eine letzte Frage aus dem Publikum.",
+      "translation": "The discussion draws to a close. The moderator asks for a closing word and opens the microphone for a final question from the audience.",
+      "pause_after_ms": 800,
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Was nehmen Sie beide aus dieser Debatte mit?",
+      "translation": "What do you both take from this debate?",
+      "pause_after_ms": 750,
+      "gloss": [
+        "g_sci_debatte"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "roth",
+      "text": "Dass der digitale Wandel neue Fragen stellt, aber die Regeln der Wissenschaft dieselben bleiben.",
+      "translation": "That the digital shift poses new questions, but the rules of science remain the same.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_sci_wissenschaft"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "novak",
+      "text": "Und dass eine kluge Diskussion mehr bringt als ein schneller Konsens. Skepsis ist kein Misstrauen, sondern Methode.",
+      "translation": "And that a clever discussion achieves more than a quick consensus. Scepticism is not distrust but method.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_sci_diskussion",
+        "g_sci_konsens"
+      ],
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "clara",
+      "text": "Für meine Dissertation nehme ich mit: Ich muss die Operationalisierung vor der Erhebung festlegen und die Limitationen offen benennen.",
+      "translation": "For my dissertation I take this: I must define the operationalisation before the survey and name the limitations openly.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sci_erhebung",
+        "g_sci_einschraenkung"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "line",
+      "speaker": "roth",
+      "text": "Und wir sollten die Daten offen zugänglich machen, damit andere sie auswerten und die Ergebnisse replizieren können.",
+      "translation": "And we should make the data openly accessible so that others can evaluate them and replicate the results.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_sci_auswerten",
+        "g_sci_replizieren",
+        "g_sci_veroeffentlichung"
+      ],
+      "id": "s056"
+    },
+    {
+      "type": "line",
+      "speaker": "novak",
+      "text": "Das ist der wichtigste Punkt. Begutachtung und Transparenz vor der Veröffentlichung sind zentral.",
+      "translation": "That is the most important point. Peer review and transparency before publication are central.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_sci_begutachtung",
+        "g_sci_veroeffentlichung"
+      ],
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Eine Zuhörerin fragt, ob die Studie damit widerlegt sei.",
+      "translation": "An audience member asks whether the study is thereby refuted.",
+      "pause_after_ms": 750,
+      "gloss": [
+        "g_sci_widerlegen"
+      ],
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "roth",
+      "text": "Nein, widerlegt ist sie nicht. Aber sie ist relativiert. Die Ergebnisse bestätigen einen Unterschied, erklären aber nicht, warum er entsteht.",
+      "translation": "No, it is not refuted. But it is qualified. The results confirm a difference but do not explain why it arises.",
+      "pause_after_ms": 950,
+      "gloss": [
+        "g_sci_widerlegen",
+        "g_sci_bestaetigen"
+      ],
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "novak",
+      "text": "Und eine einzelne Studie gilt so lange als vorläufig, bis unabhängige Teams sie repliziert haben.",
+      "translation": "And a single study counts as provisional until independent teams have replicated it.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_sci_studie",
+        "g_sci_replizieren"
+      ],
+      "id": "s060"
+    },
+    {
+      "type": "line",
+      "speaker": "clara",
+      "text": "Das ist keine Schwäche, sondern die Stärke der Wissenschaft: Sie korrigiert sich selbst.",
+      "translation": "That is not a weakness but the strength of science: it corrects itself.",
+      "pause_after_ms": 850,
+      "gloss": [
+        "g_sci_wissenschaft"
+      ],
+      "id": "s061"
+    },
+    {
+      "type": "line",
+      "speaker": "moderator",
+      "text": "Vielen Dank an unsere Gäste und an das Publikum. Damit schließen wir die Diskussion.",
+      "translation": "Thank you to our guests and to the audience. With that we close the discussion.",
+      "pause_after_ms": 800,
+      "id": "s062"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Warum ist die Studie laut Dr. Roth nicht widerlegt, sondern relativiert?",
+      "translation": "Why, according to Dr Roth, is the study not refuted but qualified?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_sci_widerlegen"
+      ],
+      "answers": [
+        "Die Ergebnisse bestätigen einen Unterschied, erklären aber nicht, warum er entsteht",
+        "die Gewohnheit und andere Faktoren müssen berücksichtigt werden"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s063"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist das Ergebnis der Diskussion über den Konsens?",
+      "translation": "What is the outcome of the discussion about consensus?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_sci_konsens"
+      ],
+      "answers": [
+        "Ein Konsens in der Methodik, aber nicht in der Deutung"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s064"
+    },
+    {
+      "type": "echo",
+      "speaker": "clara",
+      "text": "Das ist keine Schwäche, sondern die Stärke der Wissenschaft: Sie korrigiert sich selbst.",
+      "translation": "That is not a weakness but the strength of science: it corrects itself.",
+      "pause_after_ms": 1700,
+      "repeat": 2,
+      "speed": 0.8,
+      "gloss": [
+        "g_sci_wissenschaft"
+      ],
+      "id": "s065"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Wissenschaft: These, Hypothese, Theorie, Evidenz, Beleg, Studie, Stichprobe, Methode, Methodik, Auswertung, Ergebnis, Befund, Korrelation, Kausalität, Gültigkeit, Reliabilität, Einschränkung, Replikation, Begutachtung, Forschungsstand.",
+      "translation": "Word field science: thesis, hypothesis, theory, evidence, proof, study, sample, method, methodology, evaluation, result, finding, correlation, causality, validity, reliability, limitation, replication, peer review, state of research.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "gloss": [
+        "g_sci_wissenschaft"
+      ],
+      "id": "s066"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Die Podiumsdiskussion hat gezeigt, wie Wissenschaft funktioniert: Thesen werden begründet, Evidenz wird geprüft, Einwände werden ernst genommen, und jede Schlussfolgerung bleibt vorläufig, bis sie sich in der Diskussion bewährt.",
+      "translation": "The panel discussion showed how science works: theses are justified, evidence is examined, objections are taken seriously, and every conclusion remains provisional until it proves itself in discussion.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_sci_diskussion",
+        "g_sci_evidenz"
+      ],
+      "id": "s067"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei Merkmale guter wissenschaftlicher Arbeit.",
+      "translation": "Name three features of good academic work.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_sci_methodik"
+      ],
+      "answers": [
+        "klare Methode, nachvollziehbare Auswertung, offene Einschränkungen, Replikation, Begutachtung, ehrliche Einwände"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s068"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Ergebnisse zeigen einen signifikanten Unterschied.",
+      "translation": "Repeat: The results show a significant difference.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s069"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Korrelation ist nicht gleich Kausalität.",
+      "translation": "Repeat: Correlation is not the same as causality.",
+      "pause_after_ms": 1500,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s070"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ein berechtigter Einwand ist, dass die Stichprobe nicht repräsentativ ist.",
+      "translation": "Repeat: A justified objection is that the sample is not representative.",
+      "pause_after_ms": 2100,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s071"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Einschränkung ist in der Veröffentlichung offen benannt.",
+      "translation": "Repeat: The limitation is openly named in the publication.",
+      "pause_after_ms": 1900,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s072"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The data refute the simple thesis.",
+      "translation": "Say: The data refute the simple thesis.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Daten widerlegen die einfache These"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s073"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The results must be interpreted with caution.",
+      "translation": "Say: The results must be interpreted with caution.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Ergebnisse müssen mit Vorsicht interpretiert werden"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s074"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: We need an independent replication.",
+      "translation": "Say: We need an independent replication.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Wir brauchen eine unabhängige Replikation"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s075"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: I doubt the strong claim.",
+      "translation": "Say: I doubt the strong claim.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Ich bezweifle die starke Behauptung"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s076"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Wissenschaft",
+      "translation": "science",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_wissenschaft"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Forschung",
+      "translation": "research",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_forschung"
+      ],
+      "id": "s078"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Hypothese",
+      "translation": "hypothesis",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_hypothese"
+      ],
+      "id": "s079"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Theorie",
+      "translation": "theory",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_theorie"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die These",
+      "translation": "thesis",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_these"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Antithese",
+      "translation": "antithesis",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_antithese"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "begründen",
+      "translation": "to substantiate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_begruenden"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Behauptung",
+      "translation": "claim",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_behauptung"
+      ],
+      "id": "s084"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Evidenz",
+      "translation": "evidence",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_evidenz"
+      ],
+      "id": "s085"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Beleg",
+      "translation": "the piece of evidence",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_beleg"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Studie",
+      "translation": "study",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_studie"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Stichprobe",
+      "translation": "sample",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_stichprobe"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Erhebung",
+      "translation": "survey",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_erhebung"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Methode",
+      "translation": "method",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_methode"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Methodik",
+      "translation": "methodology",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_methodik"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "auswerten",
+      "translation": "to evaluate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_auswerten"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Auswertung",
+      "translation": "evaluation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_auswertung"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Ergebnis",
+      "translation": "result",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_ergebnis"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Befund",
+      "translation": "finding",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_befund"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Korrelation",
+      "translation": "correlation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_korrelation"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Kausalität",
+      "translation": "causality",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_kausalitaet"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Ursache",
+      "translation": "cause",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_ursache"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Wirkung",
+      "translation": "effect",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_wirkung"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Zusammenfassung",
+      "translation": "summary",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_zusammenfassung"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Einschränkung",
+      "translation": "limitation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_einschraenkung"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gültigkeit",
+      "translation": "validity",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_gueltigkeit"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Reliabilität",
+      "translation": "reliability",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_reliabilitaet"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "replizieren",
+      "translation": "to replicate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_replizieren"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "widerlegen",
+      "translation": "to refute",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_widerlegen"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "bestätigen",
+      "translation": "to confirm",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_bestaetigen"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "bezweifeln",
+      "translation": "to doubt",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_bezweifeln"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "kritisieren",
+      "translation": "to criticise",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_kritisieren"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Einwand",
+      "translation": "objection",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_einwaende"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Gegenargument",
+      "translation": "counter-argument",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_gegenargument"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Diskussion",
+      "translation": "discussion",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_diskussion"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Debatte",
+      "translation": "debate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_debatte"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Konsens",
+      "translation": "consensus",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_konsens"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Begutachtung",
+      "translation": "peer review",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_begutachtung"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Veröffentlichung",
+      "translation": "publication",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_veroeffentlichung"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Forschungsstand",
+      "translation": "state of research",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sci_forschungsstand"
+      ],
+      "id": "s116"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie eine wissenschaftliche These begründen, methodische Einwände formulieren und Ergebnisse vorsichtig deuten.",
+      "translation": "Well done. Now you can substantiate an academic thesis, formulate methodological objections and interpret results cautiously.",
+      "pause_after_ms": 900,
+      "id": "s117"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: eine These präzise zu formulieren, Evidenz von Behauptungen zu unterscheiden, methodische Einwände zu benennen, den Forschungsstand einzuordnen und die Grenzen von Studien offen zu diskutieren. Bis zum nächsten Mal!",
+      "translation": "Today we learned: to formulate a thesis precisely, to distinguish evidence from claims, to name methodological objections, to situate the state of research and to discuss the limits of studies openly. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s118"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_sci_wissenschaft",
+      "de": "die Wissenschaft",
+      "en": "science",
+      "pos": "noun",
+      "example_de": "Wissenschaft lebt vom Zweifel.",
+      "example_en": "Science thrives on doubt."
+    },
+    {
+      "id": "g_sci_forschung",
+      "de": "die Forschung",
+      "en": "research",
+      "pos": "noun",
+      "example_de": "Die Forschung untersucht digitale Lektüre.",
+      "example_en": "The research investigates digital reading."
+    },
+    {
+      "id": "g_sci_hypothese",
+      "de": "die Hypothese",
+      "en": "hypothesis",
+      "pos": "noun",
+      "example_de": "Die Hypothese wird durch Daten geprüft.",
+      "example_en": "The hypothesis is tested with data."
+    },
+    {
+      "id": "g_sci_theorie",
+      "de": "die Theorie",
+      "en": "theory",
+      "pos": "noun",
+      "example_de": "Eine Theorie erklärt viele Beobachtungen.",
+      "example_en": "A theory explains many observations."
+    },
+    {
+      "id": "g_sci_these",
+      "de": "die These",
+      "en": "thesis",
+      "pos": "noun",
+      "example_de": "Die These ist stark und angreifbar.",
+      "example_en": "The thesis is strong and open to challenge."
+    },
+    {
+      "id": "g_sci_antithese",
+      "de": "die Antithese",
+      "en": "antithesis",
+      "pos": "noun",
+      "example_de": "Die Antithese fordert die These heraus.",
+      "example_en": "The antithesis challenges the thesis."
+    },
+    {
+      "id": "g_sci_begruenden",
+      "de": "begründen",
+      "en": "to substantiate",
+      "pos": "verb",
+      "example_de": "Begründen Sie Ihre Aussage mit Daten.",
+      "example_en": "Substantiate your statement with data."
+    },
+    {
+      "id": "g_sci_behauptung",
+      "de": "die Behauptung",
+      "en": "claim",
+      "pos": "noun",
+      "example_de": "Eine Behauptung braucht Belege.",
+      "example_en": "A claim needs evidence."
+    },
+    {
+      "id": "g_sci_evidenz",
+      "de": "die Evidenz",
+      "en": "evidence",
+      "pos": "noun",
+      "example_de": "Die Evidenz für diese Annahme ist schwach.",
+      "example_en": "The evidence for this assumption is weak."
+    },
+    {
+      "id": "g_sci_beleg",
+      "de": "der Beleg",
+      "en": "the piece of evidence",
+      "pos": "noun",
+      "example_de": "Wir haben mehrere Belege gesammelt.",
+      "example_en": "We have collected several pieces of evidence."
+    },
+    {
+      "id": "g_sci_studie",
+      "de": "die Studie",
+      "en": "study",
+      "pos": "noun",
+      "example_de": "Die Studie umfasste 420 Personen.",
+      "example_en": "The study included 420 people."
+    },
+    {
+      "id": "g_sci_stichprobe",
+      "de": "die Stichprobe",
+      "en": "sample",
+      "pos": "noun",
+      "example_de": "Die Stichprobe ist nicht repräsentativ.",
+      "example_en": "The sample is not representative."
+    },
+    {
+      "id": "g_sci_erhebung",
+      "de": "die Erhebung",
+      "en": "survey",
+      "pos": "noun",
+      "example_de": "Die Erhebung dauerte drei Monate.",
+      "example_en": "The survey lasted three months."
+    },
+    {
+      "id": "g_sci_methode",
+      "de": "die Methode",
+      "en": "method",
+      "pos": "noun",
+      "example_de": "Die Methode muss transparent beschrieben werden.",
+      "example_en": "The method must be described transparently."
+    },
+    {
+      "id": "g_sci_methodik",
+      "de": "die Methodik",
+      "en": "methodology",
+      "pos": "noun",
+      "example_de": "Die Methodik der Studie wird kritisiert.",
+      "example_en": "The methodology of the study is being criticised."
+    },
+    {
+      "id": "g_sci_auswerten",
+      "de": "auswerten",
+      "en": "to evaluate",
+      "pos": "verb",
+      "example_de": "Die Daten müssen statistisch ausgewertet werden.",
+      "example_en": "The data must be evaluated statistically."
+    },
+    {
+      "id": "g_sci_auswertung",
+      "de": "die Auswertung",
+      "en": "evaluation",
+      "pos": "noun",
+      "example_de": "Die Auswertung ergab einen signifikanten Unterschied.",
+      "example_en": "The evaluation revealed a significant difference."
+    },
+    {
+      "id": "g_sci_ergebnis",
+      "de": "das Ergebnis",
+      "en": "result",
+      "pos": "noun",
+      "example_de": "Das Ergebnis überraschte das Team.",
+      "example_en": "The result surprised the team."
+    },
+    {
+      "id": "g_sci_befund",
+      "de": "der Befund",
+      "en": "finding",
+      "pos": "noun",
+      "example_de": "Der Befund muss vorsichtig gedeutet werden.",
+      "example_en": "The finding must be interpreted carefully."
+    },
+    {
+      "id": "g_sci_korrelation",
+      "de": "die Korrelation",
+      "en": "correlation",
+      "pos": "noun",
+      "example_de": "Eine Korrelation beweist keine Ursache.",
+      "example_en": "A correlation does not prove a cause."
+    },
+    {
+      "id": "g_sci_kausalitaet",
+      "de": "die Kausalität",
+      "en": "causality",
+      "pos": "noun",
+      "example_de": "Kausalität ist schwer nachzuweisen.",
+      "example_en": "Causality is hard to prove."
+    },
+    {
+      "id": "g_sci_ursache",
+      "de": "die Ursache",
+      "en": "cause",
+      "pos": "noun",
+      "example_de": "Eine mögliche Ursache ist die Gewohnheit.",
+      "example_en": "A possible cause is habit."
+    },
+    {
+      "id": "g_sci_wirkung",
+      "de": "die Wirkung",
+      "en": "effect",
+      "pos": "noun",
+      "example_de": "Die Wirkung des Mediums ist umstritten.",
+      "example_en": "The effect of the medium is disputed."
+    },
+    {
+      "id": "g_sci_zusammenfassung",
+      "de": "die Zusammenfassung",
+      "en": "summary",
+      "pos": "noun",
+      "example_de": "Bitte lesen Sie die Zusammenfassung zuerst.",
+      "example_en": "Please read the summary first."
+    },
+    {
+      "id": "g_sci_einschraenkung",
+      "de": "die Einschränkung",
+      "en": "limitation",
+      "pos": "noun",
+      "example_de": "Die Einschränkung ist offen benannt.",
+      "example_en": "The limitation is openly named."
+    },
+    {
+      "id": "g_sci_gueltigkeit",
+      "de": "die Gültigkeit",
+      "en": "validity",
+      "pos": "noun",
+      "example_de": "Die Gültigkeit der Skala wurde geprüft.",
+      "example_en": "The validity of the scale was tested."
+    },
+    {
+      "id": "g_sci_reliabilitaet",
+      "de": "die Reliabilität",
+      "en": "reliability",
+      "pos": "noun",
+      "example_de": "Die Reliabilität der Messung ist hoch.",
+      "example_en": "The reliability of the measurement is high."
+    },
+    {
+      "id": "g_sci_replizieren",
+      "de": "replizieren",
+      "en": "to replicate",
+      "pos": "verb",
+      "example_de": "Andere Teams sollen die Studie replizieren.",
+      "example_en": "Other teams should replicate the study."
+    },
+    {
+      "id": "g_sci_widerlegen",
+      "de": "widerlegen",
+      "en": "to refute",
+      "pos": "verb",
+      "example_de": "Die Daten widerlegen die einfache These.",
+      "example_en": "The data refute the simple thesis."
+    },
+    {
+      "id": "g_sci_bestaetigen",
+      "de": "bestätigen",
+      "en": "to confirm",
+      "pos": "verb",
+      "example_de": "Die Ergebnisse bestätigen frühere Arbeiten.",
+      "example_en": "The results confirm earlier work."
+    },
+    {
+      "id": "g_sci_bezweifeln",
+      "de": "bezweifeln",
+      "en": "to doubt",
+      "pos": "verb",
+      "example_de": "Ich bezweifle die starke Schlussfolgerung.",
+      "example_en": "I doubt the strong conclusion."
+    },
+    {
+      "id": "g_sci_kritisieren",
+      "de": "kritisieren",
+      "en": "to criticise",
+      "pos": "verb",
+      "example_de": "Man darf eine Methode kritisieren, ohne die Person anzugreifen.",
+      "example_en": "One may criticise a method without attacking the person."
+    },
+    {
+      "id": "g_sci_einwaende",
+      "de": "der Einwand",
+      "en": "objection",
+      "pos": "noun",
+      "example_de": "Der Einwand ist berechtigt.",
+      "example_en": "The objection is justified."
+    },
+    {
+      "id": "g_sci_gegenargument",
+      "de": "das Gegenargument",
+      "en": "counter-argument",
+      "pos": "noun",
+      "example_de": "Das Gegenargument führt zu einer neuen Frage.",
+      "example_en": "The counter-argument leads to a new question."
+    },
+    {
+      "id": "g_sci_diskussion",
+      "de": "die Diskussion",
+      "en": "discussion",
+      "pos": "noun",
+      "example_de": "Die Diskussion war sachlich und anregend.",
+      "example_en": "The discussion was objective and stimulating."
+    },
+    {
+      "id": "g_sci_debatte",
+      "de": "die Debatte",
+      "en": "debate",
+      "pos": "noun",
+      "example_de": "Die Debatte hat die Positionen geschärft.",
+      "example_en": "The debate sharpened the positions."
+    },
+    {
+      "id": "g_sci_konsens",
+      "de": "der Konsens",
+      "en": "consensus",
+      "pos": "noun",
+      "example_de": "Ein Konsens in der Deutung fehlt noch.",
+      "example_en": "There is still no consensus in interpretation."
+    },
+    {
+      "id": "g_sci_begutachtung",
+      "de": "die Begutachtung",
+      "en": "peer review",
+      "pos": "noun",
+      "example_de": "Die Begutachtung dauerte sechs Monate.",
+      "example_en": "The peer review lasted six months."
+    },
+    {
+      "id": "g_sci_veroeffentlichung",
+      "de": "die Veröffentlichung",
+      "en": "publication",
+      "pos": "noun",
+      "example_de": "Die Veröffentlichung ist frei zugänglich.",
+      "example_en": "The publication is openly accessible."
+    },
+    {
+      "id": "g_sci_forschungsstand",
+      "de": "der Forschungsstand",
+      "en": "state of research",
+      "pos": "noun",
+      "example_de": "Der Forschungsstand ist lückenhaft.",
+      "example_en": "The state of research is patchy."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1260,
+    "version": 1
+  }
+}

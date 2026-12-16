@@ -1,0 +1,1738 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B2-05",
+  "level": "B2",
+  "title": {
+    "de": "Kundenbeschwerde professionell",
+    "en": "Handling a customer complaint"
+  },
+  "minutes": 20,
+  "scene": {
+    "setting_de": "Im Kundenservice von Nordlicht Möbel nimmt Anna einen Anruf von Herrn Weber an. Sein Sofa wurde verspätet und beschädigt geliefert. Anna und ihr Kollege Tom suchen eine professionelle Lösung.",
+    "setting_en": "At Nordlicht Möbel's customer service, Anna takes a call from Mr Weber. His sofa was delivered late and damaged. Anna and her colleague Tom look for a professional solution.",
+    "register": "formal-professional",
+    "can_do_de": "Ich kann eine Kundenbeschwerde professionell aufnehmen, Verständnis zeigen, Lösungen anbieten, Zusagen machen und den Fall dokumentieren.",
+    "can_do_en": "I can handle a customer complaint professionally, show understanding, offer solutions, make commitments and document the case.",
+    "situation_tags": [
+      "customer-service",
+      "complaint",
+      "negotiation",
+      "business"
+    ],
+    "grammar_focus": [
+      "passiv",
+      "konjunktiv-zwei",
+      "hoefliche-fragen",
+      "konnektoren"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    },
+    {
+      "role": "weber",
+      "voice": "de_older_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Es ist Dienstagmorgen im Kundenservice von Nordlicht Möbel. Anna nimmt einen Anruf von Herrn Weber an. Ihr Kollege Tom sitzt neben ihr.",
+      "translation": "It is Tuesday morning at Nordlicht Möbel's customer service. Anna takes a call from Mr Weber. Her colleague Tom sits next to her.",
+      "pause_after_ms": 800,
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nordlicht Möbel, Kundenservice, Anna Berger. Guten Tag, wie kann ich Ihnen helfen?",
+      "translation": "Nordlicht Möbel, customer service, Anna Berger. Good day, how can I help you?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_kundenservice"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Guten Tag. Ich rufe wegen meiner Bestellung an. Das Sofa ist endlich geliefert worden, aber es hat einen deutlichen Fleck.",
+      "translation": "Good day. I'm calling about my order. The sofa has finally been delivered, but it has a clear stain.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_bestellung",
+        "g_beschaedigt"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das tut mir leid zu hören. Bevor wir sprechen, darf ich bitte Ihre Bestellnummer haben?",
+      "translation": "I'm sorry to hear that. Before we talk, may I have your order number, please?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_es_tut_mir_leid",
+        "g_bestellnummer"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Die Nummer lautet 48219. Ich bin wirklich enttäuscht.",
+      "translation": "The number is 48219. I am really disappointed.",
+      "pause_after_ms": 700,
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke. Einen Moment, ich prüfe Ihre Bestellung sofort im System.",
+      "translation": "Thank you. One moment, I'll check your order in the system right away.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pruefen"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich habe die Bestellung gefunden. Die Lieferung wurde am dritten Juni verschickt, also zwei Wochen zu spät.",
+      "translation": "I found the order. The delivery was sent on the third of June, so two weeks late.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lieferung",
+        "g_verzoegerung"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich verstehe, dass Sie verärgert sind. Die Verzögerung war unser Fehler.",
+      "translation": "I understand that you are annoyed. The delay was our mistake.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_verstaendnis",
+        "g_verzoegerung"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Und was ist mit dem Fleck? Das ist ein klarer Mangel.",
+      "translation": "And what about the stain? That is a clear defect.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_mangel"
+      ],
+      "id": "s009"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Da haben Sie recht. Könnten Sie uns bitte den Lieferschein und Fotos von dem Fleck schicken?",
+      "translation": "You are right about that. Could you please send us the delivery note and photos of the stain?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_lieferschein"
+      ],
+      "id": "s010"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Beschwerdegespräch: zuerst zuhören, Verständnis zeigen, dann Fakten klären. Formulierungen: Das tut mir leid. Ich verstehe, dass … Ich prüfe das sofort.",
+      "translation": "Complaint call: first listen, show understanding, then clarify the facts. Phrases: I'm sorry. I understand that… I'll check that right away.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s011"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich verstehe, dass Sie verärgert sind.",
+      "translation": "I understand that you are annoyed.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s012"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche zwei Probleme hat der Kunde?",
+      "translation": "Which two problems does the customer have?",
+      "pause_after_ms": 400,
+      "answers": [
+        "das Sofa kam zu spät und ist beschädigt",
+        "Verspätung und Fleck"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Die Fotos habe ich schon gemacht. Ich schicke sie Ihnen gleich.",
+      "translation": "I have already taken the photos. I'll send them to you right away.",
+      "pause_after_ms": 800,
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Vielen Dank. Herr Weber, ich sehe drei Möglichkeiten: Umtausch, Preisnachlass oder Rückzahlung.",
+      "translation": "Thank you very much. Mr Weber, I see three options: exchange, price reduction or refund.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_umtausch",
+        "g_preisnachlass",
+        "g_rueckzahlung"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Und wer holt das beschädigte Sofa ab?",
+      "translation": "And who will collect the damaged sofa?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_beschaedigt"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Abholung organisieren wir natürlich kostenlos.",
+      "translation": "Of course we will organise the collection free of charge.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_abholung"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich kann die Abholung für Donnerstag eintragen, zwischen acht und zwölf Uhr.",
+      "translation": "I can enter the collection for Thursday, between eight and twelve.",
+      "pause_after_ms": 900,
+      "id": "s018"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Herr Weber, die Abholung wäre am Donnerstag zwischen acht und zwölf Uhr möglich.",
+      "translation": "Mr Weber, the collection would be possible on Thursday between eight and twelve.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_abholung"
+      ],
+      "id": "s019"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Donnerstag passt mir. Aber ich brauche schnell Ersatz, weil ich Gäste erwarte.",
+      "translation": "Thursday suits me. But I need a replacement quickly because I'm expecting guests.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ersatz"
+      ],
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich verstehe. Den Ersatz können wir priorisieren.",
+      "translation": "I understand. We can prioritise the replacement.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ersatz"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Möglichkeiten bietet Anna dem Kunden an?",
+      "translation": "Which three options does Anna offer the customer?",
+      "pause_after_ms": 400,
+      "answers": [
+        "Umtausch, Preisnachlass oder Rückzahlung",
+        "Umtausch, Preisnachlass, Rückzahlung"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s022"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Höfliche Angebote: Wir haben drei Möglichkeiten. Wir können Ihnen … anbieten. Wäre es für Sie möglich, …? Was wäre Ihnen am liebsten?",
+      "translation": "Polite offers: We have three options. We can offer you… Would it be possible for you to…? What would you prefer?",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s023"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Was schlagen Sie vor?",
+      "translation": "What do you suggest?",
+      "pause_after_ms": 600,
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich empfehle einen Umtausch mit Lieferung bis Freitag. Zusätzlich schlage ich eine Entschädigung für die Verzögerung vor.",
+      "translation": "I recommend an exchange with delivery by Friday. In addition I propose compensation for the delay.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_umtausch",
+        "g_entschaedigung",
+        "g_verzoegerung"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Wie hoch wäre die Entschädigung?",
+      "translation": "How high would the compensation be?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_entschaedigung"
+      ],
+      "id": "s026"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Wir können Ihnen eine Gutschrift über fünfzig Euro anbieten.",
+      "translation": "We can offer you a credit note of fifty euros.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_gutschrift"
+      ],
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Fünfzig Euro finde ich zu wenig. Der Ärger war groß.",
+      "translation": "I think fifty euros is too little. The annoyance was great.",
+      "pause_after_ms": 800,
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich kann gut verstehen, dass Sie mit dieser Summe nicht zufrieden sind.",
+      "translation": "I can well understand that you are not satisfied with this amount.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_zufrieden"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Frag ihn, ob ein Preisnachlass von zehn Prozent akzeptabel wäre.",
+      "translation": "Ask him whether a price reduction of ten percent would be acceptable.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_preisnachlass"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Herr Weber, wäre ein Preisnachlass von zehn Prozent auf den Kaufpreis akzeptabel für Sie?",
+      "translation": "Mr Weber, would a ten percent price reduction on the purchase price be acceptable for you?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_preisnachlass"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Zehn Prozent wären in Ordnung, wenn der Ersatz pünktlich kommt.",
+      "translation": "Ten percent would be fine if the replacement arrives on time.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ersatz"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist machbar. Ich mache Ihnen eine verbindliche Zusage: Der Ersatz wird am Freitag geliefert.",
+      "translation": "That is doable. I give you a binding commitment: the replacement will be delivered on Friday.",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_verbindlich",
+        "g_zusage",
+        "g_ersatz"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Der Ersatz wird am Freitag geliefert.",
+      "translation": "The replacement will be delivered on Friday.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s034"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was bekommt der Kunde als Entschädigung?",
+      "translation": "What does the customer receive as compensation?",
+      "pause_after_ms": 400,
+      "answers": [
+        "einen Preisnachlass von zehn Prozent",
+        "zehn Prozent Preisnachlass"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s035"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Und was passiert mit dem beschädigten Sofa?",
+      "translation": "And what happens to the damaged sofa?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_beschaedigt"
+      ],
+      "id": "s036"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Den Schaden dokumentieren wir. Die Abholung wird mit dem Schaden notiert.",
+      "translation": "We document the damage. The collection is noted together with the damage.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_dokumentieren",
+        "g_abholung"
+      ],
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Soll ich die Reklamation an die Spedition weiterleiten?",
+      "translation": "Should I forward the complaint to the shipping company?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_reklamation",
+        "g_weiterleiten"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, bitte. Die Reklamation wird an die Spedition weitergeleitet.",
+      "translation": "Yes, please. The complaint will be forwarded to the shipping company.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_reklamation",
+        "g_weiterleiten"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Passiv im Kundenservice: Die Abholung wird organisiert. Die Reklamation wird weitergeleitet. Der Schaden wird dokumentiert. So steht die Sache im Vordergrund.",
+      "translation": "Passive in customer service: the collection is organised. The complaint is forwarded. The damage is documented. That puts the matter in the foreground.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Wann erhalte ich eine schriftliche Bestätigung?",
+      "translation": "When will I receive written confirmation?",
+      "pause_after_ms": 800,
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sie bekommen sie noch heute per E-Mail. Die Frist für den Umtausch beträgt vier Wochen.",
+      "translation": "You will receive it by email today. The deadline for the exchange is four weeks.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_frist",
+        "g_umtausch"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Und die Gutschrift?",
+      "translation": "And the credit note?",
+      "pause_after_ms": 600,
+      "gloss": [
+        "g_gutschrift"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Die Gutschrift wird mit der Ersatzlieferung verrechnet.",
+      "translation": "The credit note is offset against the replacement delivery.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_gutschrift",
+        "g_ersatz"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Den Versand der Bestätigung kann ich übernehmen.",
+      "translation": "I can take over sending the confirmation.",
+      "pause_after_ms": 800,
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke, Tom. Herr Weber, mein Kollege schickt Ihnen alles zu.",
+      "translation": "Thanks, Tom. Mr Weber, my colleague will send you everything.",
+      "pause_after_ms": 800,
+      "id": "s046"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wann wird der Ersatz geliefert?",
+      "translation": "When will the replacement be delivered?",
+      "pause_after_ms": 400,
+      "answers": [
+        "am Freitag",
+        "Freitag"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s047"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Ich bin noch nicht ganz beruhigt. Was passiert, wenn der Ersatz wieder beschädigt ist?",
+      "translation": "I'm not entirely reassured yet. What happens if the replacement is damaged again?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_beschaedigt"
+      ],
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann melden Sie sich direkt bei mir. Ich persönlich bearbeite Ihren Fall weiter.",
+      "translation": "Then contact me directly. I will personally continue processing your case.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_bearbeiten"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Gut. Und ich möchte mich nicht wieder zwei Wochen gedulden müssen.",
+      "translation": "Good. And I don't want to have to be patient for two weeks again.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_geduld"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das kann ich gut nachvollziehen. Ich notiere Ihren Fall als prioritär und rufe Sie am Freitag an.",
+      "translation": "I can well understand that. I'll mark your case as priority and call you on Friday.",
+      "pause_after_ms": 900,
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich habe den Vorgang aktualisiert. Er ist jetzt auf dringend gesetzt.",
+      "translation": "I have updated the case. It is now set to urgent.",
+      "pause_after_ms": 800,
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sehr gut. Herr Weber, ich habe noch eine Frage: Ist das Sofa an der Naht oder auf der Fläche beschädigt?",
+      "translation": "Very good. Mr Weber, I have one more question: is the sofa damaged at the seam or on the surface?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_beschaedigt"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Es ist auf der Sitzfläche. Der Fleck ist etwa handgroß.",
+      "translation": "It is on the seat. The stain is about the size of a hand.",
+      "pause_after_ms": 800,
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke für die genaue Beschreibung. Das hilft der Spedition.",
+      "translation": "Thank you for the precise description. That helps the shipping company.",
+      "pause_after_ms": 800,
+      "id": "s055"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Sachlich klären: W-Fragen stellen (was, wo, wie groß, wann). Keine Schuldzuweisungen. Den Vorgang dokumentieren.",
+      "translation": "Clarify objectively: ask wh-questions (what, where, how big, when). No assigning blame. Document the case.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s056"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Was ist mit meiner Rechnung? Muss ich sie noch einmal schicken?",
+      "translation": "What about my invoice? Do I have to send it again?",
+      "pause_after_ms": 800,
+      "id": "s057"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nein, wir haben die Rechnung im System. Sie müssen nichts weiter tun.",
+      "translation": "No, we have the invoice in the system. You don't need to do anything else.",
+      "pause_after_ms": 800,
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Dann hoffe ich, dass es diesmal klappt.",
+      "translation": "Then I hope it works this time.",
+      "pause_after_ms": 700,
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich rufe Sie am Freitag an, sobald die Lieferung bestätigt ist.",
+      "translation": "I will call you on Friday as soon as the delivery is confirmed.",
+      "pause_after_ms": 900,
+      "id": "s060"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich rufe Sie am Freitag an, sobald die Lieferung bestätigt ist.",
+      "translation": "I will call you on Friday as soon as the delivery is confirmed.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s061"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was macht Anna am Freitag?",
+      "translation": "What does Anna do on Friday?",
+      "pause_after_ms": 400,
+      "answers": [
+        "sie ruft den Kunden an",
+        "den Kunden anrufen"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gut gemacht. Du bist sehr ruhig geblieben.",
+      "translation": "Well done. You stayed very calm.",
+      "pause_after_ms": 700,
+      "id": "s063"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Bei Beschwerden ist die erste Minute entscheidend. Wer zuhört, beruhigt den Kunden.",
+      "translation": "With complaints the first minute is decisive. Whoever listens calms the customer.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_beschwerde",
+        "g_kunde"
+      ],
+      "id": "s064"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Deeskalation: nicht unterbrechen, Verständnis zeigen, Lösung anbieten, Zusage schriftlich bestätigen.",
+      "translation": "De-escalation: don't interrupt, show understanding, offer a solution, confirm the commitment in writing.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s065"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Sollen wir den Fall an die Teamleitung eskalieren?",
+      "translation": "Should we escalate the case to the team management?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eskalieren"
+      ],
+      "id": "s066"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nein, das ist nicht nötig. Wir haben eine Lösung gefunden.",
+      "translation": "No, that is not necessary. We have found a solution.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_loesung"
+      ],
+      "id": "s067"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich lege trotzdem einen Vermerk in der Kundenakte an.",
+      "translation": "I'll still add a note to the customer file.",
+      "pause_after_ms": 800,
+      "id": "s068"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist sinnvoll. So kann jeder Kollege den Verlauf nachlesen.",
+      "translation": "That is sensible. That way every colleague can read up on the history.",
+      "pause_after_ms": 800,
+      "id": "s069"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Entschuldigung, eine letzte Frage: Bekomme ich die Bestätigung auch per Post?",
+      "translation": "Excuse me, one last question: will I also receive the confirmation by post?",
+      "pause_after_ms": 800,
+      "id": "s070"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Auf Wunsch schicken wir sie auch per Post. Die E-Mail kommt sofort.",
+      "translation": "On request we'll also send it by post. The email will arrive right away.",
+      "pause_after_ms": 800,
+      "id": "s071"
+    },
+    {
+      "type": "line",
+      "speaker": "weber",
+      "text": "Dann danke ich Ihnen für Ihre Geduld und Hilfe.",
+      "translation": "Then thank you for your patience and help.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_geduld"
+      ],
+      "id": "s072"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sehr gern. Ich entschuldige mich noch einmal für die Unannehmlichkeiten.",
+      "translation": "With pleasure. I apologise once again for the inconvenience.",
+      "pause_after_ms": 800,
+      "id": "s073"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei Schritte einer professionellen Beschwerdebehandlung.",
+      "translation": "Name three steps of professional complaint handling.",
+      "pause_after_ms": 400,
+      "answers": [
+        "zuhören, Verständnis zeigen, Lösung anbieten",
+        "zuhören, Verständnis, Lösung"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s074"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Beschwerde: Anliegen, Mangel, Lieferschein, Umtausch, Preisnachlass, Gutschrift, Abholung, Frist, Zusage.",
+      "translation": "Word field complaint: concern, defect, delivery note, exchange, price reduction, credit note, collection, deadline, commitment.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s075"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ich habe die Beschwerde in das Beschwerdemanagement eingetragen.",
+      "translation": "I have entered the complaint into complaint management.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_beschwerdemanagement"
+      ],
+      "id": "s076"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke. Dann schließen wir den Vorgang ab, sobald die Bestätigung verschickt ist.",
+      "translation": "Thanks. Then we'll close the case as soon as the confirmation has been sent.",
+      "pause_after_ms": 800,
+      "id": "s077"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich entschuldige mich für die Unannehmlichkeiten.",
+      "translation": "I apologise for the inconvenience.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s078"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was schickt Tom dem Kunden?",
+      "translation": "What does Tom send the customer?",
+      "pause_after_ms": 400,
+      "answers": [
+        "eine schriftliche Bestätigung",
+        "die Bestätigung"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s079"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Reklamation wird an die Spedition weitergeleitet.",
+      "translation": "Repeat: The complaint will be forwarded to the shipping company.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s080"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wäre ein Preisnachlass von zehn Prozent akzeptabel?",
+      "translation": "Repeat: Would a ten percent price reduction be acceptable?",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s081"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich mache Ihnen eine verbindliche Zusage.",
+      "translation": "Repeat: I give you a binding commitment.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s082"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich rufe Sie am Freitag an, sobald die Lieferung bestätigt ist.",
+      "translation": "Repeat: I will call you on Friday as soon as the delivery is confirmed.",
+      "pause_after_ms": 1800,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s083"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie höflich: Could you send us the delivery note and photos?",
+      "translation": "Say politely: Could you send us the delivery note and photos?",
+      "pause_after_ms": 400,
+      "answers": [
+        "Könnten Sie uns den Lieferschein und Fotos schicken"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s084"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: The complaint is forwarded and the damage is documented.",
+      "translation": "Say: The complaint is forwarded and the damage is documented.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Die Reklamation wird weitergeleitet und der Schaden wird dokumentiert"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s085"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: I understand that you are not satisfied.",
+      "translation": "Say: I understand that you are not satisfied.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Ich verstehe, dass Sie nicht zufrieden sind"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s086"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Anna hat die Beschwerde professionell gelöst: Der Kunde bekommt einen Ersatz, einen Preisnachlass und eine schriftliche Bestätigung.",
+      "translation": "Anna has resolved the complaint professionally: the customer gets a replacement, a price reduction and written confirmation.",
+      "pause_after_ms": 900,
+      "id": "s087"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Beschwerde",
+      "translation": "the complaint",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_beschwerde"
+      ],
+      "id": "s088"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Reklamation",
+      "translation": "the complaint / return",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_reklamation"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Kunde",
+      "translation": "the customer",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kunde"
+      ],
+      "id": "s090"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Kundenservice",
+      "translation": "the customer service",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kundenservice"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Anliegen",
+      "translation": "the concern",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_anliegen"
+      ],
+      "id": "s092"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Lieferung",
+      "translation": "the delivery",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lieferung"
+      ],
+      "id": "s093"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verzögerung",
+      "translation": "the delay",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verzoegerung"
+      ],
+      "id": "s094"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Mangel",
+      "translation": "the defect",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_mangel"
+      ],
+      "id": "s095"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "beschädigt",
+      "translation": "damaged",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_beschaedigt"
+      ],
+      "id": "s096"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Ware",
+      "translation": "the goods",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ware"
+      ],
+      "id": "s097"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Bestellung",
+      "translation": "the order",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_bestellung"
+      ],
+      "id": "s098"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Bestellnummer",
+      "translation": "the order number",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_bestellnummer"
+      ],
+      "id": "s099"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Lieferschein",
+      "translation": "the delivery note",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lieferschein"
+      ],
+      "id": "s100"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Ersatz",
+      "translation": "the replacement",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ersatz"
+      ],
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Entschädigung",
+      "translation": "the compensation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_entschaedigung"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gutschrift",
+      "translation": "the credit note",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_gutschrift"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Rückzahlung",
+      "translation": "the refund",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rueckzahlung"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Rabatt",
+      "translation": "the discount",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_rabatt"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Preisnachlass",
+      "translation": "the price reduction",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_preisnachlass"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Abholung",
+      "translation": "the collection",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_abholung"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Umtausch",
+      "translation": "the exchange",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_umtausch"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Garantie",
+      "translation": "the warranty",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_garantie"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Gewährleistung",
+      "translation": "the statutory warranty",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_gewaehrleistung"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Frist",
+      "translation": "the deadline / period",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_frist"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verantwortung",
+      "translation": "the responsibility",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verantwortung"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Verständnis",
+      "translation": "the understanding",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verstaendnis"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Geduld",
+      "translation": "the patience",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_geduld"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "sachlich",
+      "translation": "objective",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sachlich"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Lösung",
+      "translation": "the solution",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_loesung"
+      ],
+      "id": "s116"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Zusage",
+      "translation": "the commitment",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zusage"
+      ],
+      "id": "s117"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "verbindlich",
+      "translation": "binding",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verbindlich"
+      ],
+      "id": "s118"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "entschädigen",
+      "translation": "to compensate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_entschaedigen"
+      ],
+      "id": "s119"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "bearbeiten",
+      "translation": "to process",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_bearbeiten"
+      ],
+      "id": "s120"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "weiterleiten",
+      "translation": "to forward",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_weiterleiten"
+      ],
+      "id": "s121"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "eskalieren",
+      "translation": "to escalate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eskalieren"
+      ],
+      "id": "s122"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "prüfen",
+      "translation": "to check",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_pruefen"
+      ],
+      "id": "s123"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "dokumentieren",
+      "translation": "to document",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_dokumentieren"
+      ],
+      "id": "s124"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "zufrieden",
+      "translation": "satisfied",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zufrieden"
+      ],
+      "id": "s125"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Beschwerdemanagement",
+      "translation": "the complaint management",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_beschwerdemanagement"
+      ],
+      "id": "s126"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "Es tut mir leid",
+      "translation": "I'm sorry",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_es_tut_mir_leid"
+      ],
+      "id": "s127"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie eine Kundenbeschwerde professionell aufnehmen, Lösungen anbieten und Zusagen machen.",
+      "translation": "Well done. Now you can handle a customer complaint professionally, offer solutions and make commitments.",
+      "pause_after_ms": 900,
+      "id": "s128"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: eine Beschwerde aufnehmen, Verständnis zeigen, eine Lösung aushandeln, das Passiv nutzen, höfliche Fragen stellen und den Fall dokumentieren. Bis zum nächsten Mal!",
+      "translation": "Today we learned: taking a complaint, showing understanding, negotiating a solution, using the passive, asking polite questions and documenting the case. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s129"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_beschwerde",
+      "de": "die Beschwerde",
+      "en": "the complaint",
+      "pos": "noun",
+      "example_de": "Die Beschwerde wird ernst genommen.",
+      "example_en": "The complaint is taken seriously."
+    },
+    {
+      "id": "g_reklamation",
+      "de": "die Reklamation",
+      "en": "the complaint / return",
+      "pos": "noun",
+      "example_de": "Die Reklamation wird weitergeleitet.",
+      "example_en": "The complaint is forwarded."
+    },
+    {
+      "id": "g_kunde",
+      "de": "der Kunde",
+      "en": "the customer",
+      "pos": "noun",
+      "example_de": "Der Kunde ist verärgert.",
+      "example_en": "The customer is annoyed."
+    },
+    {
+      "id": "g_kundenservice",
+      "de": "der Kundenservice",
+      "en": "the customer service",
+      "pos": "noun",
+      "example_de": "Nordlicht Möbel, Kundenservice.",
+      "example_en": "Nordlicht Furniture, customer service."
+    },
+    {
+      "id": "g_anliegen",
+      "de": "das Anliegen",
+      "en": "the concern",
+      "pos": "noun",
+      "example_de": "Was ist Ihr Anliegen?",
+      "example_en": "What is your concern?"
+    },
+    {
+      "id": "g_lieferung",
+      "de": "die Lieferung",
+      "en": "the delivery",
+      "pos": "noun",
+      "example_de": "Die Lieferung kam zwei Wochen zu spät.",
+      "example_en": "The delivery came two weeks late."
+    },
+    {
+      "id": "g_verzoegerung",
+      "de": "die Verzögerung",
+      "en": "the delay",
+      "pos": "noun",
+      "example_de": "Für die Verzögerung entschuldigen wir uns.",
+      "example_en": "We apologise for the delay."
+    },
+    {
+      "id": "g_mangel",
+      "de": "der Mangel",
+      "en": "the defect",
+      "pos": "noun",
+      "example_de": "Es gibt einen Mangel am Sofa.",
+      "example_en": "There is a defect on the sofa."
+    },
+    {
+      "id": "g_beschaedigt",
+      "de": "beschädigt",
+      "en": "damaged",
+      "pos": "adjective",
+      "example_de": "Das Sofa ist beschädigt.",
+      "example_en": "The sofa is damaged."
+    },
+    {
+      "id": "g_ware",
+      "de": "die Ware",
+      "en": "the goods",
+      "pos": "noun",
+      "example_de": "Die Ware wird geprüft.",
+      "example_en": "The goods are checked."
+    },
+    {
+      "id": "g_bestellung",
+      "de": "die Bestellung",
+      "en": "the order",
+      "pos": "noun",
+      "example_de": "Ich rufe wegen meiner Bestellung an.",
+      "example_en": "I'm calling about my order."
+    },
+    {
+      "id": "g_bestellnummer",
+      "de": "die Bestellnummer",
+      "en": "the order number",
+      "pos": "noun",
+      "example_de": "Darf ich Ihre Bestellnummer haben?",
+      "example_en": "May I have your order number?"
+    },
+    {
+      "id": "g_lieferschein",
+      "de": "der Lieferschein",
+      "en": "the delivery note",
+      "pos": "noun",
+      "example_de": "Schicken Sie uns den Lieferschein.",
+      "example_en": "Send us the delivery note."
+    },
+    {
+      "id": "g_ersatz",
+      "de": "der Ersatz",
+      "en": "the replacement",
+      "pos": "noun",
+      "example_de": "Den Ersatz liefern wir am Freitag.",
+      "example_en": "We deliver the replacement on Friday."
+    },
+    {
+      "id": "g_entschaedigung",
+      "de": "die Entschädigung",
+      "en": "the compensation",
+      "pos": "noun",
+      "example_de": "Wir schlagen eine Entschädigung vor.",
+      "example_en": "We propose compensation."
+    },
+    {
+      "id": "g_gutschrift",
+      "de": "die Gutschrift",
+      "en": "the credit note",
+      "pos": "noun",
+      "example_de": "Sie erhalten eine Gutschrift.",
+      "example_en": "You receive a credit note."
+    },
+    {
+      "id": "g_rueckzahlung",
+      "de": "die Rückzahlung",
+      "en": "the refund",
+      "pos": "noun",
+      "example_de": "Die Rückzahlung erfolgt in einer Woche.",
+      "example_en": "The refund is made in a week."
+    },
+    {
+      "id": "g_rabatt",
+      "de": "der Rabatt",
+      "en": "the discount",
+      "pos": "noun",
+      "example_de": "Wir geben Ihnen einen Rabatt.",
+      "example_en": "We give you a discount."
+    },
+    {
+      "id": "g_preisnachlass",
+      "de": "der Preisnachlass",
+      "en": "the price reduction",
+      "pos": "noun",
+      "example_de": "Ein Preisnachlass von zehn Prozent.",
+      "example_en": "A price reduction of ten percent."
+    },
+    {
+      "id": "g_abholung",
+      "de": "die Abholung",
+      "en": "the collection",
+      "pos": "noun",
+      "example_de": "Die Abholung organisieren wir kostenlos.",
+      "example_en": "We organise the collection free of charge."
+    },
+    {
+      "id": "g_umtausch",
+      "de": "der Umtausch",
+      "en": "the exchange",
+      "pos": "noun",
+      "example_de": "Der Umtausch ist kostenlos.",
+      "example_en": "The exchange is free of charge."
+    },
+    {
+      "id": "g_garantie",
+      "de": "die Garantie",
+      "en": "the warranty",
+      "pos": "noun",
+      "example_de": "Die Garantie gilt zwei Jahre.",
+      "example_en": "The warranty is valid for two years."
+    },
+    {
+      "id": "g_gewaehrleistung",
+      "de": "die Gewährleistung",
+      "en": "the statutory warranty",
+      "pos": "noun",
+      "example_de": "Die Gewährleistung ist gesetzlich geregelt.",
+      "example_en": "The statutory warranty is regulated by law."
+    },
+    {
+      "id": "g_frist",
+      "de": "die Frist",
+      "en": "the deadline / period",
+      "pos": "noun",
+      "example_de": "Die Frist beträgt vier Wochen.",
+      "example_en": "The period is four weeks."
+    },
+    {
+      "id": "g_verantwortung",
+      "de": "die Verantwortung",
+      "en": "the responsibility",
+      "pos": "noun",
+      "example_de": "Ich übernehme die Verantwortung.",
+      "example_en": "I take responsibility."
+    },
+    {
+      "id": "g_verstaendnis",
+      "de": "das Verständnis",
+      "en": "the understanding",
+      "pos": "noun",
+      "example_de": "Ich zeige Verständnis für den Ärger.",
+      "example_en": "I show understanding for the anger."
+    },
+    {
+      "id": "g_geduld",
+      "de": "die Geduld",
+      "en": "the patience",
+      "pos": "noun",
+      "example_de": "Ich bitte um Geduld.",
+      "example_en": "I ask for patience."
+    },
+    {
+      "id": "g_sachlich",
+      "de": "sachlich",
+      "en": "objective",
+      "pos": "adjective",
+      "example_de": "Bleiben Sie sachlich.",
+      "example_en": "Stay objective."
+    },
+    {
+      "id": "g_loesung",
+      "de": "die Lösung",
+      "en": "the solution",
+      "pos": "noun",
+      "example_de": "Wir finden eine Lösung.",
+      "example_en": "We will find a solution."
+    },
+    {
+      "id": "g_zusage",
+      "de": "die Zusage",
+      "en": "the commitment",
+      "pos": "noun",
+      "example_de": "Ich mache Ihnen eine verbindliche Zusage.",
+      "example_en": "I give you a binding commitment."
+    },
+    {
+      "id": "g_verbindlich",
+      "de": "verbindlich",
+      "en": "binding",
+      "pos": "adjective",
+      "example_de": "Das ist eine verbindliche Zusage.",
+      "example_en": "That is a binding commitment."
+    },
+    {
+      "id": "g_entschaedigen",
+      "de": "entschädigen",
+      "en": "to compensate",
+      "pos": "verb",
+      "example_de": "Wir entschädigen Sie für die Verzögerung.",
+      "example_en": "We compensate you for the delay."
+    },
+    {
+      "id": "g_bearbeiten",
+      "de": "bearbeiten",
+      "en": "to process",
+      "pos": "verb",
+      "example_de": "Ich bearbeite Ihren Fall persönlich.",
+      "example_en": "I am processing your case personally."
+    },
+    {
+      "id": "g_weiterleiten",
+      "de": "weiterleiten",
+      "en": "to forward",
+      "pos": "verb",
+      "example_de": "Die Reklamation wird weitergeleitet.",
+      "example_en": "The complaint is forwarded."
+    },
+    {
+      "id": "g_eskalieren",
+      "de": "eskalieren",
+      "en": "to escalate",
+      "pos": "verb",
+      "example_de": "Sollen wir den Fall eskalieren?",
+      "example_en": "Should we escalate the case?"
+    },
+    {
+      "id": "g_pruefen",
+      "de": "prüfen",
+      "en": "to check",
+      "pos": "verb",
+      "example_de": "Ich prüfe das sofort im System.",
+      "example_en": "I'll check that in the system right away."
+    },
+    {
+      "id": "g_dokumentieren",
+      "de": "dokumentieren",
+      "en": "to document",
+      "pos": "verb",
+      "example_de": "Den Schaden dokumentieren wir.",
+      "example_en": "We document the damage."
+    },
+    {
+      "id": "g_zufrieden",
+      "de": "zufrieden",
+      "en": "satisfied",
+      "pos": "adjective",
+      "example_de": "Der Kunde ist nicht zufrieden.",
+      "example_en": "The customer is not satisfied."
+    },
+    {
+      "id": "g_beschwerdemanagement",
+      "de": "das Beschwerdemanagement",
+      "en": "the complaint management",
+      "pos": "noun",
+      "example_de": "Der Fall wird im Beschwerdemanagement erfasst.",
+      "example_en": "The case is recorded in complaint management."
+    },
+    {
+      "id": "g_es_tut_mir_leid",
+      "de": "Es tut mir leid",
+      "en": "I'm sorry",
+      "pos": "phrase",
+      "example_de": "Das tut mir leid zu hören.",
+      "example_en": "I'm sorry to hear that."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1200,
+    "version": 1
+  }
+}

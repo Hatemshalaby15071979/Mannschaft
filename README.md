@@ -29,11 +29,11 @@
 ## What this is and why it's here
 
 Mannschaft is a single-user, localhost, listening-first German learning app for
-A1–C2: eighteen hand-authored lessons (three per level), six German TTS voices,
-rendered audio with measured timelines for all eighteen lessons, a YouTube clip per
+A1–C2: seventy-two hand-authored lessons (twelve per level), six German TTS voices,
+rendered audio with measured timelines for all seventy-two lessons, a YouTube clip per
 lesson, sentence cards, and an offline-capable PWA. On top of the lessons it runs
 a learning loop: every word comes back when it is about to be forgotten, and the
-mined corpus adds 126 real-sentence cloze exercises.
+mined corpus adds 226 real-sentence cloze exercises.
 
 It exists because listening input is the scarcest resource for a self-learner.
 Everything runs on your own machine: `127.0.0.1:8766`, nothing phones home,
@@ -48,13 +48,13 @@ record live here.
 
 | Fact | State |
 |---|---|
-| Lessons | **18** (3 per level, A1–C2), 49–141 segments each, authored by hand |
-| Audio | Rendered and verified for **18 of 18** (`content/audio/`, ~372 MB, not in git); the six `-03` lessons rendered 2026-12-15 (527 segments, drift ≤ 6 ms, −16.22…−17.17 LUFS) |
-| Corpus | 790 scored candidate clips from Easy German, **synthetic/uneven** (A1 has 3, B2 has 455); the comprehension bank derives **126** cloze exercises (35 gap words; A1 25 / A2 50 / B1 48 / B2 0 / C1 0 / C2 3) |
-| Voices | Six VoiceStudio design profiles; used to render the eighteen lessons (not needed at runtime) |
-| Scale-out | M10 (72 lessons) **in progress**: 18/72 authored; M11 release deferred |
-| Dictionary | Local seed built from the lessons' own glossaries (789 entries), with gender/plural, the definite-article case table for nouns, real lesson attestations per entry, de-DE browser speech, and outbound links only |
-| Learning loop | Spaced repetition (SM-2) over **1,368** cards (789 recall, 453 dictation, 126 corpus cloze), dictation from the rendered audio, an error log, a daily session (`#/session`), placement test, shadowing, writing practice (`#/writing`) and a skill matrix (`#/skills`) |
+| Lessons | **72** (12 per level, A1–C2), 41–181 segments each, authored by hand |
+| Audio | Rendered and verified for **72 of 72** (`content/audio/`, ~2.0 GB, not in git); the last 54 rendered 2026-12-16 in a two-worker batch, every manifest `script_hash` matching its lesson JSON |
+| Corpus | 790 scored candidate clips from Easy German, **synthetic/uneven** (A1 has 3, B2 has 455); the comprehension bank derives **226** cloze exercises (63 gap words; A1 62 / A2 76 / B1 82 / B2 3 / C2 3) |
+| Voices | Six VoiceStudio design profiles; used to render the seventy-two lessons (not needed at runtime) |
+| Scale-out | M10 (72 lessons) **DONE**: 72/72 authored and rendered; **M11 released as `v6.2.0`** |
+| Dictionary | Local seed built from the lessons' own glossaries (2,034 entries), with gender/plural, the definite-article case table for nouns, real lesson attestations per entry, de-DE browser speech, and outbound links only |
+| Learning loop | Spaced repetition (SM-2) over **5,610** cards (2,032 recall, 3,352 dictation, 226 corpus cloze), dictation from the rendered audio, an error log, a daily session (`#/session`), placement test, shadowing, writing practice (`#/writing`) and a skill matrix (`#/skills`) |
 | Certification | None. This is not a certified course and does not claim to be |
 
 The app is additive over the original eight-screen build: those screens, `/api/render`,
@@ -89,8 +89,8 @@ pip install -e '.[dev]'
 make serve
 ```
 
-The full zip adds `content/audio/` and the corpus working files. All eighteen
-lessons have rendered audio (A1-01…C2-03) and play immediately; VoiceStudio is not
+The full zip adds `content/audio/` and the corpus working files. All seventy-two
+lessons have rendered audio (A1-01…C2-12) and play immediately; VoiceStudio is not
 needed for them.
 
 ### From source
@@ -140,8 +140,8 @@ again. Nothing leaves the computer.
 - **Dictation.** A card that plays a line and asks you to write it down. Your
   sentence is compared with the original; "München" and "Muenchen" both count as
   understood, a different sentence does not.
-- **Corpus cloze.** The 790 mined Easy German clips yield 126 fill-the-gap
-  sentences (35 distinct gap words) at read time. The gap is always a
+- **Corpus cloze.** The 790 mined Easy German clips yield 226 fill-the-gap
+  sentences (63 distinct gap words) at read time. The gap is always a
   dictionary-known, glossed word at position ≥ 1; a sentence needs at least 30 %
   known content words and may sit at most one CEFR band above the gap; at most six
   exercises share one gap word. You type the missing word and the same

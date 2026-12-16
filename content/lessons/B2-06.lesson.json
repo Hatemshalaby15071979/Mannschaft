@@ -1,0 +1,1944 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "B2-06",
+  "level": "B2",
+  "title": {
+    "de": "Bewerbung und Lebenslauf",
+    "en": "Application and CV"
+  },
+  "minutes": 20,
+  "scene": {
+    "setting_de": "Anna bewirbt sich als Teamleiterin bei der Agentur Nordlicht Media. Ihr Freund Tom arbeitet dort und hilft ihr bei den Unterlagen. Am Montag hat sie ein Vorstellungsgespräch bei der Personalerin Frau Klein.",
+    "setting_en": "Anna is applying for a team-lead position at the agency Nordlicht Media. Her friend Tom works there and helps her with the documents. On Monday she has a job interview with the HR manager Ms Klein.",
+    "register": "professional",
+    "can_do_de": "Ich kann eine Bewerbung vorbereiten, meinen Lebenslauf beschreiben, im Vorstellungsgespräch über Stärken, Gehalt und Eintritt sprechen und Fragen zum Arbeitsvertrag stellen.",
+    "can_do_en": "I can prepare an application, describe my CV, discuss strengths, salary and start date in a job interview and ask questions about the employment contract.",
+    "situation_tags": [
+      "job-application",
+      "interview",
+      "career",
+      "business"
+    ],
+    "grammar_focus": [
+      "konjunktiv-zwei",
+      "passiv",
+      "hoefliche-fragen",
+      "konnektoren"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    },
+    {
+      "role": "klein",
+      "voice": "de_older_f",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna sitzt mit ihrem Laptop in einem Café. Sie möchte sich bei Nordlicht Media um eine Stelle bewerben. Ihr Freund Tom arbeitet dort und liest die Stellenanzeige mit ihr.",
+      "translation": "Anna is sitting with her laptop in a café. She wants to apply for a position at Nordlicht Media. Her friend Tom works there and reads the job advertisement with her.",
+      "pause_after_ms": 800,
+      "id": "s001"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Schau, die Stelle als Teamleiterin Content ist genau richtig für dich. Willst du dich bewerben?",
+      "translation": "Look, the team-lead content position is exactly right for you. Do you want to apply?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_stelle",
+        "g_sich_bewerben"
+      ],
+      "id": "s002"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, aber es ist schon meine dritte Bewerbung in diesem Jahr. Ich will nichts falsch machen.",
+      "translation": "Yes, but it's already my third application this year. I don't want to do anything wrong.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_bewerbung"
+      ],
+      "id": "s003"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Dann fangen wir mit der Stellenanzeige an. Welche Aufgaben stehen darin?",
+      "translation": "Then let's start with the job advertisement. What duties are in it?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_stellenanzeige",
+        "g_aufgaben"
+      ],
+      "id": "s004"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sie suchen jemanden, der ein Team von sechs Personen führt und für die Planung zuständig ist.",
+      "translation": "They are looking for someone who leads a team of six and is responsible for planning.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_zustaendig"
+      ],
+      "id": "s005"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und welche Qualifikation ist erforderlich?",
+      "translation": "And which qualification is required?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_qualifikation"
+      ],
+      "id": "s006"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ein Abschluss in Kommunikation und mindestens drei Jahre Berufserfahrung.",
+      "translation": "A degree in communication and at least three years of professional experience.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_abschluss",
+        "g_berufserfahrung"
+      ],
+      "id": "s007"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das hast du doch alles. Du hast fünf Jahre Erfahrung und dein Abschluss ist perfekt.",
+      "translation": "You have all of that. You have five years of experience and your degree is perfect.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_erfahrung",
+        "g_abschluss"
+      ],
+      "id": "s008"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Eine Bewerbung besteht aus Anschreiben, Lebenslauf und Zeugnissen. Im Lebenslauf stehen Abschluss, Berufserfahrung und Kenntnisse.",
+      "translation": "An application consists of a cover letter, CV and references. The CV lists degree, professional experience and skills.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s009"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche drei Unterlagen gehören zu einer Bewerbung?",
+      "translation": "Which three documents belong to an application?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_bewerbung"
+      ],
+      "answers": [
+        "Anschreiben, Lebenslauf und Zeugnisse"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s010"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe das Anschreiben schon geschrieben. Soll ich es dir vorlesen?",
+      "translation": "I have already written the cover letter. Shall I read it to you?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_anschreiben"
+      ],
+      "id": "s011"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Ja, bitte. Der erste Satz muss sofort zeigen, warum du die Richtige bist.",
+      "translation": "Yes, please. The first sentence must immediately show why you are the right person.",
+      "pause_after_ms": 800,
+      "id": "s012"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sehr geehrte Frau Klein, mit großem Interesse habe ich Ihre Stellenanzeige gelesen.",
+      "translation": "Dear Ms Klein, I read your job advertisement with great interest.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_stellenanzeige"
+      ],
+      "id": "s013"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gut. Jetzt nenn eine konkrete Erfahrung. Allgemeine Sätze überzeugen nicht.",
+      "translation": "Good. Now mention a concrete experience. General sentences do not convince anyone.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_erfahrung"
+      ],
+      "id": "s014"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Als Projektleiterin habe ich ein Team von fünf Kollegen geführt. Ich bin belastbar und arbeite zuverlässig.",
+      "translation": "As a project manager I led a team of five colleagues. I am resilient and work reliably.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_belastbar",
+        "g_zuverlaessig"
+      ],
+      "id": "s015"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Super. Vergiss aber nicht, dass du auch teamfähig und einsatzbereit bist.",
+      "translation": "Great. But don't forget that you are also team-oriented and willing to commit.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_teamfaehig",
+        "g_einsatzbereit"
+      ],
+      "id": "s016"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Danke. Und ich lege meinen Lebenslauf und meine Zeugnisse bei.",
+      "translation": "Thanks. And I enclose my CV and my references.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_lebenslauf",
+        "g_zeugnis"
+      ],
+      "id": "s017"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche zwei Eigenschaften nennt Anna in ihrem Anschreiben?",
+      "translation": "Which two qualities does Anna mention in her cover letter?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_staerken"
+      ],
+      "answers": [
+        "belastbar und zuverlässig",
+        "belastbar, zuverlässig"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s018"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich bin belastbar und arbeite zuverlässig.",
+      "translation": "I am resilient and work reliably.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s019"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Formulierungen für die Bewerbung: Mit großem Interesse … Zu meinen Aufgaben gehört … Ich bringe … mit. Meine Stärken sind …",
+      "translation": "Phrases for the application: With great interest… My duties include… I bring… with me. My strengths are…",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s020"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Schickst du die Unterlagen per E-Mail oder per Post?",
+      "translation": "Are you sending the documents by email or by post?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_einreichen"
+      ],
+      "id": "s021"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Per E-Mail. Die Firma möchte die Unterlagen als PDF einreichen.",
+      "translation": "By email. The company wants the documents submitted as a PDF.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_einreichen"
+      ],
+      "id": "s022"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Dann viel Erfolg. Und melde dich, wenn sie dich zum Gespräch einladen!",
+      "translation": "Then good luck. And let me know when they invite you to the interview!",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vorstellungsgespraech"
+      ],
+      "id": "s023"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Eine Woche später. Anna sitzt im hellen Besprechungsraum von Nordlicht Media. Frau Klein, die Personalerin, begrüßt sie freundlich.",
+      "translation": "A week later. Anna is sitting in the bright meeting room of Nordlicht Media. Ms Klein, the HR manager, greets her warmly.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_personalerin"
+      ],
+      "id": "s024"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Guten Morgen, Frau Berger. Schön, dass Sie zu uns gekommen sind. Ich bin Frau Klein, die Personalerin.",
+      "translation": "Good morning, Ms Berger. It's nice that you came. I am Ms Klein, the HR manager.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_personalerin"
+      ],
+      "id": "s025"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Guten Morgen, Frau Klein. Vielen Dank, dass Sie sich Zeit für mich nehmen.",
+      "translation": "Good morning, Ms Klein. Thank you for taking the time for me.",
+      "pause_after_ms": 800,
+      "id": "s026"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Erzählen Sie doch bitte zuerst: Warum möchten Sie zu Nordlicht Media?",
+      "translation": "Please first tell me: Why do you want to come to Nordlicht Media?",
+      "pause_after_ms": 800,
+      "id": "s027"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ihre Agentur arbeitet modern und international. Ich möchte mein Wissen im Bereich Content weiterentwickeln.",
+      "translation": "Your agency works in a modern and international way. I want to develop my knowledge in the content field further.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_kenntnisse"
+      ],
+      "id": "s028"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Und was qualifiziert Sie für die Führungsaufgabe?",
+      "translation": "And what qualifies you for the leadership role?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_qualifikation"
+      ],
+      "id": "s029"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe fünf Jahre Berufserfahrung als Projektleiterin. Ich bin verantwortungsbewusst und teamfähig.",
+      "translation": "I have five years of professional experience as a project manager. I am responsible and team-oriented.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_berufserfahrung",
+        "g_verantwortungsbewusst",
+        "g_teamfaehig"
+      ],
+      "id": "s030"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Das klingt interessant. Welche Stärken würden Ihre Kollegen an Ihnen besonders schätzen?",
+      "translation": "That sounds interesting. Which strengths would your colleagues particularly value in you?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_staerken"
+      ],
+      "id": "s031"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Meine Stärken sind Zuverlässigkeit und Geduld. Außerdem bleibe ich auch in schwierigen Situationen ruhig.",
+      "translation": "My strengths are reliability and patience. Besides, I stay calm even in difficult situations.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_staerken"
+      ],
+      "id": "s032"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Und welche Schwächen haben Sie?",
+      "translation": "And which weaknesses do you have?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_schwaechen"
+      ],
+      "id": "s033"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich spreche noch nicht perfekt Spanisch. Deshalb nehme ich seit drei Monaten einen Kurs.",
+      "translation": "I don't yet speak perfect Spanish. That's why I have been taking a course for three months.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_schwaechen"
+      ],
+      "id": "s034"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Im Vorstellungsgespräch: höflich antworten, Beispiele geben, bei Schwächen immer eine Lösung nennen. Formulierungen: Meine Stärken sind … Ich bleibe auch in schwierigen Situationen ruhig.",
+      "translation": "In the job interview: answer politely, give examples, and always name a solution when discussing weaknesses. Phrases: My strengths are… I stay calm even in difficult situations.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s035"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich bleibe auch in schwierigen Situationen ruhig.",
+      "translation": "I stay calm even in difficult situations.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s036"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Welche Stärken nennt Anna?",
+      "translation": "Which strengths does Anna mention?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_staerken"
+      ],
+      "answers": [
+        "Zuverlässigkeit und Geduld",
+        "Zuverlässigkeit, Geduld"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s037"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Gut. Nun zur Organisation: Wann könnten Sie bei uns anfangen?",
+      "translation": "Good. Now about the organisation: When could you start with us?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eintritt"
+      ],
+      "id": "s038"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Meine Kündigungsfrist beträgt drei Monate. Ich könnte im Oktober anfangen.",
+      "translation": "My notice period is three months. I could start in October.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kuendigungsfrist",
+        "g_eintritt"
+      ],
+      "id": "s039"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Das passt gut zu unserem Plan. Die Stelle ist unbefristet, mit sechs Monaten Probezeit.",
+      "translation": "That fits our plan well. The position is permanent, with a six-month probation period.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_unbefristet",
+        "g_probezeit"
+      ],
+      "id": "s040"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das freut mich. Wie ist die Arbeitszeit geregelt? Gibt es Gleitzeit?",
+      "translation": "I'm glad to hear that. How are the working hours regulated? Is there flexible time?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arbeitszeit"
+      ],
+      "id": "s041"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Die wöchentliche Arbeitszeit beträgt 38 Stunden. Wir haben Gleitzeit und zwei Homeoffice-Tage.",
+      "translation": "The weekly working hours are 38 hours. We have flexible time and two home-office days.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_arbeitszeit"
+      ],
+      "id": "s042"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und welche Weiterbildungen bietet die Firma an?",
+      "translation": "And which further training does the company offer?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_weiterbildung"
+      ],
+      "id": "s043"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Wir bieten Kurse in Führung und Kommunikation an. Die Kosten übernimmt die Firma.",
+      "translation": "We offer courses in leadership and communication. The company covers the costs.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_weiterbildung"
+      ],
+      "id": "s044"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist sehr attraktiv. Wie läuft die Einarbeitung ab?",
+      "translation": "That is very attractive. How does the onboarding work?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_einarbeitung"
+      ],
+      "id": "s045"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "In den ersten Wochen begleitet Sie Ihr Ansprechpartner aus dem Team. Die Einarbeitung dauert ungefähr zwei Monate.",
+      "translation": "In the first weeks your contact person from the team accompanies you. The onboarding takes about two months.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ansprechpartner",
+        "g_einarbeitung"
+      ],
+      "id": "s046"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was sagt Frau Klein über die Stelle: befristet oder unbefristet?",
+      "translation": "What does Ms Klein say about the position: fixed-term or permanent?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_befristet",
+        "g_unbefristet"
+      ],
+      "answers": [
+        "unbefristet",
+        "die Stelle ist unbefristet"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s047"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Fragen im Gespräch: Wie ist die Arbeitszeit geregelt? Welche Weiterbildungen gibt es? Wie läuft die Einarbeitung ab? Wann ist der Eintritt möglich?",
+      "translation": "Questions in the interview: How are the working hours regulated? What further training is there? How does the onboarding work? When is the start date possible?",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s048"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Haben Sie noch Fragen zum Gehalt?",
+      "translation": "Do you still have questions about the salary?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_gehalt"
+      ],
+      "id": "s049"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja. Könnten Sie mir sagen, in welcher Spanne sich das Gehalt bewegt?",
+      "translation": "Yes. Could you tell me what range the salary is in?",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_gehalt",
+        "g_verhandlung"
+      ],
+      "id": "s050"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Für diese Position liegt die Spanne zwischen 4.200 und 4.800 Euro brutto.",
+      "translation": "For this position the range is between 4,200 and 4,800 euros gross.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_gehalt"
+      ],
+      "id": "s051"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich habe fünf Jahre Erfahrung und leite bereits ein Team. Wäre ein Gehalt von 4.800 Euro möglich?",
+      "translation": "I have five years of experience and already lead a team. Would a salary of 4,800 euros be possible?",
+      "pause_after_ms": 1000,
+      "gloss": [
+        "g_erfahrung",
+        "g_gehalt",
+        "g_verhandlung"
+      ],
+      "id": "s052"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Das ist die obere Grenze der Spanne. Ich möchte Ihnen aber gern ein Angebot machen.",
+      "translation": "That is the upper limit of the range. But I would like to make you an offer.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_verhandlung"
+      ],
+      "id": "s053"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Über ein Angebot würde ich mich sehr freuen.",
+      "translation": "I would be very pleased about an offer.",
+      "pause_after_ms": 700,
+      "id": "s054"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Gut. Ein Punkt noch: Die Kündigungsfrist in der Probezeit beträgt zwei Wochen.",
+      "translation": "Good. One more point: the notice period during probation is two weeks.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kuendigungsfrist",
+        "g_probezeit"
+      ],
+      "id": "s055"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das habe ich notiert. Vielen Dank für die Informationen.",
+      "translation": "I have noted that down. Thank you for the information.",
+      "pause_after_ms": 700,
+      "id": "s056"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Wäre ein Gehalt von 4.800 Euro möglich?",
+      "translation": "Would a salary of 4,800 euros be possible?",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s057"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie hoch ist die obere Grenze der Gehaltsspanne?",
+      "translation": "What is the upper limit of the salary range?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_gehalt"
+      ],
+      "answers": [
+        "4.800 Euro",
+        "4800 Euro"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s058"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Ich bin mit dem Gespräch sehr zufrieden. Wir melden uns bis Freitag bei Ihnen.",
+      "translation": "I am very satisfied with the interview. We will get back to you by Friday.",
+      "pause_after_ms": 800,
+      "id": "s059"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Vielen Dank. Ich freue mich auf Ihre Nachricht.",
+      "translation": "Thank you very much. I look forward to your message.",
+      "pause_after_ms": 700,
+      "id": "s060"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Eine letzte Frage: Haben Sie noch Fragen an mich?",
+      "translation": "One last question: Do you have any more questions for me?",
+      "pause_after_ms": 800,
+      "id": "s061"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja: Wer wäre mein Ansprechpartner im Team, und wann genau beginnt die Einarbeitung?",
+      "translation": "Yes: Who would be my contact person in the team, and when exactly does the onboarding begin?",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_ansprechpartner",
+        "g_einarbeitung"
+      ],
+      "id": "s062"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Ihr Ansprechpartner ist Herr Brandt. Die Einarbeitung beginnt an Ihrem ersten Tag.",
+      "translation": "Your contact person is Mr Brandt. The onboarding begins on your first day.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ansprechpartner",
+        "g_einarbeitung"
+      ],
+      "id": "s063"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wer wäre Annas Ansprechpartner im Team?",
+      "translation": "Who would be Anna's contact person in the team?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_ansprechpartner"
+      ],
+      "answers": [
+        "Herr Brandt"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s064"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Redemittel für Gehaltsfragen: Könnten Sie mir sagen, …? Wäre … möglich? Ich habe … Erfahrung und bringe … mit. Über ein Angebot würde ich mich freuen.",
+      "translation": "Phrases for salary questions: Could you tell me…? Would… be possible? I have… experience and bring… with me. I would be pleased about an offer.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s065"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Ich notiere mir Ihre Fragen. Sie erhalten die Zusage schriftlich per E-Mail.",
+      "translation": "I will note down your questions. You will receive the acceptance in writing by email.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zusagen"
+      ],
+      "id": "s066"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Und was passiert, wenn es nicht klappt?",
+      "translation": "And what happens if it doesn't work out?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_absagen"
+      ],
+      "id": "s067"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Wenn es nicht klappt, sagen wir Ihnen selbstverständlich ab und geben Ihnen eine kurze Rückmeldung.",
+      "translation": "If it doesn't work out, we will of course turn you down and give you brief feedback.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_absagen"
+      ],
+      "id": "s068"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das ist fair. Danke, dass Sie sich die Zeit genommen haben.",
+      "translation": "That is fair. Thank you for taking the time.",
+      "pause_after_ms": 700,
+      "id": "s069"
+    },
+    {
+      "type": "line",
+      "speaker": "klein",
+      "text": "Ich begleite Sie noch zur Tür. Einen schönen Tag noch!",
+      "translation": "I will accompany you to the door. Have a nice day!",
+      "pause_after_ms": 700,
+      "id": "s070"
+    },
+    {
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Am Abend ruft Anna ihren Freund Tom an. Er wartet schon gespannt auf ihren Bericht.",
+      "translation": "In the evening Anna calls her friend Tom. He is already eagerly waiting for her report.",
+      "pause_after_ms": 800,
+      "id": "s071"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und, wie war das Vorstellungsgespräch?",
+      "translation": "Well, how was the job interview?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_vorstellungsgespraech"
+      ],
+      "id": "s072"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Sehr gut! Frau Klein war freundlich und hat mir viele Fragen zur Erfahrung gestellt.",
+      "translation": "Very good! Ms Klein was friendly and asked me many questions about my experience.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_erfahrung"
+      ],
+      "id": "s073"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Hast du auch über das Gehalt gesprochen?",
+      "translation": "Did you also talk about the salary?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_gehalt"
+      ],
+      "id": "s074"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, ich habe 4.800 Euro vorgeschlagen. Sie sagte, das sei die obere Grenze.",
+      "translation": "Yes, I suggested 4,800 euros. She said that was the upper limit.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_gehalt"
+      ],
+      "id": "s075"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und die Stelle? Ist sie unbefristet?",
+      "translation": "And the position? Is it permanent?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_unbefristet"
+      ],
+      "id": "s076"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, unbefristet mit sechs Monaten Probezeit und dreißig Tagen Urlaub.",
+      "translation": "Yes, permanent with six months' probation and thirty days' holiday.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_unbefristet",
+        "g_probezeit"
+      ],
+      "id": "s077"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das klingt großartig. Wann bekommst du Antwort?",
+      "translation": "That sounds great. When will you get an answer?",
+      "pause_after_ms": 700,
+      "id": "s078"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Bis Freitag. Ich bin so nervös, dass ich kaum schlafen kann.",
+      "translation": "By Friday. I am so nervous that I can hardly sleep.",
+      "pause_after_ms": 800,
+      "id": "s079"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Du hast doch alles richtig gemacht. Deine Bewerbung war stark und das Gespräch auch.",
+      "translation": "You did everything right. Your application was strong and so was the interview.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_bewerbung"
+      ],
+      "id": "s080"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich hoffe, sie sagen zu. Dann kündige ich bei meiner alten Firma.",
+      "translation": "I hope they accept me. Then I will resign from my old company.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zusagen"
+      ],
+      "id": "s081"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Achte aber auf deine Kündigungsfrist. Drei Monate sind lang.",
+      "translation": "But watch your notice period. Three months is long.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kuendigungsfrist"
+      ],
+      "id": "s082"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Das weiß ich. Deshalb habe ich Oktober als Eintritt genannt.",
+      "translation": "I know that. That's why I named October as the start date.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eintritt"
+      ],
+      "id": "s083"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wann könnte Anna bei Nordlicht Media anfangen?",
+      "translation": "When could Anna start at Nordlicht Media?",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_eintritt"
+      ],
+      "answers": [
+        "im Oktober",
+        "Oktober"
+      ],
+      "answer_pause_ms": 2500,
+      "id": "s084"
+    },
+    {
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Wortfeld Bewerbung: Bewerbung, Stellenanzeige, Anschreiben, Lebenslauf, Zeugnis, Abschluss, Berufserfahrung, Qualifikation, Stärken, Schwächen.",
+      "translation": "Word field application: application, job advertisement, cover letter, CV, reference, degree, professional experience, qualification, strengths, weaknesses.",
+      "pause_after_ms": 1000,
+      "speed": 0.97,
+      "skippable": true,
+      "id": "s085"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was machst du, wenn sie dir absagen?",
+      "translation": "What will you do if they turn you down?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_absagen"
+      ],
+      "id": "s086"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann bewerbe ich mich woanders und frage nach Rückmeldung zu meinem Gespräch.",
+      "translation": "Then I will apply elsewhere and ask for feedback on my interview.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sich_bewerben"
+      ],
+      "id": "s087"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Gute Einstellung. Und du hast ja noch andere Angebote.",
+      "translation": "Good attitude. And you still have other offers.",
+      "pause_after_ms": 700,
+      "id": "s088"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Stimmt. Aber diese Stelle wäre mein Traum. Die Aufgaben sind vielseitig und das Team ist jung.",
+      "translation": "True. But this position would be my dream. The duties are varied and the team is young.",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_aufgaben"
+      ],
+      "id": "s089"
+    },
+    {
+      "type": "line",
+      "speaker": "tom",
+      "text": "Dann drücke ich dir die Daumen. Melde dich, sobald du Bescheid weißt!",
+      "translation": "Then I'm keeping my fingers crossed. Let me know as soon as you know!",
+      "pause_after_ms": 800,
+      "id": "s090"
+    },
+    {
+      "type": "line",
+      "speaker": "anna",
+      "text": "Mache ich. Danke für deine Hilfe bei den Unterlagen. Ohne dich hätte ich das Anschreiben nicht so gut hinbekommen.",
+      "translation": "I will. Thanks for your help with the documents. Without you I wouldn't have managed the cover letter so well.",
+      "pause_after_ms": 900,
+      "gloss": [
+        "g_anschreiben"
+      ],
+      "id": "s091"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Nennen Sie drei Unterlagen, die Anna eingereicht hat.",
+      "translation": "Name three documents Anna submitted.",
+      "pause_after_ms": 400,
+      "gloss": [
+        "g_einreichen"
+      ],
+      "answers": [
+        "Anschreiben, Lebenslauf, Zeugnisse",
+        "Anschreiben, Lebenslauf und Zeugnisse"
+      ],
+      "answer_pause_ms": 3000,
+      "id": "s092"
+    },
+    {
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ohne dich hätte ich das Anschreiben nicht so gut hinbekommen.",
+      "translation": "Without you I wouldn't have managed the cover letter so well.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s093"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich bewerbe mich um die Stelle als Teamleiterin.",
+      "translation": "Repeat: I am applying for the position as team leader.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s094"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Meine Stärken sind Zuverlässigkeit und Geduld.",
+      "translation": "Repeat: My strengths are reliability and patience.",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s095"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Die Stelle ist unbefristet, mit sechs Monaten Probezeit.",
+      "translation": "Repeat: The position is permanent, with a six-month probation period.",
+      "pause_after_ms": 1600,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s096"
+    },
+    {
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Wann genau beginnt die Einarbeitung?",
+      "translation": "Repeat: When exactly does the onboarding begin?",
+      "pause_after_ms": 1400,
+      "repeat": 2,
+      "speed": 0.8,
+      "id": "s097"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie höflich: Could you tell me what range the salary is in?",
+      "translation": "Say politely: Could you tell me what range the salary is in?",
+      "pause_after_ms": 400,
+      "answers": [
+        "Könnten Sie mir sagen, in welcher Spanne sich das Gehalt bewegt"
+      ],
+      "answer_pause_ms": 4000,
+      "id": "s098"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: My notice period is three months; I could start in October.",
+      "translation": "Say: My notice period is three months; I could start in October.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Meine Kündigungsfrist beträgt drei Monate. Ich könnte im Oktober anfangen"
+      ],
+      "answer_pause_ms": 4500,
+      "id": "s099"
+    },
+    {
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: I enclose my CV and my references.",
+      "translation": "Say: I enclose my CV and my references.",
+      "pause_after_ms": 400,
+      "answers": [
+        "Ich lege meinen Lebenslauf und meine Zeugnisse bei"
+      ],
+      "answer_pause_ms": 3500,
+      "id": "s100"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Anna hat die Bewerbung gut vorbereitet. Das Gespräch lief erfolgreich, und bis Freitag erhält sie eine Zusage oder eine Absage.",
+      "translation": "Anna has prepared the application well. The interview went successfully, and by Friday she will receive an acceptance or a rejection.",
+      "pause_after_ms": 900,
+      "id": "s101"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Bewerbung",
+      "translation": "the application",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_bewerbung"
+      ],
+      "id": "s102"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Stelle",
+      "translation": "the position",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_stelle"
+      ],
+      "id": "s103"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Stellenanzeige",
+      "translation": "the job advertisement",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_stellenanzeige"
+      ],
+      "id": "s104"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Lebenslauf",
+      "translation": "the CV",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_lebenslauf"
+      ],
+      "id": "s105"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Anschreiben",
+      "translation": "the cover letter",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_anschreiben"
+      ],
+      "id": "s106"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Zeugnis",
+      "translation": "the reference certificate",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zeugnis"
+      ],
+      "id": "s107"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Arbeitszeugnis",
+      "translation": "the employment reference",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arbeitszeugnis"
+      ],
+      "id": "s108"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Abschluss",
+      "translation": "the degree",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_abschluss"
+      ],
+      "id": "s109"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Berufserfahrung",
+      "translation": "the professional experience",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_berufserfahrung"
+      ],
+      "id": "s110"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Kenntnisse",
+      "translation": "the skills",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kenntnisse"
+      ],
+      "id": "s111"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Qualifikation",
+      "translation": "the qualification",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_qualifikation"
+      ],
+      "id": "s112"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Stärken",
+      "translation": "the strengths",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_staerken"
+      ],
+      "id": "s113"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Schwächen",
+      "translation": "the weaknesses",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_schwaechen"
+      ],
+      "id": "s114"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "einsatzbereit",
+      "translation": "willing to commit",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_einsatzbereit"
+      ],
+      "id": "s115"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "teamfähig",
+      "translation": "able to work in a team",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_teamfaehig"
+      ],
+      "id": "s116"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "belastbar",
+      "translation": "resilient",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_belastbar"
+      ],
+      "id": "s117"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "verantwortungsbewusst",
+      "translation": "responsible",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verantwortungsbewusst"
+      ],
+      "id": "s118"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Aufgaben",
+      "translation": "the duties",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_aufgaben"
+      ],
+      "id": "s119"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "zuständig",
+      "translation": "responsible for",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zustaendig"
+      ],
+      "id": "s120"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Ansprechpartner",
+      "translation": "the contact person",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_ansprechpartner"
+      ],
+      "id": "s121"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Personalerin",
+      "translation": "the HR manager",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_personalerin"
+      ],
+      "id": "s122"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Vorstellungsgespräch",
+      "translation": "the job interview",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vorstellungsgespraech"
+      ],
+      "id": "s123"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "vereinbaren",
+      "translation": "to arrange",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_vereinbaren"
+      ],
+      "id": "s124"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Termin",
+      "translation": "the appointment",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_termin"
+      ],
+      "id": "s125"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "einreichen",
+      "translation": "to submit",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_einreichen"
+      ],
+      "id": "s126"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "sich bewerben",
+      "translation": "to apply",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_sich_bewerben"
+      ],
+      "id": "s127"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "absagen",
+      "translation": "to turn down",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_absagen"
+      ],
+      "id": "s128"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "zusagen",
+      "translation": "to accept",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zusagen"
+      ],
+      "id": "s129"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Erfahrung",
+      "translation": "the experience",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_erfahrung"
+      ],
+      "id": "s130"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Verhandlung",
+      "translation": "the negotiation",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_verhandlung"
+      ],
+      "id": "s131"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "das Gehalt",
+      "translation": "the salary",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_gehalt"
+      ],
+      "id": "s132"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Arbeitszeit",
+      "translation": "the working hours",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_arbeitszeit"
+      ],
+      "id": "s133"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "der Eintritt",
+      "translation": "the start date",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_eintritt"
+      ],
+      "id": "s134"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "befristet",
+      "translation": "fixed-term",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_befristet"
+      ],
+      "id": "s135"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "unbefristet",
+      "translation": "permanent",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_unbefristet"
+      ],
+      "id": "s136"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Weiterbildung",
+      "translation": "the further training",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_weiterbildung"
+      ],
+      "id": "s137"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Einarbeitung",
+      "translation": "the onboarding",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_einarbeitung"
+      ],
+      "id": "s138"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Kündigungsfrist",
+      "translation": "the notice period",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_kuendigungsfrist"
+      ],
+      "id": "s139"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "zuverlässig",
+      "translation": "reliable",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_zuverlaessig"
+      ],
+      "id": "s140"
+    },
+    {
+      "type": "vocab",
+      "speaker": "narrator",
+      "text": "die Probezeit",
+      "translation": "the probation period",
+      "pause_after_ms": 800,
+      "gloss": [
+        "g_probezeit"
+      ],
+      "id": "s141"
+    },
+    {
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie eine Bewerbung vorbereiten und im Vorstellungsgespräch sicher über Stärken, Gehalt und Eintritt sprechen.",
+      "translation": "Well done. Now you can prepare an application and speak confidently about strengths, salary and start date in a job interview.",
+      "pause_after_ms": 900,
+      "id": "s142"
+    },
+    {
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: eine Stellenanzeige lesen, ein Anschreiben mit konkreten Beispielen schreiben, den Lebenslauf erklären, im Vorstellungsgespräch Fragen stellen und höflich über Gehalt verhandeln. Bis zum nächsten Mal!",
+      "translation": "Today we learned: reading a job advertisement, writing a cover letter with concrete examples, explaining the CV, asking questions in the job interview and negotiating salary politely. Until next time!",
+      "pause_after_ms": 1000,
+      "id": "s143"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_bewerbung",
+      "de": "die Bewerbung",
+      "en": "the application",
+      "pos": "noun",
+      "example_de": "Ich schicke meine Bewerbung heute ab.",
+      "example_en": "I will send off my application today."
+    },
+    {
+      "id": "g_stelle",
+      "de": "die Stelle",
+      "en": "the position",
+      "pos": "noun",
+      "example_de": "Die Stelle ist ab September frei.",
+      "example_en": "The position is open from September."
+    },
+    {
+      "id": "g_stellenanzeige",
+      "de": "die Stellenanzeige",
+      "en": "the job advertisement",
+      "pos": "noun",
+      "example_de": "In der Stellenanzeige stehen die Aufgaben.",
+      "example_en": "The job advertisement lists the duties."
+    },
+    {
+      "id": "g_lebenslauf",
+      "de": "der Lebenslauf",
+      "en": "the CV",
+      "pos": "noun",
+      "example_de": "Mein Lebenslauf ist zwei Seiten lang.",
+      "example_en": "My CV is two pages long."
+    },
+    {
+      "id": "g_anschreiben",
+      "de": "das Anschreiben",
+      "en": "the cover letter",
+      "pos": "noun",
+      "example_de": "Das Anschreiben ist höflich und kurz.",
+      "example_en": "The cover letter is polite and short."
+    },
+    {
+      "id": "g_zeugnis",
+      "de": "das Zeugnis",
+      "en": "the reference certificate",
+      "pos": "noun",
+      "example_de": "Ich lege die Zeugnisse bei.",
+      "example_en": "I enclose the reference certificates."
+    },
+    {
+      "id": "g_arbeitszeugnis",
+      "de": "das Arbeitszeugnis",
+      "en": "the employment reference",
+      "pos": "noun",
+      "example_de": "Mein Arbeitszeugnis ist sehr gut.",
+      "example_en": "My employment reference is very good."
+    },
+    {
+      "id": "g_abschluss",
+      "de": "der Abschluss",
+      "en": "the degree",
+      "pos": "noun",
+      "example_de": "Sie hat einen Abschluss in Marketing.",
+      "example_en": "She has a degree in marketing."
+    },
+    {
+      "id": "g_berufserfahrung",
+      "de": "die Berufserfahrung",
+      "en": "the professional experience",
+      "pos": "noun",
+      "example_de": "Ich habe fünf Jahre Berufserfahrung.",
+      "example_en": "I have five years of professional experience."
+    },
+    {
+      "id": "g_kenntnisse",
+      "de": "die Kenntnisse",
+      "en": "the skills",
+      "pos": "noun",
+      "example_de": "Meine Kenntnisse in Englisch sind gut.",
+      "example_en": "My English skills are good."
+    },
+    {
+      "id": "g_qualifikation",
+      "de": "die Qualifikation",
+      "en": "the qualification",
+      "pos": "noun",
+      "example_de": "Diese Qualifikation ist erforderlich.",
+      "example_en": "This qualification is required."
+    },
+    {
+      "id": "g_staerken",
+      "de": "die Stärken",
+      "en": "the strengths",
+      "pos": "noun",
+      "example_de": "Meine Stärken sind Geduld und Ausdauer.",
+      "example_en": "My strengths are patience and stamina."
+    },
+    {
+      "id": "g_schwaechen",
+      "de": "die Schwächen",
+      "en": "the weaknesses",
+      "pos": "noun",
+      "example_de": "Niemand spricht gern über Schwächen.",
+      "example_en": "Nobody likes talking about weaknesses."
+    },
+    {
+      "id": "g_einsatzbereit",
+      "de": "einsatzbereit",
+      "en": "willing to commit",
+      "pos": "adjective",
+      "example_de": "Ich bin flexibel und einsatzbereit.",
+      "example_en": "I am flexible and willing to commit."
+    },
+    {
+      "id": "g_teamfaehig",
+      "de": "teamfähig",
+      "en": "able to work in a team",
+      "pos": "adjective",
+      "example_de": "Sie ist sehr teamfähig.",
+      "example_en": "She is very good at working in a team."
+    },
+    {
+      "id": "g_belastbar",
+      "de": "belastbar",
+      "en": "resilient",
+      "pos": "adjective",
+      "example_de": "In stressigen Zeiten bin ich belastbar.",
+      "example_en": "In stressful times I am resilient."
+    },
+    {
+      "id": "g_verantwortungsbewusst",
+      "de": "verantwortungsbewusst",
+      "en": "responsible",
+      "pos": "adjective",
+      "example_de": "Er arbeitet sehr verantwortungsbewusst.",
+      "example_en": "He works very responsibly."
+    },
+    {
+      "id": "g_aufgaben",
+      "de": "die Aufgaben",
+      "en": "the duties",
+      "pos": "noun",
+      "example_de": "Zu meinen Aufgaben gehört die Planung.",
+      "example_en": "My duties include planning."
+    },
+    {
+      "id": "g_zustaendig",
+      "de": "zuständig",
+      "en": "responsible for",
+      "pos": "adjective",
+      "example_de": "Wer ist für die Termine zuständig?",
+      "example_en": "Who is responsible for the appointments?"
+    },
+    {
+      "id": "g_ansprechpartner",
+      "de": "der Ansprechpartner",
+      "en": "the contact person",
+      "pos": "noun",
+      "example_de": "Frau Klein ist meine Ansprechpartnerin.",
+      "example_en": "Ms Klein is my contact person."
+    },
+    {
+      "id": "g_personalerin",
+      "de": "die Personalerin",
+      "en": "the HR manager",
+      "pos": "noun",
+      "example_de": "Die Personalerin führt das Gespräch.",
+      "example_en": "The HR manager conducts the interview."
+    },
+    {
+      "id": "g_vorstellungsgespraech",
+      "de": "das Vorstellungsgespräch",
+      "en": "the job interview",
+      "pos": "noun",
+      "example_de": "Das Vorstellungsgespräch ist am Montag.",
+      "example_en": "The job interview is on Monday."
+    },
+    {
+      "id": "g_vereinbaren",
+      "de": "vereinbaren",
+      "en": "to arrange",
+      "pos": "verb",
+      "example_de": "Können wir einen Termin vereinbaren?",
+      "example_en": "Can we arrange an appointment?"
+    },
+    {
+      "id": "g_termin",
+      "de": "der Termin",
+      "en": "the appointment",
+      "pos": "noun",
+      "example_de": "Der Termin passt mir gut.",
+      "example_en": "The appointment suits me well."
+    },
+    {
+      "id": "g_einreichen",
+      "de": "einreichen",
+      "en": "to submit",
+      "pos": "verb",
+      "example_de": "Bitte reichen Sie die Unterlagen ein.",
+      "example_en": "Please submit the documents."
+    },
+    {
+      "id": "g_sich_bewerben",
+      "de": "sich bewerben",
+      "en": "to apply",
+      "pos": "verb",
+      "example_de": "Ich bewerbe mich um die Stelle.",
+      "example_en": "I am applying for the position."
+    },
+    {
+      "id": "g_absagen",
+      "de": "absagen",
+      "en": "to turn down",
+      "pos": "verb",
+      "example_de": "Wir müssen Ihnen leider absagen.",
+      "example_en": "Unfortunately we have to turn you down."
+    },
+    {
+      "id": "g_zusagen",
+      "de": "zusagen",
+      "en": "to accept",
+      "pos": "verb",
+      "example_de": "Die Firma hat mir zugesagt.",
+      "example_en": "The company has accepted me."
+    },
+    {
+      "id": "g_erfahrung",
+      "de": "die Erfahrung",
+      "en": "the experience",
+      "pos": "noun",
+      "example_de": "Ich bringe viel Erfahrung mit.",
+      "example_en": "I bring a lot of experience."
+    },
+    {
+      "id": "g_verhandlung",
+      "de": "die Verhandlung",
+      "en": "the negotiation",
+      "pos": "noun",
+      "example_de": "Das Gehalt ist Gegenstand der Verhandlung.",
+      "example_en": "The salary is subject to negotiation."
+    },
+    {
+      "id": "g_gehalt",
+      "de": "das Gehalt",
+      "en": "the salary",
+      "pos": "noun",
+      "example_de": "Das Gehalt wird jährlich angepasst.",
+      "example_en": "The salary is adjusted annually."
+    },
+    {
+      "id": "g_arbeitszeit",
+      "de": "die Arbeitszeit",
+      "en": "the working hours",
+      "pos": "noun",
+      "example_de": "Die Arbeitszeit beträgt 38 Stunden.",
+      "example_en": "The working hours are 38 hours."
+    },
+    {
+      "id": "g_eintritt",
+      "de": "der Eintritt",
+      "en": "the start date",
+      "pos": "noun",
+      "example_de": "Der Eintritt ist für Oktober geplant.",
+      "example_en": "The start date is planned for October."
+    },
+    {
+      "id": "g_befristet",
+      "de": "befristet",
+      "en": "fixed-term",
+      "pos": "adjective",
+      "example_de": "Die Stelle ist auf zwei Jahre befristet.",
+      "example_en": "The position is fixed-term for two years."
+    },
+    {
+      "id": "g_unbefristet",
+      "de": "unbefristet",
+      "en": "permanent",
+      "pos": "adjective",
+      "example_de": "Wir suchen eine unbefristete Stelle.",
+      "example_en": "We are looking for a permanent position."
+    },
+    {
+      "id": "g_weiterbildung",
+      "de": "die Weiterbildung",
+      "en": "the further training",
+      "pos": "noun",
+      "example_de": "Die Firma bietet Weiterbildungen an.",
+      "example_en": "The company offers further training."
+    },
+    {
+      "id": "g_einarbeitung",
+      "de": "die Einarbeitung",
+      "en": "the onboarding",
+      "pos": "noun",
+      "example_de": "Die Einarbeitung dauert drei Monate.",
+      "example_en": "The onboarding takes three months."
+    },
+    {
+      "id": "g_kuendigungsfrist",
+      "de": "die Kündigungsfrist",
+      "en": "the notice period",
+      "pos": "noun",
+      "example_de": "Die Kündigungsfrist beträgt drei Monate.",
+      "example_en": "The notice period is three months."
+    },
+    {
+      "id": "g_zuverlaessig",
+      "de": "zuverlässig",
+      "en": "reliable",
+      "pos": "adjective",
+      "example_de": "Sie arbeitet immer zuverlässig.",
+      "example_en": "She always works reliably."
+    },
+    {
+      "id": "g_probezeit",
+      "de": "die Probezeit",
+      "en": "the probation period",
+      "pos": "noun",
+      "example_de": "Die Probezeit dauert sechs Monate.",
+      "example_en": "The probation period lasts six months."
+    }
+  ],
+  "meta": {
+    "authored": "assist",
+    "source_refs": [],
+    "est_seconds": 1200,
+    "version": 1
+  }
+}

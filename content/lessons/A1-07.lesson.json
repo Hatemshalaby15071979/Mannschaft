@@ -1,0 +1,946 @@
+{
+  "schema": "lesson-script/v1",
+  "id": "A1-07",
+  "level": "A1",
+  "title": {
+    "de": "Mein Tag: Tagesablauf",
+    "en": "My day: daily routine"
+  },
+  "minutes": 12,
+  "scene": {
+    "setting_de": "Anna erzählt Tom von ihrem Alltag. Sie spricht über Aufstehen, Arbeit, Essen und Schlafen.",
+    "setting_en": "Anna tells Tom about her daily routine. She talks about getting up, work, eating, and sleeping.",
+    "register": "informal",
+    "can_do_de": "Ich kann meinen Tagesablauf beschreiben, Uhrzeiten nennen und trennbare Verben einfach benutzen.",
+    "can_do_en": "I can describe my daily routine, say times, and use simple separable verbs.",
+    "situation_tags": [
+      "routine",
+      "time",
+      "daily-life",
+      "work"
+    ],
+    "grammar_focus": [
+      "trennbare-verben",
+      "uhrzeiten",
+      "praesens-ich-du",
+      "adverbien-zeit"
+    ]
+  },
+  "cast": [
+    {
+      "role": "narrator",
+      "voice": "de_narrator_f",
+      "lang": "de"
+    },
+    {
+      "role": "anna",
+      "voice": "de_young_f",
+      "lang": "de"
+    },
+    {
+      "role": "tom",
+      "voice": "de_young_m",
+      "lang": "de"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s001",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Anna und Tom trinken Tee. Tom fragt Anna nach ihrem Alltag.",
+      "pause_after_ms": 800,
+      "translation": "Anna and Tom drink tea. Tom asks Anna about her daily routine."
+    },
+    {
+      "id": "s002",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Anna, wie sieht dein Tag aus?",
+      "pause_after_ms": 700,
+      "translation": "Anna, what does your day look like?",
+      "gloss": [
+        "g_wie_sieht_aus",
+        "g_dein_tag"
+      ]
+    },
+    {
+      "id": "s003",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich stehe um sechs Uhr auf.",
+      "pause_after_ms": 700,
+      "translation": "I get up at six o'clock.",
+      "gloss": [
+        "g_aufstehen",
+        "g_sechs_uhr"
+      ]
+    },
+    {
+      "id": "s004",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich stehe um sechs Uhr auf.",
+      "pause_after_ms": 1200,
+      "translation": "I get up at six o'clock.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s005",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Aufstehen ist ein trennbares Verb: Ich stehe auf. Am Morgen stehe ich früh auf.",
+      "pause_after_ms": 800,
+      "translation": "Aufstehen is a separable verb: I get up. In the morning I get up early.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s006",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wann steht Anna auf?",
+      "pause_after_ms": 400,
+      "translation": "When does Anna get up?",
+      "answers": [
+        "um sechs Uhr",
+        "sechs Uhr",
+        "6 Uhr"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s007",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Das ist früh! Was machst du dann?",
+      "pause_after_ms": 600,
+      "translation": "That's early! What do you do then?",
+      "gloss": [
+        "g_frueh",
+        "g_dann"
+      ]
+    },
+    {
+      "id": "s008",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Zuerst dusche ich und putze mir die Zähne.",
+      "pause_after_ms": 800,
+      "translation": "First I shower and brush my teeth.",
+      "gloss": [
+        "g_zuerst",
+        "g_duschen",
+        "g_zaehne_putzen"
+      ]
+    },
+    {
+      "id": "s009",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Zuerst dusche ich.",
+      "pause_after_ms": 1100,
+      "translation": "First I shower.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s010",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Dann frühstücke ich. Ich esse Brot und trinke Kaffee.",
+      "pause_after_ms": 800,
+      "translation": "Then I have breakfast. I eat bread and drink coffee.",
+      "gloss": [
+        "g_fruehstuecken",
+        "g_essen",
+        "g_trinken"
+      ]
+    },
+    {
+      "id": "s011",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich esse Brot und trinke Kaffee.",
+      "pause_after_ms": 1200,
+      "translation": "I eat bread and drink coffee.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s012",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was trinkt Anna zum Frühstück?",
+      "pause_after_ms": 400,
+      "translation": "What does Anna drink for breakfast?",
+      "answers": [
+        "Kaffee"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s013",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Um wie viel Uhr gehst du zur Arbeit?",
+      "pause_after_ms": 700,
+      "translation": "What time do you go to work?",
+      "gloss": [
+        "g_um_wie_viel_uhr",
+        "g_zur_arbeit_gehen"
+      ]
+    },
+    {
+      "id": "s014",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich gehe um halb acht zur Arbeit.",
+      "pause_after_ms": 700,
+      "translation": "I go to work at half past seven.",
+      "gloss": [
+        "g_halb_acht"
+      ]
+    },
+    {
+      "id": "s015",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Um halb acht gehe ich zur Arbeit.",
+      "pause_after_ms": 1200,
+      "translation": "At half past seven I go to work.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s016",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Um halb acht ist 7:30. Das Verb kommt an Position zwei: Um halb acht gehe ich...",
+      "pause_after_ms": 800,
+      "translation": "Half past seven is 7:30. The verb comes in position two: At half past seven I go...",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s017",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Fährst du mit dem Bus?",
+      "pause_after_ms": 600,
+      "translation": "Do you go by bus?",
+      "gloss": [
+        "g_fahren",
+        "g_mit_dem_bus"
+      ]
+    },
+    {
+      "id": "s018",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nein, ich fahre mit der U-Bahn. Das ist schnell.",
+      "pause_after_ms": 800,
+      "translation": "No, I go by subway. That is fast.",
+      "gloss": [
+        "g_u_bahn",
+        "g_schnell"
+      ]
+    },
+    {
+      "id": "s019",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich fahre mit der U-Bahn.",
+      "pause_after_ms": 1200,
+      "translation": "I go by subway.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s020",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wie fährt Anna zur Arbeit?",
+      "pause_after_ms": 400,
+      "translation": "How does Anna go to work?",
+      "answers": [
+        "mit der U-Bahn",
+        "U-Bahn"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s021",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Wann beginnt deine Arbeit?",
+      "pause_after_ms": 600,
+      "translation": "When does your work start?",
+      "gloss": [
+        "g_beginnen"
+      ]
+    },
+    {
+      "id": "s022",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Meine Arbeit beginnt um acht Uhr.",
+      "pause_after_ms": 700,
+      "translation": "My work starts at eight o'clock."
+    },
+    {
+      "id": "s023",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und wann machst du Pause?",
+      "pause_after_ms": 600,
+      "translation": "And when do you take a break?",
+      "gloss": [
+        "g_pause_machen"
+      ]
+    },
+    {
+      "id": "s024",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Um zwölf Uhr mache ich Mittagspause.",
+      "pause_after_ms": 800,
+      "translation": "At twelve o'clock I take a lunch break.",
+      "gloss": [
+        "g_mittagspause"
+      ]
+    },
+    {
+      "id": "s025",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Um zwölf Uhr mache ich Mittagspause.",
+      "pause_after_ms": 1200,
+      "translation": "At twelve o'clock I take a lunch break.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s026",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Wann macht Anna Mittagspause?",
+      "pause_after_ms": 400,
+      "translation": "When does Anna take a lunch break?",
+      "answers": [
+        "um zwölf Uhr",
+        "zwölf Uhr",
+        "12 Uhr"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s027",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was isst du in der Pause?",
+      "pause_after_ms": 600,
+      "translation": "What do you eat during the break?"
+    },
+    {
+      "id": "s028",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich esse oft einen Salat oder eine Suppe.",
+      "pause_after_ms": 800,
+      "translation": "I often eat a salad or a soup.",
+      "gloss": [
+        "g_oft",
+        "g_salat",
+        "g_suppe"
+      ]
+    },
+    {
+      "id": "s029",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und wann bist du fertig?",
+      "pause_after_ms": 600,
+      "translation": "And when are you finished?",
+      "gloss": [
+        "g_fertig"
+      ]
+    },
+    {
+      "id": "s030",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich bin um fünf Uhr fertig.",
+      "pause_after_ms": 700,
+      "translation": "I am finished at five o'clock."
+    },
+    {
+      "id": "s031",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich bin um fünf Uhr fertig.",
+      "pause_after_ms": 1200,
+      "translation": "I am finished at five o'clock.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s032",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Tageszeiten: morgens, mittags, nachmittags, abends, nachts. Zum Beispiel: morgens frühstücke ich.",
+      "pause_after_ms": 800,
+      "translation": "Times of day: in the morning, at noon, in the afternoon, in the evening, at night.",
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s033",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Was machst du am Abend?",
+      "pause_after_ms": 600,
+      "translation": "What do you do in the evening?",
+      "gloss": [
+        "g_am_abend"
+      ]
+    },
+    {
+      "id": "s034",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Am Abend kaufe ich ein oder koche.",
+      "pause_after_ms": 800,
+      "translation": "In the evening I shop or cook.",
+      "gloss": [
+        "g_einkaufen",
+        "g_kochen"
+      ]
+    },
+    {
+      "id": "s035",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Manchmal treffe ich Freunde.",
+      "pause_after_ms": 700,
+      "translation": "Sometimes I meet friends.",
+      "gloss": [
+        "g_manchmal",
+        "g_treffen"
+      ]
+    },
+    {
+      "id": "s036",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Manchmal treffe ich Freunde.",
+      "pause_after_ms": 1200,
+      "translation": "Sometimes I meet friends.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s037",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was macht Anna manchmal am Abend?",
+      "pause_after_ms": 400,
+      "translation": "What does Anna sometimes do in the evening?",
+      "answers": [
+        "Freunde treffen",
+        "trifft Freunde",
+        "sie trifft Freunde"
+      ],
+      "answer_pause_ms": 3000
+    },
+    {
+      "id": "s038",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Und wann gehst du ins Bett?",
+      "pause_after_ms": 600,
+      "translation": "And when do you go to bed?",
+      "gloss": [
+        "g_ins_bett_gehen"
+      ]
+    },
+    {
+      "id": "s039",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ich gehe um zehn Uhr ins Bett.",
+      "pause_after_ms": 700,
+      "translation": "I go to bed at ten o'clock."
+    },
+    {
+      "id": "s040",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Schläfst du gut?",
+      "pause_after_ms": 500,
+      "translation": "Do you sleep well?",
+      "gloss": [
+        "g_schlafen"
+      ]
+    },
+    {
+      "id": "s041",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Ja, meistens schlafe ich gut.",
+      "pause_after_ms": 700,
+      "translation": "Yes, mostly I sleep well.",
+      "gloss": [
+        "g_meistens"
+      ]
+    },
+    {
+      "id": "s042",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Ich gehe um zehn Uhr ins Bett.",
+      "pause_after_ms": 1200,
+      "translation": "I go to bed at ten o'clock.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s043",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich stehe um sechs Uhr auf.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I get up at six o'clock.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s044",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Ich fahre mit der U-Bahn.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: I go by subway.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s045",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Um zwölf Uhr mache ich Mittagspause.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: At twelve o'clock I take a lunch break.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s046",
+      "type": "drill",
+      "speaker": "narrator",
+      "text": "Wiederholen Sie: Am Abend koche ich.",
+      "pause_after_ms": 1200,
+      "translation": "Repeat: In the evening I cook.",
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s047",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Sagen Sie: I get up at six o'clock.",
+      "pause_after_ms": 400,
+      "translation": "Say: I get up at six o'clock.",
+      "answers": [
+        "Ich stehe um sechs Uhr auf"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s048",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was ist ein trennbares Verb? Ein Beispiel.",
+      "pause_after_ms": 400,
+      "translation": "What is a separable verb? One example.",
+      "answers": [
+        "aufstehen",
+        "einkaufen",
+        "anrufen",
+        "aufstehen/einkaufen"
+      ],
+      "answer_pause_ms": 3500
+    },
+    {
+      "id": "s049",
+      "type": "scene",
+      "speaker": "narrator",
+      "text": "Annas Tag ist voll, aber sie mag ihre Routine.",
+      "pause_after_ms": 700,
+      "translation": "Anna's day is full, but she likes her routine."
+    },
+    {
+      "id": "s050",
+      "type": "line",
+      "speaker": "narrator",
+      "text": "Gut gemacht. Jetzt können Sie Ihren Tagesablauf beschreiben.",
+      "pause_after_ms": 800,
+      "translation": "Well done. Now you can describe your daily routine."
+    },
+    {
+      "id": "s051",
+      "type": "line",
+      "speaker": "tom",
+      "text": "Stehst du am Wochenende auch früh auf?",
+      "translation": "Do you also get up early on the weekend?",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_wochenende"
+      ]
+    },
+    {
+      "id": "s052",
+      "type": "line",
+      "speaker": "anna",
+      "text": "Nein, am Wochenende schlafe ich lange.",
+      "translation": "No, on the weekend I sleep in.",
+      "pause_after_ms": 700,
+      "gloss": [
+        "g_lange_schlafen"
+      ]
+    },
+    {
+      "id": "s053",
+      "type": "echo",
+      "speaker": "anna",
+      "text": "Am Wochenende schlafe ich lange.",
+      "translation": "On the weekend I sleep in.",
+      "pause_after_ms": 1200,
+      "repeat": 2,
+      "speed": 0.8
+    },
+    {
+      "id": "s054",
+      "type": "check",
+      "speaker": "narrator",
+      "text": "Was macht Anna am Wochenende?",
+      "translation": "What does Anna do on the weekend?",
+      "pause_after_ms": 400,
+      "answers": [
+        "lange schlafen",
+        "sie schläft lange",
+        "schläft lange"
+      ],
+      "answer_pause_ms": 2500
+    },
+    {
+      "id": "s055",
+      "type": "note",
+      "speaker": "narrator",
+      "text": "Am Wochenende ist Samstag und Sonntag. Viele Menschen stehen später auf.",
+      "translation": "The weekend is Saturday and Sunday. Many people get up later.",
+      "pause_after_ms": 800,
+      "speed": 0.85,
+      "skippable": true
+    },
+    {
+      "id": "s056",
+      "type": "recap",
+      "speaker": "narrator",
+      "text": "Heute haben wir gelernt: aufstehen, frühstücken, zur Arbeit fahren, Pause machen und ins Bett gehen. Bis zum nächsten Mal!",
+      "pause_after_ms": 900,
+      "translation": "Today we learned: getting up, having breakfast, going to work, taking a break, and going to bed. Until next time!"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "g_wie_sieht_aus",
+      "de": "Wie sieht ... aus?",
+      "en": "What does ... look like?",
+      "pos": "phrase",
+      "example_de": "Wie sieht dein Tag aus?",
+      "example_en": "What does your day look like?"
+    },
+    {
+      "id": "g_dein_tag",
+      "de": "dein Tag",
+      "en": "your day",
+      "pos": "phrase",
+      "example_de": "Wie sieht dein Tag aus?",
+      "example_en": "What does your day look like?"
+    },
+    {
+      "id": "g_aufstehen",
+      "de": "aufstehen",
+      "en": "to get up",
+      "pos": "verb",
+      "example_de": "Ich stehe um sechs Uhr auf.",
+      "example_en": "I get up at six o'clock."
+    },
+    {
+      "id": "g_sechs_uhr",
+      "de": "sechs Uhr",
+      "en": "six o'clock",
+      "pos": "phrase",
+      "example_de": "um sechs Uhr",
+      "example_en": "at six o'clock"
+    },
+    {
+      "id": "g_frueh",
+      "de": "früh",
+      "en": "early",
+      "pos": "adverb",
+      "example_de": "Das ist früh!",
+      "example_en": "That's early!"
+    },
+    {
+      "id": "g_dann",
+      "de": "dann",
+      "en": "then",
+      "pos": "adverb",
+      "example_de": "Was machst du dann?",
+      "example_en": "What do you do then?"
+    },
+    {
+      "id": "g_zuerst",
+      "de": "zuerst",
+      "en": "first",
+      "pos": "adverb",
+      "example_de": "Zuerst dusche ich.",
+      "example_en": "First I shower."
+    },
+    {
+      "id": "g_duschen",
+      "de": "duschen",
+      "en": "to shower",
+      "pos": "verb",
+      "example_de": "Zuerst dusche ich.",
+      "example_en": "First I shower."
+    },
+    {
+      "id": "g_zaehne_putzen",
+      "de": "die Zähne putzen",
+      "en": "to brush one's teeth",
+      "pos": "phrase",
+      "example_de": "und putze mir die Zähne.",
+      "example_en": "and brush my teeth."
+    },
+    {
+      "id": "g_fruehstuecken",
+      "de": "frühstücken",
+      "en": "to have breakfast",
+      "pos": "verb",
+      "example_de": "Dann frühstücke ich.",
+      "example_en": "Then I have breakfast."
+    },
+    {
+      "id": "g_essen",
+      "de": "essen",
+      "en": "to eat",
+      "pos": "verb",
+      "example_de": "Ich esse Brot.",
+      "example_en": "I eat bread."
+    },
+    {
+      "id": "g_trinken",
+      "de": "trinken",
+      "en": "to drink",
+      "pos": "verb",
+      "example_de": "und trinke Kaffee.",
+      "example_en": "and drink coffee."
+    },
+    {
+      "id": "g_um_wie_viel_uhr",
+      "de": "Um wie viel Uhr ...?",
+      "en": "What time ...?",
+      "pos": "phrase",
+      "example_de": "Um wie viel Uhr gehst du zur Arbeit?",
+      "example_en": "What time do you go to work?"
+    },
+    {
+      "id": "g_zur_arbeit_gehen",
+      "de": "zur Arbeit gehen",
+      "en": "to go to work",
+      "pos": "phrase",
+      "example_de": "Ich gehe zur Arbeit.",
+      "example_en": "I go to work."
+    },
+    {
+      "id": "g_halb_acht",
+      "de": "halb acht",
+      "en": "half past seven (7:30)",
+      "pos": "phrase",
+      "example_de": "um halb acht",
+      "example_en": "at half past seven"
+    },
+    {
+      "id": "g_fahren",
+      "de": "fahren",
+      "en": "to go/travel (by vehicle)",
+      "pos": "verb",
+      "example_de": "Fährst du mit dem Bus?",
+      "example_en": "Do you go by bus?"
+    },
+    {
+      "id": "g_mit_dem_bus",
+      "de": "mit dem Bus",
+      "en": "by bus",
+      "pos": "phrase",
+      "example_de": "Fährst du mit dem Bus?",
+      "example_en": "Do you go by bus?"
+    },
+    {
+      "id": "g_u_bahn",
+      "de": "die U-Bahn",
+      "en": "subway",
+      "pos": "noun",
+      "example_de": "Ich fahre mit der U-Bahn.",
+      "example_en": "I go by subway."
+    },
+    {
+      "id": "g_schnell",
+      "de": "schnell",
+      "en": "fast",
+      "pos": "adjective",
+      "example_de": "Das ist schnell.",
+      "example_en": "That is fast."
+    },
+    {
+      "id": "g_beginnen",
+      "de": "beginnen",
+      "en": "to begin/start",
+      "pos": "verb",
+      "example_de": "Wann beginnt deine Arbeit?",
+      "example_en": "When does your work start?"
+    },
+    {
+      "id": "g_pause_machen",
+      "de": "Pause machen",
+      "en": "to take a break",
+      "pos": "phrase",
+      "example_de": "Und wann machst du Pause?",
+      "example_en": "And when do you take a break?"
+    },
+    {
+      "id": "g_mittagspause",
+      "de": "die Mittagspause",
+      "en": "lunch break",
+      "pos": "noun",
+      "example_de": "Ich mache Mittagspause.",
+      "example_en": "I take a lunch break."
+    },
+    {
+      "id": "g_oft",
+      "de": "oft",
+      "en": "often",
+      "pos": "adverb",
+      "example_de": "Ich esse oft einen Salat.",
+      "example_en": "I often eat a salad."
+    },
+    {
+      "id": "g_salat",
+      "de": "der Salat",
+      "en": "salad",
+      "pos": "noun",
+      "example_de": "einen Salat",
+      "example_en": "a salad"
+    },
+    {
+      "id": "g_suppe",
+      "de": "die Suppe",
+      "en": "soup",
+      "pos": "noun",
+      "example_de": "oder eine Suppe",
+      "example_en": "or a soup"
+    },
+    {
+      "id": "g_fertig",
+      "de": "fertig",
+      "en": "finished/done",
+      "pos": "adjective",
+      "example_de": "Ich bin um fünf Uhr fertig.",
+      "example_en": "I am finished at five o'clock."
+    },
+    {
+      "id": "g_am_abend",
+      "de": "am Abend",
+      "en": "in the evening",
+      "pos": "phrase",
+      "example_de": "Was machst du am Abend?",
+      "example_en": "What do you do in the evening?"
+    },
+    {
+      "id": "g_einkaufen",
+      "de": "einkaufen",
+      "en": "to shop",
+      "pos": "verb",
+      "example_de": "Am Abend kaufe ich ein.",
+      "example_en": "In the evening I shop."
+    },
+    {
+      "id": "g_kochen",
+      "de": "kochen",
+      "en": "to cook",
+      "pos": "verb",
+      "example_de": "oder koche.",
+      "example_en": "or cook."
+    },
+    {
+      "id": "g_manchmal",
+      "de": "manchmal",
+      "en": "sometimes",
+      "pos": "adverb",
+      "example_de": "Manchmal treffe ich Freunde.",
+      "example_en": "Sometimes I meet friends."
+    },
+    {
+      "id": "g_treffen",
+      "de": "treffen",
+      "en": "to meet",
+      "pos": "verb",
+      "example_de": "Ich treffe Freunde.",
+      "example_en": "I meet friends."
+    },
+    {
+      "id": "g_ins_bett_gehen",
+      "de": "ins Bett gehen",
+      "en": "to go to bed",
+      "pos": "phrase",
+      "example_de": "Ich gehe um zehn Uhr ins Bett.",
+      "example_en": "I go to bed at ten o'clock."
+    },
+    {
+      "id": "g_schlafen",
+      "de": "schlafen",
+      "en": "to sleep",
+      "pos": "verb",
+      "example_de": "Schläfst du gut?",
+      "example_en": "Do you sleep well?"
+    },
+    {
+      "id": "g_meistens",
+      "de": "meistens",
+      "en": "mostly/usually",
+      "pos": "adverb",
+      "example_de": "meistens schlafe ich gut.",
+      "example_en": "mostly I sleep well."
+    },
+    {
+      "id": "g_wochenende",
+      "de": "das Wochenende",
+      "en": "weekend",
+      "pos": "noun",
+      "example_de": "am Wochenende",
+      "example_en": "on the weekend"
+    },
+    {
+      "id": "g_lange_schlafen",
+      "de": "lange schlafen",
+      "en": "to sleep in",
+      "pos": "phrase",
+      "example_de": "Am Wochenende schlafe ich lange.",
+      "example_en": "On the weekend I sleep in."
+    }
+  ]
+}
