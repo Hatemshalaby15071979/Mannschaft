@@ -10,7 +10,8 @@ telemetry.
 
 | Version | Supported |
 | ------- | --------- |
-| 6.2.0   | Yes — the current release (the 72-lesson library). |
+| 6.2.1   | Yes — the current release (the corpus-bank rebalance). |
+| 6.2.0   | Superseded by 6.2.1; the 72-lesson library. |
 | 6.0.1   | Superseded by 6.2.0; no separate fixes. |
 | 6.0.0   | Superseded by 6.2.0; no separate fixes. |
 

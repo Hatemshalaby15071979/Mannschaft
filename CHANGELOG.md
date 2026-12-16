@@ -53,10 +53,12 @@ authored to the §9.1 depth contract, validated, and audio-rendered.
 - Live `/api/health` on the real tree → `rendered: 72`; `/api/audio/A1-04` and
   `/api/audio/C2-12` → 200.
 
-## [Unreleased] — 2026-12-16 — M21: corpus bank rebalanced to the clips' own levels
+## [6.2.1] — 2026-12-16 — M21: corpus bank rebalanced to the clips' own levels
 
 ### Changed
 
+- Version `6.2.0` → `6.2.1` (`pyproject.toml`, `src/v5/__init__.py`, the FastAPI app
+  metadata, `SECURITY.md` and `tests/test_config.py`).
 - **A corpus card is now levelled by its source clip, not by a band-map ceiling.**
   The old policy labelled each cloze with the highest CEFR band that
   `config/de_bands.json` (a 552-word glossary-first map) assigned to the sentence's
