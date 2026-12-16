@@ -40,7 +40,7 @@ Sensitive: <any remote writes, secrets, or destructive actions, or "none">
 
 ## 3. Environment facts
 
-- **Repo:** Mannschaft — a single-user, localhost, listening-first German learning app for A1–C2. Seventy-two hand-authored lessons (twelve per level), six VoiceStudio voices, rendered audio for all seventy-two, and a 2,034-entry local dictionary seed. Release `v6.2.0`.
+- **Repo:** Mannschaft — a single-user, localhost, listening-first German learning app for A1–C2. Seventy-two hand-authored lessons (twelve per level), six VoiceStudio voices, rendered audio for all seventy-two, and a 2,034-entry local dictionary seed. Release `v6.2.1`.
 - **Owner account:** https://github.com/Hatemshalaby15071979
 - **Default branch:** main
 - **Where it runs:** fully local. The server binds to `127.0.0.1` (port 8766) and makes no outbound calls in the learning path. No account, no sync, no telemetry. VoiceStudio is optional and only needed to synthesise new audio. CI runs on GitHub Actions, Python 3.11–3.14.
