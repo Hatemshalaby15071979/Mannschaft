@@ -67,9 +67,9 @@ Sensitive: <any remote writes, secrets, or destructive actions, or "none">
 
 **Read this first when resuming M10/M11. Do not rescan.**
 - **Current state (2026-12-16, updated):** 72/72 lessons authored+validated (`make validate --all` → 72 lessons, 0 errors, 0 warnings). **A1, A2, B1, B2, C1 and C2 complete (72/72).** **72/72 have rendered audio** (2026-12-16 batch, 54 lessons, zero failures; every manifest `script_hash` matches its lesson JSON and line counts match `segments` — verification `OK 72 BAD 0`). Derived artifacts regenerated (72 decks, 2034 dict, 72 media); corpus snapshot 226. `make check` => **395 passed, 0 failed**. The earlier `test_dictionary_depth` failure was NOT environment-flaky: the seed builder kept only the FIRST duplicate headword's fields, so `der Zug` (A1-12, no plural) shadowed A2-03's `die Züge`. Fixed in `src/v5/dictionary/seed.py` (a later duplicate now fills a missing `plural`/`article`; first lesson still owns wording + `source_lesson`) and pinned by `tests/test_v6.py::test_seed_fills_missing_structural_facts_from_a_later_lesson`. Seed builder also infers article from the der/die/das prefix when missing. Full curriculum map in `STATUS.md` "M10 curriculum map (72 lessons) — clear resume path".
-- **Next exact step:** ALL 72/72 lessons are authored, validated **and audio-rendered** (nothing left to author or render). The next step is the **M11 release gate**: run `PYTHONPATH=src make check`, `make validate --all`, `make dist-check`; confirm `/api/health` shows `rendered: 72`; set the version + CHANGELOG entry; then create the release tag (`v6.2.0` suggested) on a clean commit. Do not re-author DONE lessons, do not weaken tests, do not claim the release before the gates are green.
+- **Next exact step:** **nothing is left in M10/M11 — M11 shipped as `v6.2.0`** (2026-12-16). Commit `3eb72c4`, annotated tag `v6.2.0`, pushed to `origin/main`; CI on that commit is green (Python 3.11/3.12/3.13/3.14 + root-document hygiene). All 72/72 lessons are authored, validated and audio-rendered. Further work is **new scope**, not a resume: open a new milestone in `STATUS.md` first. Do not re-author DONE lessons, do not weaken tests, and do not re-tag `v6.2.0`.
 - **Audio batch (only if a lesson is re-authored later):** re-render that single lesson with `PYTHONPATH=src .venv/bin/python -m v5 render <ID>` (VoiceStudio at 127.0.0.1:3900, max 2 concurrent — the local GPU pool has 2 workers and returns HTTP 429 beyond that), then verify its manifest `script_hash` matches the lesson JSON.
-- **M11 release (after 72/72 authored + rendered + validated):** update version/changelog/STATUS to release-ready, run `make check` + `make validate --all` + `make dist-check`, confirm `/api/health` shows `rendered: 72` (or all 72), create git tag `v6.2.0` (or next agreed version) on clean commit, push tag only if owner requests. Do NOT claim release if any lesson missing audio/validation.
+- **Release process (for the next tag):** update version/CHANGELOG/STATUS/README to the measured state, run `make check` + `make validate --all` + `make dist-check` + `scripts/check_root_docs.py`, confirm `/api/health` shows `rendered: 72`, commit, create an annotated tag, push `main` and the tag. Do NOT claim a release if any lesson is missing audio or validation.
 - **Do not:** create new plan files; weaken tests; commit `content/audio/`; claim audio rendered when not; re-author existing DONE lessons.
 
 ## 5. Ledger (sign-in / sign-out)
@@ -1343,6 +1343,10 @@ packaged zip reports `rendered: 0` by design because audio is not shipped in the
 zip); `scripts/check_root_docs.py` → OK (8 rows / 7 docs) and `--self-test` 7/7;
 live `python -m v5 serve` on the real tree → `/api/health` `lessons: {total: 72,
 rendered: 72}`, `/api/audio/A1-04` and `/api/audio/C2-12` → 200.
+
+Released as commit `3eb72c4` + annotated tag `v6.2.0`, pushed to `origin/main` and
+`origin/v6.2.0`. CI on that commit: **success** — Python 3.11, 3.12, 3.13, 3.14 and
+the root-document hygiene job.
 
 Left undone: nothing for the release. `content/audio/` remains git-ignored and is not
 committed (it is 2.0 GB); the full zip is built locally from it.
