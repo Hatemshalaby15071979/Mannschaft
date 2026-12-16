@@ -52,7 +52,7 @@ record live here.
 | Audio | Rendered and verified for **72 of 72** (`content/audio/`, ~2.0 GB, not in git); the last 54 rendered 2026-12-16 in a two-worker batch, every manifest `script_hash` matching its lesson JSON |
 | Corpus | 790 scored candidate clips from Easy German, **synthetic/uneven** (A1 has 3, B2 has 455, none C2); the comprehension bank derives **860** cloze exercises (364 gap words; A1 7 / A2 165 / B1 207 / B2 473 / C1 8 / C2 0 — the spread follows the clips, so no C2 cards exist and C2 practice comes from the lessons) |
 | Voices | Six VoiceStudio design profiles; used to render the seventy-two lessons (not needed at runtime) |
-| Scale-out | M10 (72 lessons) **DONE**: 72/72 authored and rendered; **M11 released as `v6.2.0`** |
+| Scale-out | M10 (72 lessons) **DONE**: 72/72 authored and rendered; current release **`v6.2.1`** (M11 `v6.2.0` + the M21 corpus rebalance) |
 | Dictionary | Local seed built from the lessons' own glossaries (2,034 entries), with gender/plural, the definite-article case table for nouns, real lesson attestations per entry, de-DE browser speech, and outbound links only |
 | Learning loop | Spaced repetition (SM-2) over **6,243** cards (2,031 recall, 3,352 dictation, 860 corpus cloze), dictation from the rendered audio, an error log, a daily session (`#/session`), placement test, shadowing, writing practice (`#/writing`) and a skill matrix (`#/skills`) |
 | Certification | None. This is not a certified course and does not claim to be |
